@@ -21,7 +21,7 @@
             "pdf_bytes": 1181987,
             "text_epub_bytes": 31203,
             "text_pdf_bytes": 77363,
-            "package_7z_bytes": 20934
+            "package_7z_bytes": 20930
         },
         "illustration_count": 6,
         "word_stats": {
@@ -306,5 +306,11 @@
         },
         "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
         "noNext": true
+    },
+    "/cedar-run/story-map": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Story Map - Cedar Run",
+        "theme": "raggiesoft-books",
+        "filePath": "__STORY_MAP__"
     }
 }

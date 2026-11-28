@@ -237,6 +237,13 @@ $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
                 <a href="<?php echo htmlspecialchars($tocUrl); ?>" class="rs-btn<?php echo $firstPartUrl === '' ? ' rs-btn-primary' : ''; ?>" style="font-size: 1rem; padding: 0.72rem 1.35rem; display: inline-flex; align-items: center; gap: 0.5rem;">
                     <i class="ph ph-book-open" aria-hidden="true"></i> View the Table of Contents
                 </a>
+                <?php $landingCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []; ?>
+                <?php if (!empty($landingCrossroads)): ?>
+                <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-btn" style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph ph-git-fork" aria-hidden="true"></i>
+                    <span>Full Story Map <span style="opacity: 0.85; font-weight: 600; font-size: 0.9em;">(<?php echo count($landingCrossroads); ?> <?php echo count($landingCrossroads) === 1 ? 'Signpost' : 'Signposts'; ?>)</span></span>
+                </a>
+                <?php endif; ?>
                 <?php if ($landingIllusCount > 0): ?>
                 <a href="<?php echo htmlspecialchars($illustrationsUrl); ?>" class="rs-btn" style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
                     <i class="ph ph-images" aria-hidden="true"></i>

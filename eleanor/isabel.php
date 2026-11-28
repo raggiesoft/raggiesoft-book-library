@@ -393,6 +393,13 @@ if (!$isPlatformRoute && preg_match('#^/([^/]+)#', $requestUri, $matches)) {
             }
         }
 
+        // Support friendly `/<series>/sitemap` alias -> canonical `/<series>/story-map` (`301`)
+        // for any Story Crossroads book that compiles a `/<series>/story-map` route.
+        if ($requestUri === '/' . $seriesSlug . '/sitemap' && !empty($routeData['/' . $seriesSlug . '/story-map'])) {
+            header('Location: /' . $seriesSlug . '/story-map', true, 301);
+            exit;
+        }
+
         // Merge defaults -> `"common"` -> specific URL entry (`Object.assign({}, pageConfig, common, routeSpecific)` in JS)
         $routeSpecific = $routeData[$requestUri] ?? [];
         $pageConfig = array_merge($pageConfig, $common, $routeSpecific);
@@ -830,6 +837,12 @@ if ($isNotFound) {
         $tocDescRaw = "Browse all {$seriesEraCount} story eras, {$seriesChapCount} chapters, and {$seriesPartCount} parts of {$seriesTitle}"
             . ($seriesStoryWords > 0 ? ' (' . number_format($seriesStoryWords) . ' story words) — ' . $seriesShortDesc : ' — ' . $seriesShortDesc);
         $ogDescription = $truncateSeoText($tocDescRaw, 155);
+    } elseif ($actualFilePath === '__STORY_MAP__') {
+        $cxCountSeo = count(is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []);
+        $siteName = "Full Story Map — {$seriesTitle} | RaggieSoft Story Crossroads";
+        $ogTitle = $truncateSeoText("Full Story Map — {$seriesTitle}", 60);
+        $mapDescRaw = "Explore all {$cxCountSeo} Story Crossroads signposts, branching routes, and chapters across {$seriesTitle} — {$seriesShortDesc}";
+        $ogDescription = $truncateSeoText($mapDescRaw, 155);
     } elseif ($actualFilePath === '__ILLUSTRATIONS__') {
         $siteName = "Table of Illustrations — {$seriesTitle} | Ocean View Archives";
         $ogTitle = $truncateSeoText("Illustrations ({$seriesIllusCount}) — {$seriesTitle}", 60);
@@ -973,7 +986,7 @@ if ($isNotFound) {
 $prefetchedMdContent = null;
 if ($hasValidBookSeries && !empty($pageConfig['filePath'])) {
     $actualFilePath = (string)$pageConfig['filePath'];
-    $isSpecial = in_array($actualFilePath, ['__SERIES_LANDING__', '__TOC__', '__ILLUSTRATIONS__'], true)
+    $isSpecial = in_array($actualFilePath, ['__SERIES_LANDING__', '__TOC__', '__STORY_MAP__', '__ILLUSTRATIONS__'], true)
         || str_starts_with($actualFilePath, '__ERA_TOC__|')
         || str_starts_with($actualFilePath, '__CHAP_TOC__|');
 

@@ -87,6 +87,7 @@ if (!empty($routeData)) {
         $currentFilePath !== '' &&
         $currentFilePath !== '__SERIES_LANDING__' &&
         $currentFilePath !== '__TOC__' &&
+        $currentFilePath !== '__STORY_MAP__' &&
         $currentFilePath !== '__ILLUSTRATIONS__' &&
         strpos($currentFilePath, '__ERA_TOC__|') !== 0 &&
         strpos($currentFilePath, '__CHAP_TOC__|') !== 0
@@ -109,6 +110,7 @@ if (!empty($routeData)) {
             if (
                 $fp === '__SERIES_LANDING__' ||
                 $fp === '__TOC__' ||
+                $fp === '__STORY_MAP__' ||
                 $fp === '__ILLUSTRATIONS__' ||
                 strpos($fp, '__ERA_TOC__|') === 0 ||
                 strpos($fp, '__CHAP_TOC__|') === 0
@@ -257,12 +259,19 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
         <?php endif; ?>
         <?php
         // Shown automatically whenever `crossroads.json` defines Story Crossroads branching routes for this novel.
-        // `data-open-crossroads-if-present="true"` tells `reader.js` to pop open `#rs-story-crossroads-dialog`
-        // right on the current chapter if the dialog is mounted in `oliver.php`, or fall back to `/<series>/toc#rs-toc-crossroads`.
+        // Includes both the Full Story Map (`/<series>/story-map`, displaying the entire branching tree of content)
+        // and the quick-switch Story Crossroads modal trigger (`data-open-crossroads-if-present="true"`).
         $sbCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : [];
         if (!empty($sbCrossroads)):
             $sbHasActivePath = !empty($activeStoryPathId) && !empty($activeStoryPathObj['label']);
         ?>
+        <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="sidebar-nav-link" title="Explore the complete branching tree of every Story Crossroads signpost and chapter" style="display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; text-decoration: none; padding: 0.45rem 0.55rem; border-radius: 6px; color: var(--rs-text); font-size: 0.88rem; font-weight: 600;">
+            <span style="display: inline-flex; align-items: center; gap: 0.6rem; min-width: 0;">
+                <i class="ph ph-git-fork" style="font-size: 1.1rem; flex-shrink: 0;"></i>
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Full Story Map</span>
+            </span>
+            <span style="font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary); flex-shrink: 0;"><?php echo count($sbCrossroads) . ' ' . (count($sbCrossroads) === 1 ? 'Fork' : 'Forks'); ?></span>
+        </a>
         <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/toc#rs-toc-crossroads" data-open-crossroads-if-present="true" class="sidebar-nav-link" title="<?php echo $sbHasActivePath ? ('Active Story Path: ' . htmlspecialchars((string)$activeStoryPathObj['label']) . ' — Click to switch Story Path') : 'Choose a Story Path at the Story Crossroads'; ?>" style="display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; text-decoration: none; padding: 0.45rem 0.55rem; border-radius: 6px; color: var(--rs-text); font-size: 0.88rem; font-weight: 600;">
             <span style="display: inline-flex; align-items: center; gap: 0.6rem; min-width: 0;">
                 <i class="ph ph-signpost" style="font-size: 1.1rem; flex-shrink: 0;"></i>

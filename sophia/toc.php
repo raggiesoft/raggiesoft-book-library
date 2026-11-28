@@ -76,11 +76,39 @@ $tocFrontierCrossroads = $pendingFrontierCrossroads ?? null;
                 </div>
             <?php endif; ?>
         </div>
-        <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/illustrations" class="rs-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; padding: 0.55rem 1rem;">
-            <i class="ph ph-images" aria-hidden="true"></i>
-            <span>Table of Illustrations<?php echo $tocTotalIllustrations > 0 ? ' (' . $tocTotalIllustrations . ')' : ''; ?></span>
-        </a>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;">
+            <?php $tocAllCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []; ?>
+            <?php if (!empty($tocAllCrossroads)): ?>
+                <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-btn rs-btn-primary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; padding: 0.55rem 1rem;">
+                    <i class="ph ph-git-fork" aria-hidden="true"></i>
+                    <span>Full Story Map (<?php echo count($tocAllCrossroads); ?> <?php echo count($tocAllCrossroads) === 1 ? 'Signpost' : 'Signposts'; ?>)</span>
+                </a>
+            <?php endif; ?>
+            <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/illustrations" class="rs-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; padding: 0.55rem 1rem;">
+                <i class="ph ph-images" aria-hidden="true"></i>
+                <span>Table of Illustrations<?php echo $tocTotalIllustrations > 0 ? ' (' . $tocTotalIllustrations . ')' : ''; ?></span>
+            </a>
+        </div>
     </div>
+
+    <?php if (!empty($tocAllCrossroads)): ?>
+        <!-- AUTOMATIC STORY CROSSROADS VIEW SWITCHER: Toggle between linear Current Route TOC and the Full Branching Story Map -->
+        <nav aria-label="Table of Contents View Mode" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.85rem 1.1rem; margin-bottom: 1.5rem; border-radius: 10px; background: var(--rs-surface); border: 1px solid var(--rs-border);">
+            <div style="font-size: 0.9rem; color: var(--rs-text-muted); line-height: 1.45;">
+                <strong style="color: var(--rs-text);">Interactive Story Crossroads Edition:</strong> Viewing chapters along your active choices. Want to see every signpost and branch at once?
+            </div>
+            <div style="display: inline-flex; flex-wrap: wrap; gap: 0.45rem;">
+                <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/toc" aria-current="page" class="rs-path-pill is-active" style="text-decoration: none;">
+                    <i class="ph ph-check-circle" aria-hidden="true"></i>
+                    <span>My Current Route</span>
+                </a>
+                <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-path-pill" style="text-decoration: none;">
+                    <i class="ph ph-git-fork" aria-hidden="true"></i>
+                    <span>Full Story Map (All Branches)</span>
+                </a>
+            </div>
+        </nav>
+    <?php endif; ?>
 
     <?php if ($tocTotalIllustrations > 0): ?>
         <!-- SECTION 2: EMBEDDED COLLAPSIBLE TABLE OF ILLUSTRATIONS (`$illustrationsTocMode = 'embedded'`) -->

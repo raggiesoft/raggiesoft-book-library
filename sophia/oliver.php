@@ -219,6 +219,8 @@ if ($actualFilePath === '__SERIES_LANDING__') {
     $specialPageType = 'landing';
 } elseif ($actualFilePath === '__TOC__') {
     $specialPageType = 'toc';
+} elseif ($actualFilePath === '__STORY_MAP__') {
+    $specialPageType = 'story_map';
 } elseif ($actualFilePath === '__ILLUSTRATIONS__') {
     $specialPageType = 'illustrations';
 } elseif (strpos($actualFilePath, '__ERA_TOC__|') === 0) {
@@ -520,6 +522,8 @@ if ($specialPageType) {
         require_once __DIR__ . '/landing.php';
     } elseif ($specialPageType === 'toc') {
         require_once __DIR__ . '/toc.php';
+    } elseif ($specialPageType === 'story_map') {
+        require_once __DIR__ . '/story-map.php';
     } elseif ($specialPageType === 'illustrations') {
         require_once __DIR__ . '/illustrations.php';
     } elseif ($specialPageType === 'era_toc') {
@@ -882,6 +886,7 @@ $filteredKeys = array_filter($routeKeys, function($k) use ($seriesSlugForFilter,
         if (
             $fp === '__SERIES_LANDING__' ||
             $fp === '__TOC__' ||
+            $fp === '__STORY_MAP__' ||
             $fp === '__ILLUSTRATIONS__' ||
             strpos($fp, '__ERA_TOC__|') === 0 ||
             strpos($fp, '__CHAP_TOC__|') === 0
