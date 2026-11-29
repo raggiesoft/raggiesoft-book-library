@@ -222,6 +222,8 @@ $waystationPrefixRedirects = [
         => '/waystation/paths/brass-counterweight-way/amber-crags-gondola-route-above-the-painted-clouds/chapter-3-above-the-painted-clouds',
     '/waystation/paths/brass-counterweight-way/book-one-beyond-the-studio-rift/chapter-5-keepers-hall-and-the-clock-at-nine-fifteen'
         => '/waystation/paths/brass-counterweight-way/amber-crags-gondola-route-above-the-painted-clouds/chapter-4-keepers-hall-and-the-clock-at-nine-fifteen',
+    '/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-sixteen-glowing-archways-and-the-open-horizon'
+        => '/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-8-sixteen-glowing-archways-and-the-open-horizon',
 ];
 if (isset($legacyPartRedirects[$normalizedRequestUri])) {
     $redirDest = $legacyPartRedirects[$normalizedRequestUri];
