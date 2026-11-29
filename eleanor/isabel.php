@@ -224,6 +224,31 @@ $waystationPrefixRedirects = [
         => '/waystation/paths/brass-counterweight-way/amber-crags-gondola-route-above-the-painted-clouds/chapter-4-keepers-hall-and-the-clock-at-nine-fifteen',
     '/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-sixteen-glowing-archways-and-the-open-horizon'
         => '/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-8-sixteen-glowing-archways-and-the-open-horizon',
+    // Redirect legacy single-part 1999 Waystation early-exit URLs (before splitting 1999 from May 2001 Store #421)
+    '/waystation/paths/food-court-hint-panic/era-1'
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first',
+    '/waystation/paths/food-court-hint-panic/era-1/chapter-1'
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one',
+    '/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table'
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home',
+    '/waystation/paths/clinic-papers-spooked-exit/era-1'
+        => '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall',
+    '/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1'
+        => '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one',
+    '/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table'
+        => '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights',
+    '/waystation/paths/morning-after-second-thoughts/era-1'
+        => '/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table',
+    '/waystation/paths/morning-after-second-thoughts/era-1/chapter-1'
+        => '/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one',
+    '/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair'
+        => '/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly',
+    '/waystation/paths/refuse-trailer-downgrade/era-1'
+        => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade',
+    '/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1'
+        => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one',
+    '/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair'
+        => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early',
 ];
 if (isset($legacyPartRedirects[$normalizedRequestUri])) {
     $redirDest = $legacyPartRedirects[$normalizedRequestUri];

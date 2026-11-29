@@ -13,33 +13,33 @@
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
             "epub": "24.2 MB",
-            "pdf": "26.1 MB",
-            "text_epub": "353 KB",
-            "text_pdf": "796 KB",
-            "package_7z": "215 KB",
-            "epub_bytes": 25370111,
-            "pdf_bytes": 27413119,
-            "text_epub_bytes": 361910,
-            "text_pdf_bytes": 815042,
-            "package_7z_bytes": 220102
+            "pdf": "26.2 MB",
+            "text_epub": "358 KB",
+            "text_pdf": "809 KB",
+            "package_7z": "217 KB",
+            "epub_bytes": 25375479,
+            "pdf_bytes": 27431251,
+            "text_epub_bytes": 366857,
+            "text_pdf_bytes": 828741,
+            "package_7z_bytes": 222480
         },
-        "illustration_count": 68,
+        "illustration_count": 72,
         "word_stats": {
-            "story_word_count": 101077,
+            "story_word_count": 102411,
             "lore_word_count": 13940,
-            "combined_word_count": 115017,
-            "story_page_count": 368,
-            "combined_page_count": 418,
-            "reading_hours": 6.7,
-            "reading_minutes": 404,
+            "combined_word_count": 116351,
+            "story_page_count": 372,
+            "combined_page_count": 423,
+            "reading_hours": 6.8,
+            "reading_minutes": 410,
             "novel_equivalent": 1.1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
             "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 2,
             "chapter_count": 33,
-            "part_count": 83,
-            "illustration_count": 68,
+            "part_count": 87,
+            "illustration_count": 72,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -57,16 +57,16 @@
                         "id": "food-court-hint-panic",
                         "crossroads_id": "emerald-creek-food-court-1999",
                         "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-                        "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.",
+                        "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
                         "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                        "entry_url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+                        "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
-                        "part_count": 1,
-                        "word_count": 1247,
-                        "reading_minutes": 5,
-                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                        "part_count": 2,
+                        "word_count": 1781,
+                        "reading_minutes": 8,
+                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
                         "id": "miss-food-court-hint-mainline",
@@ -102,15 +102,15 @@
                         "label": "Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home",
                         "subtitle": "Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week\u2014stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.",
                         "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                        "entry_url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
+                        "entry_url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                         },
-                        "part_count": 1,
-                        "word_count": 1035,
-                        "reading_minutes": 5,
-                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                        "part_count": 2,
+                        "word_count": 1309,
+                        "reading_minutes": 6,
+                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
                         "id": "stay-first-night-mainline",
@@ -148,16 +148,16 @@
                         "label": "Have Second Thoughts the Day After & End Things Cleanly Tonight",
                         "subtitle": "Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush\u2014phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.",
                         "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                        "entry_url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
+                        "entry_url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                             "sunday-morning-after-1999": "morning-after-second-thoughts"
                         },
-                        "part_count": 1,
-                        "word_count": 934,
-                        "reading_minutes": 4,
-                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                        "part_count": 2,
+                        "word_count": 1227,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
                         "id": "keep-dating-toward-november",
@@ -197,17 +197,17 @@
                         "label": "Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's",
                         "subtitle": "Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column\u2014causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.",
                         "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                        "entry_url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+                        "entry_url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                             "sunday-morning-after-1999": "keep-dating-toward-november",
                             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                         },
-                        "part_count": 1,
-                        "word_count": 998,
-                        "reading_minutes": 4,
-                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                        "part_count": 2,
+                        "word_count": 1231,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
                         "id": "sign-pinecrest-lease-mainline",
@@ -1368,16 +1368,16 @@
                     "id": "food-court-hint-panic",
                     "crossroads_id": "emerald-creek-food-court-1999",
                     "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-                    "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.",
+                    "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
                     "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+                    "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
-                    "part_count": 1,
-                    "word_count": 1247,
-                    "reading_minutes": 5,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1781,
+                    "reading_minutes": 8,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "miss-food-court-hint-mainline",
@@ -1439,15 +1439,15 @@
                     "label": "Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home",
                     "subtitle": "Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week\u2014stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.",
                     "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
+                    "entry_url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                     },
-                    "part_count": 1,
-                    "word_count": 1035,
-                    "reading_minutes": 5,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1309,
+                    "reading_minutes": 6,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "stay-first-night-mainline",
@@ -1499,16 +1499,16 @@
                     "label": "Have Second Thoughts the Day After & End Things Cleanly Tonight",
                     "subtitle": "Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush\u2014phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.",
                     "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
+                    "entry_url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "morning-after-second-thoughts"
                     },
-                    "part_count": 1,
-                    "word_count": 934,
-                    "reading_minutes": 4,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1227,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "keep-dating-toward-november",
@@ -1563,17 +1563,17 @@
                     "label": "Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's",
                     "subtitle": "Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column\u2014causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.",
                     "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+                    "entry_url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "keep-dating-toward-november",
                         "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                     },
-                    "part_count": 1,
-                    "word_count": 998,
-                    "reading_minutes": 4,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1231,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "sign-pinecrest-lease-mainline",
@@ -1767,10 +1767,10 @@
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
         "rejoinPrevBySegment": {
-            "food-court-hint-panic": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
-            "clinic-papers-spooked-exit": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
-            "morning-after-second-thoughts": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
-            "refuse-trailer-downgrade": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+            "food-court-hint-panic": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+            "clinic-papers-spooked-exit": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+            "morning-after-second-thoughts": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+            "refuse-trailer-downgrade": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
             "ticket-snap-refuse-boarding": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
             "hampton-cvta-escape": "/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home/west-pembroke-avenue-elevate-u-lift-6102-and-home-before-noon",
             "newport-news-ft-eustis-escape": "/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard/stepping-off-at-the-route-60-burger-stand-and-riding-116-south",
@@ -1784,7 +1784,7 @@
             "denver-mile-high-escape": "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight/fifty-five-minutes-before-shift-three-and-flying-meridian-home",
             "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek"
         },
-        "prevUrl": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home"
     },
     "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home": {
@@ -2171,25 +2171,25 @@
         "prevUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall/part-2-glass-winter-orchards-water-balanced-lifts-and-still-choosing-one-bed",
         "noNext": true
     },
-    "/waystation/paths/food-court-hint-panic/era-1": {
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Era 1",
+        "title": "Emerald Creek Escape: Locking My Own Brakes First",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|food-court-hint-panic|0",
         "pathId": "food-court-hint-panic",
         "crossroadsId": "emerald-creek-food-court-1999"
     },
-    "/waystation/paths/food-court-hint-panic/era-1/chapter-1": {
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1",
+        "title": "Chapter 1B: Four Flat Blocks Home and Store Four-Twenty-One",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|food-court-hint-panic|0|0",
         "pathId": "food-court-hint-panic",
         "crossroadsId": "emerald-creek-food-court-1999"
     },
-    "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table": {
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Catching the Hint Under the Skylights, Saving Every Check, and Mallory's Corner Table",
+        "title": "Part 1: Catching the Subtext Under the Skylights and Four Flat Blocks Home",
         "theme": "raggiesoft-books",
         "filePath": "paths/food-court-hint-panic/e001/c001/p001.md",
         "pathId": "food-court-hint-panic",
@@ -2198,27 +2198,40 @@
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+    },
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/food-court-hint-panic/e001/c001/p002.md",
+        "pathId": "food-court-hint-panic",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "food-court-hint-panic"
+        },
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
-    "/waystation/paths/clinic-papers-spooked-exit/era-1": {
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Era 1",
+        "title": "Pinecrest Escape: Calling Grandpa From the Kitchen Wall",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|clinic-papers-spooked-exit|0",
         "pathId": "clinic-papers-spooked-exit",
         "crossroadsId": "pinecrest-clinic-papers-1999"
     },
-    "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1": {
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1",
+        "title": "Chapter 1B: Ten-PM Headlights and Store Four-Twenty-One",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|clinic-papers-spooked-exit|0|0",
         "pathId": "clinic-papers-spooked-exit",
         "crossroadsId": "pinecrest-clinic-papers-1999"
     },
-    "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table": {
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Spooked by the Top Drawer, Grandpa's Ten-PM Headlights, and Mallory's Corner Table",
+        "title": "Part 1: Spooked by the Top Drawer and Grandpa's Ten-PM Headlights",
         "theme": "raggiesoft-books",
         "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
         "pathId": "clinic-papers-spooked-exit",
@@ -2228,27 +2241,41 @@
             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+    },
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p002.md",
+        "pathId": "clinic-papers-spooked-exit",
+        "crossroadsId": "pinecrest-clinic-papers-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+        },
+        "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
-    "/waystation/paths/morning-after-second-thoughts/era-1": {
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Era 1",
+        "title": "Chesapeake Choice: Honest Second Thoughts Around Our Kitchen Table",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|morning-after-second-thoughts|0",
         "pathId": "morning-after-second-thoughts",
         "crossroadsId": "sunday-morning-after-1999"
     },
-    "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1": {
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1",
+        "title": "Chapter 1B: Sunday Second Thoughts and Store Four-Twenty-One",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|morning-after-second-thoughts|0|0",
         "pathId": "morning-after-second-thoughts",
         "crossroadsId": "sunday-morning-after-1999"
     },
-    "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair": {
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Second Thoughts Around Our Kitchen Table, Ending It Cleanly, and Mallory's Corner Chair",
+        "title": "Part 1: Second Thoughts Around Our Kitchen Table and Ending Things Cleanly",
         "theme": "raggiesoft-books",
         "filePath": "paths/morning-after-second-thoughts/e001/c001/p001.md",
         "pathId": "morning-after-second-thoughts",
@@ -2259,27 +2286,42 @@
             "sunday-morning-after-1999": "morning-after-second-thoughts"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+    },
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/morning-after-second-thoughts/e001/c001/p002.md",
+        "pathId": "morning-after-second-thoughts",
+        "crossroadsId": "sunday-morning-after-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "morning-after-second-thoughts"
+        },
+        "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
-    "/waystation/paths/refuse-trailer-downgrade/era-1": {
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Era 1",
+        "title": "Chesapeake Choice: Turning Down the Trailer Lease Downgrade",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|refuse-trailer-downgrade|0",
         "pathId": "refuse-trailer-downgrade",
         "crossroadsId": "pinecrest-trailer-downgrade-1999"
     },
-    "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1": {
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1",
+        "title": "Chapter 1B: Plain Math Across the Dinette and Store Four-Twenty-One",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|refuse-trailer-downgrade|0|0",
         "pathId": "refuse-trailer-downgrade",
         "crossroadsId": "pinecrest-trailer-downgrade-1999"
     },
-    "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair": {
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Turning Down the Trailer Downgrade, Seeing the Mask Crack Early, and Mallory's Corner Chair",
+        "title": "Part 1: Turning Down the Trailer Downgrade and Seeing the Mask Crack Early",
         "theme": "raggiesoft-books",
         "filePath": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
         "pathId": "refuse-trailer-downgrade",
@@ -2291,6 +2333,22 @@
             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+    },
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/refuse-trailer-downgrade/e001/c001/p002.md",
+        "pathId": "refuse-trailer-downgrade",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+        },
+        "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window": {
