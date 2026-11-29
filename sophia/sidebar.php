@@ -370,6 +370,14 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
         </div>
     </div>
     <?php endif; ?>
+
+    <!-- Seasonal Holiday Snowfall Toggle inside Book Reader Sidebar (especially helpful in standalone PWAs) -->
+    <div data-rs-holiday-only="true" style="margin-top: 0.65rem; padding-top: 0.55rem; border-top: 1px solid var(--rs-border); display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+        <span style="font-size: 0.76rem; font-weight: 700; color: var(--rs-text-muted);">Holiday Snow</span>
+        <button type="button" class="rs-holiday-snow-btn" data-rs-snow-toggle="true" aria-pressed="false">
+            <span aria-hidden="true">⏸</span><span>Pause Snow</span>
+        </button>
+    </div>
 </aside>
 
 <!-- Hover Highlight Rule for Sidebar Navigation Rows -->

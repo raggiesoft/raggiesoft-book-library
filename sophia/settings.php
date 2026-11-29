@@ -197,6 +197,15 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     <input type="checkbox" id="rs-settings-evening-winddown" style="width: 1.5rem; height: 1.5rem; cursor: pointer; flex-shrink: 0;">
                 </div>
 
+                <!-- 8C. SEASONAL HOLIDAY SNOWFALL CHECKBOX (Shown automatically during the winter holiday season, especially for standalone PWAs) -->
+                <div id="rs-settings-holiday-snow-row" data-rs-holiday-only="true" style="display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <label for="rs-settings-holiday-snow" style="font-weight: bold; font-size: 0.95rem; margin: 0; cursor: pointer; display: block;">Holiday Snowfall</label>
+                        <span style="font-size: 0.8rem; color: var(--rs-text-muted);">Show gentle falling snow across the screen during the winter holiday season</span>
+                    </div>
+                    <input type="checkbox" id="rs-settings-holiday-snow" style="width: 1.5rem; height: 1.5rem; cursor: pointer; flex-shrink: 0;">
+                </div>
+
                 <!-- 9. "TAKE THIS STORY OFFLINE" E-BOOK CARD VISIBILITY CHECKBOX (`#rs-offline-cta-card` in `oliver.php`) -->
                 <div style="display: flex; align-items: center; justify-content: space-between;">
                     <label for="rs-settings-offline-cta" style="font-weight: bold; font-size: 0.95rem; margin: 0; cursor: pointer;">Show "Take this Story Offline" Download Card</label>
@@ -629,6 +638,41 @@ global $cdnBaseUrl, $siteName, $requestUri;
             s.eveningWindDown = e.target.checked;
             saveReaderSettings(s);
             applyThemeGlobally(s.theme);
+        });
+    }
+
+    // Seasonal Holiday Snowfall checkbox listener (synced with `window.RaggieSoftHoliday` & `rs_holiday_snow_pref` for standalone PWAs)
+    const holidaySnowSelect = document.getElementById('rs-settings-holiday-snow');
+    const holidaySnowRow = document.getElementById('rs-settings-holiday-snow-row');
+    function syncHolidaySnowCheckbox() {
+        if (!holidaySnowSelect) return;
+        const holidayApi = window.RaggieSoftHoliday;
+        const isSeason = Boolean(
+            (holidayApi && typeof holidayApi.isActive === 'function' && holidayApi.isActive()) ||
+            document.documentElement.classList.contains('rs-holiday-season')
+        );
+        if (holidaySnowRow) {
+            holidaySnowRow.style.display = isSeason ? 'flex' : 'none';
+        }
+        const paused = holidayApi && typeof holidayApi.isSnowPaused === 'function'
+            ? holidayApi.isSnowPaused()
+            : (localStorage.getItem('rs_holiday_snow_pref') === 'paused');
+        holidaySnowSelect.checked = !paused;
+    }
+    syncHolidaySnowCheckbox();
+    window.addEventListener('raggiesoft:snowchange', syncHolidaySnowCheckbox);
+    window.addEventListener('raggiesoft:holidaychange', syncHolidaySnowCheckbox);
+    if (holidaySnowSelect) {
+        holidaySnowSelect.addEventListener('change', (e) => {
+            const wantSnowOn = Boolean(e.target.checked);
+            if (window.RaggieSoftHoliday && typeof window.RaggieSoftHoliday.setSnowPaused === 'function') {
+                window.RaggieSoftHoliday.setSnowPaused(!wantSnowOn);
+            } else {
+                try {
+                    localStorage.setItem('rs_holiday_snow_pref', wantSnowOn ? 'playing' : 'paused');
+                } catch (err) {}
+                document.documentElement.classList.toggle('rs-snow-paused', !wantSnowOn);
+            }
         });
     }
 
