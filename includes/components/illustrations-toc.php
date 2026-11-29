@@ -101,17 +101,24 @@ $totalIllustratedPartsCount = 0;
 $globalIllustrationNumber = 0;
 
 // Combine mainline `eras` with any interactive Story Crossroads branch `paths`
-// so readers browsing the Illustrations Gallery can discover artwork from every route.
-$allGalleryEras = is_array($toc_manifest['eras'] ?? null) ? $toc_manifest['eras'] : [];
-if (!empty($toc_manifest['paths']) && is_array($toc_manifest['paths'])) {
-    foreach ($toc_manifest['paths'] as $pDef) {
-        if (!empty($pDef['eras']) && is_array($pDef['eras'])) {
-            foreach ($pDef['eras'] as $pEra) {
-                $pEraCopy = $pEra;
-                if (!empty($pDef['label'])) {
-                    $pEraCopy['era_title'] = ($pEra['era_title'] ?? 'Story Path') . ' (' . $pDef['label'] . ')';
+// on standalone `/<series>/illustrations` (`$illustrationsTocMode === 'page'`).
+// When embedded inside `/<series>/toc` (`$illustrationsTocMode === 'embedded'`)
+// with `$tocVisibleEras` provided, restrict strictly to currently unlocked Eras
+// so unchosen routes and later volumes never spoil twists on the Table of Contents!
+if ($illustrationsTocMode === 'embedded' && isset($tocVisibleEras) && is_array($tocVisibleEras)) {
+    $allGalleryEras = $tocVisibleEras;
+} else {
+    $allGalleryEras = is_array($toc_manifest['eras'] ?? null) ? $toc_manifest['eras'] : [];
+    if (!empty($toc_manifest['paths']) && is_array($toc_manifest['paths'])) {
+        foreach ($toc_manifest['paths'] as $pDef) {
+            if (!empty($pDef['eras']) && is_array($pDef['eras'])) {
+                foreach ($pDef['eras'] as $pEra) {
+                    $pEraCopy = $pEra;
+                    if (!empty($pDef['label'])) {
+                        $pEraCopy['era_title'] = ($pEra['era_title'] ?? 'Story Path') . ' (' . $pDef['label'] . ')';
+                    }
+                    $allGalleryEras[] = $pEraCopy;
                 }
-                $allGalleryEras[] = $pEraCopy;
             }
         }
     }

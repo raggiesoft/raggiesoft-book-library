@@ -672,6 +672,16 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     localStorage.setItem('rs_holiday_snow_pref', wantSnowOn ? 'playing' : 'paused');
                 } catch (err) {}
                 document.documentElement.classList.toggle('rs-snow-paused', !wantSnowOn);
+                document.documentElement.classList.toggle('rs-snow-force-play', wantSnowOn);
+                const layer = document.getElementById('rs-snowfall-layer');
+                if (layer) {
+                    layer.hidden = !wantSnowOn;
+                    if (!wantSnowOn) layer.style.setProperty('display', 'none', 'important');
+                    else layer.style.removeProperty('display');
+                }
+                if (window.RaggieSoftHoliday && typeof window.RaggieSoftHoliday.sync === 'function') {
+                    window.RaggieSoftHoliday.sync();
+                }
             }
         });
     }

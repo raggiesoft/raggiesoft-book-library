@@ -570,6 +570,7 @@ $seriesPathsMap            = is_array($toc_manifest['paths'] ?? null) ? $toc_man
 $seriesSegmentsMap         = is_array($toc_manifest['segments'] ?? null) ? $toc_manifest['segments'] : [];
 $activeCrossroadsChoices   = [];
 $activeCrossroadsChain     = [];
+$tocWalkSteps              = [];
 $pendingFrontierCrossroads = null;
 $activeSegmentIdSet        = ['__root__' => true];
 $activeStoryPathId         = null;
@@ -649,19 +650,12 @@ if ($hasValidBookSeries && $seriesSlug !== '' && !empty($seriesCrossroadsList) &
         }
     }
 
-    // For shared post-convergence chapters (reached after multiple earlier branches rejoin),
-    // populate `defaultChoices` ONLY for Crossroads keys the reader hasn't already chosen so
-    // cold deep-link visitors see a complete Table of Contents while returning readers keep their chosen route!
-    if ($reqPathParam !== 'reset' && !empty($pageConfig['defaultChoices']) && is_array($pageConfig['defaultChoices'])) {
-        foreach ($pageConfig['defaultChoices'] as $dk => $dv) {
-            if (!isset($activeCrossroadsChoices[(string)$dk])) {
-                $activeCrossroadsChoices[(string)$dk] = (string)$dv;
-                $cookieDirty = true;
-            }
-        }
-    }
-
-    // Save or clear the `Set-Cookie` HTTP header (31,536,000 seconds = 1 year; `SameSite=Lax` for security)
+    // Save or clear the `Set-Cookie` HTTP header BEFORE applying ephemeral `defaultChoices`!
+    // Why BEFORE `defaultChoices`?
+    //   When a cold visitor deep-links to a shared post-rejoin chapter (e.g., Part 15),
+    //   `defaultChoices` fills missing Crossroads keys IN MEMORY ONLY so `@if-path` blocks
+    //   render coherently on that single scene—WITHOUT permanently polluting `rs_cx_<book>`
+    //   cookies as if the reader had already played through Splits 1..N on the Table of Contents!
     if ($cookieDirty && !headers_sent()) {
         if (empty($activeCrossroadsChoices)) {
             setcookie($cxMapCookieName, '', ['expires' => time() - 3600, 'path' => '/', 'samesite' => 'Lax']);
@@ -672,6 +666,21 @@ if ($hasValidBookSeries && $seriesSlug !== '' && !empty($seriesCrossroadsList) &
                 'path'     => '/',
                 'samesite' => 'Lax',
             ]);
+        }
+    }
+
+    // Ephemeral in-memory fallback for shared post-convergence scene URLs ONLY (`!str_starts_with($currentFilePath, '__')`)
+    if (
+        $reqPathParam !== 'reset' &&
+        !empty($currentFilePath) &&
+        strpos((string)$currentFilePath, '__') !== 0 &&
+        !empty($pageConfig['defaultChoices']) &&
+        is_array($pageConfig['defaultChoices'])
+    ) {
+        foreach ($pageConfig['defaultChoices'] as $dk => $dv) {
+            if (!isset($activeCrossroadsChoices[(string)$dk])) {
+                $activeCrossroadsChoices[(string)$dk] = (string)$dv;
+            }
         }
     }
 
@@ -738,10 +747,17 @@ if ($hasValidBookSeries && $seriesSlug !== '' && !empty($seriesCrossroadsList) &
             $activeStoryPathId  = $cursorSegId;
             $activeStoryPathObj = $segDef;
         }
-        $walkEras = $mergeSegmentEras($walkEras, is_array($segDef['eras'] ?? null) ? $segDef['eras'] : []);
+        $segEras = is_array($segDef['eras'] ?? null) ? $segDef['eras'] : [];
+        $walkEras = $mergeSegmentEras($walkEras, $segEras);
 
         $nextCxId = isset($segDef['next_crossroads_id']) ? trim((string)$segDef['next_crossroads_id']) : '';
         if ($nextCxId === '' || !isset($crossroadsById[$nextCxId])) {
+            $tocWalkSteps[] = [
+                'segment_id'    => $cursorSegId,
+                'eras'          => $segEras,
+                'crossroads'    => null,
+                'chosen_option' => null,
+            ];
             break;
         }
 
@@ -758,12 +774,24 @@ if ($hasValidBookSeries && $seriesSlug !== '' && !empty($seriesCrossroadsList) &
         }
 
         if ($matchedOptObj === null || !isset($seriesSegmentsMap[$chosenOptId])) {
-            // Reader has not chosen at `$nextCxId` yet — stop here and surface `$cxObj` at the TOC frontier!
+            // Reader has not chosen at `$nextCxId` yet — stop here and surface `$cxObj` right after `$segEras`!
             $pendingFrontierCrossroads = $cxObj;
+            $tocWalkSteps[] = [
+                'segment_id'    => $cursorSegId,
+                'eras'          => $segEras,
+                'crossroads'    => $cxObj,
+                'chosen_option' => null,
+            ];
             break;
         }
 
         $activeCrossroadsChain[] = [
+            'crossroads'    => $cxObj,
+            'chosen_option' => $matchedOptObj,
+        ];
+        $tocWalkSteps[] = [
+            'segment_id'    => $cursorSegId,
+            'eras'          => $segEras,
             'crossroads'    => $cxObj,
             'chosen_option' => $matchedOptObj,
         ];

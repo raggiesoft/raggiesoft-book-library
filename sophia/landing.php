@@ -649,17 +649,31 @@ $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
             <?php endif; ?>
     </div>
 
-    <?php if (!empty($toc_manifest['eras']) && is_array($toc_manifest['eras'])): ?>
+    <?php
+    $landingPreviewEras = [];
+    if (!empty($toc_manifest['eras']) && is_array($toc_manifest['eras'])) {
+        if (!empty($landingCrossroads)) {
+            // For interactive Story Crossroads novels, show ONLY the opening section (`__root__` / Era 1)
+            // so later volumes (like Book Two) remain spoiler-free until unlocked through reading!
+            $landingPreviewEras = !empty($toc_manifest['segments']['__root__']['eras']) && is_array($toc_manifest['segments']['__root__']['eras'])
+                ? $toc_manifest['segments']['__root__']['eras']
+                : [$toc_manifest['eras'][0]];
+        } else {
+            $landingPreviewEras = $toc_manifest['eras'];
+        }
+    }
+    ?>
+    <?php if (!empty($landingPreviewEras)): ?>
     <!-- Crawlable Story Eras & Opening Chapters Overview (reduces click depth from /library to deep scenes to 2 hops) -->
     <section aria-labelledby="landing-eras-heading" style="margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--rs-border);">
         <div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem;">
-            <h2 id="landing-eras-heading" style="margin: 0; font-size: 1.65rem; color: var(--rs-primary);">Story Eras &amp; Chapters</h2>
+            <h2 id="landing-eras-heading" style="margin: 0; font-size: 1.65rem; color: var(--rs-primary);"><?php echo !empty($landingCrossroads) ? 'Opening Section &amp; Story Crossroads' : 'Story Eras &amp; Chapters'; ?></h2>
             <a href="<?php echo htmlspecialchars($tocUrl); ?>" style="color: var(--rs-primary); font-weight: 700; text-decoration: none; font-size: 0.95rem;">
                 Full Table of Contents &rarr;
             </a>
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
-            <?php foreach ($toc_manifest['eras'] as $eraItem):
+            <?php foreach ($landingPreviewEras as $eraItem):
                 $eraOverviewUrl = !empty($eraItem['era_url'])
                     ? str_replace('/raggiesoft-books/books', '', (string)$eraItem['era_url'])
                     : $tocUrl;

@@ -15,21 +15,21 @@
             "epub": "19.6 MB",
             "pdf": "18.4 MB",
             "text_epub": "364 KB",
-            "text_pdf": "824 KB",
+            "text_pdf": "823 KB",
             "package_7z": "221 KB",
-            "epub_bytes": 20578076,
-            "pdf_bytes": 19301099,
-            "text_epub_bytes": 372402,
-            "text_pdf_bytes": 843266,
-            "package_7z_bytes": 226709
+            "epub_bytes": 20577959,
+            "pdf_bytes": 19301000,
+            "text_epub_bytes": 372275,
+            "text_pdf_bytes": 843035,
+            "package_7z_bytes": 226743
         },
         "illustration_count": 75,
         "word_stats": {
-            "story_word_count": 104692,
+            "story_word_count": 104629,
             "lore_word_count": 14024,
-            "combined_word_count": 118716,
-            "story_page_count": 381,
-            "combined_page_count": 432,
+            "combined_word_count": 118653,
+            "story_page_count": 380,
+            "combined_page_count": 431,
             "reading_hours": 7,
             "reading_minutes": 419,
             "novel_equivalent": 1.2,
@@ -50,7 +50,7 @@
                 "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
                 "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
                 "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
-                "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014thinking of holding his sister Gwen's hand between their wheelchairs rather than having a girlfriend\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
+                "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014simply thinking of holding his sister Gwen's hand when walking on crutches or rolling in wheelchairs\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
                 "required_choices": [],
                 "options": [
                     {
@@ -64,7 +64,7 @@
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
                         "part_count": 2,
-                        "word_count": 2477,
+                        "word_count": 2467,
                         "reading_minutes": 10,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
@@ -1369,7 +1369,7 @@
             "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
             "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
             "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
-            "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014thinking of holding his sister Gwen's hand between their wheelchairs rather than having a girlfriend\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
+            "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014simply thinking of holding his sister Gwen's hand when walking on crutches or rolling in wheelchairs\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
             "required_choices": [],
             "options": [
                 {
@@ -1383,7 +1383,7 @@
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
                     "part_count": 2,
-                    "word_count": 2477,
+                    "word_count": 2467,
                     "reading_minutes": 10,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
