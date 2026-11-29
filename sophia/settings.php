@@ -238,6 +238,10 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     <i class="ph ph-robot"></i> AI Disclaimer <i class="ph ph-arrow-square-out" style="margin-left: auto; color: var(--rs-text-muted);"></i>
                 </a>
 
+                <a href="https://launcher.raggiesoft.com/cleanup" target="_blank" rel="noopener" class="rs-btn" style="text-align: left; display: flex; align-items: center; gap: 0.5rem; background: var(--rs-bg); border: 1px solid var(--rs-border); color: var(--rs-text); justify-content: flex-start;">
+                    <i class="ph ph-broom"></i> Shared-Computer Account Cleanup Tool <i class="ph ph-arrow-square-out" style="margin-left: auto; color: var(--rs-text-muted);"></i>
+                </a>
+
                 
                 <!-- Licensing & Mandatory Work of Fiction Disclaimer -->
                 <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--rs-border);">
