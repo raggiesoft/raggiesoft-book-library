@@ -221,9 +221,22 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
         </a>
     </div>
 
-    <!-- 4. Compact Instant Search Bar (Dropdown `#rs-search-results` is positioned `top: 100%` right below the input) -->
+    <!-- 4. Spoiler-Safe In-Book Search Trigger + Quick Archive Search Bar -->
+    <button type="button"
+            id="rs-open-inbook-search-btn"
+            data-rs-open-inbook-search="true"
+            class="rs-btn"
+            title="Search inside this book with spoiler protection (Ctrl+K)"
+            style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.48rem 0.7rem; margin-bottom: 0.45rem; border-radius: 7px; font-size: 0.82rem; font-weight: 700; background: var(--rs-surface); border: 1px solid var(--rs-border); color: var(--rs-heading);">
+        <span style="display: inline-flex; align-items: center; gap: 0.45rem;">
+            <i class="ph-bold ph-magnifying-glass" style="color: var(--rs-primary); font-size: 0.98rem;" aria-hidden="true"></i>
+            <span>Search This Book</span>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 700; padding: 0.08rem 0.42rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-text-muted);">Spoiler-Safe</span>
+    </button>
+
     <form action="/search" method="GET" class="search-container" style="position: relative; margin-bottom: 0.65rem;">
-        <input type="text" id="rs-book-search" name="q" placeholder="Search the universe..." style="width: 100%; padding: 0.5rem 0.75rem; border-radius: 7px; border: 1px solid var(--rs-border); background: var(--rs-surface); color: var(--rs-text); font-size: 0.86rem;">
+        <input type="text" id="rs-book-search" name="q" placeholder="Search all books..." style="width: 100%; padding: 0.5rem 0.75rem; border-radius: 7px; border: 1px solid var(--rs-border); background: var(--rs-surface); color: var(--rs-text); font-size: 0.86rem;">
         <div id="rs-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 6px; max-height: 320px; overflow-y: auto; z-index: 1000; box-shadow: 0 8px 24px rgba(0,0,0,0.15); margin-top: 4px;"></div>
     </form>
 
@@ -349,6 +362,78 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
 
 <!-- Mobile Backdrop: Semi-transparent overlay toggled by `reader.js` when the off-canvas sidebar opens on phones/tablets -->
 <div id="reader-sidebar-backdrop" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 999; backdrop-filter: blur(2px);"></div>
+
+<?php
+// Pre-compute ordered active-route URLs from `$sbFilteredKeys` (`sidebar.php` Step 4)
+// so `reader.js` can filter In-Book Search strictly to the reader's active Story Crossroads
+// route AND enforce the default-ON Spoiler Shield up to the reader's current place!
+$sbOrderedStoryUrls = [];
+if (!empty($sbFilteredKeys) && is_array($sbFilteredKeys)) {
+    foreach ($sbFilteredKeys as $sbUrlKey) {
+        $sbFp = (string)($routeData[$sbUrlKey]['filePath'] ?? '');
+        if (
+            $sbFp !== '' &&
+            $sbFp !== '__SERIES_LANDING__' &&
+            $sbFp !== '__TOC__' &&
+            $sbFp !== '__STORY_MAP__' &&
+            $sbFp !== '__ILLUSTRATIONS__' &&
+            strpos($sbFp, '__ERA_TOC__|') !== 0 &&
+            strpos($sbFp, '__CHAP_TOC__|') !== 0
+        ) {
+            $sbOrderedStoryUrls[] = $sbUrlKey;
+        }
+    }
+}
+?>
+<!--
+  SPOILER-SAFE IN-BOOK FULL-TEXT SEARCH DIALOG (`#rs-inbook-search-dialog`):
+  100-Level Accessibility & Reader-Safety Design:
+  - Uses a native HTML `<dialog closedby="any">` modal so `Escape` and backdrop clicks close cleanly.
+  - Embeds `$sbOrderedStoryUrls` (`data-ordered-urls`) so Story Crossroads branches the reader has NOT
+    chosen never leak into search results, and checking "Hide spoilers ahead of my current chapter"
+    (enabled by default!) restricts matches strictly to chapters up to the reader's current spot.
+-->
+<dialog id="rs-inbook-search-dialog"
+        closedby="any"
+        aria-labelledby="rs-inbook-search-title"
+        data-book-slug="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+        data-book-title="<?php echo htmlspecialchars((string)$sidebarSeriesTitle); ?>"
+        data-ordered-urls="<?php echo htmlspecialchars(json_encode($sbOrderedStoryUrls, JSON_UNESCAPED_SLASHES)); ?>"
+        class="rs-inbook-search-dialog">
+    <div class="rs-inbook-search-header">
+        <div>
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary);">
+                In-Book Search &bull; <?php echo htmlspecialchars((string)$sidebarSeriesTitle); ?>
+            </div>
+            <h2 id="rs-inbook-search-title" style="margin: 0.15rem 0 0 0; font-size: 1.2rem; font-weight: 800; color: var(--rs-heading);">
+                Find a Scene, Quote, or Character
+            </h2>
+        </div>
+        <button type="button" id="rs-inbook-search-close" class="rs-btn" aria-label="Close book search">
+            <i class="ph ph-x" aria-hidden="true"></i> Close
+        </button>
+    </div>
+    <div class="rs-inbook-search-controls">
+        <div style="position: relative; display: flex; align-items: center;">
+            <i class="ph ph-magnifying-glass" aria-hidden="true" style="position: absolute; left: 0.9rem; color: var(--rs-text-muted); font-size: 1.15rem;"></i>
+            <input type="search"
+                   id="rs-inbook-search-input"
+                   aria-label="Search inside <?php echo htmlspecialchars((string)$sidebarSeriesTitle); ?>"
+                   placeholder="Type a word, quote, place, or character name…"
+                   style="width: 100%; padding: 0.75rem 0.95rem 0.75rem 2.55rem; border-radius: 10px; border: 1px solid var(--rs-border); background: var(--rs-bg); color: var(--rs-text); font-size: 1rem;">
+        </div>
+        <label for="rs-inbook-spoiler-shield" style="display: flex; align-items: center; gap: 0.6rem; margin-top: 0.75rem; font-size: 0.88rem; font-weight: 600; color: var(--rs-text); cursor: pointer;">
+            <input type="checkbox" id="rs-inbook-spoiler-shield" checked style="width: 1.15rem; height: 1.15rem; cursor: pointer;">
+            <span>Hide spoilers ahead of my current chapter</span>
+        </label>
+        <div id="rs-inbook-spoiler-note" style="font-size: 0.78rem; color: var(--rs-text-muted); margin-top: 0.25rem;"></div>
+    </div>
+    <div id="rs-inbook-search-results" class="rs-inbook-search-results" role="region" aria-live="polite" aria-label="Book search results">
+        <div style="padding: 1.5rem 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.9rem;">
+            Enter at least 2 characters above to search inside <strong><?php echo htmlspecialchars((string)$sidebarSeriesTitle); ?></strong>.
+        </div>
+    </div>
+</dialog>
 
 <!-- 
   CLIENT-SIDE INSTANT FULL-TEXT SEARCH (`#rs-book-search`):

@@ -979,7 +979,7 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
     // Populate and unhide the "Welcome Back • Active Reading Session" card if `rs-last-read` exists
     if (lastRead) {
         // Split URL path on `'/'` and discard empty strings (`"/aubrie/era-1/..."` -> `["aubrie", "era-1", ...]`)
-        const parts = lastRead.split('/').filter(p => p.length > 0);
+        const parts = lastRead.split('?')[0].split('/').filter(p => p.length > 0);
         if (parts.length >= 1) {
             const seriesSlug = parts[0];
             const seriesData = catalog.find(b => b.slug === seriesSlug);
@@ -989,7 +989,23 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                     jumpBackOuter.style.display = 'block';
                     document.getElementById('rs-jump-series').textContent = seriesData.title;
                     document.getElementById('rs-jump-cover').src = "<?php echo $cdnBaseUrl; ?>" + seriesData.image;
-                    document.getElementById('rs-jump-btn').href = lastRead;
+                    const jumpBtn = document.getElementById('rs-jump-btn');
+                    jumpBtn.href = lastRead;
+                    try {
+                        const progressMap = JSON.parse(localStorage.getItem('rs-reading-progress') || '{}');
+                        const bookProg = progressMap && progressMap[seriesSlug];
+                        const partEl = document.getElementById('rs-jump-part');
+                        if (bookProg && typeof bookProg.percentComplete === 'number') {
+                            const pct = Math.max(1, Math.min(100, Math.round(bookProg.percentComplete)));
+                            if (partEl) {
+                                partEl.textContent = (bookProg.title ? (bookProg.title + ' • ') : '') + pct + '% complete';
+                            }
+                            jumpBtn.innerHTML = '<i class="ph-fill ph-book-open"></i> Continue &bull; ' + pct + '%';
+                            if (bookProg.url) {
+                                jumpBtn.href = bookProg.url;
+                            }
+                        }
+                    } catch (e) {}
                 }
             }
         }

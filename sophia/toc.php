@@ -77,6 +77,21 @@ $tocFrontierCrossroads = $pendingFrontierCrossroads ?? null;
             <?php endif; ?>
         </div>
         <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;">
+            <button type="button"
+                    class="rs-btn"
+                    data-rs-save-offline="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+                    data-rs-book-title="<?php echo htmlspecialchars((string)($toc_manifest['series_title'] ?? $seriesSlug)); ?>"
+                    style="display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 600; padding: 0.55rem 0.95rem;">
+                <i class="ph ph-cloud-arrow-down" aria-hidden="true"></i>
+                <span data-rs-offline-label>Save Offline</span>
+            </button>
+            <button type="button"
+                    class="rs-btn"
+                    data-rs-open-inbook-search="true"
+                    style="display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 600; padding: 0.55rem 0.95rem;">
+                <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+                <span>Search This Book</span>
+            </button>
             <?php $tocAllCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []; ?>
             <?php if (!empty($tocAllCrossroads)): ?>
                 <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-btn rs-btn-primary" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; padding: 0.55rem 1rem;">
@@ -89,6 +104,7 @@ $tocFrontierCrossroads = $pendingFrontierCrossroads ?? null;
                 <span>Table of Illustrations<?php echo $tocTotalIllustrations > 0 ? ' (' . $tocTotalIllustrations . ')' : ''; ?></span>
             </a>
         </div>
+        <div data-rs-offline-status="<?php echo htmlspecialchars((string)$seriesSlug); ?>" aria-live="polite" style="display: none; width: 100%; font-size: 0.84rem; font-weight: 600; color: var(--rs-primary);"></div>
     </div>
 
     <?php if (!empty($tocAllCrossroads)): ?>

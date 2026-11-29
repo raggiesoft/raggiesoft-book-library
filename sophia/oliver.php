@@ -1286,7 +1286,15 @@ $oliverBookSeriesSchema = [
       * Measure / Column Width: `.width-default` (`800px`), `.width-wide` (`1200px`), `.width-full` (`100%`)
       * Color Mode: `body.theme-auto|light|sepia|dark|dark-sepia|sepia-system` (`var(--rs-bg)`, `var(--rs-text)`)
 -->
-<main id="stardust-reading-pane" tabindex="-1" style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
+<main id="stardust-reading-pane"
+      tabindex="-1"
+      data-book-slug="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+      data-book-title="<?php echo htmlspecialchars((string)$seriesTitle); ?>"
+      data-file-path="<?php echo htmlspecialchars(!$specialPageType ? (string)$actualFilePath : ''); ?>"
+      data-part-title="<?php echo htmlspecialchars(!$specialPageType ? (string)$title : ''); ?>"
+      data-part-index="<?php echo (!$specialPageType && $currentIndex !== false) ? ((int)$currentIndex + 1) : 0; ?>"
+      data-part-total="<?php echo !$specialPageType ? count($filteredKeys) : 0; ?>"
+      style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
     <div class="book-page reader-page">
         <!-- Hierarchical Breadcrumbs & Sidebar Menu Toggle -->
         <div class="reader-nav" style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;">
@@ -1903,6 +1911,7 @@ $oliverBookSeriesSchema = [
                             $audioUrl = $cdnBaseUrl . '/engine-room-records/artists/' . $artistSlug . '/' . $albumSlug . '/web-mp3/' . $filenameNoExt . '.mp3';
                             $albumArtUrl = $cdnBaseUrl . '/engine-room-records/artists/' . $artistSlug . '/' . $albumSlug . '/album-art.jpg';
                             $lyricsUrl = $cdnBaseUrl . '/engine-room-records/artists/' . $artistSlug . '/' . $albumSlug . '/lyrics/' . $filenameNoExt . '.md';
+                            $vttUrl = $cdnBaseUrl . '/engine-room-records/artists/' . $artistSlug . '/' . $albumSlug . '/lyrics/' . $filenameNoExt . '.vtt';
                             $listeningRoomTrackUrl = 'https://music.raggiesoft.com/' . rawurlencode($artistSlug) . '/' . rawurlencode($albumSlug) . '/' . rawurlencode($canonicalTrackSlug);
                             $listeningRoomAlbumUrl = 'https://music.raggiesoft.com/' . rawurlencode($artistSlug) . '/' . rawurlencode($albumSlug);
                             $listeningRoomArtistUrl = 'https://music.raggiesoft.com/' . rawurlencode($artistSlug);
@@ -1920,6 +1929,7 @@ $oliverBookSeriesSchema = [
                                 'audioUrl' => $audioUrl,
                                 'artworkUrl' => $albumArtUrl,
                                 'lyricsUrl' => $lyricsUrl,
+                                'vttUrl' => $vttUrl,
                                 'listeningRoomTrackUrl' => $listeningRoomTrackUrl,
                                 'listeningRoomAlbumUrl' => $listeningRoomAlbumUrl,
                                 'listeningRoomArtistUrl' => $listeningRoomArtistUrl,
@@ -2052,6 +2062,7 @@ $oliverBookSeriesSchema = [
                             $audioUrl = $firstTrack['audioUrl'];
                             $albumArtUrl = $firstTrack['artworkUrl'];
                             $lyricsUrl = $firstTrack['lyricsUrl'];
+                            $vttUrl = $firstTrack['vttUrl'] ?? '';
                             $listeningRoomTrackUrl = $firstTrack['listeningRoomTrackUrl'];
                             $listeningRoomAlbumUrl = $firstTrack['listeningRoomAlbumUrl'];
                             $listeningRoomArtistUrl = $firstTrack['listeningRoomArtistUrl'];
@@ -2113,6 +2124,7 @@ $oliverBookSeriesSchema = [
                                            data-active-index="0"
                                            data-queue="<?php echo htmlspecialchars(json_encode($audioQueue, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)); ?>"
                                            data-audio-src="<?php echo htmlspecialchars($audioUrl); ?>"
+                                           data-vtt-url="<?php echo htmlspecialchars($vttUrl); ?>"
                                            data-start-time="<?php echo $audioStart; ?>"
                                            preload="none"></audio>
                                     
@@ -2156,6 +2168,12 @@ $oliverBookSeriesSchema = [
                                     <a id="narrative-audio-headphones-link" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" class="rs-btn reader-audio-external-link" style="border-radius: 50%; width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid var(--rs-border); background: transparent; color: inherit; text-decoration: none;" aria-label="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room" title="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room">
                                         <i class="ph ph-headphones" style="font-size: 1.2rem;" aria-hidden="true"></i>
                                     </a>
+                                </div>
+
+                                <!-- Live Time-Synced Song Lyric Line (`aria-live="polite"` updates smoothly as the song plays) -->
+                                <div id="narrative-audio-live-lyric" class="rs-live-lyric-bar" aria-live="polite" style="display: none;">
+                                    <i class="ph-fill ph-music-notes-simple" aria-hidden="true"></i>
+                                    <span id="narrative-audio-live-lyric-text"></span>
                                 </div>
                             </div>
                         </div>

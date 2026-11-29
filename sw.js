@@ -41,16 +41,18 @@
  */
 
 // =============================================================================
-// 1. VERSIONED CACHE STORAGE BINS
+// 1. VERSIONED CACHE STORAGE BINS + PERSISTENT OFFLINE BOOKS VAULT
 // =============================================================================
 // Think of `caches` (the Cache Storage API) like a miniature file cabinet inside
 // the browser where each named drawer stores `Request -> Response` pairs.
-// Whenever we deploy breaking changes to cached assets, incrementing `v21` -> `v22`
-// causes the `activate` listener below to automatically delete old `v21` drawers!
-// (Incremented to `v21` to purge legacy partial-range audio caches across Safari/Chromium PWAs.)
-const CACHE_NAME = 'ova-cache-v21';       // Core offline app shell (`/`, `/library`, icons)
-const DYNAMIC_CACHE = 'ova-dynamic-v21';  // Visited HTML chapters, JSON manifests, CSS, & JS
-const IMAGE_CACHE = 'ova-images-v21';     // Book covers & scene illustrations
+// Whenever we deploy breaking changes to cached app-shell assets, incrementing
+// `v21` -> `v22` causes the `activate` listener below to delete old `v21` drawers—
+// WHILE preserving `OFFLINE_BOOKS_CACHE` (`'ova-offline-books-v1'`) so complete
+// novels saved by the reader for an airplane flight stay safely cached across deploys!
+const CACHE_NAME = 'ova-cache-v22';               // Core offline app shell (`/`, `/library`, icons)
+const DYNAMIC_CACHE = 'ova-dynamic-v22';          // Visited HTML chapters, JSON manifests, CSS, & JS
+const IMAGE_CACHE = 'ova-images-v22';             // Book covers & scene illustrations
+const OFFLINE_BOOKS_CACHE = 'ova-offline-books-v1'; // User-pinned offline books (never auto-purged on SW bump)
 
 // Minimum required URLs pre-downloaded during `'install'` so the app shell boots offline.
 // Note: `/manifest.json` is intentionally excluded from `PRECACHE_ASSETS` and bypassed in `fetch`
@@ -59,7 +61,9 @@ const PRECACHE_ASSETS = [
     '/',
     '/library',
     '/arcs',
-    '/scripts/pwa.js?v=20261118d',
+    '/bookmarks',
+    '/settings',
+    '/scripts/pwa.js?v=20261128a',
     '/favicon.ico?v=4',
     '/icons/icon-192.png?v=4',
     '/icons/icon-512.png?v=4',
@@ -92,13 +96,18 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
     event.waitUntil(
         // `caches.keys()` returns a Promise resolving to an array of all existing drawer names
-        // (e.g. `['ova-cache-v20', 'ova-cache-v21', ...]`).
+        // (e.g. `['ova-cache-v21', 'ova-cache-v22', 'ova-offline-books-v1', ...]`).
         caches.keys().then(cacheNames => {
             // `Promise.all(...)` waits for every `caches.delete(...)` Promise to finish in parallel.
             return Promise.all(
                 cacheNames.map(name => {
-                    // Delete any cache drawer that doesn't match our three active `v21` constants!
-                    if (name !== CACHE_NAME && name !== DYNAMIC_CACHE && name !== IMAGE_CACHE) {
+                    // Delete outdated versioned drawers while keeping active `v22` bins AND `OFFLINE_BOOKS_CACHE`!
+                    if (
+                        name !== CACHE_NAME &&
+                        name !== DYNAMIC_CACHE &&
+                        name !== IMAGE_CACHE &&
+                        name !== OFFLINE_BOOKS_CACHE
+                    ) {
                         return caches.delete(name);
                     }
                 })

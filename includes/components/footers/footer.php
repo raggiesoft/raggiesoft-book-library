@@ -40,13 +40,13 @@
       2. Progressive Web App (PWA) Service Worker Registration Safety Net:
          - Checks `'serviceWorker' in navigator` so older or restricted browsers never throw errors.
          - Waits for `window` `'load'` so initial page rendering gets 100% network priority.
-         - Registers `/sw.js?v=21` at root `scope: '/'` (so it can cache ANY route on `books.raggiesoft.com`)
+         - Registers `/sw.js?v=22` at root `scope: '/'` (so it can cache ANY route on `books.raggiesoft.com`)
            with `updateViaCache: 'none'` (forcing the browser to bypass HTTP disk cache when checking for SW updates).
     -->
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js?v=21', { scope: '/', updateViaCache: 'none' }).catch(err => {
+                navigator.serviceWorker.register('/sw.js?v=22', { scope: '/', updateViaCache: 'none' }).catch(err => {
                     console.log('ServiceWorker registration failed: ', err);
                 });
             });

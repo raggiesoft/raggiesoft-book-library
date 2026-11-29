@@ -212,6 +212,42 @@ global $cdnBaseUrl, $siteName, $requestUri;
             </div>
         </div>
 
+        <!-- CARD 1B: ZERO-ACCOUNT PORTABLE READING BACKUP (`raggiesoft-reading-backup.json`) -->
+        <div style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 2rem;">
+            <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--rs-heading); margin-top: 0; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="ph ph-arrows-left-right"></i> Reading Backup &amp; Transfer
+            </h2>
+            <p style="font-size: 0.92rem; line-height: 1.6; color: var(--rs-text-muted); margin-top: 0; margin-bottom: 1.25rem;">
+                Your bookmarks, reading progress, Story Crossroads choices, and appearance preferences stay privately on your device with no account required. Save a portable Reading Backup file anytime to carry everything between your browser, Mac, iPhone, iPad, or Windows PC.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                <button type="button" id="rs-export-backup-btn" class="rs-btn rs-btn-primary" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700;">
+                    <i class="ph ph-download-simple" aria-hidden="true"></i>
+                    <span>Save Reading Backup</span>
+                </button>
+                <button type="button" id="rs-import-backup-btn" class="rs-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600;">
+                    <i class="ph ph-upload-simple" aria-hidden="true"></i>
+                    <span>Restore Reading Backup</span>
+                </button>
+                <input type="file" id="rs-import-backup-input" accept=".json,application/json" style="display: none;">
+            </div>
+            <div id="rs-backup-status" aria-live="polite" style="display: none; margin-top: 0.85rem; padding: 0.65rem 0.9rem; border-radius: 8px; background: var(--rs-bg); border: 1px solid var(--rs-border); font-size: 0.88rem; font-weight: 600; color: var(--rs-primary);"></div>
+        </div>
+
+        <!-- CARD 1C: OFFLINE SAVED BOOKS & BOOKSHELF MANAGER -->
+        <div style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 2rem;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-bottom: 0.65rem;">
+                <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--rs-heading); margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph ph-cloud-arrow-down"></i> Offline Reading &amp; Bookshelf Visibility
+                </h2>
+                <span id="rs-offline-storage-summary" style="font-size: 0.8rem; font-weight: 700; color: var(--rs-primary);"></span>
+            </div>
+            <p style="font-size: 0.92rem; line-height: 1.6; color: var(--rs-text-muted); margin-top: 0; margin-bottom: 1.15rem;">
+                Save complete novels (including chapters, Story Crossroads routes, and scene illustrations) to read offline on flights or commutes, or hide titles from your personal bookshelf.
+            </p>
+            <div id="library-management-list" style="display: flex; flex-direction: column; gap: 0.65rem;"></div>
+        </div>
+
         <!-- CARD 2: LEGAL, ACCESSIBILITY, LICENSING & FICTITIOUS DISCLAIMER -->
         <div style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 2rem;">
             <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--rs-heading); margin-top: 0; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">

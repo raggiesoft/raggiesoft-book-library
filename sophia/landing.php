@@ -230,13 +230,35 @@ $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
             <!-- Primary Reading & Visual Index Actions -->
             <div class="landing-primary-actions">
                 <?php if ($firstPartUrl !== ''): ?>
-                <a href="<?php echo htmlspecialchars($firstPartUrl); ?>" class="rs-btn rs-btn-primary" style="font-size: 1.05rem; padding: 0.72rem 1.65rem; display: inline-flex; align-items: center; gap: 0.5rem;">
-                    <i class="ph-fill ph-play-circle" aria-hidden="true"></i> Start Reading
+                <a href="<?php echo htmlspecialchars($firstPartUrl); ?>"
+                   id="rs-landing-start-btn"
+                   data-book-slug="<?php echo htmlspecialchars($seriesSlug); ?>"
+                   class="rs-btn rs-btn-primary"
+                   style="font-size: 1.05rem; padding: 0.72rem 1.65rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph-fill ph-play-circle" aria-hidden="true"></i>
+                    <span id="rs-landing-start-label">Start Reading</span>
                 </a>
                 <?php endif; ?>
                 <a href="<?php echo htmlspecialchars($tocUrl); ?>" class="rs-btn<?php echo $firstPartUrl === '' ? ' rs-btn-primary' : ''; ?>" style="font-size: 1rem; padding: 0.72rem 1.35rem; display: inline-flex; align-items: center; gap: 0.5rem;">
                     <i class="ph ph-book-open" aria-hidden="true"></i> View the Table of Contents
                 </a>
+                <!-- One-Tap Save Full Book Offline Button (Hydrated & wired by reader.js) -->
+                <button type="button"
+                        class="rs-btn"
+                        data-rs-save-offline="<?php echo htmlspecialchars($seriesSlug); ?>"
+                        data-rs-book-title="<?php echo htmlspecialchars($seriesTitle); ?>"
+                        style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph ph-cloud-arrow-down" aria-hidden="true"></i>
+                    <span data-rs-offline-label>Save for Offline Reading</span>
+                </button>
+                <!-- Spoiler-Safe In-Book Search Trigger -->
+                <button type="button"
+                        class="rs-btn"
+                        data-rs-open-inbook-search="true"
+                        style="font-size: 1rem; padding: 0.72rem 1.2rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+                    <span>Search This Book</span>
+                </button>
                 <?php $landingCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []; ?>
                 <?php if (!empty($landingCrossroads)): ?>
                 <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-btn" style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
@@ -257,6 +279,7 @@ $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
                 </a>
                 <?php endif; ?>
             </div>
+            <div data-rs-offline-status="<?php echo htmlspecialchars($seriesSlug); ?>" aria-live="polite" style="display: none; margin-top: 0.65rem; font-size: 0.86rem; font-weight: 600; color: var(--rs-primary);"></div>
         </div>
     </div>
 

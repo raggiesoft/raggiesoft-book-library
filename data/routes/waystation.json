@@ -14,24 +14,24 @@
         "ebook_sizes": {
             "epub": "23.3 MB",
             "pdf": "25.2 MB",
-            "text_epub": "328 KB",
-            "text_pdf": "736 KB",
-            "package_7z": "196 KB",
-            "epub_bytes": 24443283,
-            "pdf_bytes": 26449510,
-            "text_epub_bytes": 336361,
-            "text_pdf_bytes": 753746,
-            "package_7z_bytes": 201094
+            "text_epub": "336 KB",
+            "text_pdf": "751 KB",
+            "package_7z": "200 KB",
+            "epub_bytes": 24451544,
+            "pdf_bytes": 26462366,
+            "text_epub_bytes": 344546,
+            "text_pdf_bytes": 768605,
+            "package_7z_bytes": 205106
         },
         "illustration_count": 65,
         "word_stats": {
-            "story_word_count": 91030,
-            "lore_word_count": 12913,
-            "combined_word_count": 103943,
-            "story_page_count": 331,
-            "combined_page_count": 378,
+            "story_word_count": 91972,
+            "lore_word_count": 13325,
+            "combined_word_count": 105297,
+            "story_page_count": 334,
+            "combined_page_count": 383,
             "reading_hours": 6.1,
-            "reading_minutes": 364,
+            "reading_minutes": 368,
             "novel_equivalent": 1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
@@ -64,7 +64,7 @@
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
                         "part_count": 1,
-                        "word_count": 1182,
+                        "word_count": 1247,
                         "reading_minutes": 5,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                     },
@@ -108,8 +108,8 @@
                             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                         },
                         "part_count": 1,
-                        "word_count": 980,
-                        "reading_minutes": 4,
+                        "word_count": 1035,
+                        "reading_minutes": 5,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                     },
                     {
@@ -155,7 +155,7 @@
                             "sunday-morning-after-1999": "morning-after-second-thoughts"
                         },
                         "part_count": 1,
-                        "word_count": 901,
+                        "word_count": 934,
                         "reading_minutes": 4,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                     },
@@ -205,7 +205,7 @@
                             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                         },
                         "part_count": 1,
-                        "word_count": 965,
+                        "word_count": 998,
                         "reading_minutes": 4,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                     },
@@ -258,8 +258,8 @@
                             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                         },
                         "part_count": 12,
-                        "word_count": 22648,
-                        "reading_minutes": 91,
+                        "word_count": 23178,
+                        "reading_minutes": 93,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg"
                     },
                     {
@@ -1128,7 +1128,7 @@
                             "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                         },
                         "part_count": 3,
-                        "word_count": 1637,
+                        "word_count": 1721,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg"
                     },
@@ -1220,7 +1220,7 @@
                             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                         },
                         "part_count": 5,
-                        "word_count": 6074,
+                        "word_count": 6130,
                         "reading_minutes": 25,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                     },
@@ -1252,8 +1252,8 @@
                             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
                         },
                         "part_count": 6,
-                        "word_count": 8246,
-                        "reading_minutes": 33,
+                        "word_count": 8332,
+                        "reading_minutes": 34,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                     }
                 ]
@@ -1375,7 +1375,7 @@
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
                     "part_count": 1,
-                    "word_count": 1182,
+                    "word_count": 1247,
                     "reading_minutes": 5,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                 },
@@ -1445,8 +1445,8 @@
                         "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                     },
                     "part_count": 1,
-                    "word_count": 980,
-                    "reading_minutes": 4,
+                    "word_count": 1035,
+                    "reading_minutes": 5,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                 },
                 {
@@ -1506,7 +1506,7 @@
                         "sunday-morning-after-1999": "morning-after-second-thoughts"
                     },
                     "part_count": 1,
-                    "word_count": 901,
+                    "word_count": 934,
                     "reading_minutes": 4,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                 },
@@ -1571,7 +1571,7 @@
                         "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                     },
                     "part_count": 1,
-                    "word_count": 965,
+                    "word_count": 998,
                     "reading_minutes": 4,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
                 },
@@ -1704,8 +1704,8 @@
                         "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                     },
                     "part_count": 12,
-                    "word_count": 22648,
-                    "reading_minutes": 91,
+                    "word_count": 23178,
+                    "reading_minutes": 93,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg"
                 },
                 {
@@ -1874,6 +1874,27 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
+        "rejoinPrevBySegment": {
+            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "salt-lake-ulcer-escape": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-3-eighteen-candles-ray-s-direct-home-number-and-studio-205",
+            "pasco-early-intercept": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
+            "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-grandpa-walter-s-promise/part-6-eighteen-candles-around-grandpa-s-table-ray-s-home-line-and-studio-205",
+            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
+        },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan"
     },
@@ -1915,27 +1936,6 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
-        },
-        "rejoinPrevBySegment": {
-            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "salt-lake-ulcer-escape": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-3-eighteen-candles-ray-s-direct-home-number-and-studio-205",
-            "pasco-early-intercept": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
-            "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-grandpa-walter-s-promise/part-6-eighteen-candles-around-grandpa-s-table-ray-s-home-line-and-studio-205",
-            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
         "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-2-six-inches-taller-and-four-crutches-strong"
@@ -3417,7 +3417,7 @@
                         "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                     },
                     "part_count": 3,
-                    "word_count": 1637,
+                    "word_count": 1721,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg"
                 },
@@ -3538,7 +3538,7 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
                     "part_count": 5,
-                    "word_count": 6074,
+                    "word_count": 6130,
                     "reading_minutes": 25,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                 },
@@ -3570,8 +3570,8 @@
                         "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
                     },
                     "part_count": 6,
-                    "word_count": 8246,
-                    "reading_minutes": 33,
+                    "word_count": 8332,
+                    "reading_minutes": 34,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                 }
             ]
@@ -4073,7 +4073,7 @@
             "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
         },
         "prevUrl": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-2-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
     "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4239,7 +4239,7 @@
             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
         },
         "prevUrl": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
     "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4435,7 +4435,7 @@
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-grandpa-walter-s-promise/part-5-resting-off-my-hip-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
     "/waystation/paths/lantern-barge-canal/glasswater-canal-route-lanterns-on-the-drift": {
         "view": "pages/raggiesoft-books/books/viewer",

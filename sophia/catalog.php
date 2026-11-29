@@ -206,12 +206,21 @@ foreach ($books as $bItem) {
                             <!-- 2:3 Cover Image Frame (`aspect-ratio: 2/3` reserves exact layout space before the image loads, preventing layout shift) -->
                             <div style="width: 100%; aspect-ratio: 2/3; background-color: var(--rs-surface); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); position: relative; margin-bottom: 0.75rem; border: 1px solid rgba(255,255,255,0.05);">
                                 <img src="<?php echo htmlspecialchars($imgSrc); ?>" alt="<?php echo htmlspecialchars($title); ?>" width="400" height="600" <?php if ($bookIdx === 0): ?>fetchpriority="high"<?php elseif ($bookIdx >= 6): ?>loading="lazy"<?php endif; ?> decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none;">
+                                <!-- Top-left "Continue • X%" Reading Progress Badge + Saved Offline Pill (hydrated client-side by reader.js) -->
+                                <div class="rs-card-progress-badge" data-progress-badge="<?php echo htmlspecialchars($slug); ?>" style="display: none;"></div>
+                                <div class="rs-card-offline-badge" data-offline-badge="<?php echo htmlspecialchars($slug); ?>" style="display: none;" title="Saved for offline reading">
+                                    <i class="ph-fill ph-check-circle" aria-hidden="true"></i> Offline
+                                </div>
                                 <?php if ($bookStoryWords > 0): ?>
                                 <!-- Frosted-glass word-count badge (`backdrop-filter: blur(6px)`) anchored to the bottom-right corner of the cover -->
-                                <div style="position: absolute; bottom: 0.45rem; right: 0.45rem; background: rgba(9, 20, 32, 0.86); color: #f8fafc; border: 1px solid rgba(227, 178, 124, 0.55); border-radius: 6px; padding: 0.16rem 0.42rem; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); pointer-events: none;">
+                                <div style="position: absolute; bottom: 0.55rem; right: 0.45rem; background: rgba(9, 20, 32, 0.86); color: #f8fafc; border: 1px solid rgba(227, 178, 124, 0.55); border-radius: 6px; padding: 0.16rem 0.42rem; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); pointer-events: none;">
                                     <?= $bookStoryWords >= 1000 ? number_format($bookStoryWords / 1000, 1) . 'k' : number_format($bookStoryWords) ?> words
                                 </div>
                                 <?php endif; ?>
+                                <!-- Bottom Cover Reading Progress Bar -->
+                                <div class="rs-card-progress-bar" data-progress-bar="<?php echo htmlspecialchars($slug); ?>" style="display: none;">
+                                    <div class="rs-card-progress-fill"></div>
+                                </div>
                             </div>
                             
                             <!-- Book Title, Page/Scale Metadata, & Clamped 5-Line Synopsis -->

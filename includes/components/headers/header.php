@@ -529,9 +529,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     </script>
     <?php endif; ?>
     <!-- Global Reader Stylesheet & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261118d">
-    <script src="/scripts/pwa.js?v=20261118d"></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261118d" defer></script>
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261128a">
+    <script src="/scripts/pwa.js?v=20261128a"></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261128a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
