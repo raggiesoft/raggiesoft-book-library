@@ -14,24 +14,24 @@
         "ebook_sizes": {
             "epub": "18.8 MB",
             "pdf": "19.1 MB",
-            "text_epub": "294 KB",
+            "text_epub": "296 KB",
             "text_pdf": "674 KB",
-            "package_7z": "185 KB",
-            "epub_bytes": 19696891,
+            "package_7z": "",
+            "epub_bytes": 19698618,
             "pdf_bytes": 19990044,
-            "text_epub_bytes": 301484,
+            "text_epub_bytes": 303012,
             "text_pdf_bytes": 689688,
-            "package_7z_bytes": 189084
+            "package_7z_bytes": 0
         },
         "illustration_count": 60,
         "word_stats": {
-            "story_word_count": 86628,
+            "story_word_count": 87245,
             "lore_word_count": 12410,
-            "combined_word_count": 99038,
-            "story_page_count": 315,
-            "combined_page_count": 360,
+            "combined_word_count": 99655,
+            "story_page_count": 317,
+            "combined_page_count": 362,
             "reading_hours": 5.8,
-            "reading_minutes": 347,
+            "reading_minutes": 349,
             "novel_equivalent": 1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
@@ -64,7 +64,7 @@
                             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                         },
                         "part_count": 12,
-                        "word_count": 22512,
+                        "word_count": 22692,
                         "reading_minutes": 91,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg"
                     },
@@ -79,7 +79,7 @@
                             "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
                         },
                         "part_count": 1,
-                        "word_count": 640,
+                        "word_count": 741,
                         "reading_minutes": 3,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/norfolk_ticket_counter_crossroads.jpg"
                     }
@@ -90,8 +90,8 @@
                 "trigger_part": "paths/norfolk-ticket-counter/e001/c001/p001.md",
                 "trigger_url": "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window/chapter-1a-two-ticket-folders-and-four-steep-steps-at-gate-four/two-ninety-nine-dollar-folders-and-no-lift-at-gate-four",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:56 AM \u2014 Gate Four, Norfolk Pathfinder Terminal",
-                "title": "Paid Tickets and Four Steep Steps: Does Tammy Snap or Keep Her Week-One Voice?",
-                "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver shakes his head at Nolan's manual wheelchair: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning Nolan's chair must ride folded in the luggage bay while he climbs four steep aluminum steps on his forearm crutches. What Tammy says next decides whether Nolan steps aboard.",
+                "title": "Time to Put the Wheelchair Under the Bus: Does Nolan Board at Gate Four or Refuse From His Chair?",
+                "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver opens the underbelly luggage bay: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning it is time right now to fold Nolan's wheelchair underneath the bus while he climbs four steep aluminum steps. Still sitting in his manual wheelchair beside the open bay, Nolan hears Tammy's next words and decides whether to board.",
                 "required_choices": {
                     "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
                 },
@@ -99,8 +99,8 @@
                     {
                         "id": "ticket-snap-refuse-boarding",
                         "crossroads_id": "norfolk-bay-four-boarding-2001",
-                        "label": "Tammy Snaps at Gate Four \u2014 Refuse to Board & Go Home",
-                        "subtitle": "The instant Tammy drops her sweet voice and snaps at you in front of the boarding queue, wake up to the lie, ask the driver to pull your wheelchair back out of the luggage bay, and roll straight back inside the waiting room to break up for good and go home.",
+                        "label": "Tammy Snaps by the Luggage Bay \u2014 Stay in Your Chair & Go Home",
+                        "subtitle": "The instant Tammy drops her sweet voice and snaps at you to get out of your wheelchair so they can shove it under the bus, lock your brakes right where you sit, refuse to hand over your chair or board, and roll straight back inside the waiting room to break up for good and go home.",
                         "entry_part": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
                         "entry_url": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
                         "required_choices": {
@@ -108,15 +108,15 @@
                             "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
                         },
                         "part_count": 1,
-                        "word_count": 2177,
+                        "word_count": 2158,
                         "reading_minutes": 9,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p001_norfolk_bay4_boarding.jpg"
                     },
                     {
                         "id": "seattle-pathfinder-exodus",
                         "crossroads_id": "norfolk-bay-four-boarding-2001",
-                        "label": "Tammy Keeps Her Sweet Week-One Voice \u2014 Board the Pathfinder",
-                        "subtitle": "Reassured by Tammy's warm, patient Week-One smile\u2014apologizing to the driver, carrying your metal footrests, and promising to call Blue Tech together in Richmond and ask the desk for a lift coach\u2014trust her word and climb the four steep aluminum steps onto Gate Four.",
+                        "label": "Tammy Keeps Her Sweet Week-One Voice \u2014 Let Them Load Your Chair & Board",
+                        "subtitle": "Reassured by Tammy's warm, patient Week-One smile beside your wheelchair\u2014apologizing to the driver and promising to call Blue Tech together in Richmond and ask the desk for a lift coach\u2014stand onto your crutches so your wheelchair goes under the bus and climb aboard Gate Four.",
                         "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p001.md",
                         "entry_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-1-sweet-voice-at-gate-four-and-across-the-tunnel-to-hampton",
                         "required_choices": {
@@ -1085,7 +1085,7 @@
                         "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                     },
                     "part_count": 12,
-                    "word_count": 22512,
+                    "word_count": 22692,
                     "reading_minutes": 91,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg"
                 },
@@ -1100,7 +1100,7 @@
                         "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
                     },
                     "part_count": 1,
-                    "word_count": 640,
+                    "word_count": 741,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/norfolk_ticket_counter_crossroads.jpg"
                 }
@@ -1449,8 +1449,8 @@
             "trigger_part": "paths/norfolk-ticket-counter/e001/c001/p001.md",
             "trigger_url": "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window/chapter-1a-two-ticket-folders-and-four-steep-steps-at-gate-four/two-ninety-nine-dollar-folders-and-no-lift-at-gate-four",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:56 AM \u2014 Gate Four, Norfolk Pathfinder Terminal",
-            "title": "Paid Tickets and Four Steep Steps: Does Tammy Snap or Keep Her Week-One Voice?",
-            "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver shakes his head at Nolan's manual wheelchair: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning Nolan's chair must ride folded in the luggage bay while he climbs four steep aluminum steps on his forearm crutches. What Tammy says next decides whether Nolan steps aboard.",
+            "title": "Time to Put the Wheelchair Under the Bus: Does Nolan Board at Gate Four or Refuse From His Chair?",
+            "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver opens the underbelly luggage bay: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning it is time right now to fold Nolan's wheelchair underneath the bus while he climbs four steep aluminum steps. Still sitting in his manual wheelchair beside the open bay, Nolan hears Tammy's next words and decides whether to board.",
             "required_choices": {
                 "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
             },
@@ -1458,8 +1458,8 @@
                 {
                     "id": "ticket-snap-refuse-boarding",
                     "crossroads_id": "norfolk-bay-four-boarding-2001",
-                    "label": "Tammy Snaps at Gate Four \u2014 Refuse to Board & Go Home",
-                    "subtitle": "The instant Tammy drops her sweet voice and snaps at you in front of the boarding queue, wake up to the lie, ask the driver to pull your wheelchair back out of the luggage bay, and roll straight back inside the waiting room to break up for good and go home.",
+                    "label": "Tammy Snaps by the Luggage Bay \u2014 Stay in Your Chair & Go Home",
+                    "subtitle": "The instant Tammy drops her sweet voice and snaps at you to get out of your wheelchair so they can shove it under the bus, lock your brakes right where you sit, refuse to hand over your chair or board, and roll straight back inside the waiting room to break up for good and go home.",
                     "entry_part": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
                     "required_choices": {
@@ -1467,15 +1467,15 @@
                         "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
                     },
                     "part_count": 1,
-                    "word_count": 2177,
+                    "word_count": 2158,
                     "reading_minutes": 9,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p001_norfolk_bay4_boarding.jpg"
                 },
                 {
                     "id": "seattle-pathfinder-exodus",
                     "crossroads_id": "norfolk-bay-four-boarding-2001",
-                    "label": "Tammy Keeps Her Sweet Week-One Voice \u2014 Board the Pathfinder",
-                    "subtitle": "Reassured by Tammy's warm, patient Week-One smile\u2014apologizing to the driver, carrying your metal footrests, and promising to call Blue Tech together in Richmond and ask the desk for a lift coach\u2014trust her word and climb the four steep aluminum steps onto Gate Four.",
+                    "label": "Tammy Keeps Her Sweet Week-One Voice \u2014 Let Them Load Your Chair & Board",
+                    "subtitle": "Reassured by Tammy's warm, patient Week-One smile beside your wheelchair\u2014apologizing to the driver and promising to call Blue Tech together in Richmond and ask the desk for a lift coach\u2014stand onto your crutches so your wheelchair goes under the bus and climb aboard Gate Four.",
                     "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-1-sweet-voice-at-gate-four-and-across-the-tunnel-to-hampton",
                     "required_choices": {
