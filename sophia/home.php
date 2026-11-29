@@ -767,10 +767,10 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                     </div>
                     <div class="ova-universe-body">
                         <div>
-                            <span class="ova-universe-tag">Featured Story Crossroads &bull; 51 Illustrations</span>
+                            <span class="ova-universe-tag">Featured Story Crossroads &bull; 68 Illustrations</span>
                             <h3 class="ova-universe-title">The Uncharted Waystation</h3>
                             <p class="ova-universe-desc">
-                                From Tidewater Virginia and tiny Studio 205 to the twin-moon borderlands of Vaeloria, follow twenty-four-year-old Nolan Lennox, his tall nineteen-year-old sister Gwen, and his devoted girlfriend Mallory Walsh across four interactive Story Crossroads&mdash;paired with <a href="https://waystation.raggiesoft.com" data-no-spa="true" style="color: var(--rs-primary); font-weight: 700;">waystation.raggiesoft.com</a>.
+                                From Tidewater Virginia and tiny Studio 205 to the twin-moon borderlands of Vaeloria, follow twenty-four-year-old Nolan Lennox, his tall nineteen-year-old sister Gwen, and his devoted girlfriend Mallory Walsh across nineteen interactive Story Crossroads&mdash;paired with <a href="https://waystation.raggiesoft.com" data-no-spa="true" style="color: var(--rs-primary); font-weight: 700;">waystation.raggiesoft.com</a>.
                             </p>
                         </div>
                         <div>
@@ -778,7 +778,7 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                                 <i class="ph-fill ph-compass"></i> Read The Uncharted Waystation
                             </a>
                             <a href="/waystation/illustrations" class="ova-universe-sublink">
-                                <i class="ph-fill ph-images"></i> Book Illustrations (51 Plates)
+                                <i class="ph-fill ph-images"></i> Book Illustrations (68 Plates)
                             </a>
                         </div>
                     </div>
