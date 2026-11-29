@@ -172,9 +172,53 @@ $legacyPartRedirects = [
     '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-hampton-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room'
         => '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-harbor-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room',
 
-    // Waystation (Norfolk cab update, Gate Four sweet-voice split, & Colby, KS split)
+    // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
-        => '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek',
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-missing-every-hint-four-wooden-steps-and-your-older-sister'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-missing-every-hint-four-wooden-steps-and-your-older-sister',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-moving-into-studio-205-and-quantum-os-2000'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-moving-into-studio-205-and-quantum-os-2000',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan',
     '/waystation/paths/seattle-pathfinder-exodus/book-one-the-pathfinder-exodus/chapter-1b-ninety-nine-dollars-westbound/part-1-ninety-nine-dollars-loose-legrests-overhead-and-crossing-bristol'
         => '/waystation/paths/seattle-pathfinder-exodus/book-one-the-pathfinder-exodus/chapter-1b-ninety-nine-dollars-westbound/part-1-sweet-voice-at-gate-four-dropped-mask-in-richmond-and-crossing-bristol',
     '/waystation/paths/pasco-early-intercept/book-one-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-2-colby-truck-stop-us-287-and-crying-into-four-safe-arms-in-pasco'

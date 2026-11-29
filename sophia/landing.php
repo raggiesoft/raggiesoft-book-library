@@ -55,8 +55,13 @@ if (!empty($toc_manifest['eras'][0]['chapters'][0]['parts'][0])) {
     if ($openingFilePath !== '' && !empty($fileToUrl[$openingFilePath])) {
         $firstPartUrl = (string)$fileToUrl[$openingFilePath];
     } elseif (!empty($openingPart['url'])) {
-        // Strip legacy single-part `/part-1-<slug>` suffix if falling back to raw `toc.json` URL
-        $firstPartUrl = (string)preg_replace('#/part-1-[^/]+$#', '', str_replace('/raggiesoft-books/books', '', (string)$openingPart['url']));
+        $rawOpeningCleanUrl = str_replace('/raggiesoft-books/books', '', (string)$openingPart['url']);
+        if (!empty($routeData[$rawOpeningCleanUrl])) {
+            $firstPartUrl = $rawOpeningCleanUrl;
+        } else {
+            // Strip legacy single-part `/part-1-<slug>` suffix only when the collapsed URL is the canonical route
+            $firstPartUrl = (string)preg_replace('#/part-1-[^/]+$#', '', $rawOpeningCleanUrl);
+        }
     }
 }
 

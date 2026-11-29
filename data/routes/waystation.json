@@ -12,42 +12,42 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "24.2 MB",
-            "pdf": "26.2 MB",
-            "text_epub": "358 KB",
-            "text_pdf": "809 KB",
-            "package_7z": "217 KB",
-            "epub_bytes": 25375479,
-            "pdf_bytes": 27431251,
-            "text_epub_bytes": 366857,
-            "text_pdf_bytes": 828741,
-            "package_7z_bytes": 222480
+            "epub": "24.6 MB",
+            "pdf": "26.3 MB",
+            "text_epub": "362 KB",
+            "text_pdf": "819 KB",
+            "package_7z": "220 KB",
+            "epub_bytes": 25778137,
+            "pdf_bytes": 27625767,
+            "text_epub_bytes": 370295,
+            "text_pdf_bytes": 838228,
+            "package_7z_bytes": 225082
         },
-        "illustration_count": 72,
+        "illustration_count": 73,
         "word_stats": {
-            "story_word_count": 102411,
+            "story_word_count": 103739,
             "lore_word_count": 13940,
-            "combined_word_count": 116351,
-            "story_page_count": 372,
-            "combined_page_count": 423,
-            "reading_hours": 6.8,
-            "reading_minutes": 410,
-            "novel_equivalent": 1.1,
+            "combined_word_count": 117679,
+            "story_page_count": 377,
+            "combined_page_count": 428,
+            "reading_hours": 6.9,
+            "reading_minutes": 415,
+            "novel_equivalent": 1.2,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 2,
             "chapter_count": 33,
-            "part_count": 87,
-            "illustration_count": 72,
+            "part_count": 88,
+            "illustration_count": 73,
             "story_arc_count": 0
         },
         "story_arcs": [],
         "crossroads": [
             {
                 "id": "emerald-creek-food-court-1999",
-                "trigger_part": "e001/c001/p001.md",
-                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
+                "trigger_part": "e001/c001/p002.md",
+                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
                 "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
                 "title": "\"Ready for Everything\" Over Mall Fries: Catch the Proposition or Take It Literally?",
                 "prompt": "Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan catch what she is actually offering and panic, or miss the subtext completely?",
@@ -73,8 +73,8 @@
                         "crossroads_id": "emerald-creek-food-court-1999",
                         "label": "Miss the Hint Completely \u2014 Think She Means Wheelchair Lifts & Take Her Number",
                         "subtitle": "Assume \"ready for everything\" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter\u2014grinning earnestly and taking Tammy's phone number on a paper napkin.",
-                        "entry_part": "e001/c001/p002.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-missing-every-hint-four-wooden-steps-and-your-older-sister",
+                        "entry_part": "e001/c001/p003.md",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-missing-every-hint-four-wooden-steps-and-your-older-sister",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                         },
@@ -87,8 +87,8 @@
             },
             {
                 "id": "pinecrest-clinic-papers-1999",
-                "trigger_part": "e001/c001/p003.md",
-                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
+                "trigger_part": "e001/c001/p004.md",
+                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
                 "kicker": "Story Crossroads \u2022 Saturday, October 30, 1999, 9:35 PM \u2014 Pinecrest Court Back Bedroom",
                 "title": "Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay?",
                 "prompt": "One week after meeting at Blue Tech\u2014having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall\u2014Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.",
@@ -117,8 +117,8 @@
                         "crossroads_id": "pinecrest-clinic-papers-1999",
                         "label": "Let the Printed Clinic Papers Calm Your Nerves & Stay the Night",
                         "subtitle": "Trust the verified black-and-white clinic documentation under the bedside lamp\u2014letting Tammy prop your silver forearm crutches beside the dresser and click off the light for your first night away from family.",
-                        "entry_part": "e001/c001/p004.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+                        "entry_part": "e001/c001/p005.md",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
@@ -132,8 +132,8 @@
             },
             {
                 "id": "sunday-morning-after-1999",
-                "trigger_part": "e001/c001/p004.md",
-                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+                "trigger_part": "e001/c001/p005.md",
+                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
                 "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
                 "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
                 "prompt": "After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
@@ -164,8 +164,8 @@
                         "crossroads_id": "sunday-morning-after-1999",
                         "label": "Stay Together Through November Toward Tammy's Lease Talk",
                         "subtitle": "Feel proud and flattered that a soft-spoken woman chose you\u2014continuing to ride the weekday Route 15 cutback down to Pinecrest Court after shifts until Tammy pulls out a yellow legal pad three weeks later.",
-                        "entry_part": "e001/c001/p005.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+                        "entry_part": "e001/c001/p006.md",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -180,8 +180,8 @@
             },
             {
                 "id": "pinecrest-trailer-downgrade-1999",
-                "trigger_part": "e001/c001/p005.md",
-                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+                "trigger_part": "e001/c001/p006.md",
+                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
                 "kicker": "Story Crossroads \u2022 Thursday, November 18, 1999, 6:50 PM \u2014 Pinecrest Court Dinette",
                 "title": "Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign?",
                 "prompt": "Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home\u2014with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech\u2014to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.",
@@ -214,8 +214,8 @@
                         "crossroads_id": "pinecrest-trailer-downgrade-1999",
                         "label": "Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning",
                         "subtitle": "Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do\u2014bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.",
-                        "entry_part": "e001/c001/p006.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+                        "entry_part": "e001/c001/p007.md",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -231,8 +231,8 @@
             },
             {
                 "id": "norfolk-pathfinder-terminal-2001",
-                "trigger_part": "e001/c001/p010.md",
-                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
+                "trigger_part": "e001/c001/p011.md",
+                "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:50 AM \u2014 1961 Norfolk Pathfinder Terminal",
                 "title": "Inside the Monticello Locker Alcove: Does Nolan Reject Tammy Now or Wait While She Buys Tickets?",
                 "prompt": "Wheeled six feet behind the thick concrete column into the recessed steel coin-locker alcove leading to the 1961 Monticello Avenue terminal's separate Men's and Women's restrooms\u2014shielded from concourse security by the lockers, Tammy's back, and her open baby-blue cardigan wings\u2014twenty-three-year-old Nolan Lennox faces Tammy's ultimate trump card: a silent two-second flash beneath her braless shelf-bra camisole and a soft Week-One promise of zero yelling in Seattle plus a payphone call to Blue Tech in Richmond. Every option opens a complete, coequal story route.",
@@ -248,8 +248,8 @@
                         "crossroads_id": "norfolk-pathfinder-terminal-2001",
                         "label": "Reject Tammy's Promise & Roll Out Before She Buys Tickets",
                         "subtitle": "Realize peaceful, yell-free hugs with Gwen beat empty promises every time\u2014rolling straight out from behind the lockers into plain view of the waiting room to lock your wheelchair brakes, tell Tammy you're breaking up for good, and head back home to Gwen and Grandpa Walter in Emerald Creek.",
-                        "entry_part": "e001/c001/p011.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek",
+                        "entry_part": "e001/c001/p012.md",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1348,17 +1348,25 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-polished-crutch-tips-cinnamon-oatmeal-and-four-flat-blocks-to-work": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Aisle Four, Cutback Transfers, and Ready for Everything",
+        "title": "Part 1: Polished Crutch Tips, Cinnamon Oatmeal, and Four Flat Blocks to Work",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md",
         "noPrev": true,
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything"
+    },
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Aisle Four, Cutback Transfers, and Ready for Everything",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p002.md",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-polished-crutch-tips-cinnamon-oatmeal-and-four-flat-blocks-to-work",
         "noNext": true,
         "crossroads": {
             "id": "emerald-creek-food-court-1999",
-            "trigger_part": "e001/c001/p001.md",
-            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
+            "trigger_part": "e001/c001/p002.md",
+            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
             "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
             "title": "\"Ready for Everything\" Over Mall Fries: Catch the Proposition or Take It Literally?",
             "prompt": "Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan catch what she is actually offering and panic, or miss the subtext completely?",
@@ -1384,8 +1392,8 @@
                     "crossroads_id": "emerald-creek-food-court-1999",
                     "label": "Miss the Hint Completely \u2014 Think She Means Wheelchair Lifts & Take Her Number",
                     "subtitle": "Assume \"ready for everything\" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter\u2014grinning earnestly and taking Tammy's phone number on a paper napkin.",
-                    "entry_part": "e001/c001/p002.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-missing-every-hint-four-wooden-steps-and-your-older-sister",
+                    "entry_part": "e001/c001/p003.md",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-missing-every-hint-four-wooden-steps-and-your-older-sister",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                     },
@@ -1397,22 +1405,9 @@
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-missing-every-hint-four-wooden-steps-and-your-older-sister": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-missing-every-hint-four-wooden-steps-and-your-older-sister": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Missing Every Hint, Four Wooden Steps, and Your Older Sister?",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p002.md",
-        "pathId": "miss-food-court-hint-mainline",
-        "crossroadsId": "emerald-creek-food-court-1999",
-        "requiredChoices": {
-            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
-        },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp"
-    },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: Booth Fries, Blank Sunday Timetables, and Clinic Paperwork Under the Lamp",
+        "title": "Part 3: Missing Every Hint, Four Wooden Steps, and Your Older Sister?",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p003.md",
         "pathId": "miss-food-court-hint-mainline",
@@ -1420,12 +1415,25 @@
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-missing-every-hint-four-wooden-steps-and-your-older-sister",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp"
+    },
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Booth Fries, Blank Sunday Timetables, and Clinic Paperwork Under the Lamp",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p004.md",
+        "pathId": "miss-food-court-hint-mainline",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
+        },
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-missing-every-hint-four-wooden-steps-and-your-older-sister",
         "noNext": true,
         "crossroads": {
             "id": "pinecrest-clinic-papers-1999",
-            "trigger_part": "e001/c001/p003.md",
-            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
+            "trigger_part": "e001/c001/p004.md",
+            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
             "kicker": "Story Crossroads \u2022 Saturday, October 30, 1999, 9:35 PM \u2014 Pinecrest Court Back Bedroom",
             "title": "Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay?",
             "prompt": "One week after meeting at Blue Tech\u2014having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall\u2014Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.",
@@ -1454,8 +1462,8 @@
                     "crossroads_id": "pinecrest-clinic-papers-1999",
                     "label": "Let the Printed Clinic Papers Calm Your Nerves & Stay the Night",
                     "subtitle": "Trust the verified black-and-white clinic documentation under the bedside lamp\u2014letting Tammy prop your silver forearm crutches beside the dresser and click off the light for your first night away from family.",
-                    "entry_part": "e001/c001/p004.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+                    "entry_part": "e001/c001/p005.md",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
@@ -1468,23 +1476,23 @@
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: Connecting Day One, Grandpa's Sunday Pickup, and Straight-A Homework",
+        "title": "Part 5: Connecting Day One, Grandpa's Sunday Pickup, and Straight-A Homework",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p004.md",
+        "filePath": "e001/c001/p005.md",
         "pathId": "stay-first-night-mainline",
         "crossroadsId": "pinecrest-clinic-papers-1999",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
         "noNext": true,
         "crossroads": {
             "id": "sunday-morning-after-1999",
-            "trigger_part": "e001/c001/p004.md",
-            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+            "trigger_part": "e001/c001/p005.md",
+            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
             "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
             "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
             "prompt": "After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
@@ -1515,8 +1523,8 @@
                     "crossroads_id": "sunday-morning-after-1999",
                     "label": "Stay Together Through November Toward Tammy's Lease Talk",
                     "subtitle": "Feel proud and flattered that a soft-spoken woman chose you\u2014continuing to ride the weekday Route 15 cutback down to Pinecrest Court after shifts until Tammy pulls out a yellow legal pad three weeks later.",
-                    "entry_part": "e001/c001/p005.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+                    "entry_part": "e001/c001/p006.md",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1530,11 +1538,11 @@
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 5: Yellow Legal Pads, Blank Sunday Columns, and House Versus Trailer",
+        "title": "Part 6: Yellow Legal Pads, Blank Sunday Columns, and House Versus Trailer",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p005.md",
+        "filePath": "e001/c001/p006.md",
         "pathId": "keep-dating-toward-november",
         "crossroadsId": "sunday-morning-after-1999",
         "requiredChoices": {
@@ -1542,12 +1550,12 @@
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
             "sunday-morning-after-1999": "keep-dating-toward-november"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
         "noNext": true,
         "crossroads": {
             "id": "pinecrest-trailer-downgrade-1999",
-            "trigger_part": "e001/c001/p005.md",
-            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+            "trigger_part": "e001/c001/p006.md",
+            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
             "kicker": "Story Crossroads \u2022 Thursday, November 18, 1999, 6:50 PM \u2014 Pinecrest Court Dinette",
             "title": "Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign?",
             "prompt": "Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home\u2014with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech\u2014to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.",
@@ -1580,8 +1588,8 @@
                     "crossroads_id": "pinecrest-trailer-downgrade-1999",
                     "label": "Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning",
                     "subtitle": "Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do\u2014bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.",
-                    "entry_part": "e001/c001/p006.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+                    "entry_part": "e001/c001/p007.md",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1596,25 +1604,9 @@
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 6: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p006.md",
-        "pathId": "sign-pinecrest-lease-mainline",
-        "crossroadsId": "pinecrest-trailer-downgrade-1999",
-        "requiredChoices": {
-            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
-            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
-            "sunday-morning-after-1999": "keep-dating-toward-november",
-            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
-        },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight"
-    },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 7: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight",
+        "title": "Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p007.md",
         "pathId": "sign-pinecrest-lease-mainline",
@@ -1625,12 +1617,12 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 8: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos",
+        "title": "Part 8: Two-Digit Clocks, Floppy-Disk Backups, and Turning Everything Off Before Midnight",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p008.md",
         "pathId": "sign-pinecrest-lease-mainline",
@@ -1641,12 +1633,12 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 9: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom",
+        "title": "Part 9: Unspoken Rules, Four Nights Back Upstairs, and Clean Work Polos",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p009.md",
         "pathId": "sign-pinecrest-lease-mainline",
@@ -1657,12 +1649,12 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 10: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello",
+        "title": "Part 10: Protected Memory, Store Four-Twenty, and Someone Safe in the Breakroom",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p010.md",
         "pathId": "sign-pinecrest-lease-mainline",
@@ -1673,12 +1665,28 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello"
+    },
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 11: Route 13, Forty-Eight Hours' Notice, and the Locker Alcove on Monticello",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p011.md",
+        "pathId": "sign-pinecrest-lease-mainline",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
+        },
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-protected-memory-store-four-twenty-and-someone-safe-in-the-breakroom",
         "noNext": true,
         "crossroads": {
             "id": "norfolk-pathfinder-terminal-2001",
-            "trigger_part": "e001/c001/p010.md",
-            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
+            "trigger_part": "e001/c001/p011.md",
+            "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:50 AM \u2014 1961 Norfolk Pathfinder Terminal",
             "title": "Inside the Monticello Locker Alcove: Does Nolan Reject Tammy Now or Wait While She Buys Tickets?",
             "prompt": "Wheeled six feet behind the thick concrete column into the recessed steel coin-locker alcove leading to the 1961 Monticello Avenue terminal's separate Men's and Women's restrooms\u2014shielded from concourse security by the lockers, Tammy's back, and her open baby-blue cardigan wings\u2014twenty-three-year-old Nolan Lennox faces Tammy's ultimate trump card: a silent two-second flash beneath her braless shelf-bra camisole and a soft Week-One promise of zero yelling in Seattle plus a payphone call to Blue Tech in Richmond. Every option opens a complete, coequal story route.",
@@ -1694,8 +1702,8 @@
                     "crossroads_id": "norfolk-pathfinder-terminal-2001",
                     "label": "Reject Tammy's Promise & Roll Out Before She Buys Tickets",
                     "subtitle": "Realize peaceful, yell-free hugs with Gwen beat empty promises every time\u2014rolling straight out from behind the lockers into plain view of the waiting room to lock your wheelchair brakes, tell Tammy you're breaking up for good, and head back home to Gwen and Grandpa Walter in Emerald Creek.",
-                    "entry_part": "e001/c001/p011.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek",
+                    "entry_part": "e001/c001/p012.md",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1730,11 +1738,11 @@
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 11: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek",
+        "title": "Part 12: Rolling Out Past the Lockers, Denise's Turned-Off Meter, and Safe Home to Emerald Creek",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p011.md",
+        "filePath": "e001/c001/p012.md",
         "pathId": "lock-wheelchair-brakes-emerald-creek",
         "crossroadsId": "norfolk-pathfinder-terminal-2001",
         "requiredChoices": {
@@ -1751,14 +1759,14 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 12: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North",
+        "title": "Part 13: Seventy-Five Ohms, Fast-Busy Lines, and Eden Way North",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p012.md",
+        "filePath": "e001/c001/p013.md",
         "defaultChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1782,29 +1790,14 @@
             "st-louis-airport-escape": "/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one/chapter-1b-falling-steel-terminal-one-and-flying-gateway-home/accepting-the-driver-s-offer-at-terminal-one-and-flying-gateway-home",
             "colby-prairie-escape": "/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty/chapter-1b-one-kansas-highway-patrol-badge-and-saving-friday-s-clock/one-kansas-highway-patrol-badge-and-saving-friday-s-clock",
             "denver-mile-high-escape": "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight/fifty-five-minutes-before-shift-three-and-flying-meridian-home",
-            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek"
+            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek"
         },
         "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 13: Second-Block Latin, the German Classroom, and Holding On at Home",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p013.md",
-        "defaultChoices": {
-            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
-            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
-            "sunday-morning-after-1999": "keep-dating-toward-november",
-            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
-            "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
-        },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals"
-    },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 14: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals",
+        "title": "Part 14: Second-Block Latin, the German Classroom, and Holding On at Home",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p014.md",
         "defaultChoices": {
@@ -1814,12 +1807,12 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-second-block-latin-the-german-classroom-and-holding-on-at-home",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-moving-into-studio-205-and-quantum-os-2000"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-moving-into-studio-205-and-quantum-os-2000": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 15: Moving Into Studio 205 and Quantum OS 2000",
+        "title": "Part 15: Eighteen Candles, Always There for Big Brother, and Ten Raised Seals",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p015.md",
         "defaultChoices": {
@@ -1829,12 +1822,12 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-moving-into-studio-205-and-quantum-os-2000"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-moving-into-studio-205-and-quantum-os-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 16: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby",
+        "title": "Part 16: Moving Into Studio 205 and Quantum OS 2000",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p016.md",
         "defaultChoices": {
@@ -1844,12 +1837,12 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-moving-into-studio-205-and-quantum-os-2000",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-15-eighteen-candles-always-there-for-big-brother-and-ten-raised-seals",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 17: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
+        "title": "Part 17: Clocking Out Together, One Car Ride Home, and Crimson Red Outside the Lobby",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p017.md",
         "defaultChoices": {
@@ -1859,12 +1852,12 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-16-moving-into-studio-205-and-quantum-os-2000",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 18: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize",
+        "title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p018.md",
         "defaultChoices": {
@@ -1874,32 +1867,12 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "rejoinPrevBySegment": {
-            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-            "salt-lake-ulcer-escape": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-3-eighteen-candles-ray-s-direct-home-number-and-studio-205",
-            "pasco-early-intercept": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
-            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
-        },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan"
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-17-clocking-out-together-one-car-ride-home-and-crimson-red-outside-the-lobby",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 19: Eighty-Nine Degrees and One Rattling Fan",
+        "title": "Part 19: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p019.md",
         "defaultChoices": {
@@ -1909,7 +1882,42 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize",
+        "rejoinPrevBySegment": {
+            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+            "salt-lake-ulcer-escape": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-3-eighteen-candles-ray-s-direct-home-number-and-studio-205",
+            "pasco-early-intercept": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
+            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
+        },
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan"
+    },
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 20: Eighty-Nine Degrees and One Rattling Fan",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p020.md",
+        "defaultChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
+        },
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize",
         "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"
     },
     "/waystation/book-two-vaeloria-beyond-the-studio-rift": {
@@ -1937,27 +1945,27 @@
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
         "rejoinPrevBySegment": {
-            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "salt-lake-ulcer-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
-            "pasco-early-intercept": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
+            "food-court-hint-panic": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "clinic-papers-spooked-exit": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "morning-after-second-thoughts": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "refuse-trailer-downgrade": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "ticket-snap-refuse-boarding": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "hampton-cvta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "newport-news-ft-eustis-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "williamsburg-ctta-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "richmond-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "roanoke-call-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "bristol-state-line-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "nashville-payphone-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "st-louis-airport-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "colby-prairie-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "salt-lake-ulcer-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "pasco-early-intercept": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her",
-            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan"
+            "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-eighty-nine-degrees-and-one-rattling-fan",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
         "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-2-six-inches-taller-and-four-crutches-strong"
     },
     "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-2-six-inches-taller-and-four-crutches-strong": {
@@ -2197,7 +2205,7 @@
         "requiredChoices": {
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
         "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
     },
     "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
@@ -2211,7 +2219,7 @@
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
         "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2240,7 +2248,7 @@
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-3-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
         "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
     },
     "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
@@ -2255,7 +2263,7 @@
             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
         },
         "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2285,7 +2293,7 @@
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
             "sunday-morning-after-1999": "morning-after-second-thoughts"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
         "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
     },
     "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
@@ -2301,7 +2309,7 @@
             "sunday-morning-after-1999": "morning-after-second-thoughts"
         },
         "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2332,7 +2340,7 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
         "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
     },
     "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
@@ -2349,7 +2357,7 @@
             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
         },
         "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2381,7 +2389,7 @@
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
             "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-10-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
         "noNext": true,
         "crossroads": {
             "id": "norfolk-bay-four-boarding-2001",
@@ -2473,7 +2481,7 @@
             "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
         },
         "prevUrl": "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window/chapter-1a-two-ticket-folders-and-four-steep-steps-at-gate-four/two-ninety-nine-dollar-folders-and-no-lift-at-gate-four",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3724,7 +3732,7 @@
             "hampton-transit-center-2001": "hampton-cvta-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-1-sweet-voice-at-gate-four-and-across-the-tunnel-to-hampton",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3760,7 +3768,7 @@
             "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-2-boarded-drive-thru-lanes-on-route-60-at-newport-news",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3797,7 +3805,7 @@
             "williamsburg-station-2001": "williamsburg-ctta-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-3-colonial-brick-and-the-last-transit-link-at-williamsburg",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3835,7 +3843,7 @@
             "richmond-terminal-2001": "richmond-call-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-4-when-the-sweet-mask-died-in-richmond",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3874,7 +3882,7 @@
             "roanoke-blue-ridge-2001": "roanoke-call-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-5-purple-dusk-in-roanoke-and-the-last-timetable-home-before-shift",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3914,7 +3922,7 @@
             "bristol-state-line-2001": "bristol-state-line-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-6-marion-s-midnight-crowd-and-twenty-yards-from-losing-virginia",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3955,7 +3963,7 @@
             "nashville-terminal-2001": "nashville-payphone-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-7-rain-on-cumberland-glass-and-eastbound-bay-three-in-nashville",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3997,7 +4005,7 @@
             "st-louis-airport-2001": "st-louis-airport-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-8-four-o-clock-silence-and-falling-steel-at-st-louis-airport",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4040,7 +4048,7 @@
             "colby-kansas-plaza-2001": "colby-prairie-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-9-bitter-prairie-wind-at-two-forty-in-colby-kansas",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4084,7 +4092,7 @@
             "denver-terminal-2001": "denver-mile-high-escape"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-10-mile-high-air-in-denver-and-calling-laramie-at-gate-eight",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4187,7 +4195,7 @@
             "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
         },
         "prevUrl": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-2-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
     "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4353,7 +4361,7 @@
             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
         },
         "prevUrl": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
     "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home": {
         "view": "pages/raggiesoft-books/books/viewer",
