@@ -274,7 +274,10 @@ $waystationPrefixRedirects = [
     '/waystation/paths/food-court-hint-panic/era-1/chapter-1'
         => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one',
     '/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table'
-        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home',
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise',
+    // Redirect previous Part 1 slug after refining Nolan's literal hand-holding beat and Gwen's kitchen-table promise
+    '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home'
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise',
     '/waystation/paths/clinic-papers-spooked-exit/era-1'
         => '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall',
     '/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1'

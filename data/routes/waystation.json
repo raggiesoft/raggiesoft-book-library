@@ -12,26 +12,26 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "24.6 MB",
-            "pdf": "26.3 MB",
-            "text_epub": "362 KB",
-            "text_pdf": "819 KB",
-            "package_7z": "220 KB",
-            "epub_bytes": 25778137,
-            "pdf_bytes": 27625767,
-            "text_epub_bytes": 370295,
-            "text_pdf_bytes": 838228,
-            "package_7z_bytes": 225343
+            "epub": "19.6 MB",
+            "pdf": "18.4 MB",
+            "text_epub": "364 KB",
+            "text_pdf": "824 KB",
+            "package_7z": "221 KB",
+            "epub_bytes": 20578076,
+            "pdf_bytes": 19301099,
+            "text_epub_bytes": 372402,
+            "text_pdf_bytes": 843266,
+            "package_7z_bytes": 226709
         },
         "illustration_count": 75,
         "word_stats": {
-            "story_word_count": 103739,
-            "lore_word_count": 13940,
-            "combined_word_count": 117679,
-            "story_page_count": 377,
-            "combined_page_count": 428,
-            "reading_hours": 6.9,
-            "reading_minutes": 415,
+            "story_word_count": 104692,
+            "lore_word_count": 14024,
+            "combined_word_count": 118716,
+            "story_page_count": 381,
+            "combined_page_count": 432,
+            "reading_hours": 7,
+            "reading_minutes": 419,
             "novel_equivalent": 1.2,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
@@ -49,23 +49,23 @@
                 "trigger_part": "e001/c001/p002.md",
                 "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
                 "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
-                "title": "\"Ready for Everything\" Over Mall Fries: Catch the Proposition or Take It Literally?",
-                "prompt": "Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan catch what she is actually offering and panic, or miss the subtext completely?",
+                "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
+                "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014thinking of holding his sister Gwen's hand between their wheelchairs rather than having a girlfriend\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
                 "required_choices": [],
                 "options": [
                     {
                         "id": "food-court-hint-panic",
                         "crossroads_id": "emerald-creek-food-court-1999",
-                        "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-                        "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
+                        "label": "Sense Tammy Rushing Way Too Fast, Panic & Politely Say No",
+                        "subtitle": "Even without understanding what \"ready for everything\" means, feel every alarm bell ring at a near-stranger trying to rush you thirty-five minutes after meeting\u2014unlocking your wheelchair brakes, politely saying no, and rolling home where Gwen tells you the plain truth and promises to always look out for you.",
                         "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                        "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
+                        "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
                         "part_count": 2,
-                        "word_count": 1781,
-                        "reading_minutes": 8,
+                        "word_count": 2477,
+                        "reading_minutes": 10,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
@@ -1368,23 +1368,23 @@
             "trigger_part": "e001/c001/p002.md",
             "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
             "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
-            "title": "\"Ready for Everything\" Over Mall Fries: Catch the Proposition or Take It Literally?",
-            "prompt": "Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan catch what she is actually offering and panic, or miss the subtext completely?",
+            "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
+            "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014thinking of holding his sister Gwen's hand between their wheelchairs rather than having a girlfriend\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
             "required_choices": [],
             "options": [
                 {
                     "id": "food-court-hint-panic",
                     "crossroads_id": "emerald-creek-food-court-1999",
-                    "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-                    "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
+                    "label": "Sense Tammy Rushing Way Too Fast, Panic & Politely Say No",
+                    "subtitle": "Even without understanding what \"ready for everything\" means, feel every alarm bell ring at a near-stranger trying to rush you thirty-five minutes after meeting\u2014unlocking your wheelchair brakes, politely saying no, and rolling home where Gwen tells you the plain truth and promises to always look out for you.",
                     "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
+                    "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
                     "part_count": 2,
-                    "word_count": 1781,
-                    "reading_minutes": 8,
+                    "word_count": 2477,
+                    "reading_minutes": 10,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
@@ -2195,9 +2195,9 @@
         "pathId": "food-court-hint-panic",
         "crossroadsId": "emerald-creek-food-court-1999"
     },
-    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home": {
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Catching the Subtext Under the Skylights and Four Flat Blocks Home",
+        "title": "Part 1: Feeling the Rush Under the Skylights and Gwen's Kitchen-Table Promise",
         "theme": "raggiesoft-books",
         "filePath": "paths/food-court-hint-panic/e001/c001/p001.md",
         "pathId": "food-court-hint-panic",
@@ -2218,7 +2218,7 @@
         "requiredChoices": {
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
-        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall": {
