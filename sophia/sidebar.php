@@ -235,6 +235,26 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
         <span style="font-size: 0.68rem; font-weight: 700; padding: 0.08rem 0.42rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-text-muted);">Spoiler-Safe</span>
     </button>
 
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem; margin-bottom: 0.45rem;">
+        <button type="button"
+                data-rs-open-highlights="true"
+                class="rs-btn"
+                title="View your saved highlights and personal margin notes"
+                style="display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.42rem 0.45rem; border-radius: 7px; font-size: 0.76rem; font-weight: 700; background: var(--rs-surface); border: 1px solid var(--rs-border); color: var(--rs-heading);">
+            <i class="ph ph-highlighter-circle" style="color: var(--rs-primary); font-size: 0.95rem;" aria-hidden="true"></i>
+            <span>Notes</span>
+            <span data-rs-highlights-count="true" style="display: none; font-size: 0.66rem; padding: 0.04rem 0.36rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary);">0</span>
+        </button>
+        <button type="button"
+                data-rs-open-journal="true"
+                class="rs-btn"
+                title="Open your personal Reading Journal and Story Crossroads milestones"
+                style="display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.42rem 0.45rem; border-radius: 7px; font-size: 0.76rem; font-weight: 700; background: var(--rs-surface); border: 1px solid var(--rs-border); color: var(--rs-heading);">
+            <i class="ph ph-notebook" style="color: var(--rs-primary); font-size: 0.95rem;" aria-hidden="true"></i>
+            <span>Journal</span>
+        </button>
+    </div>
+
     <form action="/search" method="GET" class="search-container" style="position: relative; margin-bottom: 0.65rem;">
         <input type="text" id="rs-book-search" name="q" placeholder="Search all books..." style="width: 100%; padding: 0.5rem 0.75rem; border-radius: 7px; border: 1px solid var(--rs-border); background: var(--rs-surface); color: var(--rs-text); font-size: 0.86rem;">
         <div id="rs-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 6px; max-height: 320px; overflow-y: auto; z-index: 1000; box-shadow: 0 8px 24px rgba(0,0,0,0.15); margin-top: 4px;"></div>

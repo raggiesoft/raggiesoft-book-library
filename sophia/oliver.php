@@ -533,6 +533,20 @@ if ($specialPageType) {
     }
     $htmlContent = ob_get_clean();
 } else {
+    // Convert explicit `<!-- @soundtrack-cue ... -->` directives into accessible cue placeholders
+    // hydrated by `reader.js` (`autoplay` remains strictly `false` — cues only play when tapped!).
+    if (strpos((string)$mdContent, '@soundtrack-cue') !== false) {
+        $mdContent = preg_replace_callback(
+            '/<!--[ \t]*@soundtrack-cue(?::[ \t]*([^\r\n]*?))?[ \t]*-->/i',
+            static function (array $cm): string {
+                $rawSpec = trim((string)($cm[1] ?? ''));
+                $safeSpec = htmlspecialchars($rawSpec, ENT_QUOTES, 'UTF-8');
+                return "\n\n<div class=\"rs-soundtrack-cue-slot\" data-cue-spec=\"{$safeSpec}\"></div>\n\n";
+            },
+            (string)$mdContent
+        );
+    }
+
     // Parse Standard Markdown
     $htmlContent = $Parsedown->text($mdContent);
 
@@ -1286,14 +1300,32 @@ $oliverBookSeriesSchema = [
       * Measure / Column Width: `.width-default` (`800px`), `.width-wide` (`1200px`), `.width-full` (`100%`)
       * Color Mode: `body.theme-auto|light|sepia|dark|dark-sepia|sepia-system` (`var(--rs-bg)`, `var(--rs-text)`)
 -->
+<?php
+$oliverCharList = [];
+if (!$specialPageType && !empty($frontmatter['characters'])) {
+    $oliverCharList = is_array($frontmatter['characters'])
+        ? array_values(array_filter(array_map('trim', $frontmatter['characters'])))
+        : array_values(array_filter(array_map('trim', explode(',', (string)$frontmatter['characters']))));
+}
+$oliverSceneDateLabel = !$specialPageType
+    ? (string)($frontmatter['date'] ?? ($frontmatter['realm_time'] ?? (!empty($frontmatter['stardate']) ? ('Stardate ' . $frontmatter['stardate']) : '')))
+    : '';
+$oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
+?>
 <main id="stardust-reading-pane"
       tabindex="-1"
       data-book-slug="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
       data-book-title="<?php echo htmlspecialchars((string)$seriesTitle); ?>"
+      data-book-author="<?php echo htmlspecialchars($oliverBookAuthor); ?>"
       data-file-path="<?php echo htmlspecialchars(!$specialPageType ? (string)$actualFilePath : ''); ?>"
       data-part-title="<?php echo htmlspecialchars(!$specialPageType ? (string)$title : ''); ?>"
       data-part-index="<?php echo (!$specialPageType && $currentIndex !== false) ? ((int)$currentIndex + 1) : 0; ?>"
       data-part-total="<?php echo !$specialPageType ? count($filteredKeys) : 0; ?>"
+      data-pov="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['pov'] ?? '') : ''); ?>"
+      data-location="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['location'] ?? '') : ''); ?>"
+      data-scene-date="<?php echo htmlspecialchars($oliverSceneDateLabel); ?>"
+      data-characters="<?php echo htmlspecialchars(json_encode($oliverCharList, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)); ?>"
+      data-audio-anchor="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['audio_anchor'] ?? '') : ''); ?>"
       style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
     <div class="book-page reader-page">
         <!-- Hierarchical Breadcrumbs & Sidebar Menu Toggle -->
@@ -1748,6 +1780,26 @@ $oliverBookSeriesSchema = [
                         <?php endif; ?>
                     </div>
                 <?php endif; ?>
+
+                <!-- Chapter Companion Action Strip (In This Scene, Read Aloud, Notes & Highlights, Quote Postcard) -->
+                <div class="rs-chapter-companion-bar" role="toolbar" aria-label="Chapter companion tools">
+                    <button type="button" class="rs-companion-pill" data-rs-open-scene-cast="true" title="See spoiler-safe character and place refreshers up to this scene">
+                        <i class="ph ph-users-three" aria-hidden="true"></i>
+                        <span>In This Scene</span>
+                    </button>
+                    <button type="button" class="rs-companion-pill" data-rs-toggle-read-aloud="true" title="Listen to this chapter read aloud with live highlighting and sleep timer">
+                        <i class="ph ph-speaker-high" aria-hidden="true"></i>
+                        <span>Read Aloud</span>
+                    </button>
+                    <button type="button" class="rs-companion-pill" data-rs-open-highlights="true" title="Open your saved highlights and personal margin notes">
+                        <i class="ph ph-highlighter-circle" aria-hidden="true"></i>
+                        <span>Notes &amp; Highlights</span>
+                    </button>
+                    <button type="button" class="rs-companion-pill" data-rs-open-quote-studio="true" title="Create a shareable quote postcard from this chapter">
+                        <i class="ph ph-quotes" aria-hidden="true"></i>
+                        <span>Quote Card</span>
+                    </button>
+                </div>
             </div>
 
             <?php endif; // End if(!$specialPageType) ?>

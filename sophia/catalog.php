@@ -117,6 +117,13 @@ foreach ($books as $bItem) {
         </div>
 
         <!--
+          OFFLINE BOOK "UPDATE AVAILABLE" OFFER BANNER (`#rs-offline-updates-banner`):
+          Hydrated client-side by `reader.js` whenever a book the reader previously saved
+          for offline reading receives new chapters or prose revisions in `catalog.json`.
+        -->
+        <div id="rs-offline-updates-banner" class="rs-offline-updates-banner" role="region" aria-label="Offline book updates available" hidden></div>
+
+        <!--
           HTML5 `<search>` LANDMARK:
           Introduced in modern HTML to semantically mark a search region for screen readers
           without needing `<form role="search">`. Typing 3+ characters triggers the instant

@@ -649,6 +649,12 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                 <a href="/bookmarks" class="ova-gateway-secondary-btn">
                     <i class="ph-fill ph-bookmark"></i> Bookmarks
                 </a>
+                <button type="button" data-rs-open-highlights="true" class="ova-gateway-secondary-btn" style="cursor: pointer; font-family: inherit;">
+                    <i class="ph-fill ph-highlighter-circle"></i> Notes &amp; Highlights
+                </button>
+                <button type="button" data-rs-open-journal="true" class="ova-gateway-secondary-btn" style="cursor: pointer; font-family: inherit;">
+                    <i class="ph-fill ph-notebook"></i> Reading Journal
+                </button>
                 <a href="/settings" class="ova-gateway-secondary-btn">
                     <i class="ph-fill ph-text-aa"></i> Reader Settings
                 </a>

@@ -188,6 +188,15 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     <input type="checkbox" id="rs-settings-narrative-themes" style="width: 1.5rem; height: 1.5rem; cursor: pointer;">
                 </div>
 
+                <!-- 8B. GENTLE EVENING WIND-DOWN CHECKBOX (Switches daytime palettes to Warm Night from 7:30 PM – 6:30 AM) -->
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <label for="rs-settings-evening-winddown" style="font-weight: bold; font-size: 0.95rem; margin: 0; cursor: pointer; display: block;">Evening Wind-Down</label>
+                        <span style="font-size: 0.8rem; color: var(--rs-text-muted);">Gently switch daytime palettes to Warm Night between 7:30 PM and 6:30 AM</span>
+                    </div>
+                    <input type="checkbox" id="rs-settings-evening-winddown" style="width: 1.5rem; height: 1.5rem; cursor: pointer; flex-shrink: 0;">
+                </div>
+
                 <!-- 9. "TAKE THIS STORY OFFLINE" E-BOOK CARD VISIBILITY CHECKBOX (`#rs-offline-cta-card` in `oliver.php`) -->
                 <div style="display: flex; align-items: center; justify-content: space-between;">
                     <label for="rs-settings-offline-cta" style="font-weight: bold; font-size: 0.95rem; margin: 0; cursor: pointer;">Show "Take this Story Offline" Download Card</label>
@@ -229,6 +238,14 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     <i class="ph ph-upload-simple" aria-hidden="true"></i>
                     <span>Restore Reading Backup</span>
                 </button>
+                <button type="button" data-rs-open-highlights="true" class="rs-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600;">
+                    <i class="ph ph-highlighter-circle" aria-hidden="true"></i>
+                    <span>My Notes &amp; Highlights</span>
+                </button>
+                <button type="button" data-rs-open-journal="true" class="rs-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600;">
+                    <i class="ph ph-notebook" aria-hidden="true"></i>
+                    <span>My Reading Journal</span>
+                </button>
                 <input type="file" id="rs-import-backup-input" accept=".json,application/json" style="display: none;">
             </div>
             <div id="rs-backup-status" aria-live="polite" style="display: none; margin-top: 0.85rem; padding: 0.65rem 0.9rem; border-radius: 8px; background: var(--rs-bg); border: 1px solid var(--rs-border); font-size: 0.88rem; font-weight: 600; color: var(--rs-primary);"></div>
@@ -245,6 +262,7 @@ global $cdnBaseUrl, $siteName, $requestUri;
             <p style="font-size: 0.92rem; line-height: 1.6; color: var(--rs-text-muted); margin-top: 0; margin-bottom: 1.15rem;">
                 Save complete novels (including chapters, Story Crossroads routes, and scene illustrations) to read offline on flights or commutes, or hide titles from your personal bookshelf.
             </p>
+            <div id="rs-settings-offline-updates-banner" class="rs-offline-updates-banner" role="region" aria-label="Offline book updates available" hidden style="margin-bottom: 1rem;"></div>
             <div id="library-management-list" style="display: flex; flex-direction: column; gap: 0.65rem;"></div>
         </div>
 
@@ -401,6 +419,7 @@ global $cdnBaseUrl, $siteName, $requestUri;
         const defaultSettings = {
             theme: 'auto',
             customThemeEnabled: true,
+            eveningWindDown: false,
             fontSize: 1.15,
             width: 'default',
             fontFamily: 'system',
@@ -479,6 +498,9 @@ global $cdnBaseUrl, $siteName, $requestUri;
 
     const narrativeThemesSelect = document.getElementById('rs-settings-narrative-themes');
     if (narrativeThemesSelect) narrativeThemesSelect.checked = (settings.customThemeEnabled !== false);
+
+    const eveningWindDownSelect = document.getElementById('rs-settings-evening-winddown');
+    if (eveningWindDownSelect) eveningWindDownSelect.checked = Boolean(settings.eveningWindDown);
 
     const offlineCtaSelect = document.getElementById('rs-settings-offline-cta');
     if (offlineCtaSelect) offlineCtaSelect.checked = (settings.showOfflineCta !== false);
@@ -595,6 +617,16 @@ global $cdnBaseUrl, $siteName, $requestUri;
         narrativeThemesSelect.addEventListener('change', (e) => {
             const s = getReaderSettings();
             s.customThemeEnabled = e.target.checked;
+            saveReaderSettings(s);
+            applyThemeGlobally(s.theme);
+        });
+    }
+
+    // Gentle Evening Wind-Down checkbox listener
+    if (eveningWindDownSelect) {
+        eveningWindDownSelect.addEventListener('change', (e) => {
+            const s = getReaderSettings();
+            s.eveningWindDown = e.target.checked;
             saveReaderSettings(s);
             applyThemeGlobally(s.theme);
         });

@@ -46,12 +46,12 @@
 // Think of `caches` (the Cache Storage API) like a miniature file cabinet inside
 // the browser where each named drawer stores `Request -> Response` pairs.
 // Whenever we deploy breaking changes to cached app-shell assets, incrementing
-// `v21` -> `v22` causes the `activate` listener below to delete old `v21` drawers—
+// `v22` -> `v23` causes the `activate` listener below to delete old `v22` drawers—
 // WHILE preserving `OFFLINE_BOOKS_CACHE` (`'ova-offline-books-v1'`) so complete
 // novels saved by the reader for an airplane flight stay safely cached across deploys!
-const CACHE_NAME = 'ova-cache-v22';               // Core offline app shell (`/`, `/library`, icons)
-const DYNAMIC_CACHE = 'ova-dynamic-v22';          // Visited HTML chapters, JSON manifests, CSS, & JS
-const IMAGE_CACHE = 'ova-images-v22';             // Book covers & scene illustrations
+const CACHE_NAME = 'ova-cache-v23';               // Core offline app shell (`/`, `/library`, icons)
+const DYNAMIC_CACHE = 'ova-dynamic-v23';          // Visited HTML chapters, JSON manifests, CSS, & JS
+const IMAGE_CACHE = 'ova-images-v23';             // Book covers & scene illustrations
 const OFFLINE_BOOKS_CACHE = 'ova-offline-books-v1'; // User-pinned offline books (never auto-purged on SW bump)
 
 // Minimum required URLs pre-downloaded during `'install'` so the app shell boots offline.
@@ -63,7 +63,7 @@ const PRECACHE_ASSETS = [
     '/arcs',
     '/bookmarks',
     '/settings',
-    '/scripts/pwa.js?v=20261128a',
+    '/scripts/pwa.js?v=20261128c',
     '/favicon.ico?v=4',
     '/icons/icon-192.png?v=4',
     '/icons/icon-512.png?v=4',
@@ -164,10 +164,24 @@ self.addEventListener('fetch', event => {
     // =========================================================================
     // STRATEGY 1: "CACHE FIRST, FALLBACK TO NETWORK" (Static Assets)
     // =========================================================================
-    // Used for CDN assets (`assets.raggiesoft.com`), Google Fonts, images, CSS, and JS.
-    // Since static asset URLs use `?v=...` cache-busting query strings when updated,
-    // serving a cached hit immediately gives zero-latency rendering and saves mobile data!
-    if (url.hostname.includes('assets.raggiesoft.com') || url.hostname.includes('fonts.googleapis.com') || url.hostname.includes('fonts.gstatic.com') || event.request.destination === 'image' || event.request.destination === 'style' || event.request.destination === 'script') {
+    // Used for CDN static assets (`assets.raggiesoft.com` images, CSS, JS, fonts),
+    // Google Fonts, and immutable media.
+    // IMPORTANT: `.json` manifests (`catalog.json`, `<slug>/toc.json`, `search-index.json`,
+    // `story-arcs.json`, `library-stats.json`) are intentionally EXCLUDED here (`!isJsonManifest`)
+    // so they fall through to Strategy 2 (Network First)! That ensures newly published
+    // chapters and "Update Available" offers for offline books appear right away when online,
+    // while still falling back seamlessly to Cache Storage when the reader is offline!
+    const isJsonManifest = /\.json$/i.test(url.pathname);
+    if (
+        !isJsonManifest && (
+            url.hostname.includes('assets.raggiesoft.com') ||
+            url.hostname.includes('fonts.googleapis.com') ||
+            url.hostname.includes('fonts.gstatic.com') ||
+            event.request.destination === 'image' ||
+            event.request.destination === 'style' ||
+            event.request.destination === 'script'
+        )
+    ) {
         event.respondWith(
             // Step 1: Check if we already saved a copy of this exact request in Cache Storage.
             caches.match(event.request).then(cachedResponse => {
@@ -201,19 +215,22 @@ self.addEventListener('fetch', event => {
     // =========================================================================
     // STRATEGY 2: "NETWORK FIRST, FALLBACK TO CACHE" (HTML Chapters & JSON Data)
     // =========================================================================
-    // Used for narrative HTML routes (`/katie`, `/rachel/...`) and JSON manifests.
+    // Used for narrative HTML routes (`/katie`, `/rachel/...`) and live JSON manifests
+    // (`catalog.json`, `toc.json`, `search-index.json`).
     // Why Network First here?
-    //   When a reader is online, we ALWAYS want them to see newly published chapters
-    //   or prose edits right away (`{ cache: 'no-cache' }` bypasses stale browser disk cache),
-    //   while quietly saving a fresh copy in `DYNAMIC_CACHE`. If their internet connection
-    //   is down (`.catch(...)`), we seamlessly serve their cached offline copy!
+    //   When a reader is online, we ALWAYS want them to see newly published chapters,
+    //   prose edits, and Offline Book "Update Available" offers right away (`{ cache: 'no-cache' }`
+    //   bypasses stale browser disk cache), while quietly saving a fresh `200 OK` copy in
+    //   `DYNAMIC_CACHE`. If their internet connection is down (`.catch(...)`), we seamlessly
+    //   serve their cached offline copy!
     event.respondWith(
         fetch(event.request, { cache: 'no-cache' }).then(response => {
-            // Network succeeded: clone & save the fresh HTML/JSON for future offline reading.
-            const responseClone = response.clone();
-            caches.open(DYNAMIC_CACHE).then(cache => {
-                cache.put(event.request, responseClone);
-            });
+            if (response && response.status === 200) {
+                const responseClone = response.clone();
+                caches.open(DYNAMIC_CACHE).then(cache => {
+                    cache.put(event.request, responseClone);
+                });
+            }
             return response;
         }).catch(() => {
             // Network failed (reader is offline): serve the last saved copy from Cache Storage!

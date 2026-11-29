@@ -529,9 +529,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     </script>
     <?php endif; ?>
     <!-- Global Reader Stylesheet & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261128a">
-    <script src="/scripts/pwa.js?v=20261128a"></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261128a" defer></script>
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261128c">
+    <script src="/scripts/pwa.js?v=20261128c"></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261128c" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
@@ -544,7 +544,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
      *   or theme (`theme-dark`, `theme-sepia`, etc.) a reader saved in `localStorage`!
      *   Running synchronously here updates `document.body.classList` and `--rs-font-*`
      *   CSS variables BEFORE the browser paints the first frame—preventing a jarring
-     *   white flash when reading at night!
+     *   white flash when reading at night (including Evening Wind-Down mode)!
      */
     (function() {
         try {
@@ -571,9 +571,11 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             const stored = localStorage.getItem('reader-settings');
             const themes = ['theme-auto', 'theme-light', 'theme-sepia', 'theme-dark', 'theme-dark-sepia', 'theme-sepia-system'];
             let activeTheme = 'auto';
+            let eveningWindDown = false;
             if (stored) {
                 const settings = JSON.parse(stored);
                 activeTheme = settings.theme || 'auto';
+                eveningWindDown = Boolean(settings.eveningWindDown);
 
                 const fontKey = normalizeFontKey(settings.fontFamily);
                 const resolvedFont = fontMap[fontKey] || fontMap['system'];
@@ -582,6 +584,13 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
 
                 const resolvedSize = (settings.fontSize && !isNaN(parseFloat(settings.fontSize))) ? parseFloat(settings.fontSize) : 1.15;
                 document.documentElement.style.setProperty('--rs-font-size', resolvedSize + 'rem');
+            }
+            if (eveningWindDown && activeTheme !== 'dark' && activeTheme !== 'dark-sepia') {
+                const now = new Date();
+                const mins = now.getHours() * 60 + now.getMinutes();
+                if (mins >= (19 * 60 + 30) || mins < (6 * 60 + 30)) {
+                    activeTheme = 'dark-sepia';
+                }
             }
             document.body.classList.remove(...themes);
             document.body.classList.add('theme-' + activeTheme);
