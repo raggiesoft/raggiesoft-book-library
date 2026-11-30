@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "19.6 MB",
-            "pdf": "18.4 MB",
-            "text_epub": "364 KB",
-            "text_pdf": "823 KB",
-            "package_7z": "221 KB",
-            "epub_bytes": 20577959,
-            "pdf_bytes": 19301000,
-            "text_epub_bytes": 372275,
-            "text_pdf_bytes": 843035,
-            "package_7z_bytes": 226743
+            "epub": "19.9 MB",
+            "pdf": "18.7 MB",
+            "text_epub": "375 KB",
+            "text_pdf": "856 KB",
+            "package_7z": "228 KB",
+            "epub_bytes": 20836761,
+            "pdf_bytes": 19584448,
+            "text_epub_bytes": 383632,
+            "text_pdf_bytes": 876326,
+            "package_7z_bytes": 233584
         },
-        "illustration_count": 75,
+        "illustration_count": 79,
         "word_stats": {
-            "story_word_count": 104629,
+            "story_word_count": 109050,
             "lore_word_count": 14024,
-            "combined_word_count": 118653,
-            "story_page_count": 380,
-            "combined_page_count": 431,
-            "reading_hours": 7,
-            "reading_minutes": 419,
+            "combined_word_count": 123074,
+            "story_page_count": 397,
+            "combined_page_count": 448,
+            "reading_hours": 7.3,
+            "reading_minutes": 436,
             "novel_equivalent": 1.2,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
             "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 2,
             "chapter_count": 33,
-            "part_count": 88,
-            "illustration_count": 75,
+            "part_count": 91,
+            "illustration_count": 79,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -1128,8 +1128,8 @@
                             "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                         },
                         "part_count": 3,
-                        "word_count": 1721,
-                        "reading_minutes": 7,
+                        "word_count": 1821,
+                        "reading_minutes": 8,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg"
                     },
                     {
@@ -1220,7 +1220,7 @@
                             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                         },
                         "part_count": 5,
-                        "word_count": 6130,
+                        "word_count": 6241,
                         "reading_minutes": 25,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                     },
@@ -1228,7 +1228,7 @@
                         "id": "seattle-full-exodus-rescue",
                         "crossroads_id": "chesapeake-thursday-phone-check-2001",
                         "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                        "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.",
+                        "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
                         "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                         "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
                         "required_choices": {
@@ -1251,9 +1251,9 @@
                             "salt-lake-midnight-2001": "continue-past-salt-lake",
                             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
                         },
-                        "part_count": 10,
-                        "word_count": 14965,
-                        "reading_minutes": 60,
+                        "part_count": 13,
+                        "word_count": 19175,
+                        "reading_minutes": 77,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                     }
                 ]
@@ -1962,7 +1962,7 @@
             "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "salt-lake-ulcer-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "pasco-early-intercept": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
-            "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her",
+            "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-13-home-safe-in-studio-205-filing-the-protection-order-away-and-nineteen-candles-on-the-plaid-blanket",
             "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
@@ -3539,8 +3539,8 @@
                         "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                     },
                     "part_count": 3,
-                    "word_count": 1721,
-                    "reading_minutes": 7,
+                    "word_count": 1821,
+                    "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg"
                 },
                 {
@@ -3660,7 +3660,7 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
                     "part_count": 5,
-                    "word_count": 6130,
+                    "word_count": 6241,
                     "reading_minutes": 25,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                 },
@@ -3668,7 +3668,7 @@
                     "id": "seattle-full-exodus-rescue",
                     "crossroads_id": "chesapeake-thursday-phone-check-2001",
                     "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, Norfolk Police's fugitive arrest, and Tammy's Pasco felony trial and 20-year sentencing.",
+                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
                     "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
                     "required_choices": {
@@ -3691,9 +3691,9 @@
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
                         "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
                     },
-                    "part_count": 10,
-                    "word_count": 14965,
-                    "reading_minutes": 60,
+                    "part_count": 13,
+                    "word_count": 19175,
+                    "reading_minutes": 77,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                 }
             ]
@@ -4527,11 +4527,11 @@
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-4-skipping-the-prismatic-corridor-via-midway-and-home-before-junior-year",
-        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-ray-s-home-line-and-studio-205"
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-every-trick-to-save-the-house-and-ray-s-home-line"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-ray-s-home-line-and-studio-205": {
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-every-trick-to-save-the-house-and-ray-s-home-line": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 6: Eighteen Candles Around Grandpa's Table, Ray's Home Line, and Studio 205",
+        "title": "Part 6: Eighteen Candles Around Grandpa's Table, Every Trick to Save the House, and Ray's Home Line",
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p006.md",
         "pathId": "seattle-full-exodus-rescue",
@@ -4557,11 +4557,11 @@
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-5-resting-off-my-hip-on-eden-way-north-when-the-sky-went-silent",
-        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty"
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-unlocking-studio-205-smart-engineering-and-mallory-outside-door-205"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty": {
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-unlocking-studio-205-smart-engineering-and-mallory-outside-door-205": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 7: The Admiral Center, Handcuffs on Monticello Avenue, and Pleading Not Guilty",
+        "title": "Part 7: Unlocking Studio 205, Smart Engineering, and Mallory Outside Door 205",
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p007.md",
         "pathId": "seattle-full-exodus-rescue",
@@ -4586,12 +4586,12 @@
             "salt-lake-midnight-2001": "continue-past-salt-lake",
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
-        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-ray-s-home-line-and-studio-205",
-        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west"
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-every-trick-to-save-the-house-and-ray-s-home-line",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-two-names-on-the-studio-lease-learning-not-to-hide-and-quantum-os-2000"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west": {
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-two-names-on-the-studio-lease-learning-not-to-hide-and-quantum-os-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 8: Eighty-Nine Degrees, One Rattling Fan, and Subpoena Tickets West",
+        "title": "Part 8: Two Names on the Studio Lease, Learning Not to Hide, and Quantum OS 2000",
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p008.md",
         "pathId": "seattle-full-exodus-rescue",
@@ -4616,12 +4616,12 @@
             "salt-lake-midnight-2001": "continue-past-salt-lake",
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
-        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty",
-        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts"
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-unlocking-studio-205-smart-engineering-and-mallory-outside-door-205",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts": {
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 9: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts",
+        "title": "Part 9: The Admiral Center, Handcuffs on Monticello Avenue, and Pleading Not Guilty",
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p009.md",
         "pathId": "seattle-full-exodus-rescue",
@@ -4646,12 +4646,12 @@
             "salt-lake-midnight-2001": "continue-past-salt-lake",
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
-        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west",
-        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her"
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-two-names-on-the-studio-lease-learning-not-to-hide-and-quantum-os-2000",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her": {
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 10: Two Hundred and Forty Months at Purdy: Watching the Judge Throw the Book at Her",
+        "title": "Part 10: Eighty-Nine Degrees, One Rattling Fan, and Subpoena Tickets West",
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p010.md",
         "pathId": "seattle-full-exodus-rescue",
@@ -4676,7 +4676,97 @@
             "salt-lake-midnight-2001": "continue-past-salt-lake",
             "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
         },
-        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts",
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 11: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p011.md",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+        },
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-12-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-12-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 12: Two Hundred and Forty Months at Purdy: Watching the Judge Throw the Book at Her",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p012.md",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+        },
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts",
+        "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-13-home-safe-in-studio-205-filing-the-protection-order-away-and-nineteen-candles-on-the-plaid-blanket"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-13-home-safe-in-studio-205-filing-the-protection-order-away-and-nineteen-candles-on-the-plaid-blanket": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 13: Home Safe in Studio 205, Filing the Protection Order Away, and Nineteen Candles on the Plaid Blanket",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p013.md",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+        },
+        "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-12-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her",
         "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"
     },
     "/waystation/paths/lantern-barge-canal/glasswater-canal-route-lanterns-on-the-drift": {
