@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "19.9 MB",
-            "pdf": "18.7 MB",
-            "text_epub": "375 KB",
-            "text_pdf": "856 KB",
-            "package_7z": "228 KB",
-            "epub_bytes": 20836761,
-            "pdf_bytes": 19584448,
-            "text_epub_bytes": 383632,
-            "text_pdf_bytes": 876326,
-            "package_7z_bytes": 233584
+            "epub": "23.8 MB",
+            "pdf": "21.9 MB",
+            "text_epub": "404 KB",
+            "text_pdf": "935 KB",
+            "package_7z": "234 KB",
+            "epub_bytes": 24916230,
+            "pdf_bytes": 23010728,
+            "text_epub_bytes": 413224,
+            "text_pdf_bytes": 957118,
+            "package_7z_bytes": 239451
         },
-        "illustration_count": 79,
+        "illustration_count": 82,
         "word_stats": {
-            "story_word_count": 109050,
-            "lore_word_count": 14024,
-            "combined_word_count": 123074,
-            "story_page_count": 397,
-            "combined_page_count": 448,
-            "reading_hours": 7.3,
-            "reading_minutes": 436,
+            "story_word_count": 111131,
+            "lore_word_count": 14096,
+            "combined_word_count": 125227,
+            "story_page_count": 404,
+            "combined_page_count": 455,
+            "reading_hours": 7.4,
+            "reading_minutes": 445,
             "novel_equivalent": 1.2,
-            "scale_category": "Full-Length Contemporary Novel",
-            "scale_badge": "Full-Length Novel",
-            "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "scale_category": "Epic Full-Length Novel",
+            "scale_badge": "Epic Novel",
+            "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
             "era_count": 2,
-            "chapter_count": 33,
-            "part_count": 91,
-            "illustration_count": 79,
+            "chapter_count": 34,
+            "part_count": 93,
+            "illustration_count": 82,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -2177,6 +2177,42 @@
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
         "prevUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall/part-2-glass-winter-orchards-water-balanced-lifts-and-still-choosing-one-bed",
+        "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-1-overnight-eyebrows-at-store-four-twenty-one-and-three-keys-in-ghent"
+    },
+    "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 9: Two Worlds in Lockstep and One King Bed in Ghent",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|6"
+    },
+    "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-1-overnight-eyebrows-at-store-four-twenty-one-and-three-keys-in-ghent": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Overnight Eyebrows at Store Four-Twenty-One and Three Keys in Ghent",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c009/p001.md",
+        "defaultChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
+        },
+        "prevUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-8-sixteen-glowing-archways-and-the-open-horizon/three-keepers-on-the-moon-glass-parapet",
+        "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-2-moving-doorway-sixteen-and-sleeping-in-the-middle-on-earth"
+    },
+    "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-2-moving-doorway-sixteen-and-sleeping-in-the-middle-on-earth": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Moving Doorway Sixteen and Sleeping in the Middle on Earth",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c009/p002.md",
+        "defaultChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
+        },
+        "prevUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-1-overnight-eyebrows-at-store-four-twenty-one-and-three-keys-in-ghent",
         "noNext": true
     },
     "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first": {
