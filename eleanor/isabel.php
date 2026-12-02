@@ -174,7 +174,9 @@ $legacyPartRedirects = [
 
     // Rachel (Era 15, Chapter 5): Split Part 3 before Stille Nacht for `kent-bathroom-2006` Story Crossroads
     '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht'
-        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom',
+        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-full-blast-shower',
+    '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom'
+        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-full-blast-shower',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
