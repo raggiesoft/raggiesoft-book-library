@@ -13,33 +13,33 @@
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
             "epub": "23.9 MB",
-            "pdf": "22.2 MB",
-            "text_epub": "465 KB",
+            "pdf": "22.3 MB",
+            "text_epub": "483 KB",
             "text_pdf": "1.1 MB",
-            "package_7z": "246 KB",
-            "epub_bytes": 25064699,
-            "pdf_bytes": 23292367,
-            "text_epub_bytes": 476155,
-            "text_pdf_bytes": 1123536,
-            "package_7z_bytes": 252259
+            "package_7z": "254 KB",
+            "epub_bytes": 25084038,
+            "pdf_bytes": 23334996,
+            "text_epub_bytes": 495032,
+            "text_pdf_bytes": 1164162,
+            "package_7z_bytes": 259962
         },
-        "illustration_count": 82,
+        "illustration_count": 84,
         "word_stats": {
-            "story_word_count": 134849,
-            "lore_word_count": 14096,
-            "combined_word_count": 148945,
-            "story_page_count": 490,
-            "combined_page_count": 542,
-            "reading_hours": 9,
-            "reading_minutes": 539,
-            "novel_equivalent": 1.5,
+            "story_word_count": 139758,
+            "lore_word_count": 14294,
+            "combined_word_count": 154052,
+            "story_page_count": 508,
+            "combined_page_count": 560,
+            "reading_hours": 9.3,
+            "reading_minutes": 559,
+            "novel_equivalent": 1.6,
             "scale_category": "Epic Full-Length Novel",
             "scale_badge": "Epic Novel",
-            "benchmark_note": "1.5\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
+            "benchmark_note": "1.6\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
             "era_count": 2,
-            "chapter_count": 34,
-            "part_count": 109,
-            "illustration_count": 82,
+            "chapter_count": 36,
+            "part_count": 115,
+            "illustration_count": 84,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -1196,7 +1196,7 @@
                         "id": "pasco-early-intercept",
                         "crossroads_id": "chesapeake-thursday-phone-check-2001",
                         "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-                        "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+                        "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
                         "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
                         "entry_url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
                         "required_choices": {
@@ -1220,15 +1220,110 @@
                             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                         },
                         "part_count": 5,
-                        "word_count": 6264,
+                        "word_count": 6410,
                         "reading_minutes": 26,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                     },
                     {
-                        "id": "seattle-full-exodus-rescue",
+                        "id": "pasco-unwarned-meal-stop",
                         "crossroads_id": "chesapeake-thursday-phone-check-2001",
                         "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                        "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
+                        "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+                        "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                        "entry_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+                        "required_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                        },
+                        "part_count": 1,
+                        "word_count": 628,
+                        "reading_minutes": 3,
+                        "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "pasco-family-restroom-door-2001",
+                "trigger_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                "trigger_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+                "kicker": "Story Crossroads \u2022 Saturday, August 25, 2001, 7:44 AM PDT \u2014 Pasco Intermodal Terminal Rear Corridor",
+                "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
+                "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them\u2014and Gwen and Mallory still three time zones behind\u2014Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
+                "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis",
+                    "colby-kansas-plaza-2001": "continue-past-colby",
+                    "denver-terminal-2001": "continue-past-denver",
+                    "salt-lake-midnight-2001": "continue-past-salt-lake",
+                    "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                },
+                "options": [
+                    {
+                        "id": "pasco-crutch-clang-security-rescue",
+                        "crossroads_id": "pasco-family-restroom-door-2001",
+                        "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+                        "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help\u2014summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+                        "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                        "entry_url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+                        "required_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                        },
+                        "part_count": 5,
+                        "word_count": 4154,
+                        "reading_minutes": 17,
+                        "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg"
+                    },
+                    {
+                        "id": "seattle-full-exodus-rescue",
+                        "crossroads_id": "pasco-family-restroom-door-2001",
+                        "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+                        "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal\u2014leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
                         "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                         "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
                         "required_choices": {
@@ -1249,10 +1344,11 @@
                             "colby-kansas-plaza-2001": "continue-past-colby",
                             "denver-terminal-2001": "continue-past-denver",
                             "salt-lake-midnight-2001": "continue-past-salt-lake",
-                            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                         },
                         "part_count": 13,
-                        "word_count": 19243,
+                        "word_count": 19224,
                         "reading_minutes": 77,
                         "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                     }
@@ -1900,6 +1996,7 @@
             "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
             "salt-lake-ulcer-escape": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-3-eighteen-candles-ray-s-direct-home-number-and-studio-205",
             "pasco-early-intercept": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
+            "pasco-crutch-clang-security-rescue": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
             "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
@@ -1962,6 +2059,7 @@
             "denver-mile-high-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "salt-lake-ulcer-escape": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "pasco-early-intercept": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+            "pasco-crutch-clang-security-rescue": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
             "seattle-full-exodus-rescue": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-13-home-safe-in-studio-205-filing-the-protection-order-away-and-nineteen-candles-on-the-plaid-blanket",
             "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan"
         },
@@ -3904,7 +4002,7 @@
                     "id": "pasco-early-intercept",
                     "crossroads_id": "chesapeake-thursday-phone-check-2001",
                     "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
                     "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
                     "required_choices": {
@@ -3928,17 +4026,17 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
                     "part_count": 5,
-                    "word_count": 6264,
+                    "word_count": 6410,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                 },
                 {
-                    "id": "seattle-full-exodus-rescue",
+                    "id": "pasco-unwarned-meal-stop",
                     "crossroads_id": "chesapeake-thursday-phone-check-2001",
                     "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
-                    "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
+                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+                    "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                    "entry_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -3957,12 +4055,12 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
                     },
-                    "part_count": 13,
-                    "word_count": 19243,
-                    "reading_minutes": 77,
-                    "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
+                    "part_count": 1,
+                    "word_count": 628,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 }
             ]
         }
@@ -4631,28 +4729,28 @@
         "prevUrl": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home": {
+    "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Seattle Rescue Route: Puget Sound General and Coming Home",
+        "title": "Pasco Meal Stop: Alone at the Rear Restroom Corridor",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|seattle-full-exodus-rescue|0",
-        "pathId": "seattle-full-exodus-rescue",
+        "filePath": "__ERA_TOC__|pasco-unwarned-meal-stop|0",
+        "pathId": "pasco-unwarned-meal-stop",
         "crossroadsId": "chesapeake-thursday-phone-check-2001"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months": {
+    "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1B: Pasco, Puget Sound General, and Two Hundred and Forty Months",
+        "title": "Chapter 1B: Forty Minutes on the Meal Clock and the Family Restroom Door",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|seattle-full-exodus-rescue|0|0",
-        "pathId": "seattle-full-exodus-rescue",
+        "filePath": "__CHAP_TOC__|pasco-unwarned-meal-stop|0|0",
+        "pathId": "pasco-unwarned-meal-stop",
         "crossroadsId": "chesapeake-thursday-phone-check-2001"
     },
-    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle": {
+    "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle",
+        "title": "Forty Minutes on the Meal Clock and the Steel Doorframe in Pasco",
         "theme": "raggiesoft-books",
-        "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
-        "pathId": "seattle-full-exodus-rescue",
+        "filePath": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+        "pathId": "pasco-unwarned-meal-stop",
         "crossroadsId": "chesapeake-thursday-phone-check-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
@@ -4672,9 +4770,323 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
         },
         "prevUrl": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-12-thursday-morning-on-eden-way-north-and-four-quiet-days-too-long",
+        "noNext": true,
+        "crossroads": {
+            "id": "pasco-family-restroom-door-2001",
+            "trigger_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+            "trigger_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+            "kicker": "Story Crossroads \u2022 Saturday, August 25, 2001, 7:44 AM PDT \u2014 Pasco Intermodal Terminal Rear Corridor",
+            "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
+            "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them\u2014and Gwen and Mallory still three time zones behind\u2014Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+            },
+            "options": [
+                {
+                    "id": "pasco-crutch-clang-security-rescue",
+                    "crossroads_id": "pasco-family-restroom-door-2001",
+                    "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+                    "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help\u2014summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+                    "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                    "entry_url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                    },
+                    "part_count": 5,
+                    "word_count": 4154,
+                    "reading_minutes": 17,
+                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg"
+                },
+                {
+                    "id": "seattle-full-exodus-rescue",
+                    "crossroads_id": "pasco-family-restroom-door-2001",
+                    "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+                    "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal\u2014leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
+                    "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
+                    "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
+                    },
+                    "part_count": 13,
+                    "word_count": 19224,
+                    "reading_minutes": 77,
+                    "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
+                }
+            ]
+        }
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Pasco Security Rescue: Aluminum Against Hollow Steel",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|pasco-crutch-clang-security-rescue|0",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1B: Officer Morales, Lourdes Medical Center, and Four Safe Arms",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|pasco-crutch-clang-security-rescue|0|0",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Aluminum Against Steel, Officer Morales, and Early Antibiotics in Pasco",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+        "nextUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-2-four-safe-arms-at-lourdes-ray-s-home-line-and-zero-pin-between-us"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-2-four-safe-arms-at-lourdes-ray-s-home-line-and-zero-pin-between-us": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Four Safe Arms at Lourdes, Ray's Home Line, and Zero Pin Between Us",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/pasco-crutch-clang-security-rescue/e001/c001/p002.md",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+        "nextUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-3-one-safe-king-bed-in-pasco-skipping-the-prismatic-corridor-and-three-hops-home"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-3-one-safe-king-bed-in-pasco-skipping-the-prismatic-corridor-and-three-hops-home": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/pasco-crutch-clang-security-rescue/e001/c001/p003.md",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-2-four-safe-arms-at-lourdes-ray-s-home-line-and-zero-pin-between-us",
+        "nextUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/pasco-crutch-clang-security-rescue/e001/c001/p004.md",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-3-one-safe-king-bed-in-pasco-skipping-the-prismatic-corridor-and-three-hops-home",
+        "nextUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205"
+    },
+    "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/pasco-crutch-clang-security-rescue/e001/c001/p005.md",
+        "pathId": "pasco-crutch-clang-security-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
+        "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Seattle Rescue Route: Puget Sound General and Coming Home",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|seattle-full-exodus-rescue|0",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1B: Pasco, Puget Sound General, and Two Hundred and Forty Months",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|seattle-full-exodus-rescue|0|0",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001"
+    },
+    "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
+        "pathId": "seattle-full-exodus-rescue",
+        "crossroadsId": "pasco-family-restroom-door-2001",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+            "hampton-transit-center-2001": "continue-past-hampton",
+            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+            "williamsburg-station-2001": "continue-past-williamsburg",
+            "richmond-terminal-2001": "continue-past-richmond",
+            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+            "bristol-state-line-2001": "continue-past-bristol",
+            "nashville-terminal-2001": "continue-past-nashville",
+            "st-louis-airport-2001": "continue-past-st-louis",
+            "colby-kansas-plaza-2001": "continue-past-colby",
+            "denver-terminal-2001": "continue-past-denver",
+            "salt-lake-midnight-2001": "continue-past-salt-lake",
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
+        },
+        "prevUrl": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-2-iv-to-oral-step-down-seattle-police-and-ms-rivera-s-plain-truth"
     },
     "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-2-iv-to-oral-step-down-seattle-police-and-ms-rivera-s-plain-truth": {
@@ -4683,7 +5095,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p002.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4702,7 +5114,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-3-labor-day-weekend-reunion-in-seattle-and-wide-awake-by-sea-tac"
@@ -4713,7 +5126,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p003.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4732,7 +5145,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-2-iv-to-oral-step-down-seattle-police-and-ms-rivera-s-plain-truth",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-4-skipping-the-prismatic-corridor-via-midway-and-home-before-junior-year"
@@ -4743,7 +5157,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p004.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4762,7 +5176,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-3-labor-day-weekend-reunion-in-seattle-and-wide-awake-by-sea-tac",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-5-resting-off-my-hip-on-eden-way-north-when-the-sky-went-silent"
@@ -4773,7 +5188,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p005.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4792,7 +5207,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-4-skipping-the-prismatic-corridor-via-midway-and-home-before-junior-year",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-every-trick-to-save-the-house-and-ray-s-home-line"
@@ -4803,7 +5219,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p006.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4822,7 +5238,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-5-resting-off-my-hip-on-eden-way-north-when-the-sky-went-silent",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-unlocking-studio-205-smart-engineering-and-mallory-outside-door-205"
@@ -4833,7 +5250,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p007.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4852,7 +5269,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-6-eighteen-candles-around-grandpa-s-table-every-trick-to-save-the-house-and-ray-s-home-line",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-two-names-on-the-studio-lease-learning-not-to-hide-and-quantum-os-2000"
@@ -4863,7 +5281,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p008.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4882,7 +5300,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-7-unlocking-studio-205-smart-engineering-and-mallory-outside-door-205",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty"
@@ -4893,7 +5312,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p009.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4912,7 +5331,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-8-two-names-on-the-studio-lease-learning-not-to-hide-and-quantum-os-2000",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west"
@@ -4923,7 +5343,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p010.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4942,7 +5362,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-9-the-admiral-center-handcuffs-on-monticello-avenue-and-pleading-not-guilty",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts"
@@ -4953,7 +5374,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p011.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -4972,7 +5393,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-10-eighty-nine-degrees-one-rattling-fan-and-subpoena-tickets-west",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-12-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her"
@@ -4983,7 +5405,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p012.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -5002,7 +5424,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts",
         "nextUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-13-home-safe-in-studio-205-filing-the-protection-order-away-and-nineteen-candles-on-the-plaid-blanket"
@@ -5013,7 +5436,7 @@
         "theme": "raggiesoft-books",
         "filePath": "paths/seattle-full-exodus-rescue/e001/c001/p013.md",
         "pathId": "seattle-full-exodus-rescue",
-        "crossroadsId": "chesapeake-thursday-phone-check-2001",
+        "crossroadsId": "pasco-family-restroom-door-2001",
         "requiredChoices": {
             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -5032,7 +5455,8 @@
             "colby-kansas-plaza-2001": "continue-past-colby",
             "denver-terminal-2001": "continue-past-denver",
             "salt-lake-midnight-2001": "continue-past-salt-lake",
-            "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
         },
         "prevUrl": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-12-two-hundred-and-forty-months-at-purdy-watching-the-judge-throw-the-book-at-her",
         "nextUrl": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed"

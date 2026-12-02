@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-02T04:07:30+00:00",
+    "generated_at": "2026-12-02T22:19:52+00:00",
     "arc_count": 13,
     "book_count": 6,
     "arcs": [
@@ -3367,12 +3367,12 @@
             "description": "Follow Michael and his fiercely protective older sister Rachel from their earliest Base Camp grounding protocols through rebuilding home life on Canadian Arch and executing Code Susquehanna.",
             "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
             "start_url": "/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-1-the-weight-of-september-the-gavel?arc=bear-and-bug-to-code-susquehanna",
-            "part_count": 13,
-            "backstage_count": 3,
-            "stop_count": 16,
-            "word_count": 24948,
-            "reading_minutes": 100,
-            "reading_hours": 1.7,
+            "part_count": 15,
+            "backstage_count": 4,
+            "stop_count": 19,
+            "word_count": 27711,
+            "reading_minutes": 111,
+            "reading_hours": 1.8,
             "stops": [
                 {
                     "stop_num": 1,
@@ -3474,6 +3474,63 @@
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
+                    "file_path": "e015/c006/p001.md",
+                    "title": "Part 1: The Locked Bathroom",
+                    "subtitle": "The Escape Route • The End of Hell",
+                    "era_title": "The End of Hell",
+                    "chap_title": "The Escape Route",
+                    "date": "2006-11-15",
+                    "location": "Kent, Washington",
+                    "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small upstairs bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my older sister on…",
+                    "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
+                    "url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
+                    "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom?arc=bear-and-bug-to-code-susquehanna",
+                    "word_count": 579,
+                    "reading_minutes": 3
+                },
+                {
+                    "stop_num": 7,
+                    "kind": "backstage",
+                    "series_slug": "rachel",
+                    "series_title": "The Rachel Narrative",
+                    "backstage_slug": "books/rachel/building-35-perimeter-alert-and-the-kent-extraction",
+                    "title": "Building 35 Perimeter Alert: Guardian Rank, The Five-Foot-Seven Hoodie Tripwire, & The Kent Extraction",
+                    "subtitle": "November 2004 – December 2006 — Behind Jessica Ragsdale's Three Holiday Crossroads Protocols Across Portsmouth, Rhode Island, & Kent",
+                    "era_title": "Behind the Scenes",
+                    "chap_title": "The Rachel Narrative — Story Crossroads Dossier",
+                    "date": "2006-11-15",
+                    "location": "Portsmouth, VA • Middletown & Providence, RI • Kent & Building 35, Redmond, WA",
+                    "excerpt": "Inside Jessica Ragsdale's unseen Building 35 contingency engineering across all four RaggieSoft Story Crossroads signposts in The Rachel Narrative—from Thanksgiving 2004 guardian authority in Portsmouth and the canceled Christmas 2004 solo flight to the 2005 five-foot-seven Rachel hoodie-size SMS tripwire in Rhode Island and the 2006 full-blast Kent shower and three-zone rail transfer.",
+                    "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg",
+                    "url": "https://backstage.raggiesoft.com/books/rachel/building-35-perimeter-alert-and-the-kent-extraction/",
+                    "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom?arc=bear-and-bug-to-code-susquehanna",
+                    "word_count": 977,
+                    "reading_minutes": 4
+                },
+                {
+                    "stop_num": 8,
+                    "kind": "part",
+                    "series_slug": "rachel",
+                    "series_title": "The Rachel Narrative",
+                    "file_path": "e017/c006/p001.md",
+                    "title": "The Bargain Aisle Broadcast & The Christmas Truce",
+                    "subtitle": "Christmas on the FM Dial • A Few Small Repairs",
+                    "era_title": "A Few Small Repairs",
+                    "chap_title": "Christmas on the FM Dial",
+                    "date": "2006-12-24",
+                    "location": "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington",
+                    "excerpt": "Fluorescent tubes buzzed softly above the high-stacked cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, just a five-minute hop up the hill along the Route 105 corridor…",
+                    "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
+                    "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
+                    "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
+                    "word_count": 1207,
+                    "reading_minutes": 5
+                },
+                {
+                    "stop_num": 9,
+                    "kind": "part",
+                    "series_slug": "rachel",
+                    "series_title": "The Rachel Narrative",
                     "file_path": "e019/c001/p001.md",
                     "title": "Part 1: The Passcode & The Blackwater Extraction",
                     "subtitle": "The Passcode & The Blackwater Extraction • The Eastern Anchor",
@@ -3489,7 +3546,7 @@
                     "reading_minutes": 8
                 },
                 {
-                    "stop_num": 7,
+                    "stop_num": 10,
                     "kind": "backstage",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3508,7 +3565,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 8,
+                    "stop_num": 11,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3527,7 +3584,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 9,
+                    "stop_num": 12,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3546,7 +3603,7 @@
                     "reading_minutes": 5
                 },
                 {
-                    "stop_num": 10,
+                    "stop_num": 13,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3565,7 +3622,7 @@
                     "reading_minutes": 5
                 },
                 {
-                    "stop_num": 11,
+                    "stop_num": 14,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3584,7 +3641,7 @@
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 12,
+                    "stop_num": 15,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3603,7 +3660,7 @@
                     "reading_minutes": 7
                 },
                 {
-                    "stop_num": 13,
+                    "stop_num": 16,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3622,7 +3679,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 14,
+                    "stop_num": 17,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3641,7 +3698,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 15,
+                    "stop_num": 18,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -3660,7 +3717,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 16,
+                    "stop_num": 19,
                     "kind": "backstage",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
