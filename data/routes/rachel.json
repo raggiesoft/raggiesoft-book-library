@@ -16,29 +16,29 @@
             "pdf": "80.4 MB",
             "text_epub": "1.2 MB",
             "text_pdf": "3.3 MB",
-            "package_7z": "840 KB",
-            "epub_bytes": 79865313,
-            "pdf_bytes": 84316646,
-            "text_epub_bytes": 1241887,
-            "text_pdf_bytes": 3424847,
-            "package_7z_bytes": 859831
+            "package_7z": "839 KB",
+            "epub_bytes": 79865125,
+            "pdf_bytes": 84314982,
+            "text_epub_bytes": 1241699,
+            "text_pdf_bytes": 3424275,
+            "package_7z_bytes": 859347
         },
         "illustration_count": 134,
         "word_stats": {
-            "story_word_count": 515104,
-            "lore_word_count": 90126,
-            "combined_word_count": 605230,
-            "story_page_count": 1873,
-            "combined_page_count": 2201,
+            "story_word_count": 514595,
+            "lore_word_count": 90168,
+            "combined_word_count": 604763,
+            "story_page_count": 1871,
+            "combined_page_count": 2199,
             "reading_hours": 34.3,
-            "reading_minutes": 2060,
+            "reading_minutes": 2058,
             "novel_equivalent": 5.7,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
             "benchmark_note": "5.7\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
             "era_count": 26,
-            "chapter_count": 115,
-            "part_count": 227,
+            "chapter_count": 116,
+            "part_count": 228,
             "illustration_count": 134,
             "story_arc_count": 2
         },
@@ -57,9 +57,9 @@
                 "part_count": 15,
                 "backstage_count": 4,
                 "stop_count": 19,
-                "word_count": 27711,
-                "reading_minutes": 111,
-                "reading_hours": 1.8,
+                "word_count": 28299,
+                "reading_minutes": 114,
+                "reading_hours": 1.9,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -162,18 +162,18 @@
                         "series_slug": "rachel",
                         "series_title": "The Rachel Narrative",
                         "file_path": "e015/c006/p001.md",
-                        "title": "Part 1: The Locked Bathroom",
+                        "title": "Part 1: The Kent Station Transfer",
                         "subtitle": "The Escape Route \u2022 The End of Hell",
                         "era_title": "The End of Hell",
                         "chap_title": "The Escape Route",
                         "date": "2006-11-15",
                         "location": "Kent, Washington",
-                        "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small upstairs bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my older sister on\u2026",
-                        "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
-                        "url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
-                        "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 579,
-                        "reading_minutes": 3
+                        "excerpt": "Morning arrived with dull, gray Pacific Northwest light bleeding through the small upstairs bedroom window. Opening my eyes under the thick comforter on our Queen air mattress, the raw ammonia stench seeping\u2026",
+                        "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
+                        "url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
+                        "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer?arc=bear-and-bug-to-code-susquehanna",
+                        "word_count": 1142,
+                        "reading_minutes": 5
                     },
                     {
                         "stop_num": 7,
@@ -190,9 +190,9 @@
                         "excerpt": "Inside Jessica Ragsdale's unseen Building 35 contingency engineering across all four RaggieSoft Story Crossroads signposts in The Rachel Narrative\u2014from Thanksgiving 2004 guardian authority in Portsmouth and the canceled Christmas 2004 solo flight to the 2005 five-foot-seven Rachel hoodie-size SMS tripwire in Rhode Island and the 2006 full-blast Kent shower and three-zone rail transfer.",
                         "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg",
                         "url": "https://backstage.raggiesoft.com/books/rachel/building-35-perimeter-alert-and-the-kent-extraction/",
-                        "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 977,
-                        "reading_minutes": 4
+                        "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer?arc=bear-and-bug-to-code-susquehanna",
+                        "word_count": 1019,
+                        "reading_minutes": 5
                     },
                     {
                         "stop_num": 8,
@@ -210,7 +210,7 @@
                         "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
                         "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
                         "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 1207,
+                        "word_count": 1190,
                         "reading_minutes": 5
                     },
                     {
@@ -810,20 +810,20 @@
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005"
                         },
-                        "part_count": 9,
-                        "word_count": 19667,
-                        "reading_minutes": 79,
+                        "part_count": 8,
+                        "word_count": 18308,
+                        "reading_minutes": 74,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/westbreeze_the_pitch_2006.jpg"
                     }
                 ]
             },
             {
                 "id": "kent-bathroom-2006",
-                "trigger_part": "e015/c006/p001.md",
-                "trigger_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
-                "kicker": "Story Crossroads \u2022 Wednesday, November 15, 2006, 8:02 AM \u2014 Upstairs Bathroom, Kent, Washington",
-                "title": "Inside the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle?",
-                "prompt": "Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom the morning after Stille Nacht, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash up and dress for Redmond. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and map out a zero-cash transit extraction to Building 35, or keep it gentle with \"Think about it\"?",
+                "trigger_part": "e015/c005/p003.md",
+                "trigger_url": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+                "kicker": "Story Crossroads \u2022 Tuesday, November 14, 2006, 9:50 PM \u2014 Upstairs Bathroom, Kent, Washington",
+                "title": "Before Bed in the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle?",
+                "prompt": "Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom before turning in for the night, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash off days of travel. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and lay out a zero-cash morning transit extraction to Building 35 ahead of Stille Nacht, or keep it gentle with \"Think about it\"?",
                 "required_choices": {
                     "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                     "middletown-christmas-2005": "stay-middletown-christmas-2005"
@@ -832,35 +832,35 @@
                     {
                         "id": "bathroom-showerhead-plan",
                         "crossroads_id": "kent-bathroom-2006",
-                        "label": "Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit",
-                        "subtitle": "Drown out the hallway with roaring water while washing up and dressing in Quantum armor, hear Michael confess that Stille Nacht made him want Christmas with his two sisters, and map a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer.",
-                        "entry_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
-                        "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
+                        "label": "Crank the Shower to Full Blast, Ask Point-Blank & Map the Morning Exit",
+                        "subtitle": "Drown out the hallway with roaring water before bed, map out a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer, let Stille Nacht seal Michael's yes, and get out of that squalid house to Kent Station ASAP at dawn.",
+                        "entry_part": "paths/bathroom-showerhead-plan/e015/c005/p004.md",
+                        "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-full-blast-water-stille-nacht",
                         "required_choices": {
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-showerhead-plan"
                         },
-                        "part_count": 1,
-                        "word_count": 1810,
-                        "reading_minutes": 8,
+                        "part_count": 2,
+                        "word_count": 2048,
+                        "reading_minutes": 9,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     },
                     {
                         "id": "bathroom-gentle-canon",
                         "crossroads_id": "kent-bathroom-2006",
                         "label": "Keep It Gentle (\"Think About It\") & Hope He Chooses on His Own",
-                        "subtitle": "Hold back from forcing an immediate ultimatum inside a hostile house\u2014whispering \"Please come with me to Renton... Think about it\" before Aunt Lynne drops the three of you off at Kent Station.",
-                        "entry_part": "e015/c006/p002.md",
-                        "entry_url": "/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer",
+                        "subtitle": "Hold back from forcing an immediate ultimatum inside a hostile house\u2014whispering \"Please come with me to Renton... Think about it\" before Stille Nacht and an early-morning exit to Kent Station.",
+                        "entry_part": "e015/c005/p004.md",
+                        "entry_url": "/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht",
                         "required_choices": {
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-gentle-canon"
                         },
-                        "part_count": 96,
-                        "word_count": 197228,
-                        "reading_minutes": 789,
+                        "part_count": 97,
+                        "word_count": 197840,
+                        "reading_minutes": 792,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     }
                 ]
@@ -868,7 +868,7 @@
             {
                 "id": "kent-station-delores-pitch-2006",
                 "trigger_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
-                "trigger_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
+                "trigger_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
                 "kicker": "Story Crossroads \u2022 Wednesday, November 15, 2006, 8:14 AM \u2014 Kent Station Rail Platform",
                 "title": "Delores's Last-Minute Platform Pitch: Board the Train With Jessica or Fold to Keep the Peace?",
                 "prompt": "With zero cash in her bag, Jessica has just used her debit card at the Kent Station vending machine to hand Michael a one-way Seattle commuter train ticket that doubles as a three-zone 545 bus transfer to NE 40th Freeway Station. Spotting the ticket as the bi-level doors slide open, Delores drops her anger for trembling tears and begs Michael not to leave her standing alone three thousand miles from Virginia.",
@@ -2398,9 +2398,9 @@
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005"
                     },
-                    "part_count": 9,
-                    "word_count": 19667,
-                    "reading_minutes": 79,
+                    "part_count": 8,
+                    "word_count": 18308,
+                    "reading_minutes": 74,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/westbreeze_the_pitch_2006.jpg"
                 }
             ]
@@ -2538,11 +2538,11 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-1-the-idaho-crossing-the-ride-free-area",
-        "nextUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht"
+        "nextUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom"
     },
-    "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht": {
+    "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Ascent & Stille Nacht",
+        "title": "Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom",
         "theme": "raggiesoft-books",
         "filePath": "e015/c005/p003.md",
         "pathId": "stay-middletown-christmas-2005",
@@ -2552,34 +2552,14 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-2-king-street-station-pizza-diplomacy",
-        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom"
-    },
-    "/rachel/the-end-of-hell/the-escape-route": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Escape Route",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|5"
-    },
-    "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Locked Bathroom",
-        "theme": "raggiesoft-books",
-        "filePath": "e015/c006/p001.md",
-        "pathId": "stay-middletown-christmas-2005",
-        "crossroadsId": "middletown-christmas-2005",
-        "requiredChoices": {
-            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
-            "middletown-christmas-2005": "stay-middletown-christmas-2005"
-        },
-        "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht",
         "noNext": true,
         "crossroads": {
             "id": "kent-bathroom-2006",
-            "trigger_part": "e015/c006/p001.md",
-            "trigger_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
-            "kicker": "Story Crossroads \u2022 Wednesday, November 15, 2006, 8:02 AM \u2014 Upstairs Bathroom, Kent, Washington",
-            "title": "Inside the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle?",
-            "prompt": "Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom the morning after Stille Nacht, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash up and dress for Redmond. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and map out a zero-cash transit extraction to Building 35, or keep it gentle with \"Think about it\"?",
+            "trigger_part": "e015/c005/p003.md",
+            "trigger_url": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+            "kicker": "Story Crossroads \u2022 Tuesday, November 14, 2006, 9:50 PM \u2014 Upstairs Bathroom, Kent, Washington",
+            "title": "Before Bed in the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle?",
+            "prompt": "Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom before turning in for the night, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash off days of travel. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and lay out a zero-cash morning transit extraction to Building 35 ahead of Stille Nacht, or keep it gentle with \"Think about it\"?",
             "required_choices": {
                 "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                 "middletown-christmas-2005": "stay-middletown-christmas-2005"
@@ -2588,45 +2568,45 @@
                 {
                     "id": "bathroom-showerhead-plan",
                     "crossroads_id": "kent-bathroom-2006",
-                    "label": "Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit",
-                    "subtitle": "Drown out the hallway with roaring water while washing up and dressing in Quantum armor, hear Michael confess that Stille Nacht made him want Christmas with his two sisters, and map a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer.",
-                    "entry_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
-                    "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
+                    "label": "Crank the Shower to Full Blast, Ask Point-Blank & Map the Morning Exit",
+                    "subtitle": "Drown out the hallway with roaring water before bed, map out a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer, let Stille Nacht seal Michael's yes, and get out of that squalid house to Kent Station ASAP at dawn.",
+                    "entry_part": "paths/bathroom-showerhead-plan/e015/c005/p004.md",
+                    "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-full-blast-water-stille-nacht",
                     "required_choices": {
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-showerhead-plan"
                     },
-                    "part_count": 1,
-                    "word_count": 1810,
-                    "reading_minutes": 8,
+                    "part_count": 2,
+                    "word_count": 2048,
+                    "reading_minutes": 9,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 },
                 {
                     "id": "bathroom-gentle-canon",
                     "crossroads_id": "kent-bathroom-2006",
                     "label": "Keep It Gentle (\"Think About It\") & Hope He Chooses on His Own",
-                    "subtitle": "Hold back from forcing an immediate ultimatum inside a hostile house\u2014whispering \"Please come with me to Renton... Think about it\" before Aunt Lynne drops the three of you off at Kent Station.",
-                    "entry_part": "e015/c006/p002.md",
-                    "entry_url": "/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer",
+                    "subtitle": "Hold back from forcing an immediate ultimatum inside a hostile house\u2014whispering \"Please come with me to Renton... Think about it\" before Stille Nacht and an early-morning exit to Kent Station.",
+                    "entry_part": "e015/c005/p004.md",
+                    "entry_url": "/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht",
                     "required_choices": {
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
-                    "part_count": 96,
-                    "word_count": 197228,
-                    "reading_minutes": 789,
+                    "part_count": 97,
+                    "word_count": 197840,
+                    "reading_minutes": 792,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
         }
     },
-    "/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer": {
+    "/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Kent Station Transfer",
+        "title": "Part 4: Gentle Bathwater & Stille Nacht",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c006/p002.md",
+        "filePath": "e015/c005/p004.md",
         "pathId": "bathroom-gentle-canon",
         "crossroadsId": "kent-bathroom-2006",
         "requiredChoices": {
@@ -2639,14 +2619,40 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
-        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
-        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride"
+        "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer"
     },
-    "/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride": {
+    "/rachel/the-end-of-hell/the-escape-route": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: Jessica's Train Ride",
+        "title": "The Escape Route",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c006/p003.md",
+        "filePath": "__CHAP_TOC__|14|5"
+    },
+    "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Kent Station Transfer",
+        "theme": "raggiesoft-books",
+        "filePath": "e015/c006/p001.md",
+        "pathId": "bathroom-gentle-canon",
+        "crossroadsId": "kent-bathroom-2006",
+        "requiredChoices": {
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "middletown-christmas-2005": "stay-middletown-christmas-2005",
+            "kent-bathroom-2006": "bathroom-gentle-canon"
+        },
+        "defaultChoices": {
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "middletown-christmas-2005": "stay-middletown-christmas-2005",
+            "kent-bathroom-2006": "bathroom-gentle-canon"
+        },
+        "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht",
+        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride"
+    },
+    "/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Jessica's Train Ride",
+        "theme": "raggiesoft-books",
+        "filePath": "e015/c006/p002.md",
         "defaultChoices": {
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
@@ -2654,14 +2660,27 @@
         },
         "rejoinPrevBySegment": {
             "fold-to-delores-pitch-2006": "/rachel/paths/fold-to-delores-pitch-2006/the-end-of-hell/the-escape-route/the-unused-ticket-on-the-platform",
-            "bathroom-gentle-canon": "/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer"
+            "bathroom-gentle-canon": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer"
         },
         "prevUrl": "/rachel/paths/fold-to-delores-pitch-2006/the-end-of-hell/the-escape-route/the-unused-ticket-on-the-platform",
-        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion"
+        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion"
     },
-    "/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion": {
+    "/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: Off to Pierce County & Quantum Reunion",
+        "title": "Part 3: Off to Pierce County & Quantum Reunion",
+        "theme": "raggiesoft-books",
+        "filePath": "e015/c006/p003.md",
+        "defaultChoices": {
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "middletown-christmas-2005": "stay-middletown-christmas-2005",
+            "kent-bathroom-2006": "bathroom-gentle-canon"
+        },
+        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride",
+        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog"
+    },
+    "/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: The Shattered Fog",
         "theme": "raggiesoft-books",
         "filePath": "e015/c006/p004.md",
         "defaultChoices": {
@@ -2669,20 +2688,7 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
-        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride",
-        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog"
-    },
-    "/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 5: The Shattered Fog",
-        "theme": "raggiesoft-books",
-        "filePath": "e015/c006/p005.md",
-        "defaultChoices": {
-            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
-            "middletown-christmas-2005": "stay-middletown-christmas-2005",
-            "kent-bathroom-2006": "bathroom-gentle-canon"
-        },
-        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion",
+        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion",
         "nextUrl": "/rachel/the-end-of-hell/morning-hell/part-1-forced-exit"
     },
     "/rachel/the-end-of-hell/morning-hell": {
@@ -2701,7 +2707,7 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
-        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog",
+        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog",
         "nextUrl": "/rachel/the-end-of-hell/morning-hell/part-2-the-renton-transfer"
     },
     "/rachel/the-end-of-hell/morning-hell/part-2-the-renton-transfer": {
@@ -4307,17 +4313,40 @@
         "pathId": "bathroom-showerhead-plan",
         "crossroadsId": "kent-bathroom-2006"
     },
-    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route": {
+    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Escape Route",
+        "title": "The Pasco Lock",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|bathroom-showerhead-plan|0|0",
         "pathId": "bathroom-showerhead-plan",
         "crossroadsId": "kent-bathroom-2006"
     },
-    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch": {
+    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-full-blast-water-stille-nacht": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Full-Blast Water, Three-Zone Math, & Delores's Pitch",
+        "title": "Part 4: Full-Blast Water & Stille Nacht",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/bathroom-showerhead-plan/e015/c005/p004.md",
+        "pathId": "bathroom-showerhead-plan",
+        "crossroadsId": "kent-bathroom-2006",
+        "requiredChoices": {
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "middletown-christmas-2005": "stay-middletown-christmas-2005",
+            "kent-bathroom-2006": "bathroom-showerhead-plan"
+        },
+        "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+        "nextUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch"
+    },
+    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Escape Route",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|bathroom-showerhead-plan|0|1",
+        "pathId": "bathroom-showerhead-plan",
+        "crossroadsId": "kent-bathroom-2006"
+    },
+    "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Out of the House ASAP & Delores's Pitch",
         "theme": "raggiesoft-books",
         "filePath": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
         "pathId": "bathroom-showerhead-plan",
@@ -4327,12 +4356,12 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan"
         },
-        "prevUrl": "/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
+        "prevUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-full-blast-water-stille-nacht",
         "noNext": true,
         "crossroads": {
             "id": "kent-station-delores-pitch-2006",
             "trigger_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
-            "trigger_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
+            "trigger_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
             "kicker": "Story Crossroads \u2022 Wednesday, November 15, 2006, 8:14 AM \u2014 Kent Station Rail Platform",
             "title": "Delores's Last-Minute Platform Pitch: Board the Train With Jessica or Fold to Keep the Peace?",
             "prompt": "With zero cash in her bag, Jessica has just used her debit card at the Kent Station vending machine to hand Michael a one-way Seattle commuter train ticket that doubles as a three-zone 545 bus transfer to NE 40th Freeway Station. Spotting the ticket as the bi-level doors slide open, Delores drops her anger for trembling tears and begs Michael not to leave her standing alone three thousand miles from Virginia.",
@@ -4410,7 +4439,7 @@
             "kent-bathroom-2006": "bathroom-showerhead-plan",
             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
         },
-        "prevUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
+        "prevUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
         "nextUrl": "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-2-home-to-edmonds-avenue-bug-at-the-door"
     },
     "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-2-home-to-edmonds-avenue-bug-at-the-door": {
@@ -4458,8 +4487,8 @@
             "kent-bathroom-2006": "bathroom-showerhead-plan",
             "kent-station-delores-pitch-2006": "fold-to-delores-pitch-2006"
         },
-        "prevUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/full-blast-water-three-zone-math-delores-s-pitch",
-        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride"
+        "prevUrl": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
+        "nextUrl": "/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride"
     },
     "/rachel/story-map": {
         "view": "pages/raggiesoft-books/books/viewer",

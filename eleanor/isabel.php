@@ -172,17 +172,9 @@ $legacyPartRedirects = [
     '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-hampton-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room'
         => '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-harbor-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room',
 
-    // Rachel (Era 15, Chapter 6): Split Part 1 at the locked Kent bathroom for `kent-bathroom-2006` Story Crossroads
-    '/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer'
-        => '/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer',
-    '/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom-the-corporate-armor'
-        => '/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom',
-    '/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride'
-        => '/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride',
-    '/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion'
-        => '/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion',
-    '/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog'
-        => '/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog',
+    // Rachel (Era 15, Chapter 5): Split Part 3 before Stille Nacht for `kent-bathroom-2006` Story Crossroads
+    '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht'
+        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
