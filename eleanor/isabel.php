@@ -186,7 +186,9 @@ $legacyPartRedirects = [
     '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer'
         => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer',
     '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13'
-        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13',
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall',
+    '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13'
+        => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall',
     '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight'
         => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-two-digit-clocks-floppy-disk-backups-and-turning-everything-off-before-midnight',
     '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-8-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos'
@@ -307,6 +309,15 @@ $waystationPrefixRedirects = [
         => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one',
     '/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair'
         => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early',
+    // Redirect previous Part 2 (May 2001) slugs on all 4 early-rejection branches after expanding 1999–2001 into Parts 2–6
+    '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin'
+        => '/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches',
+    '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin'
+        => '/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches',
+    '/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin'
+        => '/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches',
+    '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin'
+        => '/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches',
 ];
 if (isset($legacyPartRedirects[$normalizedRequestUri])) {
     $redirDest = $legacyPartRedirects[$normalizedRequestUri];

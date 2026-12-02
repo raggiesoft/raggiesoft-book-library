@@ -12,33 +12,33 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "23.8 MB",
-            "pdf": "22.1 MB",
-            "text_epub": "406 KB",
-            "text_pdf": "940 KB",
-            "package_7z": "235 KB",
-            "epub_bytes": 25004403,
-            "pdf_bytes": 23131860,
-            "text_epub_bytes": 415957,
-            "text_pdf_bytes": 962340,
-            "package_7z_bytes": 240291
+            "epub": "23.9 MB",
+            "pdf": "22.2 MB",
+            "text_epub": "465 KB",
+            "text_pdf": "1.1 MB",
+            "package_7z": "246 KB",
+            "epub_bytes": 25064699,
+            "pdf_bytes": 23292367,
+            "text_epub_bytes": 476155,
+            "text_pdf_bytes": 1123536,
+            "package_7z_bytes": 252259
         },
         "illustration_count": 82,
         "word_stats": {
-            "story_word_count": 112181,
+            "story_word_count": 134849,
             "lore_word_count": 14096,
-            "combined_word_count": 126277,
-            "story_page_count": 408,
-            "combined_page_count": 459,
-            "reading_hours": 7.5,
-            "reading_minutes": 449,
-            "novel_equivalent": 1.2,
+            "combined_word_count": 148945,
+            "story_page_count": 490,
+            "combined_page_count": 542,
+            "reading_hours": 9,
+            "reading_minutes": 539,
+            "novel_equivalent": 1.5,
             "scale_category": "Epic Full-Length Novel",
             "scale_badge": "Epic Novel",
-            "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
+            "benchmark_note": "1.5\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
             "era_count": 2,
             "chapter_count": 34,
-            "part_count": 93,
+            "part_count": 109,
             "illustration_count": 82,
             "story_arc_count": 0
         },
@@ -63,9 +63,9 @@
                         "required_choices": {
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
-                        "part_count": 2,
-                        "word_count": 2467,
-                        "reading_minutes": 10,
+                        "part_count": 6,
+                        "word_count": 7444,
+                        "reading_minutes": 30,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
@@ -79,7 +79,7 @@
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                         },
                         "part_count": 2,
-                        "word_count": 4481,
+                        "word_count": 4484,
                         "reading_minutes": 18,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_older_sister_trailer_pickup.jpg"
                     }
@@ -107,9 +107,9 @@
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                         },
-                        "part_count": 2,
-                        "word_count": 1309,
-                        "reading_minutes": 6,
+                        "part_count": 6,
+                        "word_count": 6654,
+                        "reading_minutes": 27,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
@@ -124,7 +124,7 @@
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
                         },
                         "part_count": 1,
-                        "word_count": 1376,
+                        "word_count": 1377,
                         "reading_minutes": 6,
                         "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                     }
@@ -136,7 +136,7 @@
                 "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
                 "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
                 "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
-                "prompt": "After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
+                "prompt": "After Grandpa Walter and Gwen drive out near Robert Hall Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
                 "required_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
@@ -154,9 +154,9 @@
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                             "sunday-morning-after-1999": "morning-after-second-thoughts"
                         },
-                        "part_count": 2,
-                        "word_count": 1227,
-                        "reading_minutes": 5,
+                        "part_count": 6,
+                        "word_count": 6559,
+                        "reading_minutes": 27,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
@@ -172,7 +172,7 @@
                             "sunday-morning-after-1999": "keep-dating-toward-november"
                         },
                         "part_count": 1,
-                        "word_count": 827,
+                        "word_count": 828,
                         "reading_minutes": 4,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     }
@@ -204,9 +204,9 @@
                             "sunday-morning-after-1999": "keep-dating-toward-november",
                             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                         },
-                        "part_count": 2,
-                        "word_count": 1231,
-                        "reading_minutes": 5,
+                        "part_count": 6,
+                        "word_count": 6575,
+                        "reading_minutes": 27,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                     },
                     {
@@ -215,7 +215,7 @@
                         "label": "Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning",
                         "subtitle": "Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do\u2014bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.",
                         "entry_part": "e001/c001/p007.md",
-                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+                        "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall",
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -223,8 +223,8 @@
                             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
                         },
                         "part_count": 5,
-                        "word_count": 9385,
-                        "reading_minutes": 38,
+                        "word_count": 11050,
+                        "reading_minutes": 45,
                         "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_bodged_wooden_trailer_ramp.jpg"
                     }
                 ]
@@ -1382,9 +1382,9 @@
                     "required_choices": {
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
-                    "part_count": 2,
-                    "word_count": 2467,
-                    "reading_minutes": 10,
+                    "part_count": 6,
+                    "word_count": 7444,
+                    "reading_minutes": 30,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
@@ -1398,7 +1398,7 @@
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                     },
                     "part_count": 2,
-                    "word_count": 4481,
+                    "word_count": 4484,
                     "reading_minutes": 18,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_older_sister_trailer_pickup.jpg"
                 }
@@ -1452,9 +1452,9 @@
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                     },
-                    "part_count": 2,
-                    "word_count": 1309,
-                    "reading_minutes": 6,
+                    "part_count": 6,
+                    "word_count": 6654,
+                    "reading_minutes": 27,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
@@ -1469,7 +1469,7 @@
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
                     },
                     "part_count": 1,
-                    "word_count": 1376,
+                    "word_count": 1377,
                     "reading_minutes": 6,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 }
@@ -1495,7 +1495,7 @@
             "trigger_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
             "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
             "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
-            "prompt": "After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
+            "prompt": "After Grandpa Walter and Gwen drive out near Robert Hall Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
@@ -1513,9 +1513,9 @@
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "morning-after-second-thoughts"
                     },
-                    "part_count": 2,
-                    "word_count": 1227,
-                    "reading_minutes": 5,
+                    "part_count": 6,
+                    "word_count": 6559,
+                    "reading_minutes": 27,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
@@ -1531,7 +1531,7 @@
                         "sunday-morning-after-1999": "keep-dating-toward-november"
                     },
                     "part_count": 1,
-                    "word_count": 827,
+                    "word_count": 828,
                     "reading_minutes": 4,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 }
@@ -1578,9 +1578,9 @@
                         "sunday-morning-after-1999": "keep-dating-toward-november",
                         "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                     },
-                    "part_count": 2,
-                    "word_count": 1231,
-                    "reading_minutes": 5,
+                    "part_count": 6,
+                    "word_count": 6575,
+                    "reading_minutes": 27,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
@@ -1589,7 +1589,7 @@
                     "label": "Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning",
                     "subtitle": "Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do\u2014bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.",
                     "entry_part": "e001/c001/p007.md",
-                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+                    "entry_url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
@@ -1597,16 +1597,16 @@
                         "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
                     },
                     "part_count": 5,
-                    "word_count": 9385,
-                    "reading_minutes": 38,
+                    "word_count": 11050,
+                    "reading_minutes": 45,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_bodged_wooden_trailer_ramp.jpg"
                 }
             ]
         }
     },
-    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13": {
+    "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Off Route 13",
+        "title": "Part 7: Two Direct-Deposit Stubs, One Wobbly Wooden Ramp, and Moving Out Near Robert Hall",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p007.md",
         "pathId": "sign-pinecrest-lease-mainline",
@@ -1633,7 +1633,7 @@
             "sunday-morning-after-1999": "keep-dating-toward-november",
             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
         },
-        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-off-route-13",
+        "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-7-two-direct-deposit-stubs-one-wobbly-wooden-ramp-and-moving-out-near-robert-hall",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos"
     },
     "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-9-unspoken-rules-four-nights-back-upstairs-and-clean-work-polos": {
@@ -1775,10 +1775,10 @@
             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
         },
         "rejoinPrevBySegment": {
-            "food-court-hint-panic": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
-            "clinic-papers-spooked-exit": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
-            "morning-after-second-thoughts": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
-            "refuse-trailer-downgrade": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+            "food-court-hint-panic": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches",
+            "clinic-papers-spooked-exit": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches",
+            "morning-after-second-thoughts": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches",
+            "refuse-trailer-downgrade": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches",
             "ticket-snap-refuse-boarding": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
             "hampton-cvta-escape": "/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home/west-pembroke-avenue-elevate-u-lift-6102-and-home-before-noon",
             "newport-news-ft-eustis-escape": "/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard/stepping-off-at-the-route-60-burger-stand-and-riding-116-south",
@@ -1792,7 +1792,7 @@
             "denver-mile-high-escape": "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight/fifty-five-minutes-before-shift-three-and-flying-meridian-home",
             "lock-wheelchair-brakes-emerald-creek": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek"
         },
-        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home"
     },
     "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-14-second-block-latin-the-german-classroom-and-holding-on-at-home": {
@@ -2242,11 +2242,11 @@
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
-        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table"
     },
-    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "title": "Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table",
         "theme": "raggiesoft-books",
         "filePath": "paths/food-court-hint-panic/e001/c001/p002.md",
         "pathId": "food-court-hint-panic",
@@ -2255,6 +2255,58 @@
             "emerald-creek-food-court-1999": "food-court-hint-panic"
         },
         "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-feeling-the-rush-under-the-skylights-and-gwen-s-kitchen-table-promise",
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday"
+    },
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/food-court-hint-panic/e001/c001/p003.md",
+        "pathId": "food-court-hint-panic",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "food-court-hint-panic"
+        },
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table",
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way"
+    },
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/food-court-hint-panic/e001/c001/p004.md",
+        "pathId": "food-court-hint-panic",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "food-court-hint-panic"
+        },
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday",
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table"
+    },
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/food-court-hint-panic/e001/c001/p005.md",
+        "pathId": "food-court-hint-panic",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "food-court-hint-panic"
+        },
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way",
+        "nextUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches"
+    },
+    "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/food-court-hint-panic/e001/c001/p006.md",
+        "pathId": "food-court-hint-panic",
+        "crossroadsId": "emerald-creek-food-court-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "food-court-hint-panic"
+        },
+        "prevUrl": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall": {
@@ -2285,11 +2337,11 @@
             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
-        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table"
     },
-    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "title": "Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table",
         "theme": "raggiesoft-books",
         "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p002.md",
         "pathId": "clinic-papers-spooked-exit",
@@ -2299,6 +2351,62 @@
             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
         },
         "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday"
+    },
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p003.md",
+        "pathId": "clinic-papers-spooked-exit",
+        "crossroadsId": "pinecrest-clinic-papers-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+        },
+        "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table",
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way"
+    },
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p004.md",
+        "pathId": "clinic-papers-spooked-exit",
+        "crossroadsId": "pinecrest-clinic-papers-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+        },
+        "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday",
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table"
+    },
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p005.md",
+        "pathId": "clinic-papers-spooked-exit",
+        "crossroadsId": "pinecrest-clinic-papers-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+        },
+        "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way",
+        "nextUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches"
+    },
+    "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/clinic-papers-spooked-exit/e001/c001/p006.md",
+        "pathId": "clinic-papers-spooked-exit",
+        "crossroadsId": "pinecrest-clinic-papers-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+        },
+        "prevUrl": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table": {
@@ -2330,11 +2438,11 @@
             "sunday-morning-after-1999": "morning-after-second-thoughts"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
-        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table"
     },
-    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "title": "Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table",
         "theme": "raggiesoft-books",
         "filePath": "paths/morning-after-second-thoughts/e001/c001/p002.md",
         "pathId": "morning-after-second-thoughts",
@@ -2345,6 +2453,66 @@
             "sunday-morning-after-1999": "morning-after-second-thoughts"
         },
         "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday"
+    },
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/morning-after-second-thoughts/e001/c001/p003.md",
+        "pathId": "morning-after-second-thoughts",
+        "crossroadsId": "sunday-morning-after-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "morning-after-second-thoughts"
+        },
+        "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table",
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way"
+    },
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/morning-after-second-thoughts/e001/c001/p004.md",
+        "pathId": "morning-after-second-thoughts",
+        "crossroadsId": "sunday-morning-after-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "morning-after-second-thoughts"
+        },
+        "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday",
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table"
+    },
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/morning-after-second-thoughts/e001/c001/p005.md",
+        "pathId": "morning-after-second-thoughts",
+        "crossroadsId": "sunday-morning-after-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "morning-after-second-thoughts"
+        },
+        "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way",
+        "nextUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches"
+    },
+    "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/morning-after-second-thoughts/e001/c001/p006.md",
+        "pathId": "morning-after-second-thoughts",
+        "crossroadsId": "sunday-morning-after-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "morning-after-second-thoughts"
+        },
+        "prevUrl": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade": {
@@ -2377,11 +2545,11 @@
             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
         },
         "prevUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
-        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin"
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table"
     },
-    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin": {
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+        "title": "Part 2: Millennium Surge Strips, Write-Protected Floppies, and Midnight Around Our Oak Table",
         "theme": "raggiesoft-books",
         "filePath": "paths/refuse-trailer-downgrade/e001/c001/p002.md",
         "pathId": "refuse-trailer-downgrade",
@@ -2393,6 +2561,70 @@
             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
         },
         "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday"
+    },
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Labeled Socket Drawers, One-Year Merit Pins, and Gwen's Seventeenth Birthday",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/refuse-trailer-downgrade/e001/c001/p003.md",
+        "pathId": "refuse-trailer-downgrade",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+        },
+        "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-millennium-surge-strips-write-protected-floppies-and-midnight-around-our-oak-table",
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way"
+    },
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Eleven Days in Cardiac Care, Built-In Grab Bars, and Paying Our Own Way",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/refuse-trailer-downgrade/e001/c001/p004.md",
+        "pathId": "refuse-trailer-downgrade",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+        },
+        "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-3-labeled-socket-drawers-one-year-merit-pins-and-gwen-s-seventeenth-birthday",
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table"
+    },
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Promoted From Store Four-Twenty, Sorted RAM Cages, and the Quiet Corner Table",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/refuse-trailer-downgrade/e001/c001/p005.md",
+        "pathId": "refuse-trailer-downgrade",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+        },
+        "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-4-eleven-days-in-cardiac-care-built-in-grab-bars-and-paying-our-own-way",
+        "nextUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches"
+    },
+    "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-6-ring-protected-memory-the-silver-supervisor-pin-and-easy-summer-lunches": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Ring-Protected Memory, the Silver Supervisor Pin, and Easy Summer Lunches",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/refuse-trailer-downgrade/e001/c001/p006.md",
+        "pathId": "refuse-trailer-downgrade",
+        "crossroadsId": "pinecrest-trailer-downgrade-1999",
+        "requiredChoices": {
+            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+            "sunday-morning-after-1999": "keep-dating-toward-november",
+            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+        },
+        "prevUrl": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-5-promoted-from-store-four-twenty-sorted-ram-cages-and-the-quiet-corner-table",
         "nextUrl": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-13-seventy-five-ohms-fast-busy-lines-and-eden-way-north"
     },
     "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window": {
