@@ -17,21 +17,21 @@
             "text_epub": "1.2 MB",
             "text_pdf": "3.3 MB",
             "package_7z": "842 KB",
-            "epub_bytes": 82021088,
-            "pdf_bytes": 87030805,
-            "text_epub_bytes": 1244944,
-            "text_pdf_bytes": 3433953,
-            "package_7z_bytes": 861971
+            "epub_bytes": 82021763,
+            "pdf_bytes": 87032287,
+            "text_epub_bytes": 1245630,
+            "text_pdf_bytes": 3435000,
+            "package_7z_bytes": 862554
         },
         "illustration_count": 137,
         "word_stats": {
-            "story_word_count": 516001,
-            "lore_word_count": 91164,
-            "combined_word_count": 607165,
-            "story_page_count": 1876,
-            "combined_page_count": 2208,
+            "story_word_count": 516238,
+            "lore_word_count": 93133,
+            "combined_word_count": 609371,
+            "story_page_count": 1877,
+            "combined_page_count": 2216,
             "reading_hours": 34.4,
-            "reading_minutes": 2064,
+            "reading_minutes": 2065,
             "novel_equivalent": 5.7,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
@@ -57,7 +57,7 @@
                 "part_count": 15,
                 "backstage_count": 4,
                 "stop_count": 19,
-                "word_count": 28432,
+                "word_count": 28496,
                 "reading_minutes": 114,
                 "reading_hours": 1.9,
                 "stops": [
@@ -244,11 +244,11 @@
                         "chap_title": "The Rachel Narrative \u2014 Behind the Scenes",
                         "date": "2007-04-15",
                         "location": "Canadian Arch & Lynnhaven District, Virginia Beach, Virginia",
-                        "excerpt": "Inside the neurodivergent architecture of the Canadian Arch townhouse in Virginia Beach\u2014retrofitting the first-floor bath for Jessica's wheelchair, the Open-Door Sanctuary Policy, the Deep-Pressure Anchor Rotation prior to Michael and Rachel's 2008 autism diagnosis, and reclaiming their Midnight Blue belts at Lynnhaven Academy of Seondu.",
+                        "excerpt": "Inside the neurodivergent architecture of the Canadian Arch townhouse in Virginia Beach\u2014retrofitting the first-floor bath for Jessica's wheelchair, the Open-Door Sanctuary Policy, the Deep-Pressure Anchor Rotation prior to Michael and Rachel's 2008 autism diagnosis, and picking back up honestly at Second-Geup Brown Belt at Lynnhaven Academy of Seondu.",
                         "image": "/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg",
                         "url": "https://backstage.raggiesoft.com/books/rachel/canadian-arch-sanctuary-anchor-rotation-and-lynnhaven-seondu/",
                         "arc_url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-1-the-passcode-the-blackwater-extraction?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 846,
+                        "word_count": 910,
                         "reading_minutes": 4
                     },
                     {
@@ -859,8 +859,8 @@
                             "kent-bathroom-2006": "bathroom-gentle-canon"
                         },
                         "part_count": 97,
-                        "word_count": 198691,
-                        "reading_minutes": 795,
+                        "word_count": 198926,
+                        "reading_minutes": 796,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     }
                 ]
@@ -2595,8 +2595,8 @@
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
                     "part_count": 97,
-                    "word_count": 198691,
-                    "reading_minutes": 795,
+                    "word_count": 198926,
+                    "reading_minutes": 796,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
@@ -3374,11 +3374,11 @@
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
         "prevUrl": "/rachel/the-shallow-end/the-sunday-reset/the-three-day-math-the-evolution-of-the-anchor",
-        "nextUrl": "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts"
+        "nextUrl": "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts"
     },
-    "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts": {
+    "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Three-Room Geometry, The Open-Door Policy, & The Midnight Blue Belts",
+        "title": "Part 2: The Three-Room Geometry, The Open-Door Policy, & The Second-Geup Brown Belts",
         "theme": "raggiesoft-books",
         "filePath": "e018/c004/p002.md",
         "defaultChoices": {
@@ -3405,7 +3405,7 @@
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
-        "prevUrl": "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts",
+        "prevUrl": "/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts",
         "nextUrl": "/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation"
     },
     "/rachel/the-shallow-end/the-route-25-loop-the-shallow-end/part-2-first-contact-the-first-embrace-the-route-25-equation": {

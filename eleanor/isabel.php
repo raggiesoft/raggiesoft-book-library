@@ -176,6 +176,18 @@ $legacyPartRedirects = [
     '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht'
         => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom',
 
+    // Rachel (Era 18, Chapter 4, Part 2): Honest Second-Geup Brown Belt placement on return to Lynnhaven
+    '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts'
+        => '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts',
+
+    // Alex & Chloé / Beyond Words (Era 13): Insulated `Canada Winter Games` trademark to `Winter Ice & Gold`
+    '/alex-chloe/canada-winter-games/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory'
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory',
+    '/alex-chloe/canada-winter-games/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament'
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament',
+    '/alex-chloe/canada-winter-games/the-weight-of-care-revisited/the-accident-the-hospital-revelation'
+        => '/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation',
+
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
         => '/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-12-rolling-out-past-the-lockers-denise-s-turned-off-meter-and-safe-home-to-emerald-creek',
