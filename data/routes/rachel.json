@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "78.3 MB",
-            "pdf": "83.2 MB",
+            "epub": "77.6 MB",
+            "pdf": "82.3 MB",
             "text_epub": "1.2 MB",
-            "text_pdf": "3.4 MB",
-            "package_7z": "878 KB",
-            "epub_bytes": 82086712,
-            "pdf_bytes": 87195620,
-            "text_epub_bytes": 1310479,
-            "text_pdf_bytes": 3599836,
-            "package_7z_bytes": 898577
+            "text_pdf": "3.3 MB",
+            "package_7z": "851 KB",
+            "epub_bytes": 81320992,
+            "pdf_bytes": 86278353,
+            "text_epub_bytes": 1269721,
+            "text_pdf_bytes": 3481412,
+            "package_7z_bytes": 871345
         },
-        "illustration_count": 137,
+        "illustration_count": 136,
         "word_stats": {
-            "story_word_count": 537121,
+            "story_word_count": 518954,
             "lore_word_count": 93472,
-            "combined_word_count": 630593,
-            "story_page_count": 1953,
-            "combined_page_count": 2293,
-            "reading_hours": 35.8,
-            "reading_minutes": 2148,
-            "novel_equivalent": 6,
+            "combined_word_count": 612426,
+            "story_page_count": 1887,
+            "combined_page_count": 2227,
+            "reading_hours": 34.6,
+            "reading_minutes": 2076,
+            "novel_equivalent": 5.8,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "6.0\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
+            "benchmark_note": "5.8\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
             "era_count": 26,
-            "chapter_count": 128,
-            "part_count": 249,
-            "illustration_count": 137,
+            "chapter_count": 125,
+            "part_count": 242,
+            "illustration_count": 136,
             "story_arc_count": 2
         },
         "story_arcs": [
@@ -765,9 +765,9 @@
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
                         },
-                        "part_count": 32,
-                        "word_count": 75662,
-                        "reading_minutes": 303,
+                        "part_count": 25,
+                        "word_count": 57495,
+                        "reading_minutes": 230,
                         "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                     }
                 ]
@@ -2164,9 +2164,9 @@
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
                     },
-                    "part_count": 32,
-                    "word_count": 75662,
-                    "reading_minutes": 303,
+                    "part_count": 25,
+                    "word_count": 57495,
+                    "reading_minutes": 230,
                     "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                 }
             ]
@@ -2613,17 +2613,17 @@
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
         },
         "prevUrl": "/rachel/the-east-coast/the-new-baseline/the-three-hour-shift",
-        "nextUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-1-the-last-morning-the-baldwin-briefing"
+        "nextUrl": "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed"
     },
-    "/rachel/michael-s-senior-year/the-empty-shell": {
+    "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Empty Shell",
+        "title": "Hurricane Isabel & The Three-Bus Evacuation",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|12|1"
     },
-    "/rachel/michael-s-senior-year/the-empty-shell/part-1-the-last-morning-the-baldwin-briefing": {
+    "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Last Morning & The Baldwin Briefing",
+        "title": "Three Buses to Kemps River Drive, Crown Burger, & Sharing Cousin Maria's Twin Bed",
         "theme": "raggiesoft-books",
         "filePath": "e013/c002/p001.md",
         "pathId": "accept-across-town-assumption-2001",
@@ -2632,115 +2632,6 @@
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
         },
         "prevUrl": "/rachel/michael-s-senior-year/the-high-school-field-trip-to-vdu/walking-the-old-camp-paths-with-northwood-high-the-promise-to-reunite-first",
-        "nextUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-2-the-frictionless-trap-the-logistical-paradox"
-    },
-    "/rachel/michael-s-senior-year/the-empty-shell/part-2-the-frictionless-trap-the-logistical-paradox": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Frictionless Trap & The Logistical Paradox",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c002/p002.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-1-the-last-morning-the-baldwin-briefing",
-        "nextUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-3-the-extraction-plan-the-bare-mechanics"
-    },
-    "/rachel/michael-s-senior-year/the-empty-shell/part-3-the-extraction-plan-the-bare-mechanics": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Extraction Plan & The Bare Mechanics",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c002/p003.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-2-the-frictionless-trap-the-logistical-paradox",
-        "nextUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-1-the-best-tech-ambush-the-hardware-check"
-    },
-    "/rachel/michael-s-senior-year/the-digital-mirage": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Digital Mirage",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|12|2"
-    },
-    "/rachel/michael-s-senior-year/the-digital-mirage/part-1-the-best-tech-ambush-the-hardware-check": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Best Tech Ambush & The Hardware Check",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c003/p001.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-empty-shell/part-3-the-extraction-plan-the-bare-mechanics",
-        "nextUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-2-the-holding-pattern-the-on-us-override"
-    },
-    "/rachel/michael-s-senior-year/the-digital-mirage/part-2-the-holding-pattern-the-on-us-override": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Holding Pattern & The On-Us Override",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c003/p002.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-1-the-best-tech-ambush-the-hardware-check",
-        "nextUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-3-the-initial-provisioning-the-new-parameter"
-    },
-    "/rachel/michael-s-senior-year/the-digital-mirage/part-3-the-initial-provisioning-the-new-parameter": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Initial Provisioning & The New Parameter",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c003/p003.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-2-the-holding-pattern-the-on-us-override",
-        "nextUrl": "/rachel/michael-s-senior-year/the-extraction/the-morning-perimeter"
-    },
-    "/rachel/michael-s-senior-year/the-extraction": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Extraction",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|12|3"
-    },
-    "/rachel/michael-s-senior-year/the-extraction/the-morning-perimeter": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Morning Perimeter",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c004/p001.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-digital-mirage/part-3-the-initial-provisioning-the-new-parameter",
-        "nextUrl": "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed"
-    },
-    "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Hurricane Isabel & The Three-Bus Evacuation",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|12|4"
-    },
-    "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Three Buses to Kemps River Drive, Crown Burger, & Sharing Cousin Maria's Twin Bed",
-        "theme": "raggiesoft-books",
-        "filePath": "e013/c005/p001.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
-        "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
-        },
-        "prevUrl": "/rachel/michael-s-senior-year/the-extraction/the-morning-perimeter",
         "nextUrl": "/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line"
     },
     "/rachel/delores": {
