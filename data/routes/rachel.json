@@ -13,32 +13,32 @@
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
             "epub": "78.3 MB",
-            "pdf": "83.1 MB",
+            "pdf": "83.2 MB",
             "text_epub": "1.2 MB",
             "text_pdf": "3.4 MB",
-            "package_7z": "862 KB",
-            "epub_bytes": 82064582,
-            "pdf_bytes": 87133112,
-            "text_epub_bytes": 1288349,
-            "text_pdf_bytes": 3536464,
-            "package_7z_bytes": 882882
+            "package_7z": "877 KB",
+            "epub_bytes": 82086218,
+            "pdf_bytes": 87194351,
+            "text_epub_bytes": 1309990,
+            "text_pdf_bytes": 3596564,
+            "package_7z_bytes": 898291
         },
         "illustration_count": 137,
         "word_stats": {
-            "story_word_count": 528826,
+            "story_word_count": 536906,
             "lore_word_count": 93472,
-            "combined_word_count": 622298,
-            "story_page_count": 1923,
-            "combined_page_count": 2263,
-            "reading_hours": 35.3,
-            "reading_minutes": 2115,
-            "novel_equivalent": 5.9,
+            "combined_word_count": 630378,
+            "story_page_count": 1952,
+            "combined_page_count": 2292,
+            "reading_hours": 35.8,
+            "reading_minutes": 2148,
+            "novel_equivalent": 6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "5.9\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
+            "benchmark_note": "6.0\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
             "era_count": 26,
-            "chapter_count": 120,
-            "part_count": 237,
+            "chapter_count": 128,
+            "part_count": 249,
             "illustration_count": 137,
             "story_arc_count": 2
         },
@@ -1581,6 +1581,150 @@
         "theme": "raggiesoft-books",
         "filePath": "e003/c008/p002.md",
         "prevUrl": "/rachel/base-camp/the-consecration-friday-october-20th-1995/part-1-the-midnight-blue-shield-the-shadow-arts",
+        "nextUrl": "/rachel/base-camp/homebound-halloween-tuesday-october-31-1995/ridiculous-costumes-the-candy-perimeter"
+    },
+    "/rachel/base-camp/homebound-halloween-tuesday-october-31-1995": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Homebound Halloween \u2013 Tuesday, October 31, 1995",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|8"
+    },
+    "/rachel/base-camp/homebound-halloween-tuesday-october-31-1995/ridiculous-costumes-the-candy-perimeter": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Ridiculous Costumes & The Candy Perimeter",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c009/p001.md",
+        "prevUrl": "/rachel/base-camp/the-consecration-friday-october-20th-1995/part-2-the-internal-kihap-the-official-capacity",
+        "nextUrl": "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-1-the-draw-sheet-boost-mrs-higgins-s-zero-reaction-star"
+    },
+    "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Tutor\u2019s Breakthrough & The November Wall",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|9"
+    },
+    "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-1-the-draw-sheet-boost-mrs-higgins-s-zero-reaction-star": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Draw-Sheet Boost & Mrs. Higgins\u2019s Zero-Reaction Star",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c010/p001.md",
+        "prevUrl": "/rachel/base-camp/homebound-halloween-tuesday-october-31-1995/ridiculous-costumes-the-candy-perimeter",
+        "nextUrl": "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-2-glossy-catalogs-the-november-wall"
+    },
+    "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-2-glossy-catalogs-the-november-wall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Glossy Catalogs & The November Wall",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c010/p002.md",
+        "prevUrl": "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-1-the-draw-sheet-boost-mrs-higgins-s-zero-reaction-star",
+        "nextUrl": "/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995/marching-bands-dinner-on-the-floor"
+    },
+    "/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Homebound Thanksgiving \u2013 Thursday, November 23, 1995",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|10"
+    },
+    "/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995/marching-bands-dinner-on-the-floor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Marching Bands & Dinner on the Floor",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c011/p001.md",
+        "prevUrl": "/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-2-glossy-catalogs-the-november-wall",
+        "nextUrl": "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-1-twenty-two-degrees-featherlight-fleece"
+    },
+    "/rachel/base-camp/the-first-cold-snap-homebound-christmas": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The First Cold Snap & Homebound Christmas",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|11"
+    },
+    "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-1-twenty-two-degrees-featherlight-fleece": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Twenty-Two Degrees & Featherlight Fleece",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c012/p001.md",
+        "prevUrl": "/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995/marching-bands-dinner-on-the-floor",
+        "nextUrl": "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-2-pine-needles-inside-the-perimeter"
+    },
+    "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-2-pine-needles-inside-the-perimeter": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Pine Needles Inside the Perimeter",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c012/p002.md",
+        "prevUrl": "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-1-twenty-two-degrees-featherlight-fleece",
+        "nextUrl": "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-1-retiring-the-wedges-the-core-shakes"
+    },
+    "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Medical Thaw & Homebound New Year\u2019s Eve",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|12"
+    },
+    "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-1-retiring-the-wedges-the-core-shakes": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Retiring the Wedges & The Core Shakes",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c013/p001.md",
+        "prevUrl": "/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-2-pine-needles-inside-the-perimeter",
+        "nextUrl": "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-2-seven-o-clock-marshmallows-early-crash"
+    },
+    "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-2-seven-o-clock-marshmallows-early-crash": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Seven O\u2019Clock Marshmallows & Early Crash",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c013/p002.md",
+        "prevUrl": "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-1-retiring-the-wedges-the-core-shakes",
+        "nextUrl": "/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996/five-minutes-before-the-bell-nurse-davies"
+    },
+    "/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Return to Northwood \u2013 Wednesday, January 3, 1996",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|13"
+    },
+    "/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996/five-minutes-before-the-bell-nurse-davies": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Five Minutes Before the Bell & Nurse Davies",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c014/p001.md",
+        "prevUrl": "/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-2-seven-o-clock-marshmallows-early-crash",
+        "nextUrl": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-1-twenty-weeks-lifting-the-three-pillow-wall"
+    },
+    "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Blizzard of \u201996 & The Ultimate Cuddle \u2013 Saturday, January 6, 1996",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|14"
+    },
+    "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-1-twenty-weeks-lifting-the-three-pillow-wall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Twenty Weeks & Lifting the Three-Pillow Wall",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c015/p001.md",
+        "prevUrl": "/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996/five-minutes-before-the-bell-nurse-davies",
+        "nextUrl": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august"
+    },
+    "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The First Embrace Since August",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c015/p002.md",
+        "prevUrl": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-1-twenty-weeks-lifting-the-three-pillow-wall",
+        "nextUrl": "/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp"
+    },
+    "/rachel/base-camp/the-stairs-refusal-friday-january-26-1996": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Stairs Refusal \u2013 Friday, January 26, 1996",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|15"
+    },
+    "/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Thirteen Steps & Keeping Base Camp",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c016/p001.md",
+        "prevUrl": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
         "nextUrl": "/rachel/middle-school/the-spring-sound-showcase-friday-may-14-1999/the-friday-commute-deploying-base-camp"
     },
     "/rachel/middle-school": {
@@ -1600,7 +1744,7 @@
         "title": "The Friday Commute & Deploying Base Camp",
         "theme": "raggiesoft-books",
         "filePath": "e004/c001/p001.md",
-        "prevUrl": "/rachel/base-camp/the-consecration-friday-october-20th-1995/part-2-the-internal-kihap-the-official-capacity",
+        "prevUrl": "/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp",
         "nextUrl": "/rachel/middle-school/the-old-world-saturday-may-15-1999/part-1-the-departure-protocol-the-sovereign-palace-theater"
     },
     "/rachel/middle-school/the-old-world-saturday-may-15-1999": {
