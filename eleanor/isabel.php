@@ -182,9 +182,9 @@ $legacyPartRedirects = [
 
     // Alex & Chloé / Beyond Words (Era 12, formerly Era 13): Insulated `Canada Winter Games` trademark to `Winter Ice & Gold`
     '/alex-chloe/canada-winter-games/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory'
-        => '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory',
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet',
     '/alex-chloe/canada-winter-games/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament'
-        => '/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament',
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament',
     '/alex-chloe/canada-winter-games/the-weight-of-care-revisited/the-accident-the-hospital-revelation'
         => '/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation',
 
@@ -228,7 +228,15 @@ $legacyPartRedirects = [
     '/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships'
         => '/alex-chloe/the-long-quiet/a-future-in-the-townships',
     '/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships/a-quiet-question'
-        => '/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question',
+        => '/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question',
+    '/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question'
+        => '/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question',
+    '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory'
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet',
+    '/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament'
+        => '/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament',
+    '/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter'
+        => '/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
