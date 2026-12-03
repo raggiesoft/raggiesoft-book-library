@@ -12,26 +12,26 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "76.2 MB",
-            "pdf": "80.4 MB",
+            "epub": "78.2 MB",
+            "pdf": "83 MB",
             "text_epub": "1.2 MB",
             "text_pdf": "3.3 MB",
-            "package_7z": "840 KB",
-            "epub_bytes": 79865996,
-            "pdf_bytes": 84318260,
-            "text_epub_bytes": 1242562,
-            "text_pdf_bytes": 3426259,
-            "package_7z_bytes": 860102
+            "package_7z": "842 KB",
+            "epub_bytes": 82021088,
+            "pdf_bytes": 87030805,
+            "text_epub_bytes": 1244944,
+            "text_pdf_bytes": 3433953,
+            "package_7z_bytes": 861981
         },
-        "illustration_count": 134,
+        "illustration_count": 137,
         "word_stats": {
-            "story_word_count": 514984,
+            "story_word_count": 516001,
             "lore_word_count": 90259,
-            "combined_word_count": 605243,
-            "story_page_count": 1873,
-            "combined_page_count": 2201,
-            "reading_hours": 34.3,
-            "reading_minutes": 2060,
+            "combined_word_count": 606260,
+            "story_page_count": 1876,
+            "combined_page_count": 2205,
+            "reading_hours": 34.4,
+            "reading_minutes": 2064,
             "novel_equivalent": 5.7,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
@@ -39,7 +39,7 @@
             "era_count": 26,
             "chapter_count": 116,
             "part_count": 228,
-            "illustration_count": 134,
+            "illustration_count": 137,
             "story_arc_count": 2
         },
         "story_arcs": [
@@ -57,7 +57,7 @@
                 "part_count": 15,
                 "backstage_count": 4,
                 "stop_count": 19,
-                "word_count": 28390,
+                "word_count": 28432,
                 "reading_minutes": 114,
                 "reading_hours": 1.9,
                 "stops": [
@@ -172,7 +172,7 @@
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
                         "url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
                         "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 1142,
+                        "word_count": 1184,
                         "reading_minutes": 5
                     },
                     {
@@ -842,7 +842,7 @@
                             "kent-bathroom-2006": "bathroom-showerhead-plan"
                         },
                         "part_count": 2,
-                        "word_count": 1841,
+                        "word_count": 1900,
                         "reading_minutes": 8,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     },
@@ -859,8 +859,8 @@
                             "kent-bathroom-2006": "bathroom-gentle-canon"
                         },
                         "part_count": 97,
-                        "word_count": 197745,
-                        "reading_minutes": 791,
+                        "word_count": 198691,
+                        "reading_minutes": 795,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     }
                 ]
@@ -892,7 +892,7 @@
                             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
                         },
                         "part_count": 2,
-                        "word_count": 3398,
+                        "word_count": 3410,
                         "reading_minutes": 14,
                         "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
                     },
@@ -2578,7 +2578,7 @@
                         "kent-bathroom-2006": "bathroom-showerhead-plan"
                     },
                     "part_count": 2,
-                    "word_count": 1841,
+                    "word_count": 1900,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 },
@@ -2595,8 +2595,8 @@
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
                     "part_count": 97,
-                    "word_count": 197745,
-                    "reading_minutes": 791,
+                    "word_count": 198691,
+                    "reading_minutes": 795,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
@@ -4385,7 +4385,7 @@
                         "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
                     },
                     "part_count": 2,
-                    "word_count": 3398,
+                    "word_count": 3410,
                     "reading_minutes": 14,
                     "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
                 },
