@@ -180,13 +180,55 @@ $legacyPartRedirects = [
     '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts'
         => '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts',
 
-    // Alex & Chloé / Beyond Words (Era 13): Insulated `Canada Winter Games` trademark to `Winter Ice & Gold`
+    // Alex & Chloé / Beyond Words (Era 12, formerly Era 13): Insulated `Canada Winter Games` trademark to `Winter Ice & Gold`
     '/alex-chloe/canada-winter-games/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory'
         => '/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory',
     '/alex-chloe/canada-winter-games/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament'
         => '/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament',
     '/alex-chloe/canada-winter-games/the-weight-of-care-revisited/the-accident-the-hospital-revelation'
         => '/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation',
+
+    // Alex & Chloé / Beyond Words: Retired empty stub eras (`e012` & `e021`), working-title era renames, and deduplicated chapter slugs
+    '/alex-chloe/chapter-4-building-the-foundation'
+        => '/alex-chloe/forging-a-future',
+    '/alex-chloe/book-21-the-turning-point'
+        => '/alex-chloe/the-final-chapter',
+    '/alex-chloe/book-21-the-turning-point/chapter-1-the-confrontation'
+        => '/alex-chloe/the-final-chapter',
+    '/alex-chloe/book-21-the-turning-point/chapter-2-the-turning-of-the-tide'
+        => '/alex-chloe/the-final-chapter',
+    '/alex-chloe/a-fresh-start/a-new-beginning/the-morning-commute-the-breaking-point'
+        => '/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point',
+    '/alex-chloe/needs-a-name'
+        => '/alex-chloe/black-gold-beanies',
+    '/alex-chloe/needs-a-name/the-revenge-of-the-brawlers'
+        => '/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers',
+    '/alex-chloe/needs-a-name/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy'
+        => '/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy',
+    '/alex-chloe/covid'
+        => '/alex-chloe/when-the-world-stopped',
+    '/alex-chloe/covid/the-great-unraveling'
+        => '/alex-chloe/when-the-world-stopped/the-great-unraveling',
+    '/alex-chloe/covid/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem'
+        => '/alex-chloe/when-the-world-stopped/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem',
+    '/alex-chloe/covid/the-great-unraveling/part-2-the-long-road-home-a-full-house'
+        => '/alex-chloe/when-the-world-stopped/the-great-unraveling/part-2-the-long-road-home-a-full-house',
+    '/alex-chloe/covid/the-longest-two-weeks'
+        => '/alex-chloe/when-the-world-stopped/the-longest-two-weeks',
+    '/alex-chloe/covid/the-longest-two-weeks/the-first-sign-the-fever-breaks'
+        => '/alex-chloe/when-the-world-stopped/the-longest-two-weeks/the-first-sign-the-fever-breaks',
+    '/alex-chloe/covid/a-world-reopened'
+        => '/alex-chloe/when-the-world-stopped/a-world-reopened',
+    '/alex-chloe/covid/a-world-reopened/the-new-normal-the-first-venture-out'
+        => '/alex-chloe/when-the-world-stopped/a-world-reopened/the-new-normal-the-first-venture-out',
+    '/alex-chloe/a-dream-built/the-great-focus/the-call-and-the-land-from-blueprint-to-reality'
+        => '/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality',
+    '/alex-chloe/the-long-quiet-working-title'
+        => '/alex-chloe/the-long-quiet',
+    '/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships'
+        => '/alex-chloe/the-long-quiet/a-future-in-the-townships',
+    '/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships/a-quiet-question'
+        => '/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'

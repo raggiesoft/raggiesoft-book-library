@@ -12,37 +12,1276 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "656 KB",
-            "pdf": "1.7 MB",
-            "text_epub": "656 KB",
+            "epub": "7.4 MB",
+            "pdf": "9.3 MB",
+            "text_epub": "647 KB",
             "text_pdf": "1.7 MB",
-            "package_7z": "452 KB",
-            "epub_bytes": 671937,
-            "pdf_bytes": 1801091,
-            "text_epub_bytes": 671940,
-            "text_pdf_bytes": 1801091,
-            "package_7z_bytes": 463351
+            "package_7z": "458 KB",
+            "epub_bytes": 7790628,
+            "pdf_bytes": 9792802,
+            "text_epub_bytes": 662217,
+            "text_pdf_bytes": 1794908,
+            "package_7z_bytes": 468530
         },
-        "illustration_count": 0,
+        "illustration_count": 10,
         "word_stats": {
-            "story_word_count": 275136,
-            "lore_word_count": 30789,
-            "combined_word_count": 305925,
-            "story_page_count": 1000,
-            "combined_page_count": 1112,
-            "reading_hours": 18.3,
-            "reading_minutes": 1101,
-            "novel_equivalent": 3.1,
+            "story_word_count": 270890,
+            "lore_word_count": 6774,
+            "combined_word_count": 277664,
+            "story_page_count": 985,
+            "combined_page_count": 1010,
+            "reading_hours": 18.1,
+            "reading_minutes": 1084,
+            "novel_equivalent": 3,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.1\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
-            "era_count": 21,
-            "chapter_count": 73,
+            "benchmark_note": "3.0\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "era_count": 19,
+            "chapter_count": 71,
             "part_count": 117,
-            "illustration_count": 0,
-            "story_arc_count": 0
+            "illustration_count": 10,
+            "story_arc_count": 3
         },
-        "story_arcs": []
+        "story_arcs": [
+            {
+                "slug": "alex-megan-chloe-foundations-and-sanctuary",
+                "series_slug": "alex-chloe",
+                "series_title": "Beyond Words",
+                "backstage_playlist_slug": "alex-chloe-alex-megan-chloe-foundations-and-sanctuary",
+                "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
+                "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
+                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, The Kent Rescue & Coming Home",
+                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, Chlo\u00e9's daring French-coded rescue of Alex from Kent, Washington, and their two alternate Fall 2003 'What If?' timelines.",
+                "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
+                "part_count": 19,
+                "backstage_count": 3,
+                "stop_count": 22,
+                "word_count": 54568,
+                "reading_minutes": 219,
+                "reading_hours": 3.6,
+                "stops": [
+                    {
+                        "stop_num": 1,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c001/p001.md",
+                        "title": "The First Meeting",
+                        "subtitle": "The Carter House \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "The Carter House",
+                        "date": "1987-07-13",
+                        "location": "Carter Residence, Middletown, Rhode Island",
+                        "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
+                        "arc_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 709,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 2,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c002/p001.md",
+                        "title": "Part 1: The First Day of Kindergarten & The Nickname",
+                        "subtitle": "Elementary School \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "Elementary School",
+                        "date": "1990-09-04",
+                        "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                        "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
+                        "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3142,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 3,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c004/p001.md",
+                        "title": "A Quiet Place in the Chaos & The Training Montage & The Sign",
+                        "subtitle": "Alex as a Teenager \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "Alex as a Teenager",
+                        "date": "1999-04-08",
+                        "location": "Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The weeks following the disastrous movie theater \"date\" and the subsequent fizzle of his \"relationship\" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
+                        "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2724,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 4,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e002/c001/p001.md",
+                        "title": "Part 1: An Instant Connection & Boardwalk Blasts & Budding Bonds",
+                        "subtitle": "The House Next Door \u2022 Summer of Discovery 1999",
+                        "era_title": "Summer of Discovery 1999",
+                        "chap_title": "The House Next Door",
+                        "date": "1999-06-29",
+                        "location": "Lisa Court & Woods Corner, Virginia Beach, Virginia",
+                        "excerpt": "The humid Virginia air of Summer 1999 hung thick and still over Lisa Court, a quiet, tree-lined cul-de-sac where fourteen-year-old Alex Miller lived. For Alex, an only child, summers often stretched out in a\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-1-an-instant-connection-boardwalk-blasts-budding-bonds",
+                        "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-1-an-instant-connection-boardwalk-blasts-budding-bonds?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2399,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 5,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e002/c001/p002.md",
+                        "title": "Part 2: Sandwiches and Shared Worlds & The Sweetness of a Hug",
+                        "subtitle": "The House Next Door \u2022 Summer of Discovery 1999",
+                        "era_title": "Summer of Discovery 1999",
+                        "chap_title": "The House Next Door",
+                        "date": "1999-07-04",
+                        "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The Sunday following their inaugural ice cream adventure dawned warm and bright. Megan Carter, as was her custom on many summer weekends, arrived at the Miller house just in time for breakfast. The moment she\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-2-sandwiches-and-shared-worlds-the-sweetness-of-a-hug",
+                        "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-2-sandwiches-and-shared-worlds-the-sweetness-of-a-hug?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2689,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 6,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e002/c001/p005.md",
+                        "title": "Part 5: The Morning After & Oceanfront Wonders",
+                        "subtitle": "The House Next Door \u2022 Summer of Discovery 1999",
+                        "era_title": "Summer of Discovery 1999",
+                        "chap_title": "The House Next Door",
+                        "date": "1999-09-05",
+                        "location": "Lisa Court & Virginia Beach Oceanfront, Virginia",
+                        "excerpt": "The first light of Sunday morning filtered softly into Alex Miller\u2019s bedroom. Outside, the neighborhood was still quiet. Inside, a profound peace reigned. Alex was still deeply asleep, the remnants of his\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders",
+                        "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3531,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 7,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e003/c001/p001.md",
+                        "title": "Part 1: The Unofficial Orientation & Bonjour, Madame Beaumont",
+                        "subtitle": "Welcome to High School \u2022 Fresh Meat",
+                        "era_title": "Fresh Meat",
+                        "chap_title": "Welcome to High School",
+                        "date": "1999-09-07",
+                        "location": "Northwood High School, Virginia Beach, Virginia",
+                        "excerpt": "The first morning of freshman year at Northwood High was a blur of too-large backpacks, bewildered expressions, and the echoing thunder of hundreds of sneakers on polished linoleum. Alex Miller, navigating his\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-1-the-unofficial-orientation-bonjour-madame-beaumont",
+                        "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-1-the-unofficial-orientation-bonjour-madame-beaumont?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2305,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 8,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e003/c001/p006.md",
+                        "title": "Part 6: Cafeteria Justice, Multilingual Edition & A Canadian Word",
+                        "subtitle": "Welcome to High School \u2022 Fresh Meat",
+                        "era_title": "Fresh Meat",
+                        "chap_title": "Welcome to High School",
+                        "date": "1999-09-21",
+                        "location": "Northwood High School & Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The Northwood High cafeteria during 5th period lunch was a symphony of controlled chaos. Trays clattered, sneakers squeaked on linoleum, and hundreds of teenage conversations blended into a dull roar that pulsed\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word",
+                        "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3178,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 9,
+                        "kind": "backstage",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "backstage_slug": "books/alex-chloe/origin-from-luna-and-leo-to-beyond-words",
+                        "title": "Behind the Archive: How a 'What If Olivia Returned?' Question in Luna & Leo Grew Into Beyond Words",
+                        "subtitle": "Tracing the Evolution From an Early Alternate Concept Into a Sixty-Year Standalone Epic\u2014and Why Both Pairs Share the Hallways of Northwood High School",
+                        "era_title": "Behind the Scenes",
+                        "chap_title": "Beyond Words \u2022 Luna & Leo \u2014 Creative Origins & Shared Universe",
+                        "date": "1999-09-07",
+                        "location": "Virginia Beach, Virginia (Lisa Court & Northwood High School Cafeteria)",
+                        "excerpt": "In the earliest drafts of Luna & Leo, Leo Porter's childhood friend Olivia never returned to his life\u2014prompting a 'What If?' exploration that quickly took on a soul, geography, and sixty-year arc all its own. Discover how Alex Miller, Megan Carter, and Chlo\u00e9 Mason grew into an independent novel while remaining real-world classmates of Luna and Leo Porter inside the shared Virginia Beach halls of Northwood High School.",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "https://backstage.raggiesoft.com/books/alex-chloe/origin-from-luna-and-leo-to-beyond-words/",
+                        "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 699,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 10,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e006/c001/p001.md",
+                        "title": "Part 1: Cafeteria Entrance & Cafeteria & By the Dumpsters",
+                        "subtitle": "A Last First Day of School \u2022 Seniors Rule the School",
+                        "era_title": "Seniors Rule the School",
+                        "chap_title": "A Last First Day of School",
+                        "date": "2002-09-03",
+                        "location": "Northwood High School, Virginia Beach, Virginia",
+                        "excerpt": "The bell for fourth period was still a distant promise, but the nervous energy of the incoming freshman class already vibrated through the crowded hallways of Northwood High. A small, slightly bewildered herd of\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/seniors-rule-the-school/a-last-first-day-of-school/part-1-cafeteria-entrance-cafeteria-by-the-dumpsters",
+                        "arc_url": "/alex-chloe/seniors-rule-the-school/a-last-first-day-of-school/part-1-cafeteria-entrance-cafeteria-by-the-dumpsters?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3658,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 11,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e007/c001/p001.md",
+                        "title": "Exploring Seattle and Lynnwood & A New Threshold of Trust",
+                        "subtitle": "A Pacific Northwest Interlude: Summer After Graduation \u2022 One Last Summer",
+                        "era_title": "One Last Summer",
+                        "chap_title": "A Pacific Northwest Interlude: Summer After Graduation",
+                        "date": "2003-07-21",
+                        "location": "North Pacific University, Seattle & Lynnwood, Washington",
+                        "excerpt": "The summer after high school graduation stretched before Alex Miller and Chlo\u00e9 Mason, a bittersweet expanse of freedom before the major life change of Chlo\u00e9 heading off to Northwest Pacific University in\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/one-last-summer/a-pacific-northwest-interlude-summer-after-graduation/exploring-seattle-and-lynnwood-a-new-threshold-of-trust",
+                        "arc_url": "/alex-chloe/one-last-summer/a-pacific-northwest-interlude-summer-after-graduation/exploring-seattle-and-lynnwood-a-new-threshold-of-trust?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2833,
+                        "reading_minutes": 12
+                    },
+                    {
+                        "stop_num": 12,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e007/c002/p001.md",
+                        "title": "Two Separate Worlds & Home Safe",
+                        "subtitle": "A Very Hard Goodbye \u2022 One Last Summer",
+                        "era_title": "One Last Summer",
+                        "chap_title": "A Very Hard Goodbye",
+                        "date": "2003-08-24",
+                        "location": "Norfolk International Airport & Lisa Court, Virginia",
+                        "excerpt": "The drive to Norfolk International Airport (ORF) was the quietest car ride Alex Miller had ever experienced. All six of them\u2014his parents and Chlo\u00e9's\u2014were in the Masons' minivan, a silent, somber procession\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/one-last-summer/a-very-hard-goodbye/two-separate-worlds-home-safe",
+                        "arc_url": "/alex-chloe/one-last-summer/a-very-hard-goodbye/two-separate-worlds-home-safe?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2503,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 13,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c002/p001.md",
+                        "title": "Part 1: A Doubt Starts to Form & A Debrief at Lisa Court",
+                        "subtitle": "The First Alarm Bell \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "The First Alarm Bell",
+                        "date": "2003-09-19",
+                        "location": "Portsmouth & Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The invitation had come after their fourth Student Development class. Vera had caught him as he was leaving, her smile bright and conspiratorial. \"My mom's visiting her sister out of town for the whole weekend\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3221,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 14,
+                        "kind": "backstage",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "backstage_slug": "books/alex-chloe/what-if-megan-intercepted-vera-at-lisa-court-october-2003",
+                        "title": "Alternate 'What If' Dossier: What If Megan Met Vera Kowalski at Lisa Court Before the Cross-Country Bus Nightmare?",
+                        "subtitle": "How an Unannounced Friday Takeout Drop From Norfolk Exposes Vera's Isolation Play in October 2003\u2014Sparing Alex the Pathfinder Ordeal to Kent While Keeping the Trio's Future Intact",
+                        "era_title": "Behind the Scenes",
+                        "chap_title": "Beyond Words \u2014 Story Crossroads 'What If' Archive",
+                        "date": "2003-10-17",
+                        "location": "Virginia Beach, Norfolk & Portsmouth, Virginia (Lisa Court, VDU Monarch Commons & CCHR)",
+                        "excerpt": "In mainline Era 8, eighteen-year-old Alex hides his mounting unease about classmate Vera Kowalski until she lures him onto a grueling cross-country Pathfinder bus to Kent, Washington. Explore what unfolds if VDU senior Megan Carter drives over from Norfolk with Friday takeout right as Vera pulls into the Lisa Court driveway\u2014spotting every red flag on the spot and dismantling Vera's scheme before Alex ever leaves Virginia.",
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+                        "url": "https://backstage.raggiesoft.com/books/alex-chloe/what-if-megan-intercepted-vera-at-lisa-court-october-2003/",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 880,
+                        "reading_minutes": 4
+                    },
+                    {
+                        "stop_num": 15,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c006/p001.md",
+                        "title": "Part 1: The Desperate Call & Race to Kent",
+                        "subtitle": "Help is on the Way \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "Help is on the Way",
+                        "date": "2003-11-26",
+                        "location": "Maple Avenue, Kent & Lynnwood, Washington",
+                        "excerpt": "The dreary Kent dawn did little to lift Alex Miller\u2019s spirits. It was early Wednesday morning, the day before Thanksgiving, and each moment in the stuffy, unfamiliar house of Vera\u2019s Aunt Carol felt like an\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2395,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 16,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c006/p002.md",
+                        "title": "Part 2: Confrontation and Choice & The Drive to Lynnwood",
+                        "subtitle": "Help is on the Way \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "Help is on the Way",
+                        "date": "2003-11-26",
+                        "location": "Kent to 196th Street SW, Lynnwood, Washington",
+                        "excerpt": "The drive from Lynnwood to the quiet residential street in Kent felt like an eternity to Chlo\u00e9 Mason. Each mile her Horizon Avalon covered was filled with a gnawing anxiety for Alex Miller, her best friend since\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3204,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 17,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c007/p001.md",
+                        "title": "Part 1: An Urgent Call Home & A Healing Nap and a New Plan",
+                        "subtitle": "A New Plan \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "A New Plan",
+                        "date": "2003-11-26",
+                        "location": "Chlo\u00e9's Apartment, Lynnwood, Washington",
+                        "excerpt": "Her apartment, though simple, felt like a sanctuary. The moment they were inside, with the door securely locked, Chlo\u00e9\u2019s priority was clear. Alex was visibly trembling, the residue of Vera\u2019s control clinging to\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2738,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 18,
+                        "kind": "backstage",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "backstage_slug": "books/alex-chloe/what-if-alex-and-megan-moved-west-to-lynnwood-in-january-2004",
+                        "title": "Alternate 'What If' Dossier: What If Alex & Megan Moved West to Lynnwood in 2004 Instead of Chlo\u00e9 Leaving NPU?",
+                        "subtitle": "What Unfolds on Thanksgiving Eve 2003 If the Millers Refuse to Send Alex Back Near Portsmouth\u2014Keeping Chlo\u00e9 at North Pacific University and Accelerating Their Cascadia Dream by Three Years",
+                        "era_title": "Behind the Scenes",
+                        "chap_title": "Beyond Words \u2014 Story Crossroads 'What If' Archive",
+                        "date": "2003-11-26",
+                        "location": "Lynnwood & Seattle, Washington (196th Street SW, North Pacific University & TAPS Corridor)",
+                        "excerpt": "On Thanksgiving Eve 2003, hours after rescuing Alex from Kent, Washington, Chlo\u00e9 reveals she has already registered to transfer back to Virginia so they will never be separated again. Explore the alternate Crossroads branch where James, Emily, and Megan insist Chlo\u00e9 keep her North Pacific University scholarship while Alex stays safely in Lynnwood\u2014bringing the trio permanently to Puget Sound in Spring 2004 instead of 2007.",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg",
+                        "url": "https://backstage.raggiesoft.com/books/alex-chloe/what-if-alex-and-megan-moved-west-to-lynnwood-in-january-2004/",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 780,
+                        "reading_minutes": 4
+                    },
+                    {
+                        "stop_num": 19,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c010/p003.md",
+                        "title": "Part 3: A Quiet 'I Do' & A Shared Secret",
+                        "subtitle": "Winter Break Decisions \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "Winter Break Decisions",
+                        "date": "2004-01-05",
+                        "location": "Virginia Beach Circuit Courthouse & Lisa Court, Virginia",
+                        "excerpt": "The first week of the new year in Virginia was a period of intense, focused planning. After the trauma of Kent and the quiet healing of the holidays, the path forward for Alex and Chlo\u00e9 was clear. Their new\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3249,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 20,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c007/p001.md",
+                        "title": "The Keys & A New (Old) Trusted Friend",
+                        "subtitle": "A New Home \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "A New Home",
+                        "date": "2004-04-02",
+                        "location": "Buckner Boulevard Apartment, Virginia Beach, Virginia",
+                        "excerpt": "The first week of April arrived on a wave of warm, sunny Virginia weather, a perfect parallel to the bright hope that filled their small household. The day had finally come. Their apartment was ready. After\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
+                        "arc_url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 2258,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 21,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c008/p001.md",
+                        "title": "Part 1: A Marathon, Not a Sprint & A Fragile Sanctuary",
+                        "subtitle": "The Long Wait \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "The Long Wait",
+                        "date": "2004-06-08",
+                        "location": "Buckner Boulevard Apartment & CCHR Library, Virginia Beach, Virginia",
+                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
+                        "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3753,
+                        "reading_minutes": 16
+                    },
+                    {
+                        "stop_num": 22,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c008/p002.md",
+                        "title": "Part 2: The Aftermath & The Approval",
+                        "subtitle": "The Long Wait \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "The Long Wait",
+                        "date": "2004-10-12",
+                        "location": "Buckner Boulevard Apartment, Virginia Beach, Virginia",
+                        "excerpt": "Slowly, the roaring in Alex's ears subsided, replaced by the gentle, steady anchor of Chlo\u00e9's voice. His breathing evened out. The rigid terror gripping his muscles began to loosen. He was back in the CCHR\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
+                        "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 1720,
+                        "reading_minutes": 7
+                    }
+                ]
+            },
+            {
+                "slug": "two-beanies-and-a-toque-cross-border-saga",
+                "series_slug": "alex-chloe",
+                "series_title": "Beyond Words",
+                "backstage_playlist_slug": "alex-chloe-two-beanies-and-a-toque-cross-border-saga",
+                "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-two-beanies-and-a-toque-cross-border-saga/",
+                "title": "Two Beanies and a Toque: Rue Canusa, Stanstead & Sixty Years of Rivalry",
+                "subtitle": "2000\u20132060s \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Eternity",
+                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, losing the 2010 overtime hockey bet at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and settling 'beanie versus toque' in eternity.",
+                "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
+                "part_count": 19,
+                "backstage_count": 1,
+                "stop_count": 20,
+                "word_count": 52921,
+                "reading_minutes": 212,
+                "reading_hours": 3.5,
+                "stops": [
+                    {
+                        "stop_num": 1,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e003/c003/p001.md",
+                        "title": "Part 1: The Adventure Becomes Real & One Street, Two Countries",
+                        "subtitle": "One Town, Two Countries \u2022 Fresh Meat",
+                        "era_title": "Fresh Meat",
+                        "chap_title": "One Town, Two Countries",
+                        "date": "2000-07-15",
+                        "location": "Virginia Beach, Virginia to Derby Line, Vermont & Stanstead, Qu\u00e9bec",
+                        "excerpt": "Weeks after the barbecue where the idea of a grand summer road trip had been born, a palpable sense of anticipation hung over Lisa Court. Passport photos had been taken, and applications had been submitted. Now\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
+                        "arc_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3693,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 2,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e003/c003/p002.md",
+                        "title": "Part 2: A Day of Two Nations & A Lesson in Chocolate and Law",
+                        "subtitle": "One Town, Two Countries \u2022 Fresh Meat",
+                        "era_title": "Fresh Meat",
+                        "chap_title": "One Town, Two Countries",
+                        "date": "2000-07-16",
+                        "location": "Derby Line, Vermont, Stanstead, Qu\u00e9bec & Montr\u00e9al, Qu\u00e9bec",
+                        "excerpt": "After sharing lemonade and stories on the Pattersons' Vermont deck, it was time to move on. The two families said their goodbyes, promising to see them again before heading back to Virginia, and all six of them\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2000_canusa_library_border_line.jpg",
+                        "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-2-a-day-of-two-nations-a-lesson-in-chocolate-and-law",
+                        "arc_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-2-a-day-of-two-nations-a-lesson-in-chocolate-and-law?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3648,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 3,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e003/c004/p001.md",
+                        "title": "A Qu\u00e9b\u00e9cois Welcome & The Last Farewell",
+                        "subtitle": "La Famille \u2022 Fresh Meat",
+                        "era_title": "Fresh Meat",
+                        "chap_title": "La Famille",
+                        "date": "2000-07-17",
+                        "location": "Leclerc Residence, Stanstead, Qu\u00e9bec & Canusa Border Inn, Vermont",
+                        "excerpt": "Thomas turned the minivan onto a quiet, tree-lined street in Stanstead and pulled up to a cheerful-looking house with a wide front porch and a big backyard, from which the sounds of music and lively chatter\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/fresh-meat/la-famille/a-qu-b-cois-welcome-the-last-farewell",
+                        "arc_url": "/alex-chloe/fresh-meat/la-famille/a-qu-b-cois-welcome-the-last-farewell?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2779,
+                        "reading_minutes": 12
+                    },
+                    {
+                        "stop_num": 4,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e008/c010/p002.md",
+                        "title": "Part 2: Le R\u00e9veillon on Lisa Court & A Rivalry is Born",
+                        "subtitle": "Winter Break Decisions \u2022 Separate Coast, Separate Lives",
+                        "era_title": "Separate Coast, Separate Lives",
+                        "chap_title": "Winter Break Decisions",
+                        "date": "2003-12-24",
+                        "location": "Mason & Miller Residences, Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The Mason house on Lisa Court had been completely transformed. It was no longer a quiet suburban home; it was a bustling, fragrant outpost of Qu\u00e9bec, filled with the boisterous, happy sounds of a family\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3516,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 5,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e010/c003/p001.md",
+                        "title": "Part 1: The Launch & A Sweet Discovery",
+                        "subtitle": "The Northern Road \u2022 Young Adults, New Worlds",
+                        "era_title": "Young Adults, New Worlds",
+                        "chap_title": "The Northern Road",
+                        "date": "2006-07-22",
+                        "location": "Virginia Beach, Virginia to Stanstead, Qu\u00e9bec",
+                        "excerpt": "The late July morning on Lisa Court was a study in organized chaos. The brand-new, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
+                        "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3309,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 6,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e010/c003/p002.md",
+                        "title": "Part 2: A Walk Through a Changed Town & Tensions at the Deli",
+                        "subtitle": "The Northern Road \u2022 Young Adults, New Worlds",
+                        "era_title": "Young Adults, New Worlds",
+                        "chap_title": "The Northern Road",
+                        "date": "2006-07-23",
+                        "location": "Stanstead, Qu\u00e9bec, Derby Line, Vermont & Montr\u00e9al, Qu\u00e9bec",
+                        "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them. \"So,\" Chlo\u00e9 said, checking the time. \"Still four and a half hours to kill before we can check in. What's\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
+                        "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3412,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 7,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e010/c003/p003.md",
+                        "title": "Part 3: A Quiet Day of Decompression & A New Dream on the Boardwalk",
+                        "subtitle": "The Northern Road \u2022 Young Adults, New Worlds",
+                        "era_title": "Young Adults, New Worlds",
+                        "chap_title": "The Northern Road",
+                        "date": "2006-07-26",
+                        "location": "Stanstead, Qu\u00e9bec & Burlington, Vermont",
+                        "excerpt": "The morning after their second trip to Montr\u00e9al, a profound quiet settled in their Stanstead hotel room. The previous two days of city noise, bustling crowds, and the intense social energy of the deli had been\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk",
+                        "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3427,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 8,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e012/c001/p001.md",
+                        "title": "Part 1: The Matchup is Set & The Spoils of Victory",
+                        "subtitle": "A House Divided \u2022 Winter Ice & Gold",
+                        "era_title": "Winter Ice & Gold",
+                        "chap_title": "A House Divided",
+                        "date": "2010-02-26",
+                        "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
+                        "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory",
+                        "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3136,
+                        "reading_minutes": 13
+                    },
+                    {
+                        "stop_num": 9,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e012/c001/p002.md",
+                        "title": "Part 2: The Uniform of Defeat & The Preclearance Predicament",
+                        "subtitle": "A House Divided \u2022 Winter Ice & Gold",
+                        "era_title": "Winter Ice & Gold",
+                        "chap_title": "A House Divided",
+                        "date": "2010-03-01",
+                        "location": "Stanstead & Montr\u00e9al-Trudeau Airport (YUL), Qu\u00e9bec",
+                        "excerpt": "The morning after the overtime golden goal, Alex Miller and Megan Carter woke in their Stanstead hotel room to the sight of two bright red piles of fleece and polyester lying on two chairs. Their sentences. With\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament",
+                        "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 1769,
+                        "reading_minutes": 8
+                    },
+                    {
+                        "stop_num": 10,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e013/c002/p001.md",
+                        "title": "The Peace Arch Crossing & The Peak of the City",
+                        "subtitle": "The Northern Annex \u2022 No Boundaries",
+                        "era_title": "No Boundaries",
+                        "chap_title": "The Northern Annex",
+                        "date": "2010-06-19",
+                        "location": "Peace Arch, Vancouver & Summit Peak, British Columbia",
+                        "excerpt": "The early Saturday morning air was cool and misty as the three of them loaded their weekend bags into their Holt Wayfarer. This trip felt different. Their last journey to Canada had been a high-stakes, emotional\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg",
+                        "url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city",
+                        "arc_url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 1112,
+                        "reading_minutes": 5
+                    },
+                    {
+                        "stop_num": 11,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c003/p001.md",
+                        "title": "The Journey East & The Journey North",
+                        "subtitle": "The Homecoming \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "The Homecoming",
+                        "date": "2010-10-05",
+                        "location": "Lynnwood, Washington to Virginia Beach, Virginia & Stanstead, Qu\u00e9bec",
+                        "excerpt": "The journey to their own wedding began on a grey, drizzly Seattle morning. The Lynnwood apartment was quiet, their bags packed and waiting by the door. The three of them\u2014Alex, Chlo\u00e9, and Megan\u2014took one last look\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north",
+                        "arc_url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2288,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 12,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c004/p001.md",
+                        "title": "Part 1: Les Pr\u00e9paratifs & Special Dances",
+                        "subtitle": "Le Grand Jour (The Big Day) \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "Le Grand Jour (The Big Day)",
+                        "date": "2010-10-08",
+                        "location": "Le Manoir Massawippi, Eastern Townships, Qu\u00e9bec",
+                        "excerpt": "The day of their wedding dawned bright and clear over the Eastern Townships, the surface of Lake Massawippi a glittering sheet of glass. At Le Manoir Massawippi, the atmosphere was a quiet hum of joyful, nervous\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg",
+                        "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances",
+                        "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3786,
+                        "reading_minutes": 16
+                    },
+                    {
+                        "stop_num": 13,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c004/p002.md",
+                        "title": "Part 2: L'Unit\u00e9 Ins\u00e9parable & La Fin de la Soir\u00e9e",
+                        "subtitle": "Le Grand Jour (The Big Day) \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "Le Grand Jour (The Big Day)",
+                        "date": "2010-10-08",
+                        "location": "Le Manoir Massawippi & Stanstead, Qu\u00e9bec",
+                        "excerpt": "Fifteen minutes later, the door to the small, quiet safe room opened. Alex emerged, Chlo\u00e9 on one side and Megan on the other, their presence a silent, unwavering fortress of support. He was calm, the last of the\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e",
+                        "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3330,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 14,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c005/p001.md",
+                        "title": "The Morning After & The Departure",
+                        "subtitle": "A Day in the Townships \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "A Day in the Townships",
+                        "date": "2010-10-09",
+                        "location": "Stanstead, Lake Memphremagog & Montr\u00e9al (YUL), Qu\u00e9bec",
+                        "excerpt": "The morning after their wedding was a picture of quiet, blissful domesticity. The three of them woke up slowly, tangled together in the massive, comfortable king-sized bed at the Leclerc house, the morning sun\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure",
+                        "arc_url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2591,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 15,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e015/c001/p001.md",
+                        "title": "The Boston Showdown & Breakfast with the Enemy",
+                        "subtitle": "The Revenge of the Brawlers \u2022 Black, Gold & Beanies",
+                        "era_title": "Black, Gold & Beanies",
+                        "chap_title": "The Revenge of the Brawlers",
+                        "date": "2011-10-15",
+                        "location": "Boston, Massachusetts & Middletown / Newport, Rhode Island",
+                        "excerpt": "The trip to Southern New England in the fall of 2011 was a nostalgic journey. The week culminated in the ultimate pilgrimage, a high-stakes event that had the entire family buzzing: a trip to the arena in Boston\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
+                        "url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy",
+                        "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2520,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 16,
+                        "kind": "backstage",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "backstage_slug": "books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide",
+                        "title": "Two Beanies and a Toque: Rue Canusa, NEXUS Preclearance & Sixty Years of Cross-Border Family Lore",
+                        "subtitle": "From the Black Boundary Line Across the Library Floor and Banned Koko-Kapsels to the 2010 Overtime Golden Goal, Boston's 2011 Black-and-Gold Payback Parade, and Lake Memphremagog",
+                        "era_title": "Behind the Scenes",
+                        "chap_title": "Beyond Words \u2014 Cultural & Regional Field Guide",
+                        "date": "2011-06-17",
+                        "location": "Stanstead, Qu\u00e9bec \u2022 Derby Line, Vermont \u2022 Montr\u00e9al (YUL) \u2022 Boston, Massachusetts \u2022 Newport, Rhode Island",
+                        "excerpt": "Why do two knit 'beanies' and one Montr\u00e9al Voyageurs 'toque' sit beside three urns overlooking Lake Memphremagog at the end of Beyond Words? Explore the sixty-year cross-border tapestry uniting Rhode Island, Vermont, and the Eastern Townships of Qu\u00e9bec\u2014from Rue Canusa's split-nation library to the legendary 2010 and 2011 championship hockey bets.",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
+                        "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide/",
+                        "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 565,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 17,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c002/p001.md",
+                        "title": "A Much-Needed Breather & Return to Lynnwood",
+                        "subtitle": "A Winter Homecoming \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "A Winter Homecoming",
+                        "date": "2022-12-10",
+                        "location": "Lynnwood, Washington & Stanstead / Sherbrooke, Qu\u00e9bec",
+                        "excerpt": "The weeks after submitting the grant application were a unique form of torture. The intense, focused work had been replaced by an agonizing, nerve-shredding quiet. The burnout from the preceding months was\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood",
+                        "arc_url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 3320,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 18,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e018/c001/p001.md",
+                        "title": "A Quiet Question",
+                        "subtitle": "A Future in the Townships \u2022 The Long Quiet",
+                        "era_title": "The Long Quiet",
+                        "chap_title": "A Future in the Townships",
+                        "date": "2030-08-20",
+                        "location": "Leclerc Residence, Stanstead, Qu\u00e9bec",
+                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Qu\u00e9bec, staying with Chlo\u00e9's cousins, Mathieu\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
+                        "url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question",
+                        "arc_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 695,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 19,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e019/c001/p001.md",
+                        "title": "Part 1: A Conscious Goodbye & The Last Guardian",
+                        "subtitle": "Forever Yours \u2022 The Final Chapter",
+                        "era_title": "The Final Chapter",
+                        "chap_title": "Forever Yours",
+                        "date": "2057-01-24",
+                        "location": "Magog, Eastern Townships, Qu\u00e9bec",
+                        "excerpt": "The winter of 2057 settled over the Eastern Townships of Qu\u00e9bec like a soft, white blanket. In their quiet, accessible home in the small town of Magog, overlooking the frozen expanse of Lake Memphremagog, Alex\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2472,
+                        "reading_minutes": 10
+                    },
+                    {
+                        "stop_num": 20,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e019/c001/p002.md",
+                        "title": "Part 2: A Service for Three",
+                        "subtitle": "Forever Yours \u2022 The Final Chapter",
+                        "era_title": "The Final Chapter",
+                        "chap_title": "Forever Yours",
+                        "date": "2057-02-03",
+                        "location": "Lake Memphremagog, Qu\u00e9bec & The Orchard District",
+                        "excerpt": "The large, sunlit multipurpose room of Le Centre de D\u00e9couverte et de Soin des Cantons-de-l\u2019Est was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 1553,
+                        "reading_minutes": 7
+                    }
+                ]
+            },
+            {
+                "slug": "standing-tall-and-echo-bridge-axon",
+                "series_slug": "alex-chloe",
+                "series_title": "Beyond Words",
+                "backstage_playlist_slug": "alex-chloe-standing-tall-and-echo-bridge-axon",
+                "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
+                "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
+                "subtitle": "1998\u20132030 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Rejecting Pinnacle",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014rising to his feet for the first time in his Quantum Glide standing power chair, scripting custom bilingual wedding vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9 and Megan, and delivering an unforgettable refusal to the insurer that once denied his voice.",
+                "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
+                "part_count": 19,
+                "backstage_count": 1,
+                "stop_count": 20,
+                "word_count": 40896,
+                "reading_minutes": 164,
+                "reading_hours": 2.7,
+                "stops": [
+                    {
+                        "stop_num": 1,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c004/p001.md",
+                        "title": "A Quiet Place in the Chaos & The Training Montage & The Sign",
+                        "subtitle": "Alex as a Teenager \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "Alex as a Teenager",
+                        "date": "1999-04-08",
+                        "location": "Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The weeks following the disastrous movie theater \"date\" and the subsequent fizzle of his \"relationship\" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
+                        "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 2724,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 2,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e005/c001/p001.md",
+                        "title": "A Compatibility Crisis & A Lesson in Virtualization",
+                        "subtitle": "The Virtual Solution \u2022 Juniors, They Are",
+                        "era_title": "Juniors, They Are",
+                        "chap_title": "The Virtual Solution",
+                        "date": "2001-10-15",
+                        "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                        "excerpt": "The fall semester of their junior year presented a new and frustrating technical hurdle for Alex. The school district, in its slow but steady technological march, had mandated that certain AP-level science and\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/juniors-they-are/the-virtual-solution/a-compatibility-crisis-a-lesson-in-virtualization",
+                        "arc_url": "/alex-chloe/juniors-they-are/the-virtual-solution/a-compatibility-crisis-a-lesson-in-virtualization?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 722,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 3,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e006/c002/p001.md",
+                        "title": "The TADA Heard 'Round the Lab & The Missing Semicolon",
+                        "subtitle": "A Quiet Miracle \u2022 Seniors Rule the School",
+                        "era_title": "Seniors Rule the School",
+                        "chap_title": "A Quiet Miracle",
+                        "date": "2002-09-24",
+                        "location": "Northwood High School Computer Lab, Virginia Beach, Virginia",
+                        "excerpt": "The first day of AP Computer Science was a quiet affair. The teacher, Mr. Davies, a man with a genuine passion for technology, had been briefed by the guidance department: he would have a non-verbal student\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/seniors-rule-the-school/a-quiet-miracle/the-tada-heard-round-the-lab-the-missing-semicolon",
+                        "arc_url": "/alex-chloe/seniors-rule-the-school/a-quiet-miracle/the-tada-heard-round-the-lab-the-missing-semicolon?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1413,
+                        "reading_minutes": 6
+                    },
+                    {
+                        "stop_num": 4,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c004/p001.md",
+                        "title": "The Morning Commute & The Breaking Point",
+                        "subtitle": "The Breaking Point \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "The Breaking Point",
+                        "date": "2004-02-23",
+                        "location": "Lisa Court & CCHR Virginia Beach Campus, Virginia",
+                        "excerpt": "The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, a familiar sound heralding an entirely new kind of day. Chlo\u00e9 stirred beside him in their new queen-sized bed, a sleepy murmur escaping her\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point",
+                        "arc_url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 3678,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 5,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c008/p001.md",
+                        "title": "Part 1: A Marathon, Not a Sprint & A Fragile Sanctuary",
+                        "subtitle": "The Long Wait \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "The Long Wait",
+                        "date": "2004-06-08",
+                        "location": "Buckner Boulevard Apartment & CCHR Library, Virginia Beach, Virginia",
+                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
+                        "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 3753,
+                        "reading_minutes": 16
+                    },
+                    {
+                        "stop_num": 6,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e009/c008/p002.md",
+                        "title": "Part 2: The Aftermath & The Approval",
+                        "subtitle": "The Long Wait \u2022 A Fresh Start",
+                        "era_title": "A Fresh Start",
+                        "chap_title": "The Long Wait",
+                        "date": "2004-10-12",
+                        "location": "Buckner Boulevard Apartment, Virginia Beach, Virginia",
+                        "excerpt": "Slowly, the roaring in Alex's ears subsided, replaced by the gentle, steady anchor of Chlo\u00e9's voice. His breathing evened out. The rigid terror gripping his muscles began to loosen. He was back in the CCHR\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
+                        "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1720,
+                        "reading_minutes": 7
+                    },
+                    {
+                        "stop_num": 7,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e010/c001/p001.md",
+                        "title": "Delivery Day & A New Day on Campus",
+                        "subtitle": "Standing Tall \u2022 Young Adults, New Worlds",
+                        "era_title": "Young Adults, New Worlds",
+                        "chap_title": "Standing Tall",
+                        "date": "2005-10-28",
+                        "location": "Buckner Boulevard Apartment & CCHR Campus, Virginia Beach, Virginia",
+                        "excerpt": "The air in Alex and Chlo\u00e9's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
+                        "arc_url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 2858,
+                        "reading_minutes": 12
+                    },
+                    {
+                        "stop_num": 8,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e011/c001/p001.md",
+                        "title": "Part 1: The Launch & The First Adventure",
+                        "subtitle": "The Road West \u2022 Forging a Future",
+                        "era_title": "Forging a Future",
+                        "chap_title": "The Road West",
+                        "date": "2006-08-21",
+                        "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
+                        "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
+                        "arc_url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 3398,
+                        "reading_minutes": 14
+                    },
+                    {
+                        "stop_num": 9,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e011/c002/p001.md",
+                        "title": "The Micro-Test & A Quiet Success",
+                        "subtitle": "The First Ecosystem \u2022 Forging a Future",
+                        "era_title": "Forging a Future",
+                        "chap_title": "The First Ecosystem",
+                        "date": "2006-11-04",
+                        "location": "Cedar Park Apartment, Lynnwood, Washington",
+                        "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
+                        "arc_url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 990,
+                        "reading_minutes": 4
+                    },
+                    {
+                        "stop_num": 10,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e011/c003/p001.md",
+                        "title": "Weekend Warriors & The Long Road to a Dream",
+                        "subtitle": "The Evergreen Project \u2022 Forging a Future",
+                        "era_title": "Forging a Future",
+                        "chap_title": "The Evergreen Project",
+                        "date": "2007-04-14",
+                        "location": "Evergreen Animal Shelter & Lynnwood, Washington",
+                        "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+                        "arc_url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 2759,
+                        "reading_minutes": 12
+                    },
+                    {
+                        "stop_num": 11,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c002/p001.md",
+                        "title": "Part 1: Boots on the Ground & A Brand is Born",
+                        "subtitle": "Operation: Stanstead Wedding \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "Operation: Stanstead Wedding",
+                        "date": "2010-08-28",
+                        "location": "Lynnwood & Seattle, Washington",
+                        "excerpt": "The week following their joyful announcement was a whirlwind of happy, chaotic, and completely overwhelming preliminary planning. The first official \"Wedding Summit\" took place on a Saturday morning, a massive\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born",
+                        "arc_url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 3752,
+                        "reading_minutes": 16
+                    },
+                    {
+                        "stop_num": 12,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e014/c002/p002.md",
+                        "title": "Part 2: The Art Director & The Point of No Return",
+                        "subtitle": "Operation: Stanstead Wedding \u2022 Our Real Beginning",
+                        "era_title": "Our Real Beginning",
+                        "chap_title": "Operation: Stanstead Wedding",
+                        "date": "2010-09-15",
+                        "location": "Cedar Park Apartment, Lynnwood, Washington",
+                        "excerpt": "The three of them sat in their shared office, a quiet, profound sense of accomplishment in the air. The \"Echo Bridge Axon\" project now had a name, a brand, and a functional, elegant system. Alex turned his\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return",
+                        "arc_url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1518,
+                        "reading_minutes": 7
+                    },
+                    {
+                        "stop_num": 13,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c001/p001.md",
+                        "title": "The Leap of Faith & The Grant",
+                        "subtitle": "The Great Focus \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "The Great Focus",
+                        "date": "2022-04-19",
+                        "location": "Lynnwood, Washington",
+                        "excerpt": "The two years after the global pandemic were a period of intense, focused rebuilding. The dream of the Lynnwood Discovery and Care Center was no longer on pause; it was the consuming, central project of their\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant",
+                        "arc_url": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1045,
+                        "reading_minutes": 5
+                    },
+                    {
+                        "stop_num": 14,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c003/p001.md",
+                        "title": "The Call and the Land & From Blueprint to Reality",
+                        "subtitle": "Breaking Ground \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "Breaking Ground",
+                        "date": "2023-03-07",
+                        "location": "Lynnwood, Washington",
+                        "excerpt": "The waiting was the hardest part. Their \"runway fund\" was slowly shrinking, a constant, quiet pressure. They poured their nervous energy into refining their plans, but the fate of their dream rested in the hands\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality",
+                        "arc_url": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1098,
+                        "reading_minutes": 5
+                    },
+                    {
+                        "stop_num": 15,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c005/p001.md",
+                        "title": "A Cross-Platform Future & The First Prototype",
+                        "subtitle": "The New Workshop \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "The New Workshop",
+                        "date": "2023-10-17",
+                        "location": "Lynnwood, Washington",
+                        "excerpt": "The morning after their return from the whirlwind reunion trip to Virginia, the shared office in their Lynnwood apartment was a hive of quiet, focused energy. The elegant white boxes of Alex's new MagnaByte\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype",
+                        "arc_url": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 936,
+                        "reading_minutes": 4
+                    },
+                    {
+                        "stop_num": 16,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c006/p001.md",
+                        "title": "Part 1: A Montage of Progress & A New Horizon",
+                        "subtitle": "From the Ground Up \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "From the Ground Up",
+                        "date": "2024-10-15",
+                        "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
+                        "excerpt": "The year following the groundbreaking was a study in controlled chaos and relentless forward motion. The ten-acre plot in Lynnwood transformed from a quiet, wooded lot into a bustling construction zone, and the\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon",
+                        "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 3546,
+                        "reading_minutes": 15
+                    },
+                    {
+                        "stop_num": 17,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c006/p002.md",
+                        "title": "Part 2: The Rejection & The Rejection Letter",
+                        "subtitle": "From the Ground Up \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "From the Ground Up",
+                        "date": "2028-07-18",
+                        "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
+                        "excerpt": "A few months after Alex\u2019s new \"Quantum Design Studio Pro\" arrived, the three of them were in their shared office at the LDCC, a space now buzzing with the energy of a real, functioning enterprise. The initial\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter",
+                        "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 1070,
+                        "reading_minutes": 5
+                    },
+                    {
+                        "stop_num": 18,
+                        "kind": "backstage",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "backstage_slug": "books/alex-chloe/the-evolution-of-alex-millers-voice-and-echo-bridge-axon",
+                        "title": "Engineering a Voice Without Compromise: From the Monochrome CommuniMate to Echo Bridge Axon",
+                        "subtitle": "How an Insurance Company's Substandard Offer Sparked a Standing Wheelchair Battle, Custom Wedding-Vow Macros, a Cross-Platform Assistive Suite, and Thirty Years of Secret Qu\u00e9b\u00e9cois Mastery",
+                        "era_title": "Behind the Scenes",
+                        "chap_title": "Beyond Words \u2014 Assistive Technology & Character Deep Dive",
+                        "date": "2024-10-15",
+                        "location": "Lynnwood, Washington (Echo Bridge, LLC Workshop at the Lynnwood Discovery and Care Center)",
+                        "excerpt": "For Alex Miller, an AAC device is never mere durable medical equipment\u2014it is his literal voice, dry wit, and bilingual soul. Trace the thirty-year arc connecting his childhood Quantum Communicator, the grueling insurance battle for his standing power chair, the custom KeyScript macros written for his Stanstead wedding vows, the birth of Echo Bridge Axon, and Megan Carter's unforgettable corporate rejection letter to Pinnacle Health Assurance.",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
+                        "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-evolution-of-alex-millers-voice-and-echo-bridge-axon/",
+                        "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 698,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 19,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e017/c007/p001.md",
+                        "title": "An Unexpected Encounter & The Directors\u2019 Work",
+                        "subtitle": "Bridges of Understanding \u2022 A Dream Built",
+                        "era_title": "A Dream Built",
+                        "chap_title": "Bridges of Understanding",
+                        "date": "2029-07-14",
+                        "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
+                        "excerpt": "The early morning sun cast long shadows across the polished floors of the still-empty Lynnwood Discovery and Care Center. In their shared back office, the three founders were reviewing the day\u2019s online ticket\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "url": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work",
+                        "arc_url": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 2523,
+                        "reading_minutes": 11
+                    },
+                    {
+                        "stop_num": 20,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e018/c001/p001.md",
+                        "title": "A Quiet Question",
+                        "subtitle": "A Future in the Townships \u2022 The Long Quiet",
+                        "era_title": "The Long Quiet",
+                        "chap_title": "A Future in the Townships",
+                        "date": "2030-08-20",
+                        "location": "Leclerc Residence, Stanstead, Qu\u00e9bec",
+                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Qu\u00e9bec, staying with Chlo\u00e9's cousins, Mathieu\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
+                        "url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question",
+                        "arc_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question?arc=standing-tall-and-echo-bridge-axon",
+                        "word_count": 695,
+                        "reading_minutes": 3
+                    }
+                ]
+            }
+        ]
     },
     "/alex-chloe": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -708,7 +1947,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A New Beginning",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|8|3"
+        "filePath": "__CHAP_TOC__|8|0"
     },
     "/alex-chloe/a-fresh-start/a-new-beginning/gearing-up-a-new-sanctuary": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -752,7 +1991,13 @@
         "theme": "raggiesoft-books",
         "filePath": "e009/c003/p003.md"
     },
-    "/alex-chloe/a-fresh-start/a-new-beginning/the-morning-commute-the-breaking-point": {
+    "/alex-chloe/a-fresh-start/the-breaking-point": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Breaking Point",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|8|3"
+    },
+    "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Morning Commute & The Breaking Point",
         "theme": "raggiesoft-books",
@@ -944,376 +2189,358 @@
         "theme": "raggiesoft-books",
         "filePath": "e011/c003/p001.md"
     },
-    "/alex-chloe/chapter-4-building-the-foundation": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 4: Building the Foundation",
-        "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|11"
-    },
     "/alex-chloe/winter-ice-gold": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Winter Ice & Gold",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|12"
+        "filePath": "__ERA_TOC__|11"
     },
     "/alex-chloe/winter-ice-gold/a-house-divided": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A House Divided",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|12|0"
+        "filePath": "__CHAP_TOC__|11|0"
     },
     "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Matchup is Set & The Spoils of Victory",
         "theme": "raggiesoft-books",
-        "filePath": "e013/c001/p001.md"
+        "filePath": "e012/c001/p001.md"
     },
     "/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Uniform of Defeat & The Preclearance Predicament",
         "theme": "raggiesoft-books",
-        "filePath": "e013/c001/p002.md"
+        "filePath": "e012/c001/p002.md"
     },
     "/alex-chloe/winter-ice-gold/the-weight-of-care-revisited": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Weight of Care, Revisited",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|12|1"
+        "filePath": "__CHAP_TOC__|11|1"
     },
     "/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Accident & The Hospital Revelation",
         "theme": "raggiesoft-books",
-        "filePath": "e013/c002/p001.md"
+        "filePath": "e012/c002/p001.md"
     },
     "/alex-chloe/no-boundaries": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "No Boundaries",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|13"
+        "filePath": "__ERA_TOC__|12"
     },
     "/alex-chloe/no-boundaries/a-vision-takes-shape": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Vision Takes Shape",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|13|0"
+        "filePath": "__CHAP_TOC__|12|0"
     },
     "/alex-chloe/no-boundaries/a-vision-takes-shape/the-blueprint-of-home-a-border-of-our-own": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Blueprint of Home & A Border of Our Own",
         "theme": "raggiesoft-books",
-        "filePath": "e014/c001/p001.md"
+        "filePath": "e013/c001/p001.md"
     },
     "/alex-chloe/no-boundaries/the-northern-annex": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Northern Annex",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|13|1"
+        "filePath": "__CHAP_TOC__|12|1"
     },
     "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Peace Arch Crossing & The Peak of the City",
         "theme": "raggiesoft-books",
-        "filePath": "e014/c002/p001.md"
+        "filePath": "e013/c002/p001.md"
     },
     "/alex-chloe/our-real-beginning": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Our Real Beginning",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|14"
+        "filePath": "__ERA_TOC__|13"
     },
     "/alex-chloe/our-real-beginning/the-vow-revisited": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Vow, Revisited",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|0"
+        "filePath": "__CHAP_TOC__|13|0"
     },
     "/alex-chloe/our-real-beginning/the-vow-revisited/the-proposition-the-family-announcement": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Proposition & The Family Announcement",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c001/p001.md"
+        "filePath": "e014/c001/p001.md"
     },
     "/alex-chloe/our-real-beginning/operation-stanstead-wedding": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Operation: Stanstead Wedding",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|1"
+        "filePath": "__CHAP_TOC__|13|1"
     },
     "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Boots on the Ground & A Brand is Born",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c002/p001.md"
+        "filePath": "e014/c002/p001.md"
     },
     "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Art Director & The Point of No Return",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c002/p002.md"
+        "filePath": "e014/c002/p002.md"
     },
     "/alex-chloe/our-real-beginning/the-homecoming": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Homecoming",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|2"
+        "filePath": "__CHAP_TOC__|13|2"
     },
     "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Journey East & The Journey North",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c003/p001.md"
+        "filePath": "e014/c003/p001.md"
     },
     "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Le Grand Jour (The Big Day)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|3"
+        "filePath": "__CHAP_TOC__|13|3"
     },
     "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Les Pr\u00e9paratifs & Special Dances",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c004/p001.md"
+        "filePath": "e014/c004/p001.md"
     },
     "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: L'Unit\u00e9 Ins\u00e9parable & La Fin de la Soir\u00e9e",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c004/p002.md"
+        "filePath": "e014/c004/p002.md"
     },
     "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Bonus Scene: A View from Portsmouth",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c004/p003.md"
+        "filePath": "e014/c004/p003.md"
     },
     "/alex-chloe/our-real-beginning/a-day-in-the-townships": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Day in the Townships",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|14|4"
+        "filePath": "__CHAP_TOC__|13|4"
     },
     "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Morning After & The Departure",
         "theme": "raggiesoft-books",
-        "filePath": "e015/c005/p001.md"
+        "filePath": "e014/c005/p001.md"
     },
-    "/alex-chloe/needs-a-name": {
+    "/alex-chloe/black-gold-beanies": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Needs a Name",
+        "title": "Black, Gold & Beanies",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|15"
+        "filePath": "__ERA_TOC__|14"
     },
-    "/alex-chloe/needs-a-name/the-revenge-of-the-brawlers": {
+    "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Revenge of the Brawlers",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|15|0"
+        "filePath": "__CHAP_TOC__|14|0"
     },
-    "/alex-chloe/needs-a-name/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy": {
+    "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Boston Showdown & Breakfast with the Enemy",
         "theme": "raggiesoft-books",
-        "filePath": "e016/c001/p001.md"
+        "filePath": "e015/c001/p001.md"
     },
-    "/alex-chloe/covid": {
+    "/alex-chloe/when-the-world-stopped": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "COVID",
+        "title": "When the World Stopped",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|16"
+        "filePath": "__ERA_TOC__|15"
     },
-    "/alex-chloe/covid/the-great-unraveling": {
+    "/alex-chloe/when-the-world-stopped/the-great-unraveling": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Great Unraveling",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|16|0"
+        "filePath": "__CHAP_TOC__|15|0"
     },
-    "/alex-chloe/covid/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem": {
+    "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The World Shuts Down & The Cross-Country Problem",
         "theme": "raggiesoft-books",
-        "filePath": "e017/c001/p001.md"
+        "filePath": "e016/c001/p001.md"
     },
-    "/alex-chloe/covid/the-great-unraveling/part-2-the-long-road-home-a-full-house": {
+    "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-2-the-long-road-home-a-full-house": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Long Road Home & A Full House",
         "theme": "raggiesoft-books",
-        "filePath": "e017/c001/p002.md"
+        "filePath": "e016/c001/p002.md"
     },
-    "/alex-chloe/covid/the-longest-two-weeks": {
+    "/alex-chloe/when-the-world-stopped/the-longest-two-weeks": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Longest Two Weeks",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|16|1"
+        "filePath": "__CHAP_TOC__|15|1"
     },
-    "/alex-chloe/covid/the-longest-two-weeks/the-first-sign-the-fever-breaks": {
+    "/alex-chloe/when-the-world-stopped/the-longest-two-weeks/the-first-sign-the-fever-breaks": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The First Sign & The Fever Breaks",
         "theme": "raggiesoft-books",
-        "filePath": "e017/c002/p001.md"
+        "filePath": "e016/c002/p001.md"
     },
-    "/alex-chloe/covid/a-world-reopened": {
+    "/alex-chloe/when-the-world-stopped/a-world-reopened": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A World Reopened",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|16|2"
+        "filePath": "__CHAP_TOC__|15|2"
     },
-    "/alex-chloe/covid/a-world-reopened/the-new-normal-the-first-venture-out": {
+    "/alex-chloe/when-the-world-stopped/a-world-reopened/the-new-normal-the-first-venture-out": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The New Normal & The First Venture Out",
         "theme": "raggiesoft-books",
-        "filePath": "e017/c003/p001.md"
+        "filePath": "e016/c003/p001.md"
     },
     "/alex-chloe/a-dream-built": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Dream Built",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|17"
+        "filePath": "__ERA_TOC__|16"
     },
     "/alex-chloe/a-dream-built/the-great-focus": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Great Focus",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|2"
+        "filePath": "__CHAP_TOC__|16|0"
     },
     "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Leap of Faith & The Grant",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c001/p001.md"
+        "filePath": "e017/c001/p001.md"
     },
     "/alex-chloe/a-dream-built/a-winter-homecoming": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Winter Homecoming",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|1"
+        "filePath": "__CHAP_TOC__|16|1"
     },
     "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Much-Needed Breather & Return to Lynnwood",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c002/p001.md"
+        "filePath": "e017/c002/p001.md"
     },
-    "/alex-chloe/a-dream-built/the-great-focus/the-call-and-the-land-from-blueprint-to-reality": {
+    "/alex-chloe/a-dream-built/breaking-ground": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Breaking Ground",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|16|2"
+    },
+    "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Call and the Land & From Blueprint to Reality",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c003/p001.md"
+        "filePath": "e017/c003/p001.md"
     },
     "/alex-chloe/a-dream-built/echoes-and-reunions": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Echoes and Reunions",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|3"
+        "filePath": "__CHAP_TOC__|16|3"
     },
     "/alex-chloe/a-dream-built/echoes-and-reunions/the-20-year-reunion-the-flight-home": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The 20-Year Reunion & The Flight Home",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c004/p001.md"
+        "filePath": "e017/c004/p001.md"
     },
     "/alex-chloe/a-dream-built/the-new-workshop": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The New Workshop",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|4"
+        "filePath": "__CHAP_TOC__|16|4"
     },
     "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Cross-Platform Future & The First Prototype",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c005/p001.md"
+        "filePath": "e017/c005/p001.md"
     },
     "/alex-chloe/a-dream-built/from-the-ground-up": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "From the Ground Up",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|5"
+        "filePath": "__CHAP_TOC__|16|5"
     },
     "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: A Montage of Progress & A New Horizon",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c006/p001.md"
+        "filePath": "e017/c006/p001.md"
     },
     "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Rejection & The Rejection Letter",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c006/p002.md"
+        "filePath": "e017/c006/p002.md"
     },
     "/alex-chloe/a-dream-built/bridges-of-understanding": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Bridges of Understanding",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|17|6"
+        "filePath": "__CHAP_TOC__|16|6"
     },
     "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "An Unexpected Encounter & The Directors\u2019 Work",
         "theme": "raggiesoft-books",
-        "filePath": "e018/c007/p001.md"
+        "filePath": "e017/c007/p001.md"
     },
-    "/alex-chloe/the-long-quiet-working-title": {
+    "/alex-chloe/the-long-quiet": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Long Quiet *(Working Title)*",
+        "title": "The Long Quiet",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|18"
+        "filePath": "__ERA_TOC__|17"
     },
-    "/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships": {
+    "/alex-chloe/the-long-quiet/a-future-in-the-townships": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Future in the Townships",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|18|0"
+        "filePath": "__CHAP_TOC__|17|0"
     },
-    "/alex-chloe/the-long-quiet-working-title/a-future-in-the-townships/a-quiet-question": {
+    "/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "A Quiet Question",
         "theme": "raggiesoft-books",
-        "filePath": "e019/c001/p001.md"
+        "filePath": "e018/c001/p001.md"
     },
     "/alex-chloe/the-final-chapter": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Final Chapter",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|19"
+        "filePath": "__ERA_TOC__|18"
     },
     "/alex-chloe/the-final-chapter/forever-yours": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Forever Yours",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|19|0"
+        "filePath": "__CHAP_TOC__|18|0"
     },
     "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: A Conscious Goodbye & The Last Guardian",
         "theme": "raggiesoft-books",
-        "filePath": "e020/c001/p001.md"
+        "filePath": "e019/c001/p001.md"
     },
     "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: A Service for Three",
         "theme": "raggiesoft-books",
-        "filePath": "e020/c001/p002.md"
-    },
-    "/alex-chloe/book-21-the-turning-point": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Book 21: The Turning Point",
-        "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|20"
-    },
-    "/alex-chloe/book-21-the-turning-point/chapter-1-the-confrontation": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1: The Confrontation",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|20|0"
-    },
-    "/alex-chloe/book-21-the-turning-point/chapter-2-the-turning-of-the-tide": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: The Turning of the Tide",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|20|1"
+        "filePath": "e019/c001/p002.md"
     }
 }
