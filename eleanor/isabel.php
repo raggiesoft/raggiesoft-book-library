@@ -237,6 +237,8 @@ $legacyPartRedirects = [
         => '/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament',
     '/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter'
         => '/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle',
+    '/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-the-presentation-and-the-aftermath'
+        => '/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
