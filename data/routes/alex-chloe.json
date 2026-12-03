@@ -8,38 +8,38 @@
         "sidebar": "raggiesoft-books/sidebar-book",
         "headerMenu": "raggiesoft-books/header-books",
         "footer": "raggiesoft-books/footer-books",
-        "navbarBrandLogo": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/story-crossroads-seal-4way.svg",
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "23.8 MB",
-            "pdf": "27.6 MB",
-            "text_epub": "774 KB",
+            "epub": "26 MB",
+            "pdf": "30.2 MB",
+            "text_epub": "814 KB",
             "text_pdf": "2 MB",
-            "package_7z": "529 KB",
-            "epub_bytes": 24955900,
-            "pdf_bytes": 28955396,
-            "text_epub_bytes": 792456,
-            "text_pdf_bytes": 2049699,
-            "package_7z_bytes": 541631
+            "package_7z": "549 KB",
+            "epub_bytes": 27251909,
+            "pdf_bytes": 31709706,
+            "text_epub_bytes": 833162,
+            "text_pdf_bytes": 2134173,
+            "package_7z_bytes": 562458
         },
-        "illustration_count": 34,
+        "illustration_count": 37,
         "word_stats": {
-            "story_word_count": 298517,
-            "lore_word_count": 5254,
-            "combined_word_count": 303771,
-            "story_page_count": 1086,
-            "combined_page_count": 1105,
-            "reading_hours": 19.9,
-            "reading_minutes": 1194,
-            "novel_equivalent": 3.3,
+            "story_word_count": 309066,
+            "lore_word_count": 5297,
+            "combined_word_count": 314363,
+            "story_page_count": 1124,
+            "combined_page_count": 1143,
+            "reading_hours": 20.6,
+            "reading_minutes": 1236,
+            "novel_equivalent": 3.4,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.3\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
-            "chapter_count": 86,
-            "part_count": 138,
-            "illustration_count": 34,
+            "chapter_count": 92,
+            "part_count": 145,
+            "illustration_count": 37,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -51,15 +51,15 @@
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
                 "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
                 "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, Story Crossroads & Coming Home",
-                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
+                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                "part_count": 22,
+                "part_count": 23,
                 "backstage_count": 1,
-                "stop_count": 23,
-                "word_count": 55435,
-                "reading_minutes": 222,
-                "reading_hours": 3.7,
+                "stop_count": 24,
+                "word_count": 56815,
+                "reading_minutes": 228,
+                "reading_hours": 3.8,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -72,7 +72,7 @@
                         "era_title": "Alex\u2019s Childhood",
                         "chap_title": "The Carter House",
                         "date": "1987-07-13",
-                        "location": "Carter Residence, Middletown, Rhode Island",
+                        "location": "Carter Residence, Virginia Beach, Virginia",
                         "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
@@ -91,7 +91,7 @@
                         "era_title": "Alex\u2019s Childhood",
                         "chap_title": "Elementary School",
                         "date": "1990-09-04",
-                        "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                        "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                         "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                         "url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
@@ -101,6 +101,25 @@
                     },
                     {
                         "stop_num": 3,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c002/p002.md",
+                        "title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
+                        "subtitle": "Elementary School \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "Elementary School",
+                        "date": "1992-11-12",
+                        "location": "Carter Residence, Virginia Beach, Virginia",
+                        "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                        "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 1360,
+                        "reading_minutes": 6
+                    },
+                    {
+                        "stop_num": 4,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -119,7 +138,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 4,
+                        "stop_num": 5,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -138,7 +157,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 5,
+                        "stop_num": 6,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -157,7 +176,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 6,
+                        "stop_num": 7,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -176,7 +195,7 @@
                         "reading_minutes": 15
                     },
                     {
-                        "stop_num": 7,
+                        "stop_num": 8,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -195,7 +214,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 8,
+                        "stop_num": 9,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -214,7 +233,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 9,
+                        "stop_num": 10,
                         "kind": "backstage",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -233,7 +252,7 @@
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 10,
+                        "stop_num": 11,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -252,7 +271,7 @@
                         "reading_minutes": 15
                     },
                     {
-                        "stop_num": 11,
+                        "stop_num": 12,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -267,11 +286,11 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
                         "arc_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 706,
+                        "word_count": 726,
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 12,
+                        "stop_num": 13,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -290,7 +309,7 @@
                         "reading_minutes": 12
                     },
                     {
-                        "stop_num": 13,
+                        "stop_num": 14,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -309,7 +328,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 14,
+                        "stop_num": 15,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -328,7 +347,7 @@
                         "reading_minutes": 6
                     },
                     {
-                        "stop_num": 15,
+                        "stop_num": 16,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -347,7 +366,7 @@
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 16,
+                        "stop_num": 17,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -366,7 +385,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 17,
+                        "stop_num": 18,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -385,7 +404,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 18,
+                        "stop_num": 19,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -404,7 +423,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 19,
+                        "stop_num": 20,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -423,7 +442,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 20,
+                        "stop_num": 21,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -442,7 +461,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 21,
+                        "stop_num": 22,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -461,7 +480,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 22,
+                        "stop_num": 23,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -480,7 +499,7 @@
                         "reading_minutes": 16
                     },
                     {
-                        "stop_num": 23,
+                        "stop_num": 24,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -1363,30 +1382,60 @@
                 "id": "senior-college-fork-2002",
                 "trigger_part": "e006/c003/p001.md",
                 "trigger_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-                "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach",
-                "title": "The 'What's Next?' Meeting: Keep the Team Together in Tidewater or Try Two Years Across a Continent?",
-                "prompt": "All four parents have just laid out a practical two-step college plan that sends Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Inside Chlo\u00e9's canvas backpack sits a folded set of brochures for Virginia Dominion University in Norfolk\u2014twenty minutes down the interstate, where cousin Megan is already an upperclassman.",
+                "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
+                "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
+                "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
                 "required_choices": [],
                 "options": [
                     {
+                        "id": "chloe-stays-at-cchr-together",
+                        "crossroads_id": "senior-college-fork-2002",
+                        "label": "Stubbornly Inseparable: Chlo\u00e9 Refuses to Leave & Enrolls Beside Alex at CCHR",
+                        "subtitle": "Refuse any campus separation flat-out\u2014enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+                        "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                        "entry_url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+                        "required_choices": {
+                            "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                        },
+                        "part_count": 3,
+                        "word_count": 4711,
+                        "reading_minutes": 19,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
+                    },
+                    {
+                        "id": "both-enroll-at-vdu-together",
+                        "crossroads_id": "senior-college-fork-2002",
+                        "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+                        "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption\u2014with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chlo\u00e9 taking turns driving.",
+                        "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                        "entry_url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+                        "required_choices": {
+                            "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                        },
+                        "part_count": 3,
+                        "word_count": 4621,
+                        "reading_minutes": 19,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
+                    },
+                    {
                         "id": "virginia-dominion-trio",
                         "crossroads_id": "senior-college-fork-2002",
-                        "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-                        "subtitle": "Pull the Virginia Dominion University brochures from Chlo\u00e9's backpack right now\u2014enrolling Chlo\u00e9 in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+                        "label": "Tidewater Split-Campus Trio: Chlo\u00e9 at VDU (Megan Driving) & Alex at CCHR",
+                        "subtitle": "Keep Chlo\u00e9 on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR\u2014with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chlo\u00e9 to VDU.",
                         "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
                         "entry_url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
                         "required_choices": {
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
                         "part_count": 3,
-                        "word_count": 4983,
-                        "reading_minutes": 20,
+                        "word_count": 5212,
+                        "reading_minutes": 21,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
                     {
                         "id": "two-coast-plan-mainline",
                         "crossroads_id": "senior-college-fork-2002",
-                        "label": "Accept the Two-Year Plan: Chlo\u00e9 to Seattle, Alex at CCHR",
+                        "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
                         "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                         "entry_part": "e006/c004/p001.md",
                         "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
@@ -1487,7 +1536,7 @@
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
                         "part_count": 12,
-                        "word_count": 34281,
+                        "word_count": 34400,
                         "reading_minutes": 138,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                     }
@@ -1538,7 +1587,7 @@
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
                         "part_count": 33,
-                        "word_count": 78006,
+                        "word_count": 78071,
                         "reading_minutes": 313,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                     }
@@ -1564,7 +1613,7 @@
                             "golden-goal-bet-2010": "canada-golden-goal-mainline"
                         },
                         "part_count": 25,
-                        "word_count": 52930,
+                        "word_count": 52928,
                         "reading_minutes": 212,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
                     },
@@ -1668,8 +1717,8 @@
                 ]
             }
         ],
-        "story_crossroads_logo": "/raggiesoft-books/images/logos/story-crossroads-logo-2way-512.png",
-        "story_crossroads_seal": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg"
+        "story_crossroads_logo": "/raggiesoft-books/images/logos/story-crossroads-logo-4way-512.png",
+        "story_crossroads_seal": "/raggiesoft-books/images/logos/story-crossroads-seal-4way.svg"
     },
     "/alex-chloe": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -1721,14 +1770,22 @@
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md",
         "prevUrl": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
-        "nextUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix"
+        "nextUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s"
     },
-    "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix": {
+    "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
+        "title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p002.md",
         "prevUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
+        "nextUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix"
+    },
+    "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Grand Prix",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p003.md",
+        "prevUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
         "nextUrl": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-1-the-dare-and-the-setup-the-fizzle"
     },
     "/alex-chloe/alex-s-childhood/a-date-with-jennifer": {
@@ -1742,7 +1799,7 @@
         "title": "Part 1: The Dare and The Setup & The Fizzle",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md",
-        "prevUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
+        "prevUrl": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
         "nextUrl": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school"
     },
     "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school": {
@@ -2138,30 +2195,60 @@
             "id": "senior-college-fork-2002",
             "trigger_part": "e006/c003/p001.md",
             "trigger_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-            "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach",
-            "title": "The 'What's Next?' Meeting: Keep the Team Together in Tidewater or Try Two Years Across a Continent?",
-            "prompt": "All four parents have just laid out a practical two-step college plan that sends Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Inside Chlo\u00e9's canvas backpack sits a folded set of brochures for Virginia Dominion University in Norfolk\u2014twenty minutes down the interstate, where cousin Megan is already an upperclassman.",
+            "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
+            "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
+            "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
             "required_choices": [],
             "options": [
                 {
+                    "id": "chloe-stays-at-cchr-together",
+                    "crossroads_id": "senior-college-fork-2002",
+                    "label": "Stubbornly Inseparable: Chlo\u00e9 Refuses to Leave & Enrolls Beside Alex at CCHR",
+                    "subtitle": "Refuse any campus separation flat-out\u2014enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+                    "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                    "entry_url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    },
+                    "part_count": 3,
+                    "word_count": 4711,
+                    "reading_minutes": 19,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
+                },
+                {
+                    "id": "both-enroll-at-vdu-together",
+                    "crossroads_id": "senior-college-fork-2002",
+                    "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+                    "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption\u2014with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chlo\u00e9 taking turns driving.",
+                    "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                    "entry_url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    },
+                    "part_count": 3,
+                    "word_count": 4621,
+                    "reading_minutes": 19,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
+                },
+                {
                     "id": "virginia-dominion-trio",
                     "crossroads_id": "senior-college-fork-2002",
-                    "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-                    "subtitle": "Pull the Virginia Dominion University brochures from Chlo\u00e9's backpack right now\u2014enrolling Chlo\u00e9 in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+                    "label": "Tidewater Split-Campus Trio: Chlo\u00e9 at VDU (Megan Driving) & Alex at CCHR",
+                    "subtitle": "Keep Chlo\u00e9 on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR\u2014with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chlo\u00e9 to VDU.",
                     "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
                     "entry_url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
                     "required_choices": {
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 3,
-                    "word_count": 4983,
-                    "reading_minutes": 20,
+                    "word_count": 5212,
+                    "reading_minutes": 21,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
                 {
                     "id": "two-coast-plan-mainline",
                     "crossroads_id": "senior-college-fork-2002",
-                    "label": "Accept the Two-Year Plan: Chlo\u00e9 to Seattle, Alex at CCHR",
+                    "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
                     "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                     "entry_part": "e006/c004/p001.md",
                     "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
@@ -2415,7 +2502,7 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
                     "part_count": 12,
-                    "word_count": 34281,
+                    "word_count": 34400,
                     "reading_minutes": 138,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
@@ -2682,7 +2769,7 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 33,
-                    "word_count": 78006,
+                    "word_count": 78071,
                     "reading_minutes": 313,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
@@ -3225,11 +3312,12 @@
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
+            "chloe-stays-at-cchr-together": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
             "accept-sarah-cchr-anchor": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp",
             "megan-intercepts-vera": "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary/paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
             "return-virginia-2004-mainline": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval"
         },
-        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp",
+        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day"
     },
     "/alex-chloe/young-adults-new-worlds/the-final-semester": {
@@ -3372,12 +3460,14 @@
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
+            "chloe-stays-at-cchr-together": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
+            "both-enroll-at-vdu-together": "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement",
             "virginia-dominion-trio": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia",
             "accept-sarah-cchr-anchor": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
             "megan-intercepts-vera": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
             "return-virginia-2004-mainline": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm"
         },
-        "prevUrl": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia",
+        "prevUrl": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
         "nextUrl": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home"
     },
     "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home": {
@@ -3458,6 +3548,8 @@
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
+            "chloe-stays-at-cchr-together": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+            "both-enroll-at-vdu-together": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "virginia-dominion-trio": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "accept-sarah-cchr-anchor": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "megan-intercepts-vera": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
@@ -3486,7 +3578,7 @@
                         "golden-goal-bet-2010": "canada-golden-goal-mainline"
                     },
                     "part_count": 25,
-                    "word_count": 52930,
+                    "word_count": 52928,
                     "reading_minutes": 212,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
                 },
@@ -4260,6 +4352,180 @@
         },
         "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
         "noNext": true
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Seniors Rule the School",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|chloe-stays-at-cchr-together|0",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Not One Mile Apart & Our Virginia Pact",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|chloe-stays-at-cchr-together|0|0",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Refusing the Separation & Sticking Together No Matter What",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+        },
+        "prevUrl": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
+        "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Side by Side at CCHR",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|chloe-stays-at-cchr-together|1",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "That Seat Is Taken, Kempsville Lunches & Our Courthouse Pact",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|chloe-stays-at-cchr-together|1|0",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "That Seat Is Taken, Sarah's Study Table & Our Practical Covenant",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/chloe-stays-at-cchr-together/e008/c001/p001.md",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+        },
+        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+        "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Buckner Boulevard & Fighting for Standing Tall",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|chloe-stays-at-cchr-together|2",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Paper Armor, Buckner Boulevard & The Silver Wayfarer",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|chloe-stays-at-cchr-together|2|0",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Crushed on Paper, Buckner Boulevard & Rolling Up the Ramp",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/chloe-stays-at-cchr-together/e009/c008/p001.md",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+        },
+        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant",
+        "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Seniors Rule the School",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|both-enroll-at-vdu-together|0",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Admirals on Lisa Court & Carefree Puget Sound",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|both-enroll-at-vdu-together|0|0",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Both Enrolling at VDU, The OEA Exemption & Carefree Puget Sound",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "both-enroll-at-vdu-together"
+        },
+        "prevUrl": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
+        "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Admirals on Hampton Boulevard",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|both-enroll-at-vdu-together|1",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The OEA Hangtag, Taking Turns at the Wheel & Our Courthouse Pact",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|both-enroll-at-vdu-together|1|0",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/both-enroll-at-vdu-together/e008/c001/p001.md",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "both-enroll-at-vdu-together"
+        },
+        "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+        "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Standing Tall at VDU & Bound for Cascadia",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|both-enroll-at-vdu-together|2",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Silver Wayfarer, Quantum Glide & Twin VDU Degrees",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|both-enroll-at-vdu-together|2|0",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Silver Wayfarer, First Standing Hug & VDU Commencement",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/both-enroll-at-vdu-together/e010/c001/p001.md",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "both-enroll-at-vdu-together"
+        },
+        "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant",
+        "nextUrl": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure"
     },
     "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact": {
         "view": "pages/raggiesoft-books/books/viewer",
