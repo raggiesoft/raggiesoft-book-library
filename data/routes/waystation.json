@@ -12,33 +12,33 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "23.9 MB",
-            "pdf": "22.3 MB",
-            "text_epub": "483 KB",
-            "text_pdf": "1.1 MB",
-            "package_7z": "254 KB",
-            "epub_bytes": 25084082,
-            "pdf_bytes": 23335048,
-            "text_epub_bytes": 495075,
-            "text_pdf_bytes": 1164183,
-            "package_7z_bytes": 260150
+            "epub": "24 MB",
+            "pdf": "22.4 MB",
+            "text_epub": "523 KB",
+            "text_pdf": "1.2 MB",
+            "package_7z": "282 KB",
+            "epub_bytes": 25124932,
+            "pdf_bytes": 23443728,
+            "text_epub_bytes": 535924,
+            "text_pdf_bytes": 1272903,
+            "package_7z_bytes": 288912
         },
         "illustration_count": 84,
         "word_stats": {
-            "story_word_count": 139758,
-            "lore_word_count": 14294,
-            "combined_word_count": 154052,
-            "story_page_count": 508,
-            "combined_page_count": 560,
-            "reading_hours": 9.3,
-            "reading_minutes": 559,
-            "novel_equivalent": 1.6,
+            "story_word_count": 154776,
+            "lore_word_count": 14950,
+            "combined_word_count": 169726,
+            "story_page_count": 563,
+            "combined_page_count": 617,
+            "reading_hours": 10.3,
+            "reading_minutes": 619,
+            "novel_equivalent": 1.7,
             "scale_category": "Epic Full-Length Novel",
             "scale_badge": "Epic Novel",
-            "benchmark_note": "1.6\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
+            "benchmark_note": "1.7\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
             "era_count": 3,
-            "chapter_count": 36,
-            "part_count": 115,
+            "chapter_count": 44,
+            "part_count": 127,
             "illustration_count": 84,
             "story_arc_count": 0
         },
@@ -1438,6 +1438,150 @@
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-1-the-one-story-house-and-the-weekend-sofa-bed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: The One-Story House and the Weekend Sofa Bed",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-1-the-one-story-house-and-the-weekend-sofa-bed/blue-grid-paper-three-wooden-porch-steps-and-the-downstairs-sofa-bed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Blue Grid Paper, Three Wooden Porch Steps, and the Downstairs Sofa Bed",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md",
+        "noPrev": true,
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-1-runway-lights-in-white-fog-and-holding-on-under-the-plaid-blanket"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 2: Fog on Afton Mountain and the Oak Courthouse Rail",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|1"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-1-runway-lights-in-white-fog-and-holding-on-under-the-plaid-blanket": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Runway Lights in White Fog and Holding On Under the Plaid Blanket",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-1-the-one-story-house-and-the-weekend-sofa-bed/blue-grid-paper-three-wooden-porch-steps-and-the-downstairs-sofa-bed",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-2-chesapeake-juvenile-court-and-cardboard-boxes-from-the-ranch-house"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-2-chesapeake-juvenile-court-and-cardboard-boxes-from-the-ranch-house": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Chesapeake Juvenile Court and Cardboard Boxes From the Ranch House",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p002.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-1-runway-lights-in-white-fog-and-holding-on-under-the-plaid-blanket",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-1-orange-permit-cards-frost-line-piers-and-one-inch-in-twelve"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 3: Building Permits, Concrete Piers, and One-in-Twelve",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|2"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-1-orange-permit-cards-frost-line-piers-and-one-inch-in-twelve": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Orange Permit Cards, Frost-Line Piers, and One Inch in Twelve",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-2-fog-on-afton-mountain-and-the-oak-courthouse-rail/part-2-chesapeake-juvenile-court-and-cardboard-boxes-from-the-ranch-house",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-2-lever-handles-stud-bolted-oak-and-keeping-the-sofa-bed"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-2-lever-handles-stud-bolted-oak-and-keeping-the-sofa-bed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Lever Handles, Stud-Bolted Oak, and Keeping the Sofa Bed",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p002.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-1-orange-permit-cards-frost-line-piers-and-one-inch-in-twelve",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-4-empty-patio-chairs-and-grandpa-s-promise/rain-on-the-patio-glass-and-never-even-at-legal-age"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-4-empty-patio-chairs-and-grandpa-s-promise": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Empty Patio Chairs and Grandpa's Promise",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|3"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-4-empty-patio-chairs-and-grandpa-s-promise/rain-on-the-patio-glass-and-never-even-at-legal-age": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Rain on the Patio Glass and Never Even at Legal Age",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c004/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-3-building-permits-concrete-piers-and-one-in-twelve/part-2-lever-handles-stud-bolted-oak-and-keeping-the-sofa-bed",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-5-hospital-plaster-plaid-wool-and-refusing-to-go-upstairs/purple-fiberglass-casts-carrying-my-pillow-downstairs-and-turning-off-the-static"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-5-hospital-plaster-plaid-wool-and-refusing-to-go-upstairs": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Hospital Plaster, Plaid Wool, and Refusing to Go Upstairs",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|4"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-5-hospital-plaster-plaid-wool-and-refusing-to-go-upstairs/purple-fiberglass-casts-carrying-my-pillow-downstairs-and-turning-off-the-static": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Purple Fiberglass Casts, Carrying My Pillow Downstairs, and Turning Off the Static",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c005/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-4-empty-patio-chairs-and-grandpa-s-promise/rain-on-the-patio-glass-and-never-even-at-legal-age",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-1-forty-four-cast-days-and-straight-a-s-on-graph-paper"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Seat-Time Rules and Saturday Micrometer Tips",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|5"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-1-forty-four-cast-days-and-straight-a-s-on-graph-paper": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Forty-Four Cast Days and Straight A's on Graph Paper",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c006/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-5-hospital-plaster-plaid-wool-and-refusing-to-go-upstairs/purple-fiberglass-casts-carrying-my-pillow-downstairs-and-turning-off-the-static",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-2-upside-down-ferrules-micrometer-jaws-and-holding-hands-to-the-mall"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-2-upside-down-ferrules-micrometer-jaws-and-holding-hands-to-the-mall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Upside-Down Ferrules, Micrometer Jaws, and Holding Hands to the Mall",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c006/p002.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-1-forty-four-cast-days-and-straight-a-s-on-graph-paper",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-7-five-feet-flat-on-the-white-doorframe/sixty-inches-on-the-kitchen-trim-and-learning-grandpa-s-craft"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-7-five-feet-flat-on-the-white-doorframe": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Five Feet Flat on the White Doorframe",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|6"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-7-five-feet-flat-on-the-white-doorframe/sixty-inches-on-the-kitchen-trim-and-learning-grandpa-s-craft": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Sixty Inches on the Kitchen Trim and Learning Grandpa's Craft",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c007/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-6-seat-time-rules-and-saturday-micrometer-tips/part-2-upside-down-ferrules-micrometer-jaws-and-holding-hands-to-the-mall",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-1-half-an-inch-past-my-pencil-line-and-tucking-beneath-her-collarbone"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 8: Passing Five-Foot-Seven and Four Flat Blocks",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|7"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-1-half-an-inch-past-my-pencil-line-and-tucking-beneath-her-collarbone": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Half an Inch Past My Pencil Line and Tucking Beneath Her Collarbone",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c008/p001.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-7-five-feet-flat-on-the-white-doorframe/sixty-inches-on-the-kitchen-trim-and-learning-grandpa-s-craft",
+        "nextUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-2-quantum-os-98-clean-lungs-and-mapping-four-flat-blocks"
+    },
+    "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-2-quantum-os-98-clean-lungs-and-mapping-four-flat-blocks": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Quantum OS 98, Clean Lungs, and Mapping Four Flat Blocks",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c008/p002.md",
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-1-half-an-inch-past-my-pencil-line-and-tucking-beneath-her-collarbone",
+        "nextUrl": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-polished-crutch-tips-cinnamon-oatmeal-and-four-flat-blocks-to-work"
+    },
     "/waystation/book-two-tidewater-and-studio-205": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Book Two: Tidewater and Studio 205",
@@ -1455,7 +1599,7 @@
         "title": "Part 1: Polished Crutch Tips, Cinnamon Oatmeal, and Four Flat Blocks to Work",
         "theme": "raggiesoft-books",
         "filePath": "e002/c001/p001.md",
-        "noPrev": true,
+        "prevUrl": "/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-8-passing-five-foot-seven-and-four-flat-blocks/part-2-quantum-os-98-clean-lungs-and-mapping-four-flat-blocks",
         "nextUrl": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything"
     },
     "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything": {
