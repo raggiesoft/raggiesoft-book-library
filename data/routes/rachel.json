@@ -12,33 +12,33 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "78.2 MB",
+            "epub": "78.3 MB",
             "pdf": "83.1 MB",
             "text_epub": "1.2 MB",
-            "text_pdf": "3.3 MB",
-            "package_7z": "854 KB",
-            "epub_bytes": 82042352,
-            "pdf_bytes": 87089620,
-            "text_epub_bytes": 1266181,
-            "text_pdf_bytes": 3494137,
-            "package_7z_bytes": 874173
+            "text_pdf": "3.4 MB",
+            "package_7z": "862 KB",
+            "epub_bytes": 82064582,
+            "pdf_bytes": 87133112,
+            "text_epub_bytes": 1288349,
+            "text_pdf_bytes": 3536464,
+            "package_7z_bytes": 882891
         },
         "illustration_count": 137,
         "word_stats": {
-            "story_word_count": 524662,
+            "story_word_count": 528826,
             "lore_word_count": 93472,
-            "combined_word_count": 618134,
-            "story_page_count": 1908,
-            "combined_page_count": 2248,
-            "reading_hours": 35,
-            "reading_minutes": 2099,
-            "novel_equivalent": 5.8,
+            "combined_word_count": 622298,
+            "story_page_count": 1923,
+            "combined_page_count": 2263,
+            "reading_hours": 35.3,
+            "reading_minutes": 2115,
+            "novel_equivalent": 5.9,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "5.8\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
+            "benchmark_note": "5.9\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
             "era_count": 26,
-            "chapter_count": 118,
-            "part_count": 232,
+            "chapter_count": 120,
+            "part_count": 237,
             "illustration_count": 137,
             "story_arc_count": 2
         },
@@ -57,8 +57,8 @@
                 "part_count": 15,
                 "backstage_count": 4,
                 "stop_count": 19,
-                "word_count": 28736,
-                "reading_minutes": 115,
+                "word_count": 28903,
+                "reading_minutes": 116,
                 "reading_hours": 1.9,
                 "stops": [
                     {
@@ -210,7 +210,7 @@
                         "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
                         "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
                         "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 1281,
+                        "word_count": 1448,
                         "reading_minutes": 6
                     },
                     {
@@ -438,7 +438,7 @@
                 "part_count": 15,
                 "backstage_count": 0,
                 "stop_count": 15,
-                "word_count": 20952,
+                "word_count": 20951,
                 "reading_minutes": 84,
                 "reading_hours": 1.4,
                 "stops": [
@@ -458,7 +458,7 @@
                         "image": "/raggiesoft-books/images/scenes/rachel/b021/feb_2016_saacurc_cpi_steep_hill_rachel_struggling_push.jpg",
                         "url": "/rachel/the-mountain-conference-saacurc-2016/the-bear-the-bug-and-the-forger/part-1-friday-arrival-struggling-up-the-steep-hills-of-cpi-two-queen-beds-at-the-hotel-at-poly",
                         "arc_url": "/rachel/the-mountain-conference-saacurc-2016/the-bear-the-bug-and-the-forger/part-1-friday-arrival-struggling-up-the-steep-hills-of-cpi-two-queen-beds-at-the-hotel-at-poly?arc=open-roads-and-mountain-conferences",
-                        "word_count": 2622,
+                        "word_count": 2621,
                         "reading_minutes": 11
                     },
                     {
@@ -765,10 +765,55 @@
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
                         },
-                        "part_count": 35,
-                        "word_count": 78548,
-                        "reading_minutes": 315,
+                        "part_count": 32,
+                        "word_count": 75447,
+                        "reading_minutes": 302,
                         "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "roper-phone-number-2004",
+                "trigger_part": "e014/c001/p001.md",
+                "trigger_url": "/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line",
+                "kicker": "Story Crossroads \u2022 Thursday, September 2, 2004, 9:00 PM \u2014 CCHR Roper Performing Arts Center, Downtown Norfolk",
+                "title": "The Pen & The Minivan Offer: Keep Your Number Private Out of Respect for Ashley, or Trade Numbers?",
+                "prompt": "As the credits roll on Celsius 9/11 and the house lights come up inside the Roper Performing Arts Center, Robyn Peterson nudges her daughter forward and Delores pulls a pen from her purse asking solo nineteen-year-old Michael for his phone number\u2014followed by Robyn offering a minivan ride toward the Midtown Tunnel. Having just spent the entire summer living together with Ashley Raybourn in Unit A5 before she left a week ago for Shenandoah Valley University, does Michael politely decline giving out his number out of unspoken respect for Ashley and catch CVTA Route 2 home, or trade numbers and climb into the minivan?",
+                "required_choices": {
+                    "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+                },
+                "options": [
+                    {
+                        "id": "decline-delores-roper-2004",
+                        "crossroads_id": "roper-phone-number-2004",
+                        "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
+                        "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Unit A5 and Ashley's anchor intact, flying west at Jessica's holiday invitation with Ashley's blessing, and meeting Kristin on Route 212A.",
+                        "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
+                        "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
+                        "required_choices": {
+                            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "decline-delores-roper-2004"
+                        },
+                        "part_count": 2,
+                        "word_count": 1949,
+                        "reading_minutes": 8,
+                        "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                    },
+                    {
+                        "id": "trade-numbers-roper-2004",
+                        "crossroads_id": "roper-phone-number-2004",
+                        "label": "Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel",
+                        "subtitle": "Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs\u2014leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.",
+                        "entry_part": "e014/c001/p002.md",
+                        "entry_url": "/rachel/delores/the-quiet-void/part-2-the-midtown-transfer",
+                        "required_choices": {
+                            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004"
+                        },
+                        "part_count": 3,
+                        "word_count": 3101,
+                        "reading_minutes": 13,
+                        "image": "/raggiesoft-books/images/scenes/rachel/b014/greenway_court_delores_first_hug_2004.jpg"
                     }
                 ]
             },
@@ -780,7 +825,8 @@
                 "title": "The Naked Kitchen Ambush: Pull Guardian Rank Right Now or Hold the Peace Through Dinner?",
                 "prompt": "Eleven weeks into nineteen-year-old Michael's relationship with Delores, she walks into the Portsmouth apartment kitchen naked from the waist up ten feet from visiting Jessica and seventeen-year-old minor Rachel. Feeling Rachel tremble against Michael's arm, does Jessica pull rank immediately as Rachel's guardian\u2014packing all three siblings out of Portsmouth and flying Michael west to Washington\u2014or defuse the stove with calm safety logic and leave the door open for later?",
                 "required_choices": {
-                    "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+                    "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                    "roper-phone-number-2004": "trade-numbers-roper-2004"
                 },
                 "options": [
                     {
@@ -792,6 +838,7 @@
                         "entry_url": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-1-guardian-rank-the-portsmouth-exit",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
                         },
                         "part_count": 2,
@@ -802,17 +849,69 @@
                     {
                         "id": "endure-thanksgiving-2004",
                         "crossroads_id": "portsmouth-thanksgiving-2004",
-                        "label": "Critique Thermal Safety, Endure Dinner & Set Up a Future Lifeline",
-                        "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner\u2014and when December's solo Christmas flight collapses, teach Michael the five-foot-seven Rachel hoodie-size tripwire.",
+                        "label": "Critique Thermal Safety, Endure Dinner & Slip Emergency Airport-Hotel Cash",
+                        "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner, and tuck two hundred dollars in emergency hotel-and-bus cash into Michael's bag ahead of December.",
                         "entry_part": "e014/c003/p002.md",
                         "entry_url": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
                         },
+                        "part_count": 1,
+                        "word_count": 1208,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "portsmouth-christmas-flight-2004",
+                "trigger_part": "e014/c003/p002.md",
+                "trigger_url": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+                "kicker": "Story Crossroads \u2022 Monday, December 20, 2004, 6:15 PM \u2014 Portsmouth, Virginia",
+                "title": "Thirty Minutes Before the Last Weekday Route 85: Beg Jessica for a One-Way Ticket or Cancel Christmas?",
+                "prompt": "Fifteen weeks into dating Delores\u2014not yet trapped beneath years of isolation\u2014she spends Saturday, Sunday, and Monday raging that if nineteen-year-old Michael boards Jessica's paid Christmas flight to see his sisters without her, he shouldn't bother coming back. Standing two blocks down the freezing Portsmouth sidewalk at 6:15 PM on Monday evening\u2014thirty minutes before weekday-only CVTA Route 85 runs its final 6:45 PM trip of the night\u2014does Michael draw the line over his sisters, beg Jessica for a one-way ticket, and ride five buses to an airport hotel on Military Highway, or fold to keep the peace?",
+                "required_choices": {
+                    "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                    "roper-phone-number-2004": "trade-numbers-roper-2004",
+                    "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
+                },
+                "options": [
+                    {
+                        "id": "one-way-christmas-flight-2004",
+                        "crossroads_id": "portsmouth-christmas-flight-2004",
+                        "label": "Draw the Line Over Your Sisters, Ask for a One-Way Ticket & Catch the 6:45 PM Route 85",
+                        "subtitle": "Refuse to let anyone cut you off from Jessica and Rachel\u2014catching the last 6:45 PM Route 85 to Churchland Square's 7:00 PM Route 47, the 7:30 PM Route 45 to Norfolk, the 8:20 PM Route 20 to Glenrock Mall, and the 8:45 PM Route 15 to the Leisure Inn Norfolk Airport for Tuesday morning's shuttle to ORF.",
+                        "entry_part": "paths/one-way-christmas-flight-2004/e014/c003/p001.md",
+                        "entry_url": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-1-one-way-ticket-the-last-route-85-five-buses-to-military-highway",
+                        "required_choices": {
+                            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
+                            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
+                        },
                         "part_count": 2,
-                        "word_count": 2015,
-                        "reading_minutes": 9,
+                        "word_count": 1805,
+                        "reading_minutes": 8,
+                        "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                    },
+                    {
+                        "id": "cancel-christmas-flight-2004",
+                        "crossroads_id": "portsmouth-christmas-flight-2004",
+                        "label": "Cancel the Christmas Trip to Keep the Peace & Memorize the Hoodie Lifeline",
+                        "subtitle": "Worn down after seventy-two hours of slammed doors five days before Christmas, let the final 6:45 PM bus pass and walk back inside carrying AtlasQuest Find Me and Jessica's sixteen-word hoodie code.",
+                        "entry_part": "e014/c003/p003.md",
+                        "entry_url": "/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
+                        "required_choices": {
+                            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
+                            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
+                        },
+                        "part_count": 2,
+                        "word_count": 1050,
+                        "reading_minutes": 5,
                         "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                     }
                 ]
@@ -826,7 +925,9 @@
                 "prompt": "Staying in a cheap roadside motel off West Main Road while visiting Grandma Helen and Uncle Eddie in Newport\u2014with Delores holding both Pathfinder return tickets in her purse\u2014twenty-year-old Michael types out the innocent-looking emergency text Jessica taught him: asking what size winter hoodie five-foot-seven Rachel wears. With Delores ten steps from the door, does Michael press Send so Jessica flies to Rhode Island in person, or tap Clear?",
                 "required_choices": {
                     "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
-                    "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
+                    "roper-phone-number-2004": "trade-numbers-roper-2004",
+                    "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                    "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
                 },
                 "options": [
                     {
@@ -838,7 +939,9 @@
                         "entry_url": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-1-five-foot-seven-alarm-bells-the-middletown-separation",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "coded-hoodie-christmas-2005"
                         },
                         "part_count": 3,
@@ -855,7 +958,9 @@
                         "entry_url": "/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005"
                         },
                         "part_count": 8,
@@ -874,7 +979,9 @@
                 "prompt": "Sitting in Aunt Lynne's non-wheelchair-accessible tub with the shower roaring on full blast\u2014telling Michael not to turn away and having him sit carefully clear of the cat filth at mouth-to-ear level\u2014Jessica asks how he feels about Delores and promises that if he comes to Redmond with her, he can hang out in her office, eat real food, hear his baby sister Rachel's voice on the phone, come home to Renton, and get credit-union quarters and bus directions to Lakewood to see Rachel at work a day sooner. Does Michael realize now is his chance to escape, or worry Delores will get angry?",
                 "required_choices": {
                     "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                    "roper-phone-number-2004": "trade-numbers-roper-2004",
                     "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                    "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                     "middletown-christmas-2005": "stay-middletown-christmas-2005"
                 },
                 "options": [
@@ -887,7 +994,9 @@
                         "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-now-is-my-chance-stille-nacht",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-showerhead-plan"
                         },
@@ -905,13 +1014,15 @@
                         "entry_url": "/rachel/the-end-of-hell/the-pasco-lock/part-4-afraid-of-her-anger-stille-nacht",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-gentle-canon"
                         },
                         "part_count": 97,
-                        "word_count": 202659,
-                        "reading_minutes": 811,
+                        "word_count": 202826,
+                        "reading_minutes": 812,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     }
                 ]
@@ -925,7 +1036,9 @@
                 "prompt": "With zero cash in her bag, Jessica has just used her debit card at the Kent Station vending machine to hand Michael a one-way Seattle commuter train ticket that doubles as a three-zone 545 bus transfer to NE 40th Freeway Station. Spotting the ticket as the bi-level doors slide open, Delores drops her anger for trembling tears and begs Michael not to leave her standing alone three thousand miles from Virginia.",
                 "required_choices": {
                     "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                    "roper-phone-number-2004": "trade-numbers-roper-2004",
                     "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                    "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                     "middletown-christmas-2005": "stay-middletown-christmas-2005",
                     "kent-bathroom-2006": "bathroom-showerhead-plan"
                 },
@@ -939,7 +1052,9 @@
                         "entry_url": "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-1-before-the-steel-doors-close-quantum-guest-rolls-of-quarters",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-showerhead-plan",
                             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
@@ -958,7 +1073,9 @@
                         "entry_url": "/rachel/paths/fold-to-delores-pitch-2006/the-end-of-hell/the-escape-route/the-unused-ticket-on-the-platform",
                         "required_choices": {
                             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                            "roper-phone-number-2004": "trade-numbers-roper-2004",
                             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                             "middletown-christmas-2005": "stay-middletown-christmas-2005",
                             "kent-bathroom-2006": "bathroom-showerhead-plan",
                             "kent-station-delores-pitch-2006": "fold-to-delores-pitch-2006"
@@ -1903,9 +2020,9 @@
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
                     },
-                    "part_count": 35,
-                    "word_count": 78548,
-                    "reading_minutes": 315,
+                    "part_count": 32,
+                    "word_count": 75447,
+                    "reading_minutes": 302,
                     "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                 }
             ]
@@ -2505,17 +2622,63 @@
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
         },
         "prevUrl": "/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed",
-        "nextUrl": "/rachel/delores/the-quiet-void/part-2-the-midtown-transfer"
+        "noNext": true,
+        "crossroads": {
+            "id": "roper-phone-number-2004",
+            "trigger_part": "e014/c001/p001.md",
+            "trigger_url": "/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line",
+            "kicker": "Story Crossroads \u2022 Thursday, September 2, 2004, 9:00 PM \u2014 CCHR Roper Performing Arts Center, Downtown Norfolk",
+            "title": "The Pen & The Minivan Offer: Keep Your Number Private Out of Respect for Ashley, or Trade Numbers?",
+            "prompt": "As the credits roll on Celsius 9/11 and the house lights come up inside the Roper Performing Arts Center, Robyn Peterson nudges her daughter forward and Delores pulls a pen from her purse asking solo nineteen-year-old Michael for his phone number\u2014followed by Robyn offering a minivan ride toward the Midtown Tunnel. Having just spent the entire summer living together with Ashley Raybourn in Unit A5 before she left a week ago for Shenandoah Valley University, does Michael politely decline giving out his number out of unspoken respect for Ashley and catch CVTA Route 2 home, or trade numbers and climb into the minivan?",
+            "required_choices": {
+                "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+            },
+            "options": [
+                {
+                    "id": "decline-delores-roper-2004",
+                    "crossroads_id": "roper-phone-number-2004",
+                    "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
+                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Unit A5 and Ashley's anchor intact, flying west at Jessica's holiday invitation with Ashley's blessing, and meeting Kristin on Route 212A.",
+                    "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
+                    "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
+                    "required_choices": {
+                        "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "decline-delores-roper-2004"
+                    },
+                    "part_count": 2,
+                    "word_count": 1949,
+                    "reading_minutes": 8,
+                    "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                },
+                {
+                    "id": "trade-numbers-roper-2004",
+                    "crossroads_id": "roper-phone-number-2004",
+                    "label": "Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel",
+                    "subtitle": "Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs\u2014leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.",
+                    "entry_part": "e014/c001/p002.md",
+                    "entry_url": "/rachel/delores/the-quiet-void/part-2-the-midtown-transfer",
+                    "required_choices": {
+                        "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004"
+                    },
+                    "part_count": 3,
+                    "word_count": 3101,
+                    "reading_minutes": 13,
+                    "image": "/raggiesoft-books/images/scenes/rachel/b014/greenway_court_delores_first_hug_2004.jpg"
+                }
+            ]
+        }
     },
     "/rachel/delores/the-quiet-void/part-2-the-midtown-transfer": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Midtown Transfer",
         "theme": "raggiesoft-books",
         "filePath": "e014/c001/p002.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
+        "pathId": "trade-numbers-roper-2004",
+        "crossroadsId": "roper-phone-number-2004",
         "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004"
         },
         "prevUrl": "/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line",
         "nextUrl": "/rachel/delores/the-gateway/the-morning-call"
@@ -2531,10 +2694,11 @@
         "title": "The Morning Call",
         "theme": "raggiesoft-books",
         "filePath": "e014/c002/p001.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
+        "pathId": "trade-numbers-roper-2004",
+        "crossroadsId": "roper-phone-number-2004",
         "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004"
         },
         "prevUrl": "/rachel/delores/the-quiet-void/part-2-the-midtown-transfer",
         "nextUrl": "/rachel/delores/the-first-fracture/part-1-the-arrival-dry-cereal-the-kitchen-ambush"
@@ -2550,10 +2714,11 @@
         "title": "Part 1: The Arrival, Dry Cereal, & The Kitchen Ambush",
         "theme": "raggiesoft-books",
         "filePath": "e014/c003/p001.md",
-        "pathId": "accept-across-town-assumption-2001",
-        "crossroadsId": "delaney-custody-clause-2001",
+        "pathId": "trade-numbers-roper-2004",
+        "crossroadsId": "roper-phone-number-2004",
         "requiredChoices": {
-            "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004"
         },
         "prevUrl": "/rachel/delores/the-gateway/the-morning-call",
         "noNext": true,
@@ -2565,7 +2730,8 @@
             "title": "The Naked Kitchen Ambush: Pull Guardian Rank Right Now or Hold the Peace Through Dinner?",
             "prompt": "Eleven weeks into nineteen-year-old Michael's relationship with Delores, she walks into the Portsmouth apartment kitchen naked from the waist up ten feet from visiting Jessica and seventeen-year-old minor Rachel. Feeling Rachel tremble against Michael's arm, does Jessica pull rank immediately as Rachel's guardian\u2014packing all three siblings out of Portsmouth and flying Michael west to Washington\u2014or defuse the stove with calm safety logic and leave the door open for later?",
             "required_choices": {
-                "delaney-custody-clause-2001": "accept-across-town-assumption-2001"
+                "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                "roper-phone-number-2004": "trade-numbers-roper-2004"
             },
             "options": [
                 {
@@ -2577,6 +2743,7 @@
                     "entry_url": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-1-guardian-rank-the-portsmouth-exit",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
                     },
                     "part_count": 2,
@@ -2587,17 +2754,18 @@
                 {
                     "id": "endure-thanksgiving-2004",
                     "crossroads_id": "portsmouth-thanksgiving-2004",
-                    "label": "Critique Thermal Safety, Endure Dinner & Set Up a Future Lifeline",
-                    "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner\u2014and when December's solo Christmas flight collapses, teach Michael the five-foot-seven Rachel hoodie-size tripwire.",
+                    "label": "Critique Thermal Safety, Endure Dinner & Slip Emergency Airport-Hotel Cash",
+                    "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner, and tuck two hundred dollars in emergency hotel-and-bus cash into Michael's bag ahead of December.",
                     "entry_part": "e014/c003/p002.md",
                     "entry_url": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
                     },
-                    "part_count": 2,
-                    "word_count": 2015,
-                    "reading_minutes": 9,
+                    "part_count": 1,
+                    "word_count": 1208,
+                    "reading_minutes": 5,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 }
             ]
@@ -2612,9 +2780,77 @@
         "crossroadsId": "portsmouth-thanksgiving-2004",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
         },
         "prevUrl": "/rachel/delores/the-first-fracture/part-1-the-arrival-dry-cereal-the-kitchen-ambush",
+        "noNext": true,
+        "crossroads": {
+            "id": "portsmouth-christmas-flight-2004",
+            "trigger_part": "e014/c003/p002.md",
+            "trigger_url": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+            "kicker": "Story Crossroads \u2022 Monday, December 20, 2004, 6:15 PM \u2014 Portsmouth, Virginia",
+            "title": "Thirty Minutes Before the Last Weekday Route 85: Beg Jessica for a One-Way Ticket or Cancel Christmas?",
+            "prompt": "Fifteen weeks into dating Delores\u2014not yet trapped beneath years of isolation\u2014she spends Saturday, Sunday, and Monday raging that if nineteen-year-old Michael boards Jessica's paid Christmas flight to see his sisters without her, he shouldn't bother coming back. Standing two blocks down the freezing Portsmouth sidewalk at 6:15 PM on Monday evening\u2014thirty minutes before weekday-only CVTA Route 85 runs its final 6:45 PM trip of the night\u2014does Michael draw the line over his sisters, beg Jessica for a one-way ticket, and ride five buses to an airport hotel on Military Highway, or fold to keep the peace?",
+            "required_choices": {
+                "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                "roper-phone-number-2004": "trade-numbers-roper-2004",
+                "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
+            },
+            "options": [
+                {
+                    "id": "one-way-christmas-flight-2004",
+                    "crossroads_id": "portsmouth-christmas-flight-2004",
+                    "label": "Draw the Line Over Your Sisters, Ask for a One-Way Ticket & Catch the 6:45 PM Route 85",
+                    "subtitle": "Refuse to let anyone cut you off from Jessica and Rachel\u2014catching the last 6:45 PM Route 85 to Churchland Square's 7:00 PM Route 47, the 7:30 PM Route 45 to Norfolk, the 8:20 PM Route 20 to Glenrock Mall, and the 8:45 PM Route 15 to the Leisure Inn Norfolk Airport for Tuesday morning's shuttle to ORF.",
+                    "entry_part": "paths/one-way-christmas-flight-2004/e014/c003/p001.md",
+                    "entry_url": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-1-one-way-ticket-the-last-route-85-five-buses-to-military-highway",
+                    "required_choices": {
+                        "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
+                        "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
+                    },
+                    "part_count": 2,
+                    "word_count": 1805,
+                    "reading_minutes": 8,
+                    "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                },
+                {
+                    "id": "cancel-christmas-flight-2004",
+                    "crossroads_id": "portsmouth-christmas-flight-2004",
+                    "label": "Cancel the Christmas Trip to Keep the Peace & Memorize the Hoodie Lifeline",
+                    "subtitle": "Worn down after seventy-two hours of slammed doors five days before Christmas, let the final 6:45 PM bus pass and walk back inside carrying AtlasQuest Find Me and Jessica's sixteen-word hoodie code.",
+                    "entry_part": "e014/c003/p003.md",
+                    "entry_url": "/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
+                    "required_choices": {
+                        "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
+                        "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
+                    },
+                    "part_count": 2,
+                    "word_count": 1050,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                }
+            ]
+        }
+    },
+    "/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Canceled Flight & The Sixteen-Word Lifeline",
+        "theme": "raggiesoft-books",
+        "filePath": "e014/c003/p003.md",
+        "pathId": "cancel-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
+        },
+        "prevUrl": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
         "nextUrl": "/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire"
     },
     "/rachel/delores/west-main-road": {
@@ -2628,13 +2864,15 @@
         "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
         "theme": "raggiesoft-books",
         "filePath": "e014/c004/p001.md",
-        "pathId": "endure-thanksgiving-2004",
-        "crossroadsId": "portsmouth-thanksgiving-2004",
+        "pathId": "cancel-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
-            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
         },
-        "prevUrl": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+        "prevUrl": "/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
         "noNext": true,
         "crossroads": {
             "id": "middletown-christmas-2005",
@@ -2645,7 +2883,9 @@
             "prompt": "Staying in a cheap roadside motel off West Main Road while visiting Grandma Helen and Uncle Eddie in Newport\u2014with Delores holding both Pathfinder return tickets in her purse\u2014twenty-year-old Michael types out the innocent-looking emergency text Jessica taught him: asking what size winter hoodie five-foot-seven Rachel wears. With Delores ten steps from the door, does Michael press Send so Jessica flies to Rhode Island in person, or tap Clear?",
             "required_choices": {
                 "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
-                "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004"
+                "roper-phone-number-2004": "trade-numbers-roper-2004",
+                "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004"
             },
             "options": [
                 {
@@ -2657,7 +2897,9 @@
                     "entry_url": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-1-five-foot-seven-alarm-bells-the-middletown-separation",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "coded-hoodie-christmas-2005"
                     },
                     "part_count": 3,
@@ -2674,7 +2916,9 @@
                     "entry_url": "/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005"
                     },
                     "part_count": 8,
@@ -2694,7 +2938,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
@@ -2721,7 +2967,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
@@ -2742,7 +2990,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-setup/the-pitch",
@@ -2763,7 +3013,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-departure/the-deception-at-churchland-square-interstate-81",
@@ -2784,7 +3036,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-appalachian-crossing/the-knoxville-layover-kansas-city",
@@ -2805,7 +3059,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-northern-anchor/the-state-line-the-salt-lake-layover",
@@ -2820,7 +3076,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-1-the-idaho-crossing-the-ride-free-area",
@@ -2835,7 +3093,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005"
         },
         "prevUrl": "/rachel/the-end-of-hell/the-pasco-lock/part-2-king-street-station-pizza-diplomacy",
@@ -2849,7 +3109,9 @@
             "prompt": "Sitting in Aunt Lynne's non-wheelchair-accessible tub with the shower roaring on full blast\u2014telling Michael not to turn away and having him sit carefully clear of the cat filth at mouth-to-ear level\u2014Jessica asks how he feels about Delores and promises that if he comes to Redmond with her, he can hang out in her office, eat real food, hear his baby sister Rachel's voice on the phone, come home to Renton, and get credit-union quarters and bus directions to Lakewood to see Rachel at work a day sooner. Does Michael realize now is his chance to escape, or worry Delores will get angry?",
             "required_choices": {
                 "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                "roper-phone-number-2004": "trade-numbers-roper-2004",
                 "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                 "middletown-christmas-2005": "stay-middletown-christmas-2005"
             },
             "options": [
@@ -2862,7 +3124,9 @@
                     "entry_url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-pasco-lock/part-4-now-is-my-chance-stille-nacht",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-showerhead-plan"
                     },
@@ -2880,13 +3144,15 @@
                     "entry_url": "/rachel/the-end-of-hell/the-pasco-lock/part-4-afraid-of-her-anger-stille-nacht",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
                     "part_count": 97,
-                    "word_count": 202659,
-                    "reading_minutes": 811,
+                    "word_count": 202826,
+                    "reading_minutes": 812,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
@@ -2901,13 +3167,17 @@
         "crossroadsId": "kent-bathroom-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -2929,13 +3199,17 @@
         "crossroadsId": "kent-bathroom-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -2949,7 +3223,9 @@
         "filePath": "e015/c006/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -2967,7 +3243,9 @@
         "filePath": "e015/c006/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -2981,7 +3259,9 @@
         "filePath": "e015/c006/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3001,7 +3281,9 @@
         "filePath": "e015/c007/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3015,7 +3297,9 @@
         "filePath": "e015/c007/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3029,7 +3313,9 @@
         "filePath": "e015/c007/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3048,7 +3334,9 @@
         "filePath": "e015/c007/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3062,7 +3350,9 @@
         "filePath": "e015/c007/p005.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3076,7 +3366,9 @@
         "filePath": "e015/c007/p006.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3096,7 +3388,9 @@
         "filePath": "e015/c008/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3110,7 +3404,9 @@
         "filePath": "e015/c008/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3124,7 +3420,9 @@
         "filePath": "e015/c008/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3144,7 +3442,9 @@
         "filePath": "e015/c009/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3158,7 +3458,9 @@
         "filePath": "e015/c009/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3172,7 +3474,9 @@
         "filePath": "e015/c009/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3198,7 +3502,9 @@
         "filePath": "e016/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3212,7 +3518,9 @@
         "filePath": "e016/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3226,7 +3534,9 @@
         "filePath": "e016/c001/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3246,7 +3556,9 @@
         "filePath": "e016/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3260,7 +3572,9 @@
         "filePath": "e016/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3280,7 +3594,9 @@
         "filePath": "e016/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3294,7 +3610,9 @@
         "filePath": "e016/c003/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3308,7 +3626,9 @@
         "filePath": "e016/c003/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3322,7 +3642,9 @@
         "filePath": "e016/c003/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3348,7 +3670,9 @@
         "filePath": "e017/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3362,7 +3686,9 @@
         "filePath": "e017/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3382,7 +3708,9 @@
         "filePath": "e017/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3396,7 +3724,9 @@
         "filePath": "e017/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3410,7 +3740,9 @@
         "filePath": "e017/c002/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3424,7 +3756,9 @@
         "filePath": "e017/c002/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3444,7 +3778,9 @@
         "filePath": "e017/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3458,7 +3794,9 @@
         "filePath": "e017/c003/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3478,7 +3816,9 @@
         "filePath": "e017/c004/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3492,7 +3832,9 @@
         "filePath": "e017/c004/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3506,7 +3848,9 @@
         "filePath": "e017/c004/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3520,7 +3864,9 @@
         "filePath": "e017/c004/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3540,7 +3886,9 @@
         "filePath": "e017/c005/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3554,7 +3902,9 @@
         "filePath": "e017/c005/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3568,7 +3918,9 @@
         "filePath": "e017/c005/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3588,13 +3940,17 @@
         "filePath": "e017/c006/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
         "rejoinPrevBySegment": {
             "keep-siblings-together-2001": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-2-chambers-creek-estates-monday-night-war-the-early-clarity-rig",
+            "decline-delores-roper-2004": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-2-invited-west-by-choice-route-212a-two-peaceful-years",
             "pull-rank-thanksgiving-2004": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-2-two-peaceful-years-on-puget-sound-the-clarity-build",
+            "one-way-christmas-flight-2004": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-2-christmas-at-seatac-route-212a-two-peaceful-years",
             "coded-hoodie-christmas-2005": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-3-the-lift-shuttle-route-574-to-seatac-a-year-of-peace",
             "board-train-with-jessica-2006": "/rachel/a-few-small-repairs/the-weekend-shift/part-3-the-pantry-algorithm",
             "fold-to-delores-pitch-2006": "/rachel/a-few-small-repairs/the-weekend-shift/part-3-the-pantry-algorithm",
@@ -3622,7 +3978,9 @@
         "filePath": "e018/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3642,7 +4000,9 @@
         "filePath": "e018/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3656,7 +4016,9 @@
         "filePath": "e018/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3670,7 +4032,9 @@
         "filePath": "e018/c002/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3690,7 +4054,9 @@
         "filePath": "e018/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3710,7 +4076,9 @@
         "filePath": "e018/c004/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3724,7 +4092,9 @@
         "filePath": "e018/c004/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3744,7 +4114,9 @@
         "filePath": "e018/c005/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3758,7 +4130,9 @@
         "filePath": "e018/c005/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3772,7 +4146,9 @@
         "filePath": "e018/c005/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3792,7 +4168,9 @@
         "filePath": "e018/c006/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3806,7 +4184,9 @@
         "filePath": "e018/c006/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3826,7 +4206,9 @@
         "filePath": "e018/c007/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3840,7 +4222,9 @@
         "filePath": "e018/c007/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3866,7 +4250,9 @@
         "filePath": "e019/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3880,7 +4266,9 @@
         "filePath": "e019/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3894,7 +4282,9 @@
         "filePath": "e019/c001/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3914,7 +4304,9 @@
         "filePath": "e019/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3928,7 +4320,9 @@
         "filePath": "e019/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3948,7 +4342,9 @@
         "filePath": "e019/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3974,7 +4370,9 @@
         "filePath": "e020/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -3994,7 +4392,9 @@
         "filePath": "e020/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4014,7 +4414,9 @@
         "filePath": "e020/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4034,7 +4436,9 @@
         "filePath": "e020/c004/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4048,7 +4452,9 @@
         "filePath": "e020/c004/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4068,7 +4474,9 @@
         "filePath": "e020/c005/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4082,7 +4490,9 @@
         "filePath": "e020/c005/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4108,7 +4518,9 @@
         "filePath": "e021/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4122,7 +4534,9 @@
         "filePath": "e021/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4136,7 +4550,9 @@
         "filePath": "e021/c001/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4150,7 +4566,9 @@
         "filePath": "e021/c001/p004.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4170,7 +4588,9 @@
         "filePath": "e021/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4196,7 +4616,9 @@
         "filePath": "e022/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4210,7 +4632,9 @@
         "filePath": "e022/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4224,7 +4648,9 @@
         "filePath": "e022/c001/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4250,7 +4676,9 @@
         "filePath": "e023/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4264,7 +4692,9 @@
         "filePath": "e023/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4284,7 +4714,9 @@
         "filePath": "e023/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4310,7 +4742,9 @@
         "filePath": "e024/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4330,7 +4764,9 @@
         "filePath": "e024/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4344,7 +4780,9 @@
         "filePath": "e024/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4370,7 +4808,9 @@
         "filePath": "e025/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4384,7 +4824,9 @@
         "filePath": "e025/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4404,7 +4846,9 @@
         "filePath": "e025/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4418,7 +4862,9 @@
         "filePath": "e025/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4438,7 +4884,9 @@
         "filePath": "e025/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4452,7 +4900,9 @@
         "filePath": "e025/c003/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4478,7 +4928,9 @@
         "filePath": "e026/c001/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4492,7 +4944,9 @@
         "filePath": "e026/c001/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4506,7 +4960,9 @@
         "filePath": "e026/c001/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4526,7 +4982,9 @@
         "filePath": "e026/c002/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4540,7 +4998,9 @@
         "filePath": "e026/c002/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4560,7 +5020,9 @@
         "filePath": "e026/c003/p001.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4574,7 +5036,9 @@
         "filePath": "e026/c003/p002.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4588,7 +5052,9 @@
         "filePath": "e026/c003/p003.md",
         "defaultChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-gentle-canon"
         },
@@ -4671,6 +5137,50 @@
         "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-1-invited-west-by-jessica-route-212a-the-side-door-elevator",
         "nextUrl": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce"
     },
+    "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Sentinel's Standard",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|decline-delores-roper-2004|0",
+        "pathId": "decline-delores-roper-2004",
+        "crossroadsId": "roper-phone-number-2004"
+    },
+    "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Spoken For on Greenway Court",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|decline-delores-roper-2004|0|0",
+        "pathId": "decline-delores-roper-2004",
+        "crossroadsId": "roper-phone-number-2004"
+    },
+    "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Respecting the Sentinel & The Route 2 Home",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/decline-delores-roper-2004/e014/c001/p001.md",
+        "pathId": "decline-delores-roper-2004",
+        "crossroadsId": "roper-phone-number-2004",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "decline-delores-roper-2004"
+        },
+        "prevUrl": "/rachel/delores/the-quiet-void/part-1-the-last-of-the-pack-the-ticket-line",
+        "nextUrl": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-2-invited-west-by-choice-route-212a-two-peaceful-years"
+    },
+    "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-2-invited-west-by-choice-route-212a-two-peaceful-years": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Invited West by Choice, Route 212A, & Two Peaceful Years",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/decline-delores-roper-2004/e014/c001/p002.md",
+        "pathId": "decline-delores-roper-2004",
+        "crossroadsId": "roper-phone-number-2004",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "decline-delores-roper-2004"
+        },
+        "prevUrl": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
+        "nextUrl": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce"
+    },
     "/rachel/paths/pull-rank-thanksgiving-2004/delores": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Delores",
@@ -4696,6 +5206,7 @@
         "crossroadsId": "portsmouth-thanksgiving-2004",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
         },
         "prevUrl": "/rachel/delores/the-first-fracture/part-1-the-arrival-dry-cereal-the-kitchen-ambush",
@@ -4710,9 +5221,58 @@
         "crossroadsId": "portsmouth-thanksgiving-2004",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
         },
         "prevUrl": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-1-guardian-rank-the-portsmouth-exit",
+        "nextUrl": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce"
+    },
+    "/rachel/paths/one-way-christmas-flight-2004/delores": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Delores",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|one-way-christmas-flight-2004|0",
+        "pathId": "one-way-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004"
+    },
+    "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The First Fracture",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|one-way-christmas-flight-2004|0|0",
+        "pathId": "one-way-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004"
+    },
+    "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-1-one-way-ticket-the-last-route-85-five-buses-to-military-highway": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: One-Way Ticket, The Last Route 85, & Five Buses to Military Highway",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/one-way-christmas-flight-2004/e014/c003/p001.md",
+        "pathId": "one-way-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
+        },
+        "prevUrl": "/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+        "nextUrl": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-2-christmas-at-seatac-route-212a-two-peaceful-years"
+    },
+    "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-2-christmas-at-seatac-route-212a-two-peaceful-years": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Christmas at SeaTac, Route 212A, & Two Peaceful Years",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/one-way-christmas-flight-2004/e014/c003/p002.md",
+        "pathId": "one-way-christmas-flight-2004",
+        "crossroadsId": "portsmouth-christmas-flight-2004",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
+            "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
+        },
+        "prevUrl": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-1-one-way-ticket-the-last-route-85-five-buses-to-military-highway",
         "nextUrl": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce"
     },
     "/rachel/paths/coded-hoodie-christmas-2005/delores": {
@@ -4740,7 +5300,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "coded-hoodie-christmas-2005"
         },
         "prevUrl": "/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
@@ -4755,7 +5317,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "coded-hoodie-christmas-2005"
         },
         "prevUrl": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-1-five-foot-seven-alarm-bells-the-middletown-separation",
@@ -4770,7 +5334,9 @@
         "crossroadsId": "middletown-christmas-2005",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "coded-hoodie-christmas-2005"
         },
         "prevUrl": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-2-west-exchange-street-coffee-milk-december-snow",
@@ -4801,7 +5367,9 @@
         "crossroadsId": "kent-bathroom-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan"
         },
@@ -4825,7 +5393,9 @@
         "crossroadsId": "kent-bathroom-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan"
         },
@@ -4840,7 +5410,9 @@
             "prompt": "With zero cash in her bag, Jessica has just used her debit card at the Kent Station vending machine to hand Michael a one-way Seattle commuter train ticket that doubles as a three-zone 545 bus transfer to NE 40th Freeway Station. Spotting the ticket as the bi-level doors slide open, Delores drops her anger for trembling tears and begs Michael not to leave her standing alone three thousand miles from Virginia.",
             "required_choices": {
                 "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                "roper-phone-number-2004": "trade-numbers-roper-2004",
                 "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                 "middletown-christmas-2005": "stay-middletown-christmas-2005",
                 "kent-bathroom-2006": "bathroom-showerhead-plan"
             },
@@ -4854,7 +5426,9 @@
                     "entry_url": "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-1-before-the-steel-doors-close-quantum-guest-rolls-of-quarters",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-showerhead-plan",
                         "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
@@ -4873,7 +5447,9 @@
                     "entry_url": "/rachel/paths/fold-to-delores-pitch-2006/the-end-of-hell/the-escape-route/the-unused-ticket-on-the-platform",
                     "required_choices": {
                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+                        "roper-phone-number-2004": "trade-numbers-roper-2004",
                         "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+                        "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
                         "middletown-christmas-2005": "stay-middletown-christmas-2005",
                         "kent-bathroom-2006": "bathroom-showerhead-plan",
                         "kent-station-delores-pitch-2006": "fold-to-delores-pitch-2006"
@@ -4911,7 +5487,9 @@
         "crossroadsId": "kent-station-delores-pitch-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan",
             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
@@ -4928,7 +5506,9 @@
         "crossroadsId": "kent-station-delores-pitch-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan",
             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
@@ -4961,7 +5541,9 @@
         "crossroadsId": "kent-station-delores-pitch-2006",
         "requiredChoices": {
             "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
+            "roper-phone-number-2004": "trade-numbers-roper-2004",
             "portsmouth-thanksgiving-2004": "endure-thanksgiving-2004",
+            "portsmouth-christmas-flight-2004": "cancel-christmas-flight-2004",
             "middletown-christmas-2005": "stay-middletown-christmas-2005",
             "kent-bathroom-2006": "bathroom-showerhead-plan",
             "kent-station-delores-pitch-2006": "fold-to-delores-pitch-2006"

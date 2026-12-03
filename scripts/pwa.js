@@ -225,12 +225,71 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // =========================================================================
-    // 7. PROACTIVE CACHE STORAGE CLEANUP & SERVICE WORKER REGISTRATION
+    // 7. OFFLINE-SAFE MOBILE HEADER DRAWER FALLBACK + SW CACHE REGISTRATION
     // =========================================================================
-    // Immediately delete any old pre-`v23` `ova-*` cache drawers from the page thread
+    // Normally `raggiesoft-network.js` binds `[data-rs-mobile-toggle]` -> `#header-navigation-panel`.
+    // Sharing the exact same `window.__rsUniversalMobileHeaderBound` guard here guarantees
+    // zero double-binding when online while keeping the mobile drawer 100% responsive even
+    // if an installed iOS/Android PWA cold-boots in Airplane Mode without CDN scripts!
+    if (!window.__rsUniversalMobileHeaderBound) {
+        window.__rsUniversalMobileHeaderBound = true;
+        const closeMobileHeaderPanel = (restoreFocus) => {
+            const panel = document.getElementById('header-navigation-panel');
+            if (!panel || panel.getAttribute('data-rs-collapsible') !== 'true') return;
+            if (!panel.classList.contains('is-open')) return;
+            panel.classList.remove('is-open');
+            const toggles = document.querySelectorAll('[data-rs-mobile-toggle]');
+            toggles.forEach((btn) => {
+                btn.setAttribute('aria-expanded', 'false');
+                btn.setAttribute('aria-label', btn.getAttribute('data-open-label') || 'Open menu');
+            });
+            if (restoreFocus && toggles[0] && typeof toggles[0].focus === 'function') {
+                toggles[0].focus();
+            }
+        };
+
+        document.addEventListener('click', (e) => {
+            const target = e.target;
+            if (!target || typeof target.closest !== 'function') return;
+            const toggleBtn = target.closest('[data-rs-mobile-toggle]');
+            if (toggleBtn) {
+                e.preventDefault();
+                const panelId = toggleBtn.getAttribute('aria-controls') || 'header-navigation-panel';
+                const panel = document.getElementById(panelId);
+                if (!panel) return;
+                const willOpen = !panel.classList.contains('is-open');
+                panel.classList.toggle('is-open', willOpen);
+                toggleBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+                const openLbl = toggleBtn.getAttribute('data-open-label') || 'Open menu';
+                const closeLbl = toggleBtn.getAttribute('data-close-label') || 'Close menu';
+                toggleBtn.setAttribute('aria-label', willOpen ? closeLbl : openLbl);
+                return;
+            }
+            const openPanel = document.getElementById('header-navigation-panel');
+            if (openPanel && openPanel.getAttribute('data-rs-collapsible') === 'true' && openPanel.classList.contains('is-open')) {
+                const clickedLink = target.closest('a[href]');
+                if (clickedLink && openPanel.contains(clickedLink)) {
+                    setTimeout(() => closeMobileHeaderPanel(false), 30);
+                    return;
+                }
+                const hostHeader = openPanel.closest('header');
+                if (hostHeader && !hostHeader.contains(target)) {
+                    closeMobileHeaderPanel(false);
+                }
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' || e.key === 'Esc') {
+                closeMobileHeaderPanel(true);
+            }
+        });
+    }
+
+    // Immediately delete any old pre-`v26` `ova-*` cache drawers from the page thread
     // while keeping `'ova-offline-books-v1'` intact so novels saved offline stay ready!
     if ('caches' in window) {
-        const activeBins = new Set(['ova-cache-v24', 'ova-dynamic-v24', 'ova-images-v24', 'ova-offline-books-v1']);
+        const activeBins = new Set(['ova-cache-v26', 'ova-dynamic-v26', 'ova-images-v26', 'ova-offline-books-v1']);
         caches.keys().then(names => {
             names.forEach(name => {
                 if (name.startsWith('ova-') && !activeBins.has(name)) {
@@ -240,13 +299,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }).catch(() => {});
     }
 
-    // Register `/sw.js?v=24` AFTER `window` `'load'` (once fonts, images, and CSS finish)
+    // Register `/sw.js?v=26` AFTER `window` `'load'` (once fonts, images, and CSS finish)
     // so Service Worker installation never competes for bandwidth with initial page rendering!
     // `updateViaCache: 'none'` tells the browser to check the live server for `sw.js` updates
     // instead of trusting stale HTTP disk cache.
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js?v=24', { scope: '/', updateViaCache: 'none' }).then(registration => {
+            navigator.serviceWorker.register('/sw.js?v=26', { scope: '/', updateViaCache: 'none' }).then(registration => {
                 registration.update();
                 console.log('ServiceWorker registration successful with scope: ', registration.scope);
             }, err => {

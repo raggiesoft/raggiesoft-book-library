@@ -265,7 +265,7 @@
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js?v=24', { scope: '/', updateViaCache: 'none' }).catch(err => {
+                navigator.serviceWorker.register('/sw.js?v=26', { scope: '/', updateViaCache: 'none' }).catch(err => {
                     console.log('ServiceWorker registration failed: ', err);
                 });
             });

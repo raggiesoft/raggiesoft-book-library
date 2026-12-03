@@ -89,6 +89,15 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
     html[data-os="ios"].is-pwa-standalone #stardust-header.rs-book-app-header {
         padding-top: max(3.25rem, calc(env(safe-area-inset-top, 0px) + 0.5rem)) !important;
     }
+    html[data-os="ios"].is-pwa-standalone #rs-books-desktop-shell-wrap .rs-shell-menubar-row,
+    html[data-os="ios"].is-pwa-standalone #rs-books-desktop-shell-wrap .rs-shell-ribbon-tabbar,
+    html[data-os="ios"].is-pwa-standalone #rs-books-desktop-shell-wrap .rs-shell-focus-strip {
+        padding-top: max(1.65rem, calc(env(safe-area-inset-top, 0px) + 0.25rem)) !important;
+    }
+    #stardust-header.rs-book-app-header .rs-mobile-header-toggle {
+        color: var(--rs-hdr-title) !important;
+        border-color: var(--rs-hdr-border) !important;
+    }
 
     /* Theme Variant 1: Dark Sepia (`theme-dark-sepia` and `theme-sepia-system` under OS Dark Mode) */
     body.theme-dark-sepia #stardust-header.rs-book-app-header {
@@ -334,6 +343,28 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
         .rs-book-header-nav {
             display: none;
         }
+        /* Offline-safe drawer collapse/expand rules matching `raggiesoft-network.css` */
+        #stardust-header.rs-book-app-header .rs-mobile-header-toggle .rs-icon-close {
+            display: none;
+        }
+        #stardust-header.rs-book-app-header .rs-mobile-header-toggle[aria-expanded="true"] .rs-icon-bars {
+            display: none;
+        }
+        #stardust-header.rs-book-app-header .rs-mobile-header-toggle[aria-expanded="true"] .rs-icon-close {
+            display: block;
+        }
+        #header-navigation-panel[data-rs-collapsible="true"]:not(.is-open) {
+            display: none !important;
+        }
+        #header-navigation-panel[data-rs-collapsible="true"].is-open {
+            display: flex !important;
+            flex-direction: column;
+            width: 100%;
+            flex: 0 0 100%;
+            margin-top: 0.45rem;
+            padding-top: 0.65rem;
+            border-top: 1px solid var(--rs-hdr-border);
+        }
         .rs-book-mobile-quicklinks {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -481,11 +512,13 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
         </button>
 
         <div id="header-navigation-panel" data-rs-collapsible="true" class="rs-book-mobile-drawer">
-            <ul class="rs-book-mobile-quicklinks" aria-label="Book Reader Quick Links">
+            <ul class="rs-book-mobile-quicklinks" aria-label="Book Reader More Sections">
                 <li><a href="/arcs"><i class="ph-fill ph-playlist" aria-hidden="true"></i><span>Story Arcs</span></a></li>
                 <li><a href="/illustrations"><i class="ph-fill ph-images" aria-hidden="true"></i><span>Illustrations</span></a></li>
-                <li><a href="/stats"><i class="ph-fill ph-chart-bar" aria-hidden="true"></i><span>Stats</span></a></li>
-                <li><a href="/bookmarks"><i class="ph-fill ph-bookmark" aria-hidden="true"></i><span>Bookmarks</span></a></li>
+                <li><a href="/stats"><i class="ph-fill ph-chart-bar" aria-hidden="true"></i><span>Library Totals</span></a></li>
+                <li><a href="/accessibility"><i class="ph-fill ph-eyeglasses" aria-hidden="true"></i><span>Comfort Guide</span></a></li>
+                <li><a href="/about"><i class="ph-fill ph-info" aria-hidden="true"></i><span>About</span></a></li>
+                <li><a href="https://music.raggiesoft.com"><i class="ph-fill ph-headphones" aria-hidden="true"></i><span>Listening Room</span></a></li>
             </ul>
         </div>
     </div>
