@@ -357,6 +357,9 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
         }
     }
     @media (min-width: 768px) {
+        #stardust-header.rs-book-app-header {
+            display: none !important;
+        }
         .rs-book-mobile-drawer {
             display: none !important;
         }
@@ -364,7 +367,46 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
             display: none !important;
         }
     }
+    @media (max-width: 767.98px) {
+        #rs-books-desktop-shell-wrap {
+            display: none !important;
+        }
+    }
+    html[data-rs-shell-focus="true"] #stardust-sidebar {
+        display: none !important;
+    }
 </style>
+
+<!-- Desktop & Tablet Switchable UI Shell (`>= 768px`: Classic Toolbar, Compact Bar, Category Tabs, & Reading Focus) -->
+<div id="rs-books-desktop-shell-wrap">
+    <rs-ui-shell
+        id="rs-books-ui-shell"
+        app-slug="book-reader"
+        app-name="RaggieSoft Book Reader"
+        family="consumer"
+        brand-href="/"
+        brand-icon="book-open"
+        allow-focus="true"
+    >
+        <script type="application/json" data-rs-shell-config>
+        {
+          "commands": [
+            { "id": "nav-home",          "menu": "Library",    "label": "Home",                    "shortLabel": "Home",          "icon": "home",             "href": "/",              "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "checked": <?= $headerActivePath === '/' ? 'true' : 'false' ?> },
+            { "id": "nav-library",       "menu": "Library",    "label": "All Books",               "shortLabel": "Library",       "icon": "book-open",        "href": "/library",       "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "primary": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?>, "checked": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?> },
+            { "id": "nav-arcs",          "menu": "Library",    "label": "Story Arcs",              "shortLabel": "Story Arcs",    "icon": "signpost",         "href": "/arcs",          "ribbonTab": "Story Routes",         "ribbonGroup": "Playlists",  "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "dividerBefore": true, "checked": <?= ($headerActivePath === '/arcs' || $headerActivePath === '/story-arcs') ? 'true' : 'false' ?> },
+            { "id": "nav-illustrations", "menu": "Library",    "label": "Table of Illustrations",  "shortLabel": "Illustrations", "icon": "dialog-window",    "href": "/illustrations", "ribbonTab": "Reading & Appearance", "ribbonGroup": "Artwork",    "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": false, "checked": <?= ($headerActivePath === '/illustrations' || $headerActivePath === '/table-of-illustrations') ? 'true' : 'false' ?> },
+            { "id": "nav-stats",         "menu": "Library",    "label": "Library Totals",          "shortLabel": "Totals",        "icon": "check-shield",     "href": "/stats",         "ribbonTab": "Home",                 "ribbonGroup": "Insights",   "classicToolbar": true,  "classicShowLabel": false, "compactStrip": false, "checked": <?= ($headerActivePath === '/stats' || $headerActivePath === '/word-counts' || $headerActivePath === '/library-stats') ? 'true' : 'false' ?> },
+            { "id": "nav-bookmarks",     "menu": "Reading",    "label": "Bookmarks & Notes",       "shortLabel": "Bookmarks",     "icon": "bookmark",         "href": "/bookmarks",     "ribbonTab": "Reading & Appearance", "ribbonGroup": "Saved",      "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "compactRight": true, "dividerBefore": true, "checked": <?= $headerActivePath === '/bookmarks' ? 'true' : 'false' ?> },
+            { "id": "nav-settings",      "menu": "Appearance", "label": "Text Size & Color Theme", "shortLabel": "Appearance",    "icon": "font-aa",          "href": "/settings",      "ribbonTab": "Reading & Appearance", "ribbonGroup": "Comfort",    "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "compactRight": true, "checked": <?= $headerActivePath === '/settings' ? 'true' : 'false' ?> },
+            { "id": "nav-music",         "menu": "Companion",  "label": "Open The Listening Room", "shortLabel": "Music",         "icon": "audio-waveform",   "href": "https://music.raggiesoft.com",     "external": true, "ribbonTab": "Story Routes", "ribbonGroup": "Companion Apps", "classicToolbar": false, "compactStrip": false },
+            { "id": "nav-backstage",     "menu": "Companion",  "label": "Open RaggieSoft Backstage","shortLabel": "Backstage",    "icon": "wizard-compass",   "href": "https://backstage.raggiesoft.com", "external": true, "ribbonTab": "Story Routes", "ribbonGroup": "Companion Apps", "classicToolbar": false, "compactStrip": false },
+            { "id": "nav-a11y",          "menu": "Help",       "label": "Reading Comfort Guide",   "shortLabel": "Comfort Guide", "icon": "a11y-vpat",        "href": "/accessibility", "ribbonTab": "Help",                 "ribbonGroup": "About",      "classicToolbar": false, "compactStrip": false },
+            { "id": "nav-about",         "menu": "Help",       "label": "About Ocean View Archives","shortLabel": "About",        "icon": "help",             "href": "/about",         "ribbonTab": "Help",                 "ribbonGroup": "About",      "classicToolbar": true,  "classicShowLabel": false, "compactStrip": false, "separatorBefore": true }
+          ]
+        }
+        </script>
+    </rs-ui-shell>
+</div>
 
 <!-- Semantic `<header>` landmark with Co-Branded App + Imprint Lockup and Global `<nav>` -->
 <header id="stardust-header" class="rs-book-app-header" aria-label="RaggieSoft Book Reader Application Header">

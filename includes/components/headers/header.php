@@ -528,9 +528,11 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
       gtag('config', '<?= htmlspecialchars($gaTrackingId) ?>');
     </script>
     <?php endif; ?>
-    <!-- Global Reader Stylesheet & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
+    <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261203a">
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261129b">
     <script src="/scripts/pwa.js?v=20261129b"></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261203a" defer></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261129b" defer></script>
 </head>
 
@@ -594,6 +596,8 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             }
             document.body.classList.remove(...themes);
             document.body.classList.add('theme-' + activeTheme);
+            const shellTheme = (activeTheme === 'sepia') ? 'sepia' : ((activeTheme === 'light') ? 'light' : ((activeTheme === 'dark' || activeTheme === 'dark-sepia') ? 'dark' : ''));
+            if (shellTheme) document.documentElement.setAttribute('data-theme', shellTheme);
             document.documentElement.style.colorScheme = (activeTheme === 'light' || activeTheme === 'sepia')
                 ? 'light'
                 : ((activeTheme === 'dark' || activeTheme === 'dark-sepia') ? 'dark' : 'light dark');

@@ -49,9 +49,9 @@
 // `v22` -> `v23` causes the `activate` listener below to delete old `v22` drawers—
 // WHILE preserving `OFFLINE_BOOKS_CACHE` (`'ova-offline-books-v1'`) so complete
 // novels saved by the reader for an airplane flight stay safely cached across deploys!
-const CACHE_NAME = 'ova-cache-v24';               // Core offline app shell (`/`, `/library`, icons)
-const DYNAMIC_CACHE = 'ova-dynamic-v24';          // Visited HTML chapters, JSON manifests, CSS, & JS
-const IMAGE_CACHE = 'ova-images-v24';             // Book covers & scene illustrations
+const CACHE_NAME = 'ova-cache-v25';               // Core offline app shell (`/`, `/library`, icons)
+const DYNAMIC_CACHE = 'ova-dynamic-v25';          // Visited HTML chapters, JSON manifests, CSS, & JS
+const IMAGE_CACHE = 'ova-images-v25';             // Book covers & scene illustrations
 const OFFLINE_BOOKS_CACHE = 'ova-offline-books-v1'; // User-pinned offline books (never auto-purged on SW bump)
 
 // Minimum required URLs pre-downloaded during `'install'` so the app shell boots offline.

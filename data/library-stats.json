@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-03T12:27:52+00:00",
+    "generated_at": "2026-12-03T12:38:57+00:00",
     "volume_count": 34,
     "active_story_volume_count": 31,
     "total_eras": 206,
@@ -7,21 +7,21 @@
     "total_parts": 1652,
     "total_illustrations": 529,
     "total_story_words": 3650669,
-    "total_book_lore_words": 464380,
-    "total_shared_universe_lore_words": 172961,
-    "total_curated_lore_words": 637341,
+    "total_book_lore_words": 464719,
+    "total_shared_universe_lore_words": 173483,
+    "total_curated_lore_words": 638202,
     "total_lyrics_words": 143315,
-    "total_combined_words": 4288010,
-    "total_combined_with_lyrics_words": 4431325,
+    "total_combined_words": 4288871,
+    "total_combined_with_lyrics_words": 4432186,
     "total_story_pages": 13275,
-    "total_combined_pages": 15593,
+    "total_combined_pages": 15596,
     "total_reading_hours": 243.4,
     "total_novel_equivalents": 40.6,
-    "total_combined_novel_equivalents": 47.6,
+    "total_combined_novel_equivalents": 47.7,
     "shared_lore_breakdown": [
         {
             "label": "Universal Lore Archive (CPI, Transit, Cities & Institutions)",
-            "words": 85228
+            "words": 85750
         },
         {
             "label": "Amaya Rios & The Wall of Twenty Lore Dossier",
@@ -60,14 +60,14 @@
                 "pdf_bytes": 87032287,
                 "text_epub_bytes": 1245630,
                 "text_pdf_bytes": 3435000,
-                "package_7z_bytes": 862551
+                "package_7z_bytes": 862557
             },
             "word_stats": {
                 "story_word_count": 516238,
-                "lore_word_count": 93133,
-                "combined_word_count": 609371,
+                "lore_word_count": 93472,
+                "combined_word_count": 609710,
                 "story_page_count": 1877,
-                "combined_page_count": 2216,
+                "combined_page_count": 2217,
                 "reading_hours": 34.4,
                 "reading_minutes": 2065,
                 "novel_equivalent": 5.7,
@@ -96,7 +96,7 @@
                 "pdf_bytes": 57382269,
                 "text_epub_bytes": 0,
                 "text_pdf_bytes": 5143933,
-                "package_7z_bytes": 726428
+                "package_7z_bytes": 726422
             },
             "word_stats": {
                 "story_word_count": 413346,
@@ -132,7 +132,7 @@
                 "pdf_bytes": 12128201,
                 "text_epub_bytes": 784847,
                 "text_pdf_bytes": 2322077,
-                "package_7z_bytes": 561902
+                "package_7z_bytes": 561923
             },
             "word_stats": {
                 "story_word_count": 331284,
@@ -168,7 +168,7 @@
                 "pdf_bytes": 63772245,
                 "text_epub_bytes": 749367,
                 "text_pdf_bytes": 2037744,
-                "package_7z_bytes": 565885
+                "package_7z_bytes": 565884
             },
             "word_stats": {
                 "story_word_count": 304107,
@@ -195,16 +195,16 @@
             "image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
             "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond between Alex, his cousin Megan, and Chloé.",
             "ebook_sizes": {
-                "epub": "19.2 MB",
-                "pdf": "22.4 MB",
-                "text_epub": "647 KB",
-                "text_pdf": "1.7 MB",
+                "epub": "23.1 MB",
+                "pdf": "26.7 MB",
+                "text_epub": "754 KB",
+                "text_pdf": "1.9 MB",
                 "package_7z": "519 KB",
-                "epub_bytes": 20127976,
-                "pdf_bytes": 23465499,
-                "text_epub_bytes": 662216,
-                "text_pdf_bytes": 1794908,
-                "package_7z_bytes": 531010
+                "epub_bytes": 24180352,
+                "pdf_bytes": 28008779,
+                "text_epub_bytes": 772100,
+                "text_pdf_bytes": 2007749,
+                "package_7z_bytes": 531030
             },
             "word_stats": {
                 "story_word_count": 293286,
@@ -240,7 +240,7 @@
                 "pdf_bytes": 1745890,
                 "text_epub_bytes": 602944,
                 "text_pdf_bytes": 1745890,
-                "package_7z_bytes": 422450
+                "package_7z_bytes": 422446
             },
             "word_stats": {
                 "story_word_count": 258944,
@@ -276,7 +276,7 @@
                 "pdf_bytes": 1444112,
                 "text_epub_bytes": 507229,
                 "text_pdf_bytes": 1444112,
-                "package_7z_bytes": 370526
+                "package_7z_bytes": 370518
             },
             "word_stats": {
                 "story_word_count": 214359,
@@ -312,7 +312,7 @@
                 "pdf_bytes": 1267657,
                 "text_epub_bytes": 454825,
                 "text_pdf_bytes": 1267657,
-                "package_7z_bytes": 328540
+                "package_7z_bytes": 328522
             },
             "word_stats": {
                 "story_word_count": 187261,
@@ -348,7 +348,7 @@
                 "pdf_bytes": 5056921,
                 "text_epub_bytes": 407463,
                 "text_pdf_bytes": 1261860,
-                "package_7z_bytes": 304915
+                "package_7z_bytes": 304914
             },
             "word_stats": {
                 "story_word_count": 169221,
@@ -420,7 +420,7 @@
                 "pdf_bytes": 858099,
                 "text_epub_bytes": 301659,
                 "text_pdf_bytes": 858099,
-                "package_7z_bytes": 228933
+                "package_7z_bytes": 228944
             },
             "word_stats": {
                 "story_word_count": 132594,
@@ -456,7 +456,7 @@
                 "pdf_bytes": 663662,
                 "text_epub_bytes": 237662,
                 "text_pdf_bytes": 663662,
-                "package_7z_bytes": 172156
+                "package_7z_bytes": 172151
             },
             "word_stats": {
                 "story_word_count": 94123,
@@ -492,7 +492,7 @@
                 "pdf_bytes": 3364801,
                 "text_epub_bytes": 189364,
                 "text_pdf_bytes": 3364804,
-                "package_7z_bytes": 144799
+                "package_7z_bytes": 144808
             },
             "word_stats": {
                 "story_word_count": 81433,
@@ -528,7 +528,7 @@
                 "pdf_bytes": 482428,
                 "text_epub_bytes": 169681,
                 "text_pdf_bytes": 482428,
-                "package_7z_bytes": 126133
+                "package_7z_bytes": 126121
             },
             "word_stats": {
                 "story_word_count": 68046,
@@ -564,7 +564,7 @@
                 "pdf_bytes": 19649287,
                 "text_epub_bytes": 184651,
                 "text_pdf_bytes": 533389,
-                "package_7z_bytes": 142478
+                "package_7z_bytes": 142487
             },
             "word_stats": {
                 "story_word_count": 65186,
@@ -600,7 +600,7 @@
                 "pdf_bytes": 395026,
                 "text_epub_bytes": 140527,
                 "text_pdf_bytes": 395026,
-                "package_7z_bytes": 111919
+                "package_7z_bytes": 111921
             },
             "word_stats": {
                 "story_word_count": 57383,
@@ -636,7 +636,7 @@
                 "pdf_bytes": 256451,
                 "text_epub_bytes": 87024,
                 "text_pdf_bytes": 256451,
-                "package_7z_bytes": 70720
+                "package_7z_bytes": 70718
             },
             "word_stats": {
                 "story_word_count": 34948,
@@ -672,7 +672,7 @@
                 "pdf_bytes": 234787,
                 "text_epub_bytes": 85521,
                 "text_pdf_bytes": 234787,
-                "package_7z_bytes": 63708
+                "package_7z_bytes": 63712
             },
             "word_stats": {
                 "story_word_count": 33772,
@@ -708,7 +708,7 @@
                 "pdf_bytes": 240591,
                 "text_epub_bytes": 83733,
                 "text_pdf_bytes": 240591,
-                "package_7z_bytes": 68199
+                "package_7z_bytes": 68198
             },
             "word_stats": {
                 "story_word_count": 32378,
@@ -744,7 +744,7 @@
                 "pdf_bytes": 5511079,
                 "text_epub_bytes": 79019,
                 "text_pdf_bytes": 5511078,
-                "package_7z_bytes": 61368
+                "package_7z_bytes": 61371
             },
             "word_stats": {
                 "story_word_count": 30410,
@@ -780,7 +780,7 @@
                 "pdf_bytes": 2159999,
                 "text_epub_bytes": 83457,
                 "text_pdf_bytes": 262204,
-                "package_7z_bytes": 67706
+                "package_7z_bytes": 67709
             },
             "word_stats": {
                 "story_word_count": 28837,
@@ -816,7 +816,7 @@
                 "pdf_bytes": 206039,
                 "text_epub_bytes": 74019,
                 "text_pdf_bytes": 206039,
-                "package_7z_bytes": 57791
+                "package_7z_bytes": 57794
             },
             "word_stats": {
                 "story_word_count": 28751,
@@ -852,7 +852,7 @@
                 "pdf_bytes": 203564,
                 "text_epub_bytes": 71039,
                 "text_pdf_bytes": 203564,
-                "package_7z_bytes": 54028
+                "package_7z_bytes": 54033
             },
             "word_stats": {
                 "story_word_count": 27138,
@@ -888,7 +888,7 @@
                 "pdf_bytes": 187632,
                 "text_epub_bytes": 66115,
                 "text_pdf_bytes": 187632,
-                "package_7z_bytes": 50596
+                "package_7z_bytes": 50598
             },
             "word_stats": {
                 "story_word_count": 25118,
@@ -924,7 +924,7 @@
                 "pdf_bytes": 21143357,
                 "text_epub_bytes": 55608,
                 "text_pdf_bytes": 168226,
-                "package_7z_bytes": 45137
+                "package_7z_bytes": 45144
             },
             "word_stats": {
                 "story_word_count": 20942,
@@ -960,7 +960,7 @@
                 "pdf_bytes": 121729,
                 "text_epub_bytes": 41112,
                 "text_pdf_bytes": 121729,
-                "package_7z_bytes": 32520
+                "package_7z_bytes": 32517
             },
             "word_stats": {
                 "story_word_count": 15245,
@@ -996,7 +996,7 @@
                 "pdf_bytes": 41824,
                 "text_epub_bytes": 14621,
                 "text_pdf_bytes": 41824,
-                "package_7z_bytes": 35555
+                "package_7z_bytes": 35554
             },
             "word_stats": {
                 "story_word_count": 14030,
@@ -1032,7 +1032,7 @@
                 "pdf_bytes": 1181987,
                 "text_epub_bytes": 31203,
                 "text_pdf_bytes": 77363,
-                "package_7z_bytes": 20932
+                "package_7z_bytes": 20934
             },
             "word_stats": {
                 "story_word_count": 7149,
@@ -1068,7 +1068,7 @@
                 "pdf_bytes": 73850,
                 "text_epub_bytes": 20271,
                 "text_pdf_bytes": 73850,
-                "package_7z_bytes": 15260
+                "package_7z_bytes": 15261
             },
             "word_stats": {
                 "story_word_count": 5538,
@@ -1248,7 +1248,7 @@
                 "pdf_bytes": 3759,
                 "text_epub_bytes": 5425,
                 "text_pdf_bytes": 3759,
-                "package_7z_bytes": 2032
+                "package_7z_bytes": 2029
             },
             "word_stats": {
                 "story_word_count": 0,
