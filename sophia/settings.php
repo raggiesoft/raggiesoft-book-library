@@ -157,6 +157,24 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     </select>
                 </div>
 
+                <!-- 4B. READING FLOW (Book Pages with Left/Right Arrows vs. Continuous Scroll) -->
+                <div>
+                    <label for="rs-settings-reading-flow" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Reading Mode</label>
+                    <select id="rs-settings-reading-flow" class="rs-input" style="width: 100%; padding: 0.75rem; font-size: 1rem;">
+                        <option value="paged">Book Pages — Turn with Left &amp; Right Arrows or Tap/Swipe (Default)</option>
+                        <option value="scroll">Continuous Vertical Scroll</option>
+                    </select>
+                </div>
+
+                <!-- 4C. WIDE-SCREEN PAGE SPREAD (2-Page Open Book on Wide Screens vs. Single Page) -->
+                <div id="rs-settings-page-spread-group">
+                    <label for="rs-settings-page-spread" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Wide-Screen Page Layout</label>
+                    <select id="rs-settings-page-spread" class="rs-input" style="width: 100%; padding: 0.75rem; font-size: 1rem;">
+                        <option value="auto">Two Pages Side by Side on Wide Screens (Default)</option>
+                        <option value="single">Single Centered Page</option>
+                    </select>
+                </div>
+
                 <!-- 5. ARTICLE MEASURE / PAGE WIDTH SELECTOR (Desktop & Tablet) -->
                 <div>
                     <label for="rs-settings-width" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Page Width (Desktop / Tablet)</label>
@@ -429,6 +447,8 @@ global $cdnBaseUrl, $siteName, $requestUri;
             theme: 'auto',
             customThemeEnabled: true,
             eveningWindDown: false,
+            readingFlow: 'paged',
+            pageSpread: 'auto',
             fontSize: 1.15,
             width: 'default',
             fontFamily: 'system',
@@ -498,6 +518,15 @@ global $cdnBaseUrl, $siteName, $requestUri;
 
     const widthSelect = document.getElementById('rs-settings-width');
     if (widthSelect) widthSelect.value = settings.width || 'default';
+
+    const readingFlowSelect = document.getElementById('rs-settings-reading-flow');
+    const pageSpreadSelect = document.getElementById('rs-settings-page-spread');
+    const pageSpreadGroup = document.getElementById('rs-settings-page-spread-group');
+    if (readingFlowSelect) readingFlowSelect.value = (settings.readingFlow === 'scroll') ? 'scroll' : 'paged';
+    if (pageSpreadSelect) pageSpreadSelect.value = (settings.pageSpread === 'single') ? 'single' : 'auto';
+    if (pageSpreadGroup && readingFlowSelect) {
+        pageSpreadGroup.style.opacity = readingFlowSelect.value === 'paged' ? '1' : '0.55';
+    }
     
     const transSelect = document.getElementById('rs-settings-translation');
     if (transSelect) transSelect.value = settings.translationMode || 'original';
@@ -596,6 +625,35 @@ global $cdnBaseUrl, $siteName, $requestUri;
             saveReaderSettings(s);
             if (typeof window.applyWidth === 'function') {
                 window.applyWidth(s.width);
+            }
+        });
+    }
+
+    // Book Pages vs. Continuous Scroll (`readingFlow`: `'paged'` | `'scroll'`) listener
+    if (readingFlowSelect) {
+        readingFlowSelect.addEventListener('change', (e) => {
+            const s = getReaderSettings();
+            s.readingFlow = (e.target.value === 'scroll') ? 'scroll' : 'paged';
+            saveReaderSettings(s);
+            document.documentElement.setAttribute('data-reading-flow', s.readingFlow);
+            if (pageSpreadGroup) {
+                pageSpreadGroup.style.opacity = s.readingFlow === 'paged' ? '1' : '0.55';
+            }
+            if (typeof window.applyReadingFlow === 'function') {
+                window.applyReadingFlow(s.readingFlow, false);
+            }
+        });
+    }
+
+    // Wide-Screen Page Spread (`pageSpread`: `'auto'` 2-page spread vs. `'single'` 1-page) listener
+    if (pageSpreadSelect) {
+        pageSpreadSelect.addEventListener('change', (e) => {
+            const s = getReaderSettings();
+            s.pageSpread = (e.target.value === 'single') ? 'single' : 'auto';
+            saveReaderSettings(s);
+            document.documentElement.setAttribute('data-page-spread', s.pageSpread);
+            if (typeof window.applyPageSpread === 'function') {
+                window.applyPageSpread(s.pageSpread, false);
             }
         });
     }

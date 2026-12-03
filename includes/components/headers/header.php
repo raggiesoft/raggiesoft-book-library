@@ -530,10 +530,10 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261203b">
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261129b">
-    <script src="/scripts/pwa.js?v=20261203b"></script>
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261203c">
+    <script src="/scripts/pwa.js?v=20261203c"></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261203b" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261129b" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261203c" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
@@ -574,10 +574,18 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             const themes = ['theme-auto', 'theme-light', 'theme-sepia', 'theme-dark', 'theme-dark-sepia', 'theme-sepia-system'];
             let activeTheme = 'auto';
             let eveningWindDown = false;
+            let readingFlow = 'paged';
+            let pageSpread = 'auto';
             if (stored) {
                 const settings = JSON.parse(stored);
                 activeTheme = settings.theme || 'auto';
                 eveningWindDown = Boolean(settings.eveningWindDown);
+                if (settings.readingFlow === 'scroll' || settings.readingFlow === 'paged') {
+                    readingFlow = settings.readingFlow;
+                }
+                if (settings.pageSpread === 'single' || settings.pageSpread === 'auto') {
+                    pageSpread = settings.pageSpread;
+                }
 
                 const fontKey = normalizeFontKey(settings.fontFamily);
                 const resolvedFont = fontMap[fontKey] || fontMap['system'];
@@ -587,6 +595,8 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
                 const resolvedSize = (settings.fontSize && !isNaN(parseFloat(settings.fontSize))) ? parseFloat(settings.fontSize) : 1.15;
                 document.documentElement.style.setProperty('--rs-font-size', resolvedSize + 'rem');
             }
+            document.documentElement.setAttribute('data-reading-flow', readingFlow);
+            document.documentElement.setAttribute('data-page-spread', pageSpread);
             if (eveningWindDown && activeTheme !== 'dark' && activeTheme !== 'dark-sepia') {
                 const now = new Date();
                 const mins = now.getHours() * 60 + now.getMinutes();

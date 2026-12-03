@@ -1359,10 +1359,22 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     <?php endif; ?>
                 <?php endif; ?>
             </nav>
-            <div style="display: flex; gap: 1rem; flex-shrink: 0;">
+            <div style="display: flex; gap: 0.55rem; flex-shrink: 0; align-items: center;">
+                <?php if (!$specialPageType): ?>
+                <button type="button" id="rs-nav-flow-toggle" class="rs-btn" data-rs-toggle-reading-flow="true" title="Switch between Book Pages and Continuous Scroll" style="padding: 0.45rem 0.8rem; font-size: 0.82rem; white-space: nowrap;">
+                    <i class="ph ph-book-open-text" aria-hidden="true"></i>
+                    <span id="rs-nav-flow-label">Book Pages</span>
+                </button>
+                <?php endif; ?>
                 <button id="stardust-sidebar-toggle" class="rs-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; white-space: nowrap;"><i class="ph ph-list" aria-hidden="true"></i> Menu</button>
             </div>
         </div>
+
+        <?php if (!$specialPageType): ?>
+        <!-- Book Pages Multi-Column Viewport (Default: Kindle-style Left/Right paginated spreads; switches to vertical scroll when `data-reading-flow="scroll"`) -->
+        <div id="rs-paged-viewport" class="rs-paged-viewport">
+            <div id="rs-paged-columns" class="rs-paged-columns">
+        <?php endif; ?>
 
         <article class="story-content">
             <?php if (!$specialPageType && $activeStoryArc !== null):
@@ -2328,7 +2340,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     <li class="reader-scene-mini-toc-item">
                         <a href="#<?php echo htmlspecialchars($subSec['id'], ENT_QUOTES, 'UTF-8'); ?>"
                            class="reader-scene-mini-toc-link"
-                           onclick="var targetEl = document.getElementById('<?php echo htmlspecialchars($subSec['id'], ENT_QUOTES, 'UTF-8'); ?>'); if (targetEl) { var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; targetEl.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); try { targetEl.focus({ preventScroll: true }); } catch (e) {} if (window.history && window.history.replaceState) { window.history.replaceState(null, '', '#<?php echo htmlspecialchars($subSec['id'], ENT_QUOTES, 'UTF-8'); ?>'); } } return false;">
+                           onclick="var targetEl = document.getElementById('<?php echo htmlspecialchars($subSec['id'], ENT_QUOTES, 'UTF-8'); ?>'); if (targetEl) { if (typeof window.rsJumpToElementPage === 'function' && window.rsJumpToElementPage(targetEl)) { /* turned to target book page */ } else { var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; targetEl.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); } try { targetEl.focus({ preventScroll: true }); } catch (e) {} if (window.history && window.history.replaceState) { window.history.replaceState(null, '', '#<?php echo htmlspecialchars($subSec['id'], ENT_QUOTES, 'UTF-8'); ?>'); } } return false;">
                             <span class="reader-scene-mini-toc-num" aria-hidden="true"><?php echo str_pad((string)$subSec['num'], 2, '0', STR_PAD_LEFT); ?></span>
                             <span class="reader-scene-mini-toc-label"><?php echo htmlspecialchars($subSec['label'], ENT_QUOTES, 'UTF-8'); ?></span>
                         </a>
@@ -2884,6 +2896,27 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                 <?php endif; ?>
             </div>
         </div>
+            </div><!-- /#rs-paged-columns -->
+        </div><!-- /#rs-paged-viewport -->
+
+        <!-- Persistent Book Pages Footer Bar (Kindle-style Left/Right Page Turns + Scrubber + Page Count) -->
+        <nav id="rs-page-turn-bar" class="rs-page-turn-bar" aria-label="Book page navigation">
+            <button type="button" id="rs-page-prev-btn" class="rs-btn rs-page-turn-btn" aria-label="Previous page" title="Previous page (Left Arrow)">
+                <i class="ph-bold ph-caret-left" aria-hidden="true"></i>
+                <span class="rs-page-turn-btn-label">Prev</span>
+            </button>
+            <div class="rs-page-turn-center">
+                <div class="rs-page-turn-readout">
+                    <span id="rs-page-status" aria-live="polite">Page 1 of 1</span>
+                    <span id="rs-page-chapter-pct" class="rs-page-turn-pct"></span>
+                </div>
+                <input type="range" id="rs-page-scrubber" class="rs-page-scrubber" min="1" max="1" value="1" step="1" aria-label="Jump to page in this chapter">
+            </div>
+            <button type="button" id="rs-page-next-btn" class="rs-btn rs-page-turn-btn" aria-label="Next page" title="Next page (Right Arrow)">
+                <span class="rs-page-turn-btn-label" id="rs-page-next-label">Next</span>
+                <i class="ph-bold ph-caret-right" aria-hidden="true"></i>
+            </button>
+        </nav>
 
         <?php if ($activeStoryArc !== null):
             $dlgStops = is_array($activeStoryArc['stops'] ?? null) ? $activeStoryArc['stops'] : [];
