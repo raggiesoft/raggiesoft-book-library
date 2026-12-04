@@ -12,24 +12,24 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "32.7 MB",
+            "epub": "33.1 MB",
             "pdf": "38.4 MB",
-            "text_epub": "819 KB",
+            "text_epub": "820 KB",
             "text_pdf": "2 MB",
-            "package_7z": "553 KB",
-            "epub_bytes": 34239806,
+            "package_7z": "",
+            "epub_bytes": 34728004,
             "pdf_bytes": 40293562,
-            "text_epub_bytes": 839163,
+            "text_epub_bytes": 839484,
             "text_pdf_bytes": 2144812,
-            "package_7z_bytes": 566598
+            "package_7z_bytes": 0
         },
         "illustration_count": 46,
         "word_stats": {
-            "story_word_count": 309688,
-            "lore_word_count": 5484,
-            "combined_word_count": 315172,
+            "story_word_count": 309704,
+            "lore_word_count": 5831,
+            "combined_word_count": 315535,
             "story_page_count": 1126,
-            "combined_page_count": 1146,
+            "combined_page_count": 1147,
             "reading_hours": 20.6,
             "reading_minutes": 1239,
             "novel_equivalent": 3.4,
@@ -628,7 +628,7 @@
                 "part_count": 23,
                 "backstage_count": 1,
                 "stop_count": 24,
-                "word_count": 54056,
+                "word_count": 54074,
                 "reading_minutes": 217,
                 "reading_hours": 3.6,
                 "stops": [
@@ -1066,7 +1066,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
                         "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
                         "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 811,
+                        "word_count": 829,
                         "reading_minutes": 4
                     },
                     {
@@ -1828,7 +1828,7 @@
                             "townships-retirement-2030": "memphremagog-homestead-mainline"
                         },
                         "part_count": 4,
-                        "word_count": 4913,
+                        "word_count": 4931,
                         "reading_minutes": 20,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
                     },
@@ -4436,7 +4436,7 @@
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
                     "part_count": 4,
-                    "word_count": 4913,
+                    "word_count": 4931,
                     "reading_minutes": 20,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
                 },
