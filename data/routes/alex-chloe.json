@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "26.7 MB",
-            "pdf": "31.2 MB",
-            "text_epub": "814 KB",
+            "epub": "32.7 MB",
+            "pdf": "38.4 MB",
+            "text_epub": "819 KB",
             "text_pdf": "2 MB",
-            "package_7z": "550 KB",
-            "epub_bytes": 27979264,
-            "pdf_bytes": 32709890,
-            "text_epub_bytes": 833314,
-            "text_pdf_bytes": 2134636,
-            "package_7z_bytes": 562750
+            "package_7z": "553 KB",
+            "epub_bytes": 34239806,
+            "pdf_bytes": 40293562,
+            "text_epub_bytes": 839163,
+            "text_pdf_bytes": 2144812,
+            "package_7z_bytes": 566598
         },
-        "illustration_count": 38,
+        "illustration_count": 46,
         "word_stats": {
-            "story_word_count": 309114,
-            "lore_word_count": 5297,
-            "combined_word_count": 314411,
-            "story_page_count": 1124,
-            "combined_page_count": 1143,
+            "story_word_count": 309688,
+            "lore_word_count": 5484,
+            "combined_word_count": 315172,
+            "story_page_count": 1126,
+            "combined_page_count": 1146,
             "reading_hours": 20.6,
-            "reading_minutes": 1236,
+            "reading_minutes": 1239,
             "novel_equivalent": 3.4,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
             "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
-            "chapter_count": 92,
-            "part_count": 145,
-            "illustration_count": 38,
+            "chapter_count": 93,
+            "part_count": 148,
+            "illustration_count": 46,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -54,12 +54,12 @@
                 "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                "part_count": 24,
+                "part_count": 28,
                 "backstage_count": 1,
-                "stop_count": 25,
-                "word_count": 59929,
-                "reading_minutes": 240,
-                "reading_hours": 4,
+                "stop_count": 29,
+                "word_count": 67240,
+                "reading_minutes": 269,
+                "reading_hours": 4.5,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -123,6 +123,63 @@
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
+                        "file_path": "e001/c002/p003.md",
+                        "title": "Part 3: The Grand Prix",
+                        "subtitle": "Elementary School \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "Elementary School",
+                        "date": "1996-05-04",
+                        "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
+                        "excerpt": "In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_gravity_racer_blueprint.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
+                        "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 429,
+                        "reading_minutes": 2
+                    },
+                    {
+                        "stop_num": 5,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c003/p001.md",
+                        "title": "Part 1: The Dare and The Setup & The Fizzle",
+                        "subtitle": "A Date with Jennifer \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "A Date with Jennifer",
+                        "date": "1998-10-06",
+                        "location": "Northwood Middle School & Chesapeake Bay Mall, Virginia Beach, Virginia",
+                        "excerpt": "The plan was born, as most cruel middle school plans are, from a potent combination of boredom and a desire for social power. It was a Tuesday in early October, and Ashley Parker, the undisputed queen bee of her\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-1-the-dare-and-the-setup-the-fizzle",
+                        "arc_url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-1-the-dare-and-the-setup-the-fizzle?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3827,
+                        "reading_minutes": 16
+                    },
+                    {
+                        "stop_num": 6,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e001/c003/p002.md",
+                        "title": "Part 2: A Better Kind of Friendship & The Aftermath at School",
+                        "subtitle": "A Date with Jennifer \u2022 Alex\u2019s Childhood",
+                        "era_title": "Alex\u2019s Childhood",
+                        "chap_title": "A Date with Jennifer",
+                        "date": "1998-11-14",
+                        "location": "Chesapeake Bay Mall & Carter Residence, Virginia Beach, Virginia",
+                        "excerpt": "They left the food court and began to wander through the mall, their conversation easy and inclusive. Megan's friends asked him about his favorite video games, and they actually listened to his typed-out\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_sarah_handhold_cosmic_comics.jpg",
+                        "url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school",
+                        "arc_url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 1436,
+                        "reading_minutes": 6
+                    },
+                    {
+                        "stop_num": 7,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
                         "file_path": "e001/c004/p001.md",
                         "title": "A Quiet Place in the Chaos & The Training Montage & The Sign",
                         "subtitle": "Alex as a Teenager \u2022 Alex\u2019s Childhood",
@@ -131,14 +188,14 @@
                         "date": "1999-04-08",
                         "location": "Lisa Court, Virginia Beach, Virginia",
                         "excerpt": "The weeks following the disastrous movie theater \"date\" and the subsequent fizzle of his \"relationship\" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg",
                         "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
                         "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2724,
-                        "reading_minutes": 11
+                        "word_count": 2812,
+                        "reading_minutes": 12
                     },
                     {
-                        "stop_num": 5,
+                        "stop_num": 8,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -150,14 +207,14 @@
                         "date": "1999-06-29",
                         "location": "Lisa Court & Woods Corner, Virginia Beach, Virginia",
                         "excerpt": "The humid Virginia air of Summer 1999 hung thick and still over Lisa Court, a quiet, tree-lined cul-de-sac where fourteen-year-old Alex Miller lived. For Alex, an only child, summers often stretched out in a\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_first_summer_meeting.jpg",
                         "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-1-an-instant-connection-boardwalk-blasts-budding-bonds",
                         "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-1-an-instant-connection-boardwalk-blasts-budding-bonds?arc=alex-megan-chloe-foundations-and-sanctuary",
                         "word_count": 2399,
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 6,
+                        "stop_num": 9,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -176,7 +233,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 7,
+                        "stop_num": 10,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -195,7 +252,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 8,
+                        "stop_num": 11,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -210,11 +267,11 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_virginia_beach_boardwalk_slushies.jpg",
                         "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders",
                         "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3534,
+                        "word_count": 3635,
                         "reading_minutes": 15
                     },
                     {
-                        "stop_num": 9,
+                        "stop_num": 12,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -233,7 +290,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 10,
+                        "stop_num": 13,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -245,14 +302,14 @@
                         "date": "1999-09-21",
                         "location": "Northwood High School & Lisa Court, Virginia Beach, Virginia",
                         "excerpt": "The Northwood High cafeteria during 5th period lunch was a symphony of controlled chaos. Trays clattered, sneakers squeaked on linoleum, and hundreds of teenage conversations blended into a dull roar that pulsed\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_northwood_cafeteria_multilingual_justice.jpg",
                         "url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word",
                         "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
                         "word_count": 3178,
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 11,
+                        "stop_num": 14,
                         "kind": "backstage",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -271,7 +328,7 @@
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 12,
+                        "stop_num": 15,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -290,7 +347,7 @@
                         "reading_minutes": 15
                     },
                     {
-                        "stop_num": 13,
+                        "stop_num": 16,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -309,7 +366,26 @@
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 14,
+                        "stop_num": 17,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e006/c006/p001.md",
+                        "title": "The Decision & The Real Victory",
+                        "subtitle": "The Last Dance \u2022 Seniors Rule the School",
+                        "era_title": "Seniors Rule the School",
+                        "chap_title": "The Last Dance",
+                        "date": "2003-05-10",
+                        "location": "Northwood High School, Virginia Beach, Virginia",
+                        "excerpt": "The buzz around the Northwood High senior prom, a week away, was a low hum of excitement and anxiety. For Alex and Chlo\u00e9, the question wasn't who they were going with, but if they were going at all. \"It's just a\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg",
+                        "url": "/alex-chloe/seniors-rule-the-school/the-last-dance/the-decision-the-real-victory",
+                        "arc_url": "/alex-chloe/seniors-rule-the-school/the-last-dance/the-decision-the-real-victory?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 1447,
+                        "reading_minutes": 6
+                    },
+                    {
+                        "stop_num": 18,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -328,7 +404,7 @@
                         "reading_minutes": 12
                     },
                     {
-                        "stop_num": 15,
+                        "stop_num": 19,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -347,7 +423,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 16,
+                        "stop_num": 20,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -366,7 +442,7 @@
                         "reading_minutes": 6
                     },
                     {
-                        "stop_num": 17,
+                        "stop_num": 21,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -385,7 +461,7 @@
                         "reading_minutes": 3
                     },
                     {
-                        "stop_num": 18,
+                        "stop_num": 22,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -404,7 +480,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 19,
+                        "stop_num": 23,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -423,7 +499,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 20,
+                        "stop_num": 24,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -442,7 +518,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 21,
+                        "stop_num": 25,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -461,7 +537,7 @@
                         "reading_minutes": 11
                     },
                     {
-                        "stop_num": 22,
+                        "stop_num": 26,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -480,7 +556,7 @@
                         "reading_minutes": 13
                     },
                     {
-                        "stop_num": 23,
+                        "stop_num": 27,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -495,11 +571,11 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
                         "arc_url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2258,
-                        "reading_minutes": 10
+                        "word_count": 2241,
+                        "reading_minutes": 9
                     },
                     {
-                        "stop_num": 24,
+                        "stop_num": 28,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -518,7 +594,7 @@
                         "reading_minutes": 16
                     },
                     {
-                        "stop_num": 25,
+                        "stop_num": 29,
                         "kind": "part",
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
@@ -549,11 +625,11 @@
                 "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and settling 'beanie versus toque' in eternity.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                 "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
-                "part_count": 21,
+                "part_count": 23,
                 "backstage_count": 1,
-                "stop_count": 22,
-                "word_count": 53993,
-                "reading_minutes": 216,
+                "stop_count": 24,
+                "word_count": 54056,
+                "reading_minutes": 217,
                 "reading_hours": 3.6,
                 "stops": [
                     {
@@ -800,7 +876,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_stanstead_manoir_standing_first_dance.jpg",
                         "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances",
                         "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3786,
+                        "word_count": 3817,
                         "reading_minutes": 16
                     },
                     {
@@ -876,7 +952,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide/",
                         "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 565,
+                        "word_count": 606,
                         "reading_minutes": 3
                     },
                     {
@@ -966,13 +1042,51 @@
                         "era_title": "The Final Chapter",
                         "chap_title": "Forever Yours",
                         "date": "2057-02-03",
-                        "location": "Lake Memphremagog, Qu\u00e9bec & The Orchard District",
+                        "location": "Lake Memphremagog, Eastern Townships, Qu\u00e9bec",
                         "excerpt": "The large, sunlit multipurpose room of Le Centre de D\u00e9couverte et de Soin des Cantons-de-l\u2019Est was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
                         "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1553,
-                        "reading_minutes": 7
+                        "word_count": 604,
+                        "reading_minutes": 3
+                    },
+                    {
+                        "stop_num": 23,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e019/c001/p003.md",
+                        "title": "Part 3: Epilogue: The Timekeeper's Ledger",
+                        "subtitle": "Forever Yours \u2022 The Final Chapter",
+                        "era_title": "The Final Chapter",
+                        "chap_title": "Forever Yours",
+                        "date": "2057-02-03",
+                        "location": "The Great Beyond & The Orchard District",
+                        "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 811,
+                        "reading_minutes": 4
+                    },
+                    {
+                        "stop_num": 24,
+                        "kind": "part",
+                        "series_slug": "alex-chloe",
+                        "series_title": "Beyond Words",
+                        "file_path": "e019/c001/p004.md",
+                        "title": "Part 4: The Final Word (Canadian Edition)",
+                        "subtitle": "Forever Yours \u2022 The Final Chapter",
+                        "era_title": "The Final Chapter",
+                        "chap_title": "Forever Yours",
+                        "date": "2057-02-03",
+                        "location": "The Great Beyond",
+                        "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 129,
+                        "reading_minutes": 1
                     }
                 ]
             },
@@ -990,7 +1104,7 @@
                 "part_count": 20,
                 "backstage_count": 1,
                 "stop_count": 21,
-                "word_count": 41071,
+                "word_count": 41176,
                 "reading_minutes": 165,
                 "reading_hours": 2.7,
                 "stops": [
@@ -1007,11 +1121,11 @@
                         "date": "1999-04-08",
                         "location": "Lisa Court, Virginia Beach, Virginia",
                         "excerpt": "The weeks following the disastrous movie theater \"date\" and the subsequent fizzle of his \"relationship\" with Jennifer Thompson were a period of quiet, necessary retreat for Alex. The experience had left a deep\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg",
                         "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
                         "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 2724,
-                        "reading_minutes": 11
+                        "word_count": 2812,
+                        "reading_minutes": 12
                     },
                     {
                         "stop_num": 2,
@@ -1067,7 +1181,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point",
                         "arc_url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3678,
+                        "word_count": 3695,
                         "reading_minutes": 15
                     },
                     {
@@ -1462,9 +1576,9 @@
                             "senior-college-fork-2002": "two-coast-plan-mainline"
                         },
                         "part_count": 7,
-                        "word_count": 13864,
+                        "word_count": 13936,
                         "reading_minutes": 56,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_puget_sound_ferry_deck_breeze.jpg"
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg"
                     }
                 ]
             },
@@ -1632,7 +1746,7 @@
                             "golden-goal-bet-2010": "canada-golden-goal-mainline"
                         },
                         "part_count": 25,
-                        "word_count": 52928,
+                        "word_count": 52959,
                         "reading_minutes": 212,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
                     },
@@ -1713,9 +1827,9 @@
                         "required_choices": {
                             "townships-retirement-2030": "memphremagog-homestead-mainline"
                         },
-                        "part_count": 3,
-                        "word_count": 5051,
-                        "reading_minutes": 21,
+                        "part_count": 4,
+                        "word_count": 4913,
+                        "reading_minutes": 20,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
                     },
                     {
@@ -1732,6 +1846,47 @@
                         "word_count": 1657,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "border-shelf-edition-2057",
+                "trigger_part": "e019/c001/p003.md",
+                "trigger_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
+                "kicker": "Final Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
+                "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
+                "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which\u2014which side of the black line gets the very last word of eternity?",
+                "required_choices": [],
+                "options": [
+                    {
+                        "id": "united-states-edition-beanie",
+                        "crossroads_id": "border-shelf-edition-2057",
+                        "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
+                        "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.",
+                        "entry_part": "paths/united-states-edition-beanie/e019/c001/p004.md",
+                        "entry_url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
+                        "required_choices": {
+                            "border-shelf-edition-2057": "united-states-edition-beanie"
+                        },
+                        "part_count": 1,
+                        "word_count": 115,
+                        "reading_minutes": 1,
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    },
+                    {
+                        "id": "canadian-edition-toque",
+                        "crossroads_id": "border-shelf-edition-2057",
+                        "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
+                        "subtitle": "Read the Canadian edition where\u2014even after Alex and Megan outvote Chlo\u00e9 two-to-one\u2014the narrator sets the record straight north of the 45th Parallel one last time.",
+                        "entry_part": "e019/c001/p004.md",
+                        "entry_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
+                        "required_choices": {
+                            "border-shelf-edition-2057": "canadian-edition-toque"
+                        },
+                        "part_count": 1,
+                        "word_count": 129,
+                        "reading_minutes": 1,
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                     }
                 ]
             }
@@ -2275,9 +2430,9 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     },
                     "part_count": 7,
-                    "word_count": 13864,
+                    "word_count": 13936,
                     "reading_minutes": 56,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_puget_sound_ferry_deck_breeze.jpg"
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg"
                 }
             ]
         }
@@ -3597,7 +3752,7 @@
                         "golden-goal-bet-2010": "canada-golden-goal-mainline"
                     },
                     "part_count": 25,
-                    "word_count": 52928,
+                    "word_count": 52959,
                     "reading_minutes": 212,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
                 },
@@ -4280,9 +4435,9 @@
                     "required_choices": {
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
-                    "part_count": 3,
-                    "word_count": 5051,
-                    "reading_minutes": 21,
+                    "part_count": 4,
+                    "word_count": 4913,
+                    "reading_minutes": 20,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
                 },
                 {
@@ -4319,7 +4474,8 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
         "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
@@ -4347,7 +4503,8 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
         },
         "rejoinPrevBySegment": {
             "cascadia-townships-bridge": "/alex-chloe/paths/cascadia-townships-bridge/two-coasts-one-sanctuary/the-cascadia-cantons-bridge/part-2-snow-geese-between-puget-sound-and-lake-memphremagog",
@@ -4367,9 +4524,90 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
         },
         "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
+        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger"
+    },
+    "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Epilogue: The Timekeeper's Ledger",
+        "theme": "raggiesoft-books",
+        "filePath": "e019/c001/p003.md",
+        "defaultChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+            "golden-goal-bet-2010": "canada-golden-goal-mainline",
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
+        },
+        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
+        "noNext": true,
+        "crossroads": {
+            "id": "border-shelf-edition-2057",
+            "trigger_part": "e019/c001/p003.md",
+            "trigger_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
+            "kicker": "Final Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
+            "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
+            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which\u2014which side of the black line gets the very last word of eternity?",
+            "required_choices": [],
+            "options": [
+                {
+                    "id": "united-states-edition-beanie",
+                    "crossroads_id": "border-shelf-edition-2057",
+                    "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
+                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.",
+                    "entry_part": "paths/united-states-edition-beanie/e019/c001/p004.md",
+                    "entry_url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
+                    "required_choices": {
+                        "border-shelf-edition-2057": "united-states-edition-beanie"
+                    },
+                    "part_count": 1,
+                    "word_count": 115,
+                    "reading_minutes": 1,
+                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                },
+                {
+                    "id": "canadian-edition-toque",
+                    "crossroads_id": "border-shelf-edition-2057",
+                    "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
+                    "subtitle": "Read the Canadian edition where\u2014even after Alex and Megan outvote Chlo\u00e9 two-to-one\u2014the narrator sets the record straight north of the 45th Parallel one last time.",
+                    "entry_part": "e019/c001/p004.md",
+                    "entry_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
+                    "required_choices": {
+                        "border-shelf-edition-2057": "canadian-edition-toque"
+                    },
+                    "part_count": 1,
+                    "word_count": 129,
+                    "reading_minutes": 1,
+                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                }
+            ]
+        }
+    },
+    "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: The Final Word (Canadian Edition)",
+        "theme": "raggiesoft-books",
+        "filePath": "e019/c001/p004.md",
+        "pathId": "canadian-edition-toque",
+        "crossroadsId": "border-shelf-edition-2057",
+        "requiredChoices": {
+            "border-shelf-edition-2057": "canadian-edition-toque"
+        },
+        "defaultChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+            "golden-goal-bet-2010": "canada-golden-goal-mainline",
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
+        },
+        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
         "noNext": true
     },
     "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school": {
@@ -5042,6 +5280,44 @@
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
         "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
+    },
+    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Final Chapter",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|united-states-edition-beanie|0",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057"
+    },
+    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Forever Yours (United States Edition)",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|united-states-edition-beanie|0|0",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057"
+    },
+    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: The Final Word (United States Edition)",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/united-states-edition-beanie/e019/c001/p004.md",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057",
+        "requiredChoices": {
+            "border-shelf-edition-2057": "united-states-edition-beanie"
+        },
+        "defaultChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+            "golden-goal-bet-2010": "canada-golden-goal-mainline",
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
+        },
+        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
+        "noNext": true
     },
     "/alex-chloe/story-map": {
         "view": "pages/raggiesoft-books/books/viewer",
