@@ -38,7 +38,8 @@
  */
 
 // Import shared routing variables set up upstream by `eleanor/isabel.php`.
-global $cdnBaseUrl, $siteName, $requestUri;
+global $cdnBaseUrl, $siteName, $requestUri, $isGreatBeyondLibrary;
+$activeGreatBeyondView = !empty($isGreatBeyondLibrary) || ($requestUri === '/great-beyond');
 
 // Step 1: Load the master `catalog.json` manifest.
 // `dirname(__DIR__, 4)` walks 4 folders up from `.../raggiesoft.com/subdomains/books/sophia`
@@ -61,11 +62,20 @@ if ($catalogData) {
 // so the Library subtitle always reflects live manuscript counts compiled by `paige.php`.
 $catalogTotalStoryWords = 0;
 $catalogTotalCombinedWords = 0;
+$greatBeyondBooksCount = 0;
 foreach ($books as $bItem) {
     $ws = $bItem['word_stats'] ?? [];
     $catalogTotalStoryWords += (int)($ws['story_word_count'] ?? 0);
     $catalogTotalCombinedWords += (int)($ws['combined_word_count'] ?? ($ws['story_word_count'] ?? 0));
+    if (($bItem['library'] ?? '') === 'great-beyond') {
+        $greatBeyondBooksCount++;
+    }
 }
+
+// When visiting `/great-beyond`, filter `$books` to The Great Beyond Library shelf!
+$displayedBooks = $activeGreatBeyondView
+    ? array_values(array_filter($books, static fn(array $b): bool => ($b['library'] ?? '') === 'great-beyond'))
+    : $books;
 ?>
 
 <div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding-bottom: 4rem;">
@@ -77,10 +87,10 @@ foreach ($books as $bItem) {
         <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
             <div>
                 <h1 style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--rs-heading); letter-spacing: -0.5px; margin: 0; line-height: 1.1;">
-                    Library
+                    <?= $activeGreatBeyondView ? 'The Great Beyond Library' : 'Library' ?>
                 </h1>
                 <p style="font-size: 1rem; color: var(--rs-primary); margin: 0.25rem 0 0 0; font-weight: 600;">
-                    Ocean View Archives<?php if ($catalogTotalStoryWords > 0): ?> &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($books) ?> Volumes &bull; <?= number_format($catalogTotalStoryWords) ?> Story Words</span><?php endif; ?>
+                    <?= $activeGreatBeyondView ? 'Grand Concourse Zero &bull; Curated by The Timekeeper' : 'Ocean View Archives' ?><?php if (!$activeGreatBeyondView && $catalogTotalStoryWords > 0): ?> &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($books) ?> Volumes &bull; <?= number_format($catalogTotalStoryWords) ?> Story Words</span><?php elseif ($activeGreatBeyondView): ?> &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($displayedBooks) ?> Companion Volumes</span><?php endif; ?>
                 </p>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
@@ -129,6 +139,38 @@ foreach ($books as $bItem) {
           without needing `<form role="search">`. Typing 3+ characters triggers the instant
           client-side search `<script>` at the bottom of this file.
         -->
+        <!-- Shelf Imprint Switcher Pills (`/library` All Volumes vs. `/great-beyond` The Great Beyond Library) -->
+        <nav aria-label="Library shelves" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1.35rem;">
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                <a href="/library" style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= !$activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= !$activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= !$activeGreatBeyondView ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
+                    <i class="ph-fill ph-books" aria-hidden="true"></i> All Volumes (<?= count($books) ?>)
+                </a>
+                <a href="/great-beyond" style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= $activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= $activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= $activeGreatBeyondView ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
+                    <i class="ph-fill ph-compass" aria-hidden="true"></i> The Great Beyond Library (<?= $greatBeyondBooksCount ?>)
+                </a>
+            </div>
+            <a href="https://greatbeyond.raggiesoft.com" data-no-spa="true" target="_blank" rel="noopener" style="text-decoration: none; font-size: 0.84rem; font-weight: 700; color: var(--rs-primary); display: inline-flex; align-items: center; gap: 0.35rem;">
+                <i class="ph-fill ph-train" aria-hidden="true"></i> Visit Grand Concourse Zero (greatbeyond.raggiesoft.com)
+            </a>
+        </nav>
+
+        <?php if ($activeGreatBeyondView): ?>
+        <!-- Welcoming Great Beyond Library Introduction Banner -->
+        <div style="background: linear-gradient(135deg, #09252e 0%, #0f4c5c 100%); color: #f8fafc; border: 1px solid rgba(227, 178, 124, 0.55); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 1.75rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+            <div style="flex: 1; min-width: 260px;">
+                <div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #f6d5a8; margin-bottom: 0.3rem;">
+                    <i class="ph-fill ph-compass" aria-hidden="true"></i> Curated by The Timekeeper &bull; Handcrafted Stop-Motion Illustrated Shelf
+                </div>
+                <p style="margin: 0; font-size: 0.95rem; line-height: 1.6; color: #f1f5f9;">
+                    Every story in <strong>The Great Beyond Library</strong> begins after a pain-free arrival at Grand Concourse Zero and links directly back to the book where those characters lived in life.
+                </p>
+            </div>
+            <a href="https://greatbeyond.raggiesoft.com" data-no-spa="true" target="_blank" rel="noopener" style="text-decoration: none; background: #f6d5a8; color: #09252e; padding: 0.55rem 1.05rem; border-radius: 8px; font-weight: 800; font-size: 0.86rem; display: inline-flex; align-items: center; gap: 0.4rem;">
+                <i class="ph-fill ph-train" aria-hidden="true"></i> Explore The Great Beyond Portal
+            </a>
+        </div>
+        <?php endif; ?>
+
         <search style="position: relative; width: 100%; margin-bottom: 2rem; display: block;">
             <div style="position: relative; display: flex; align-items: center;">
                 <i class="ph ph-magnifying-glass" aria-hidden="true" style="position: absolute; left: 1rem; color: var(--rs-text-muted); font-size: 1.25rem;"></i>
@@ -142,7 +184,7 @@ foreach ($books as $bItem) {
     <!-- MAIN CATALOG BOOKSHELF GRID -->
     <div style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
         
-        <?php if (empty($books)): ?>
+        <?php if (empty($displayedBooks)): ?>
             <!-- Graceful Offline / Empty Catalog Fallback -->
             <div style="text-align: center; padding: 4rem 0; color: var(--rs-text-muted);">
                 <i class="ph ph-books" style="font-size: 4rem; color: var(--rs-primary); margin-bottom: 1rem;"></i>
@@ -184,10 +226,12 @@ foreach ($books as $bItem) {
                     </div>
                     <div id="rs-default-pool" class="rs-book-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.5rem 1rem; min-height: 240px; border: 2px dashed transparent; border-radius: 12px; padding: 0.5rem; margin: -0.5rem; transition: border-color 0.2s ease;">
                         
-                        <?php foreach ($books as $bookIdx => $book): 
+                        <?php foreach ($displayedBooks as $bookIdx => $book): 
                             // Extract per-book fields from `catalog.json` with safe defaults
                             $slug = $book['slug'] ?? '';
                             $title = $book['title'] ?? 'Unknown Archive';
+                            $bookLibrary = $book['library'] ?? 'ocean-view-archives';
+                            $earthlyBooks = is_array($book['earthly_books'] ?? null) ? $book['earthly_books'] : [];
                             // Prefer the standardized 95–120 character `short_description` so every card wraps evenly to 4–5 lines
                             $desc = !empty($book['short_description'])
                                 ? $book['short_description']
@@ -243,6 +287,11 @@ foreach ($books as $bItem) {
                                 <p style="font-size: 0.8rem; color: var(--rs-text-muted); margin: 0; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; line-clamp: 5; overflow: clip;">
                                     <?php echo htmlspecialchars($desc); ?>
                                 </p>
+                                <?php if ($bookLibrary === 'great-beyond' && !empty($earthlyBooks)): ?>
+                                <div style="margin-top: 0.4rem; font-size: 0.72rem; font-weight: 700; color: var(--rs-primary);">
+                                    <i class="ph-fill ph-link" aria-hidden="true"></i> Lived in: <?= htmlspecialchars(implode(', ', array_map(static fn(array $eb): string => (string)($eb['title'] ?? ''), array_slice($earthlyBooks, 0, 2)))) ?><?= count($earthlyBooks) > 2 ? ' +' . (count($earthlyBooks) - 2) . ' more' : '' ?>
+                                </div>
+                                <?php endif; ?>
                             </div>
                         </a>
                         

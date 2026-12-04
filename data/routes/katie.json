@@ -21,7 +21,7 @@
             "pdf_bytes": 63772887,
             "text_epub_bytes": 749516,
             "text_pdf_bytes": 2037802,
-            "package_7z_bytes": 566039
+            "package_7z_bytes": 566078
         },
         "illustration_count": 135,
         "word_stats": {
@@ -2403,7 +2403,8 @@
                     }
                 ]
             }
-        ]
+        ],
+        "library": "ocean-view-archives"
     },
     "/katie": {
         "view": "pages/raggiesoft-books/books/viewer",

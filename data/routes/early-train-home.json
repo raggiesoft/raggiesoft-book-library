@@ -1,0 +1,111 @@
+{
+    "common": {
+        "site": "raggiesoft-books",
+        "theme": "oceanview",
+        "siteName": "Ocean View Archives",
+        "isSequential": true,
+        "showSidebar": true,
+        "sidebar": "raggiesoft-books/sidebar-book",
+        "headerMenu": "raggiesoft-books/header-books",
+        "footer": "raggiesoft-books/footer-books",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/great-beyond-library-seal.svg",
+        "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
+        "navbarBrandLink": "/raggiesoft-books",
+        "ebook_sizes": {
+            "epub": "728 KB",
+            "pdf": "333 KB",
+            "text_epub": "7.8 KB",
+            "text_pdf": "19 KB",
+            "package_7z": "4.3 KB",
+            "epub_bytes": 745056,
+            "pdf_bytes": 340948,
+            "text_epub_bytes": 8010,
+            "text_pdf_bytes": 19167,
+            "package_7z_bytes": 4409
+        },
+        "illustration_count": 2,
+        "word_stats": {
+            "story_word_count": 681,
+            "lore_word_count": 254,
+            "combined_word_count": 935,
+            "story_page_count": 2,
+            "combined_page_count": 3,
+            "reading_hours": 0,
+            "reading_minutes": 3,
+            "novel_equivalent": 0.01,
+            "scale_category": "Short Fiction & Novelette",
+            "scale_badge": "Short Fiction",
+            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+            "era_count": 1,
+            "chapter_count": 1,
+            "part_count": 1,
+            "illustration_count": 2,
+            "story_arc_count": 0
+        },
+        "story_arcs": [],
+        "library": "great-beyond",
+        "earthly_books": [
+            {
+                "slug": "waystation",
+                "title": "The Uncharted Waystation",
+                "relationship": "Where Grandpa Walter, Grandma Maggie, Arthur & Claire Lennox Lived in Life"
+            },
+            {
+                "slug": "katie",
+                "title": "Katie & Nathaniel",
+                "relationship": "Where Transit Engineer David Prairie Lived in Life"
+            },
+            {
+                "slug": "drew",
+                "title": "The Drew Narrative",
+                "relationship": "Where Drew & Maggie's Father Lived in Life"
+            },
+            {
+                "slug": "aubrie",
+                "title": "The Eleventh Child",
+                "relationship": "Where Uncle Richard Jenkins Lived in Life"
+            },
+            {
+                "slug": "bob-emily",
+                "title": "The Heart-Hum",
+                "relationship": "Supporting Family Ties Across the Ocean View Archives"
+            }
+        ]
+    },
+    "/early-train-home": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Early Train Home",
+        "theme": "raggiesoft-books",
+        "filePath": "__SERIES_LANDING__"
+    },
+    "/early-train-home/toc": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Contents - The Early Train Home",
+        "theme": "raggiesoft-books",
+        "filePath": "__TOC__"
+    },
+    "/early-train-home/illustrations": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Illustrations - The Early Train Home",
+        "theme": "raggiesoft-books",
+        "filePath": "__ILLUSTRATIONS__"
+    },
+    "/early-train-home/episode-1-voices-of-the-waiting-bench": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 1: Voices of the Waiting Bench",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Machinist's Bench and the Cocoa Table",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table/no-rush-on-either-side-of-the-clock": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "No Rush on Either Side of the Clock",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md"
+    }
+}

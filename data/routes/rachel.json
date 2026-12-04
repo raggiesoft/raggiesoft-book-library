@@ -12,22 +12,22 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "78.3 MB",
-            "pdf": "83.1 MB",
+            "epub": "78.9 MB",
+            "pdf": "83.4 MB",
             "text_epub": "1.2 MB",
             "text_pdf": "3.4 MB",
             "package_7z": "868 KB",
-            "epub_bytes": 82069821,
-            "pdf_bytes": 87151703,
-            "text_epub_bytes": 1293644,
-            "text_pdf_bytes": 3556663,
-            "package_7z_bytes": 888350
+            "epub_bytes": 82719222,
+            "pdf_bytes": 87433333,
+            "text_epub_bytes": 1293658,
+            "text_pdf_bytes": 3557035,
+            "package_7z_bytes": 888770
         },
-        "illustration_count": 137,
+        "illustration_count": 139,
         "word_stats": {
-            "story_word_count": 526649,
+            "story_word_count": 526655,
             "lore_word_count": 93464,
-            "combined_word_count": 620113,
+            "combined_word_count": 620119,
             "story_page_count": 1915,
             "combined_page_count": 2255,
             "reading_hours": 35.1,
@@ -39,7 +39,7 @@
             "era_count": 26,
             "chapter_count": 129,
             "part_count": 248,
-            "illustration_count": 137,
+            "illustration_count": 139,
             "story_arc_count": 2
         },
         "story_arcs": [
@@ -730,6 +730,7 @@
                 ]
             }
         ],
+        "library": "story-crossroads",
         "crossroads": [
             {
                 "id": "delaney-custody-clause-2001",

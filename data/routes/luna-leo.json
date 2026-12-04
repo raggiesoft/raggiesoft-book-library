@@ -21,7 +21,7 @@
             "pdf_bytes": 12128201,
             "text_epub_bytes": 784847,
             "text_pdf_bytes": 2322077,
-            "package_7z_bytes": 561896
+            "package_7z_bytes": 561920
         },
         "illustration_count": 3,
         "word_stats": {
@@ -42,7 +42,8 @@
             "illustration_count": 3,
             "story_arc_count": 0
         },
-        "story_arcs": []
+        "story_arcs": [],
+        "library": "ocean-view-archives"
     },
     "/luna-leo": {
         "view": "pages/raggiesoft-books/books/viewer",

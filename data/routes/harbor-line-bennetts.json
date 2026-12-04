@@ -1,0 +1,91 @@
+{
+    "common": {
+        "site": "raggiesoft-books",
+        "theme": "oceanview",
+        "siteName": "Ocean View Archives",
+        "isSequential": true,
+        "showSidebar": true,
+        "sidebar": "raggiesoft-books/sidebar-book",
+        "headerMenu": "raggiesoft-books/header-books",
+        "footer": "raggiesoft-books/footer-books",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/great-beyond-library-seal.svg",
+        "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
+        "navbarBrandLink": "/raggiesoft-books",
+        "ebook_sizes": {
+            "epub": "672 KB",
+            "pdf": "494 KB",
+            "text_epub": "8.1 KB",
+            "text_pdf": "23 KB",
+            "package_7z": "4.5 KB",
+            "epub_bytes": 688516,
+            "pdf_bytes": 506275,
+            "text_epub_bytes": 8333,
+            "text_pdf_bytes": 23473,
+            "package_7z_bytes": 4656
+        },
+        "illustration_count": 2,
+        "word_stats": {
+            "story_word_count": 744,
+            "lore_word_count": 240,
+            "combined_word_count": 984,
+            "story_page_count": 3,
+            "combined_page_count": 4,
+            "reading_hours": 0,
+            "reading_minutes": 3,
+            "novel_equivalent": 0.01,
+            "scale_category": "Short Fiction & Novelette",
+            "scale_badge": "Short Fiction",
+            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+            "era_count": 1,
+            "chapter_count": 1,
+            "part_count": 1,
+            "illustration_count": 2,
+            "story_arc_count": 0
+        },
+        "story_arcs": [],
+        "library": "great-beyond",
+        "earthly_books": [
+            {
+                "slug": "nichole",
+                "title": "Nichole",
+                "relationship": "Where Fraternal Twins Patrick & Nichole Bennett Lived in Life"
+            }
+        ]
+    },
+    "/harbor-line-bennetts": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Harbor Line",
+        "theme": "raggiesoft-books",
+        "filePath": "__SERIES_LANDING__"
+    },
+    "/harbor-line-bennetts/toc": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Contents - Harbor Line",
+        "theme": "raggiesoft-books",
+        "filePath": "__TOC__"
+    },
+    "/harbor-line-bennetts/illustrations": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Illustrations - Harbor Line",
+        "theme": "raggiesoft-books",
+        "filePath": "__ILLUSTRATIONS__"
+    },
+    "/harbor-line-bennetts/episode-1-the-closed-loop": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 1: The Closed Loop",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Zero Friction on Pier Four",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four/protocol-check-at-grand-concourse-zero": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Protocol Check at Grand Concourse Zero",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md"
+    }
+}

@@ -475,6 +475,7 @@ $localServerRoot = is_dir(dirname($basePath, 3) . '/raggiesoft-assets')
 // =============================================================================
 // Boolean flags tracking which top-level screen (if any) the visitor requested.
 $isCatalog = false;
+$isGreatBeyondLibrary = false;
 $isHome = false;
 $isStoryArcs = false;
 $isKnox = false;
@@ -508,6 +509,11 @@ if ($requestUri === '/') {
     $isCatalog = true;
     $isPlatformRoute = true;
     $pageConfig['title'] = 'Library';
+} elseif ($requestUri === '/great-beyond') {
+    $isCatalog = true;
+    $isGreatBeyondLibrary = true;
+    $isPlatformRoute = true;
+    $pageConfig['title'] = 'The Great Beyond Library';
 } elseif ($requestUri === '/knox') {
     $isKnox = true;
     $isPlatformRoute = true;
@@ -936,6 +942,12 @@ if ($isNotFound) {
     $ogDescription = 'Read free serialized novels, interactive Story Crossroads editions, and illustrated lore from Ocean View Archives in Book Reader.';
     $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/og/oceanview-archives.jpg';
     $ogImageAlt = 'Ocean View Archives — RaggieSoft Media literary imprint and RaggieSoft Book Reader';
+} elseif ($isCatalog && $isGreatBeyondLibrary) {
+    $siteName = 'The Great Beyond Library | RaggieSoft Book Reader';
+    $ogTitle = 'The Great Beyond Library | RaggieSoft Book Reader';
+    $ogDescription = 'Read stories set inside The Great Beyond and Grand Concourse Zero, each linked back to the book where those characters lived in life.';
+    $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/covers/og/orchard-light.jpg';
+    $ogImageAlt = 'The Great Beyond Library inside RaggieSoft Book Reader';
 } elseif ($isCatalog) {
     $siteName = 'Fiction Library Catalog | Ocean View Archives';
     $ogTitle = 'Fiction Library Catalog | Ocean View Archives';

@@ -21,7 +21,7 @@
             "pdf_bytes": 57382269,
             "text_epub_bytes": 0,
             "text_pdf_bytes": 5143933,
-            "package_7z_bytes": 726424
+            "package_7z_bytes": 726461
         },
         "illustration_count": 72,
         "word_stats": {
@@ -444,7 +444,8 @@
                     }
                 ]
             }
-        ]
+        ],
+        "library": "ocean-view-archives"
     },
     "/aubrie": {
         "view": "pages/raggiesoft-books/books/viewer",

@@ -91,6 +91,11 @@ $landingScaleBenchmark = (string)($landingWordStats['benchmark_note'] ?? ($landi
 $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
     ? $toc_manifest['story_arcs']
     : (is_array($routeData['common']['story_arcs'] ?? null) ? $routeData['common']['story_arcs'] : []);
+// Great Beyond Library companion metadata (`library` + `earthly_books` linking back to mortal/earthly volumes)
+$landingLibraryShelf = (string)($toc_manifest['library'] ?? ($routeData['common']['library'] ?? 'ocean-view-archives'));
+$landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
+    ? $toc_manifest['earthly_books']
+    : (is_array($routeData['common']['earthly_books'] ?? null) ? $routeData['common']['earthly_books'] : []);
 ?>
 <style>
 /* Series Overview Hero Grid: pairs the uncropped 2:3 cover strictly with the synopsis & primary reading CTAs,
@@ -623,6 +628,43 @@ $landingStoryArcs = is_array($toc_manifest['story_arcs'] ?? null)
             ];
             $activeMusicCard = $companionMusicCards[$seriesSlug] ?? null;
             ?>
+            <?php if ($landingLibraryShelf === 'great-beyond' || !empty($landingEarthlyBooks)): ?>
+            <!-- "Where They Lived in Life" Companion Books & Great Beyond Concourse Card -->
+            <div style="padding: 1.3rem 1.4rem; border-radius: 12px; background: var(--rs-surface); border: 1px solid var(--rs-border); border-left: 5px solid #0f4c5c;">
+                <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary); margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.4rem;">
+                    <i class="ph-fill ph-compass" aria-hidden="true"></i>
+                    <span>The Great Beyond Library &bull; Where They Lived in Life</span>
+                </div>
+                <h3 style="font-size: 1.15rem; font-weight: 800; margin: 0 0 0.45rem 0; color: var(--rs-heading);">
+                    Read Their Earthly Stories &amp; Visit Grand Concourse Zero
+                </h3>
+                <p style="font-size: 0.92rem; line-height: 1.6; margin: 0 0 1rem 0; color: var(--rs-text); opacity: 0.92;">
+                    Every volume in <strong>The Great Beyond Library</strong> continues after Check-In with The Timekeeper. Explore the companion novel<?= count($landingEarthlyBooks) > 1 ? 's' : '' ?> where these characters lived their mortal lives, or visit The Timekeeper&rsquo;s concourse guide at <strong>greatbeyond.raggiesoft.com</strong>.
+                </p>
+                <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+                    <?php foreach ($landingEarthlyBooks as $ebIdx => $eb):
+                        $ebSlug = preg_replace('/[^a-z0-9_-]/i', '', (string)($eb['slug'] ?? ''));
+                        $ebTitle = (string)($eb['title'] ?? $ebSlug);
+                        $ebRel = (string)($eb['relationship'] ?? '');
+                        if ($ebSlug === '') continue;
+                    ?>
+                    <a href="/<?php echo htmlspecialchars($ebSlug); ?>" class="rs-btn<?php echo $ebIdx === 0 ? ' rs-btn-primary' : ''; ?>" title="<?php echo htmlspecialchars($ebRel !== '' ? $ebRel : ('Read ' . $ebTitle)); ?>" style="font-size: 0.9rem; padding: 0.55rem 1rem; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class="ph-fill ph-book-open-text" aria-hidden="true"></i>
+                        <span><?php echo htmlspecialchars($ebTitle); ?><?php if ($ebRel !== ''): ?> <span style="opacity: 0.84; font-weight: 500; font-size: 0.86em;">&mdash; <?php echo htmlspecialchars($ebRel); ?></span><?php endif; ?></span>
+                    </a>
+                    <?php endforeach; ?>
+                    <a href="/great-beyond" class="rs-btn" style="font-size: 0.9rem; padding: 0.55rem 1rem; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class="ph-fill ph-books" aria-hidden="true"></i>
+                        <span>All Great Beyond Books</span>
+                    </a>
+                    <a href="https://greatbeyond.raggiesoft.com" data-no-spa="true" target="_blank" rel="noopener" class="rs-btn" style="font-size: 0.9rem; padding: 0.55rem 1rem; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class="ph-fill ph-train" aria-hidden="true"></i>
+                        <span>Visit Grand Concourse Zero</span>
+                    </a>
+                </div>
+            </div>
+            <?php endif; ?>
+
             <?php if ($activeMusicCard): ?>
             <!-- Companion Portal & Listening Room Integration Box -->
             <div style="padding: 1.25rem 1.35rem; border-radius: 12px; background: var(--rs-surface); border: 1px solid var(--rs-border); border-left: 5px solid var(--rs-primary);">
