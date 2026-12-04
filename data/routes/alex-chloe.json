@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "33.1 MB",
-            "pdf": "38.4 MB",
-            "text_epub": "820 KB",
-            "text_pdf": "2 MB",
-            "package_7z": "",
-            "epub_bytes": 34728004,
-            "pdf_bytes": 40293562,
-            "text_epub_bytes": 839484,
-            "text_pdf_bytes": 2144812,
-            "package_7z_bytes": 0
+            "epub": "36 MB",
+            "pdf": "39.7 MB",
+            "text_epub": "823 KB",
+            "text_pdf": "2.1 MB",
+            "package_7z": "557 KB",
+            "epub_bytes": 37710690,
+            "pdf_bytes": 41650364,
+            "text_epub_bytes": 843066,
+            "text_pdf_bytes": 2152787,
+            "package_7z_bytes": 570076
         },
-        "illustration_count": 46,
+        "illustration_count": 59,
         "word_stats": {
-            "story_word_count": 309704,
+            "story_word_count": 310907,
             "lore_word_count": 5831,
-            "combined_word_count": 315535,
-            "story_page_count": 1126,
-            "combined_page_count": 1147,
-            "reading_hours": 20.6,
-            "reading_minutes": 1239,
-            "novel_equivalent": 3.4,
+            "combined_word_count": 316738,
+            "story_page_count": 1131,
+            "combined_page_count": 1152,
+            "reading_hours": 20.7,
+            "reading_minutes": 1244,
+            "novel_equivalent": 3.5,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
             "chapter_count": 93,
             "part_count": 148,
-            "illustration_count": 46,
+            "illustration_count": 59,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -628,9 +628,9 @@
                 "part_count": 23,
                 "backstage_count": 1,
                 "stop_count": 24,
-                "word_count": 54074,
-                "reading_minutes": 217,
-                "reading_hours": 3.6,
+                "word_count": 54868,
+                "reading_minutes": 220,
+                "reading_hours": 3.7,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -1061,13 +1061,13 @@
                         "era_title": "The Final Chapter",
                         "chap_title": "Forever Yours",
                         "date": "2057-02-03",
-                        "location": "The Great Beyond & The Orchard District",
-                        "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+                        "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                        "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
                         "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
                         "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 829,
-                        "reading_minutes": 4
+                        "word_count": 1178,
+                        "reading_minutes": 5
                     },
                     {
                         "stop_num": 24,
@@ -1080,13 +1080,13 @@
                         "era_title": "The Final Chapter",
                         "chap_title": "Forever Yours",
                         "date": "2057-02-03",
-                        "location": "The Great Beyond",
-                        "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                        "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                        "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
                         "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
                         "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 129,
-                        "reading_minutes": 1
+                        "word_count": 574,
+                        "reading_minutes": 3
                     }
                 ]
             },
@@ -1828,9 +1828,9 @@
                             "townships-retirement-2030": "memphremagog-homestead-mainline"
                         },
                         "part_count": 4,
-                        "word_count": 4931,
-                        "reading_minutes": 20,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
+                        "word_count": 5280,
+                        "reading_minutes": 22,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg"
                     },
                     {
                         "id": "cascadia-townships-bridge",
@@ -1869,9 +1869,9 @@
                             "border-shelf-edition-2057": "united-states-edition-beanie"
                         },
                         "part_count": 1,
-                        "word_count": 115,
-                        "reading_minutes": 1,
-                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                        "word_count": 524,
+                        "reading_minutes": 3,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg"
                     },
                     {
                         "id": "canadian-edition-toque",
@@ -1884,9 +1884,9 @@
                             "border-shelf-edition-2057": "canadian-edition-toque"
                         },
                         "part_count": 1,
-                        "word_count": 129,
-                        "reading_minutes": 1,
-                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                        "word_count": 574,
+                        "reading_minutes": 3,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg"
                     }
                 ]
             }
@@ -4436,9 +4436,9 @@
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
                     "part_count": 4,
-                    "word_count": 4931,
-                    "reading_minutes": 20,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
+                    "word_count": 5280,
+                    "reading_minutes": 22,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg"
                 },
                 {
                     "id": "cascadia-townships-bridge",
@@ -4566,9 +4566,9 @@
                         "border-shelf-edition-2057": "united-states-edition-beanie"
                     },
                     "part_count": 1,
-                    "word_count": 115,
-                    "reading_minutes": 1,
-                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    "word_count": 524,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg"
                 },
                 {
                     "id": "canadian-edition-toque",
@@ -4581,9 +4581,9 @@
                         "border-shelf-edition-2057": "canadian-edition-toque"
                     },
                     "part_count": 1,
-                    "word_count": 129,
-                    "reading_minutes": 1,
-                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    "word_count": 574,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg"
                 }
             ]
         }
