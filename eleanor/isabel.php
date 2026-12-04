@@ -129,6 +129,15 @@ if (isset($platformAliasRedirects[$requestUri])) {
  */
 $legacyPartRedirects = [
     // Katie & Nathaniel (Era 4 legacy slugs redirected to Graduation 2003 & Ten-Campus Summer Tour mainline)
+    // Rachel (Era 15, Chapter 7 -> Chapter 8 split: separated Morning Hell [p001–p002] from The Clarity Command Center [c008/p001–p004])
+    '/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter'
+        => '/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter',
+    '/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade'
+        => '/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade',
+    '/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence'
+        => '/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home',
+    '/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter'
+        => '/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter',
     '/katie/seventeen-senior-year-greenway-court/drunken-new-year/part-4-purple-gowns-at-the-pavilion-pomp-and-circumstance-one-chance-strictly-for-wesley'
         => '/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/drunken-new-year/part-5-cautious-ground-rules-wesley-s-cheer-under-the-canopy-staying-in-virginia',
     '/katie/seventeen-senior-year-greenway-court/drunken-new-year/part-4-purple-gowns-at-the-pavilion-pomp-and-circumstance-heather-s-apology'
