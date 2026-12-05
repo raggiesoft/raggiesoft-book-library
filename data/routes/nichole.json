@@ -12,26 +12,26 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "444 KB",
-            "pdf": "1.2 MB",
-            "text_epub": "444 KB",
+            "epub": "5.1 MB",
+            "pdf": "5.8 MB",
+            "text_epub": "446 KB",
             "text_pdf": "1.2 MB",
-            "package_7z": "321 KB",
-            "epub_bytes": 454830,
-            "pdf_bytes": 1267657,
-            "text_epub_bytes": 454825,
-            "text_pdf_bytes": 1267657,
-            "package_7z_bytes": 328581
+            "package_7z": "326 KB",
+            "epub_bytes": 5299248,
+            "pdf_bytes": 6132564,
+            "text_epub_bytes": 456200,
+            "text_pdf_bytes": 1274768,
+            "package_7z_bytes": 333540
         },
-        "illustration_count": 0,
+        "illustration_count": 27,
         "word_stats": {
-            "story_word_count": 187261,
+            "story_word_count": 187399,
             "lore_word_count": 133,
-            "combined_word_count": 187394,
+            "combined_word_count": 187532,
             "story_page_count": 681,
-            "combined_page_count": 681,
+            "combined_page_count": 682,
             "reading_hours": 12.5,
-            "reading_minutes": 749,
+            "reading_minutes": 750,
             "novel_equivalent": 2.1,
             "scale_category": "Epic Full-Length Novel",
             "scale_badge": "Epic Novel",
@@ -39,7 +39,7 @@
             "era_count": 14,
             "chapter_count": 37,
             "part_count": 73,
-            "illustration_count": 0,
+            "illustration_count": 27,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -159,9 +159,9 @@
         "theme": "raggiesoft-books",
         "filePath": "e002/c003/p002.md"
     },
-    "/nichole/middle-school/middle-school-life/part-3-delaney-street-virginia-beach-the-architect-and-the-laborer": {
+    "/nichole/middle-school/middle-school-life/part-3-the-federal-hammer-the-architect-and-the-laborer": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: Delaney Street, Virginia Beach & The Architect and the Laborer",
+        "title": "Part 3: The Federal Hammer & The Architect and the Laborer",
         "theme": "raggiesoft-books",
         "filePath": "e002/c003/p003.md"
     },
@@ -435,9 +435,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|5|7"
     },
-    "/nichole/college-tours/the-gap-year-protocol/part-1-delaney-street-virginia-beach-virginia-the-departure": {
+    "/nichole/college-tours/the-gap-year-protocol/part-1-the-disassembly-the-departure": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Delaney Street, Virginia Beach, Virginia & The Departure",
+        "title": "Part 1: The Disassembly & The Departure",
         "theme": "raggiesoft-books",
         "filePath": "e006/c008/p001.md"
     },
@@ -645,9 +645,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|7|3"
     },
-    "/nichole/braxton-freshman/the-procedure-the-tune-up/part-1-the-handover-the-night-before-time-8-00-pm-the-separation": {
+    "/nichole/braxton-freshman/the-procedure-the-tune-up/part-1-the-handover-the-separation": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Handover (The Night Before) Time: 8:00 PM & The Separation",
+        "title": "Part 1: The Handover & The Separation",
         "theme": "raggiesoft-books",
         "filePath": "e008/c004/p001.md"
     },
@@ -795,9 +795,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|12|0"
     },
-    "/nichole/the-end/the-synchronized-shutdown/the-master-suite-west-main-road-portsmouth-ri-the-legacy": {
+    "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Master Suite, West Main Road, Portsmouth, RI & The Legacy",
+        "title": "The Master Suite & The Legacy",
         "theme": "raggiesoft-books",
         "filePath": "e013/c001/p001.md"
     },
