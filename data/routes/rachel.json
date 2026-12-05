@@ -16,30 +16,30 @@
             "pdf": "83.4 MB",
             "text_epub": "1.2 MB",
             "text_pdf": "3.4 MB",
-            "package_7z": "868 KB",
-            "epub_bytes": 82708468,
-            "pdf_bytes": 87431682,
-            "text_epub_bytes": 1293801,
-            "text_pdf_bytes": 3557369,
-            "package_7z_bytes": 888908
+            "package_7z": "873 KB",
+            "epub_bytes": 82719027,
+            "pdf_bytes": 87462125,
+            "text_epub_bytes": 1304164,
+            "text_pdf_bytes": 3586633,
+            "package_7z_bytes": 893594
         },
-        "illustration_count": 139,
+        "illustration_count": 140,
         "word_stats": {
-            "story_word_count": 526674,
+            "story_word_count": 531397,
             "lore_word_count": 93464,
-            "combined_word_count": 620138,
-            "story_page_count": 1915,
-            "combined_page_count": 2255,
-            "reading_hours": 35.1,
-            "reading_minutes": 2107,
+            "combined_word_count": 624861,
+            "story_page_count": 1932,
+            "combined_page_count": 2272,
+            "reading_hours": 35.4,
+            "reading_minutes": 2126,
             "novel_equivalent": 5.9,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
             "benchmark_note": "5.9\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
             "era_count": 26,
             "chapter_count": 129,
-            "part_count": 248,
-            "illustration_count": 139,
+            "part_count": 250,
+            "illustration_count": 140,
             "story_arc_count": 2
         },
         "story_arcs": [
@@ -57,7 +57,7 @@
                 "part_count": 15,
                 "backstage_count": 4,
                 "stop_count": 19,
-                "word_count": 28974,
+                "word_count": 28955,
                 "reading_minutes": 116,
                 "reading_hours": 1.9,
                 "stops": [
@@ -210,7 +210,7 @@
                         "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
                         "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
                         "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
-                        "word_count": 1448,
+                        "word_count": 1429,
                         "reading_minutes": 6
                     },
                     {
@@ -745,16 +745,16 @@
                         "id": "keep-siblings-together-2001",
                         "crossroads_id": "delaney-custody-clause-2001",
                         "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
-                        "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                        "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                         "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-                        "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+                        "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
                         "required_choices": {
                             "delaney-custody-clause-2001": "keep-siblings-together-2001"
                         },
-                        "part_count": 4,
-                        "word_count": 4710,
-                        "reading_minutes": 19,
-                        "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                        "part_count": 6,
+                        "word_count": 9212,
+                        "reading_minutes": 37,
+                        "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                     },
                     {
                         "id": "accept-across-town-assumption-2001",
@@ -788,7 +788,7 @@
                         "id": "decline-delores-roper-2004",
                         "crossroads_id": "roper-phone-number-2004",
                         "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
-                        "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                        "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                         "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
                         "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
                         "required_choices": {
@@ -796,7 +796,7 @@
                             "roper-phone-number-2004": "decline-delores-roper-2004"
                         },
                         "part_count": 2,
-                        "word_count": 1927,
+                        "word_count": 1891,
                         "reading_minutes": 8,
                         "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                     },
@@ -843,7 +843,7 @@
                             "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
                         },
                         "part_count": 2,
-                        "word_count": 1530,
+                        "word_count": 1524,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                     },
@@ -893,7 +893,7 @@
                             "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
                         },
                         "part_count": 2,
-                        "word_count": 1805,
+                        "word_count": 1797,
                         "reading_minutes": 8,
                         "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                     },
@@ -946,7 +946,7 @@
                             "middletown-christmas-2005": "coded-hoodie-christmas-2005"
                         },
                         "part_count": 3,
-                        "word_count": 2585,
+                        "word_count": 2580,
                         "reading_minutes": 11,
                         "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                     },
@@ -1002,7 +1002,7 @@
                             "kent-bathroom-2006": "bathroom-showerhead-plan"
                         },
                         "part_count": 2,
-                        "word_count": 1900,
+                        "word_count": 1896,
                         "reading_minutes": 8,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     },
@@ -1022,8 +1022,8 @@
                             "kent-bathroom-2006": "bathroom-gentle-canon"
                         },
                         "part_count": 97,
-                        "word_count": 203869,
-                        "reading_minutes": 816,
+                        "word_count": 204180,
+                        "reading_minutes": 817,
                         "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                     }
                 ]
@@ -1061,7 +1061,7 @@
                             "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
                         },
                         "part_count": 2,
-                        "word_count": 3410,
+                        "word_count": 3379,
                         "reading_minutes": 14,
                         "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
                     },
@@ -2144,16 +2144,16 @@
                     "id": "keep-siblings-together-2001",
                     "crossroads_id": "delaney-custody-clause-2001",
                     "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
-                    "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                    "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                     "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-                    "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+                    "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
                     "required_choices": {
                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
                     },
-                    "part_count": 4,
-                    "word_count": 4710,
-                    "reading_minutes": 19,
-                    "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                    "part_count": 6,
+                    "word_count": 9212,
+                    "reading_minutes": 37,
+                    "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                 },
                 {
                     "id": "accept-across-town-assumption-2001",
@@ -2770,7 +2770,7 @@
                     "id": "decline-delores-roper-2004",
                     "crossroads_id": "roper-phone-number-2004",
                     "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
-                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                     "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
                     "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
                     "required_choices": {
@@ -2778,7 +2778,7 @@
                         "roper-phone-number-2004": "decline-delores-roper-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1927,
+                    "word_count": 1891,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -2879,7 +2879,7 @@
                         "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1530,
+                    "word_count": 1524,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -2944,7 +2944,7 @@
                         "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1805,
+                    "word_count": 1797,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -3035,7 +3035,7 @@
                         "middletown-christmas-2005": "coded-hoodie-christmas-2005"
                     },
                     "part_count": 3,
-                    "word_count": 2585,
+                    "word_count": 2580,
                     "reading_minutes": 11,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -3263,7 +3263,7 @@
                         "kent-bathroom-2006": "bathroom-showerhead-plan"
                     },
                     "part_count": 2,
-                    "word_count": 1900,
+                    "word_count": 1896,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 },
@@ -3283,8 +3283,8 @@
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
                     "part_count": 97,
-                    "word_count": 203869,
-                    "reading_minutes": 816,
+                    "word_count": 204180,
+                    "reading_minutes": 817,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
@@ -5215,9 +5215,9 @@
         "pathId": "keep-siblings-together-2001",
         "crossroadsId": "delaney-custody-clause-2001"
     },
-    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call": {
+    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Newport Loophole, Non-Severable Custody, & Dad's Solo Call",
+        "title": "Part 1: The Newport Loophole & Non-Severable Custody",
         "theme": "raggiesoft-books",
         "filePath": "paths/keep-siblings-together-2001/e009/c001/p001.md",
         "pathId": "keep-siblings-together-2001",
@@ -5226,11 +5226,11 @@
             "delaney-custody-clause-2001": "keep-siblings-together-2001"
         },
         "prevUrl": "/rachel/the-delaney-street-fracture/rachel-s-first-band-camp/part-3-the-afternoon-metronome-the-giant-bed",
-        "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper"
+        "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-vacation-from-parents-up-all-night-party"
     },
-    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper": {
+    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-vacation-from-parents-up-all-night-party": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+        "title": "Part 2: Vacation from Parents & Up All Night Party",
         "theme": "raggiesoft-books",
         "filePath": "paths/keep-siblings-together-2001/e009/c001/p002.md",
         "pathId": "keep-siblings-together-2001",
@@ -5238,7 +5238,33 @@
         "requiredChoices": {
             "delaney-custody-clause-2001": "keep-siblings-together-2001"
         },
-        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
+        "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-3-the-elephant-in-the-room-dad-s-solo-call"
+    },
+    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-3-the-elephant-in-the-room-dad-s-solo-call": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Elephant in the Room & Dad's Solo Call",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/keep-siblings-together-2001/e009/c001/p003.md",
+        "pathId": "keep-siblings-together-2001",
+        "crossroadsId": "delaney-custody-clause-2001",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "keep-siblings-together-2001"
+        },
+        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-vacation-from-parents-up-all-night-party",
+        "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper"
+    },
+    "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/keep-siblings-together-2001/e009/c001/p004.md",
+        "pathId": "keep-siblings-together-2001",
+        "crossroadsId": "delaney-custody-clause-2001",
+        "requiredChoices": {
+            "delaney-custody-clause-2001": "keep-siblings-together-2001"
+        },
+        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-3-the-elephant-in-the-room-dad-s-solo-call",
         "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-1-invited-west-by-jessica-route-212a-the-side-door-elevator"
     },
     "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center": {
@@ -5259,7 +5285,7 @@
         "requiredChoices": {
             "delaney-custody-clause-2001": "keep-siblings-together-2001"
         },
-        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
+        "prevUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
         "nextUrl": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-2-chambers-creek-estates-monday-night-war-the-early-clarity-rig"
     },
     "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-2-chambers-creek-estates-monday-night-war-the-early-clarity-rig": {
@@ -5572,7 +5598,7 @@
                         "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
                     },
                     "part_count": 2,
-                    "word_count": 3410,
+                    "word_count": 3379,
                     "reading_minutes": 14,
                     "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
                 },

@@ -185,6 +185,12 @@ $legacyPartRedirects = [
     '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht'
         => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom',
 
+    // Rachel (Story Crossroads `keep-siblings-together-2001` Era 9, Chapter 1: Expanded unabridged Emerald Creek Mall & Delaney St vacation into Parts 2–3, shifting Roper to Part 4)
+    '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call'
+        => '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody',
+    '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper'
+        => '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper',
+
     // Rachel (Era 18, Chapter 4, Part 2): Honest Second-Geup Brown Belt placement on return to Lynnhaven
     '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts'
         => '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-second-geup-brown-belts',
