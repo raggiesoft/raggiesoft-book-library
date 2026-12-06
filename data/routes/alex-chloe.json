@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "36 MB",
-            "pdf": "39.7 MB",
-            "text_epub": "824 KB",
-            "text_pdf": "2.1 MB",
-            "package_7z": "557 KB",
-            "epub_bytes": 37710960,
-            "pdf_bytes": 41651331,
-            "text_epub_bytes": 843344,
-            "text_pdf_bytes": 2154106,
-            "package_7z_bytes": 570305
+            "epub": "32.2 MB",
+            "pdf": "38.1 MB",
+            "text_epub": "814 KB",
+            "text_pdf": "2 MB",
+            "package_7z": "551 KB",
+            "epub_bytes": 33804127,
+            "pdf_bytes": 39921731,
+            "text_epub_bytes": 833100,
+            "text_pdf_bytes": 2134139,
+            "package_7z_bytes": 564221
         },
-        "illustration_count": 59,
+        "illustration_count": 45,
         "word_stats": {
-            "story_word_count": 310904,
-            "lore_word_count": 5831,
-            "combined_word_count": 316735,
-            "story_page_count": 1131,
-            "combined_page_count": 1152,
-            "reading_hours": 20.7,
-            "reading_minutes": 1244,
-            "novel_equivalent": 3.5,
+            "story_word_count": 308646,
+            "lore_word_count": 5878,
+            "combined_word_count": 314524,
+            "story_page_count": 1122,
+            "combined_page_count": 1144,
+            "reading_hours": 20.6,
+            "reading_minutes": 1235,
+            "novel_equivalent": 3.4,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
-            "chapter_count": 93,
-            "part_count": 148,
-            "illustration_count": 59,
+            "chapter_count": 92,
+            "part_count": 145,
+            "illustration_count": 45,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -621,16 +621,16 @@
                 "backstage_playlist_slug": "alex-chloe-two-beanies-and-a-toque-cross-border-saga",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-two-beanies-and-a-toque-cross-border-saga/",
                 "title": "Two Beanies and a Toque: Rue Canusa, Stanstead & Sixty Years of Rivalry",
-                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Eternity",
-                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and settling 'beanie versus toque' in eternity.",
+                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Lake Memphremagog",
+                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and honoring sixty years of 'two beanies and a toque' on the shores of Lake Memphremagog.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                 "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
-                "part_count": 23,
+                "part_count": 21,
                 "backstage_count": 1,
-                "stop_count": 24,
-                "word_count": 54868,
-                "reading_minutes": 220,
-                "reading_hours": 3.7,
+                "stop_count": 22,
+                "word_count": 53143,
+                "reading_minutes": 213,
+                "reading_hours": 3.5,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -952,7 +952,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide/",
                         "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 606,
+                        "word_count": 615,
                         "reading_minutes": 3
                     },
                     {
@@ -1047,45 +1047,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
                         "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 604,
-                        "reading_minutes": 3
-                    },
-                    {
-                        "stop_num": 23,
-                        "kind": "part",
-                        "series_slug": "alex-chloe",
-                        "series_title": "Beyond Words",
-                        "file_path": "e019/c001/p003.md",
-                        "title": "Part 3: Epilogue: The Timekeeper's Ledger",
-                        "subtitle": "Forever Yours \u2022 The Final Chapter",
-                        "era_title": "The Final Chapter",
-                        "chap_title": "Forever Yours",
-                        "date": "2057-02-03",
-                        "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
-                        "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
-                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1178,
-                        "reading_minutes": 5
-                    },
-                    {
-                        "stop_num": 24,
-                        "kind": "part",
-                        "series_slug": "alex-chloe",
-                        "series_title": "Beyond Words",
-                        "file_path": "e019/c001/p004.md",
-                        "title": "Part 4: The Final Word (Canadian Edition)",
-                        "subtitle": "Forever Yours \u2022 The Final Chapter",
-                        "era_title": "The Final Chapter",
-                        "chap_title": "Forever Yours",
-                        "date": "2057-02-03",
-                        "location": "District Departures Promenade & The Orchard District, The Great Beyond",
-                        "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
-                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 574,
+                        "word_count": 622,
                         "reading_minutes": 3
                     }
                 ]
@@ -1511,6 +1473,13 @@
             }
         ],
         "library": "story-crossroads",
+        "great_beyond_books": [
+            {
+                "slug": "orchard-light",
+                "title": "Orchard Light",
+                "relationship": "Continue Alex, Chlo\u00e9 & Megan's Journey in The Orchard District"
+            }
+        ],
         "crossroads": [
             {
                 "id": "senior-college-fork-2002",
@@ -1828,10 +1797,10 @@
                         "required_choices": {
                             "townships-retirement-2030": "memphremagog-homestead-mainline"
                         },
-                        "part_count": 4,
-                        "word_count": 5280,
-                        "reading_minutes": 22,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg"
+                        "part_count": 3,
+                        "word_count": 4120,
+                        "reading_minutes": 17,
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                     },
                     {
                         "id": "cascadia-townships-bridge",
@@ -1847,47 +1816,6 @@
                         "word_count": 1657,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
-                    }
-                ]
-            },
-            {
-                "id": "border-shelf-edition-2057",
-                "trigger_part": "e019/c001/p003.md",
-                "trigger_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                "kicker": "Final Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
-                "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
-                "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which\u2014which side of the black line gets the very last word of eternity?",
-                "required_choices": [],
-                "options": [
-                    {
-                        "id": "united-states-edition-beanie",
-                        "crossroads_id": "border-shelf-edition-2057",
-                        "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
-                        "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.",
-                        "entry_part": "paths/united-states-edition-beanie/e019/c001/p004.md",
-                        "entry_url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
-                        "required_choices": {
-                            "border-shelf-edition-2057": "united-states-edition-beanie"
-                        },
-                        "part_count": 1,
-                        "word_count": 524,
-                        "reading_minutes": 3,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg"
-                    },
-                    {
-                        "id": "canadian-edition-toque",
-                        "crossroads_id": "border-shelf-edition-2057",
-                        "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
-                        "subtitle": "Read the Canadian edition where\u2014even after Alex and Megan outvote Chlo\u00e9 two-to-one\u2014the narrator sets the record straight north of the 45th Parallel one last time.",
-                        "entry_part": "e019/c001/p004.md",
-                        "entry_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                        "required_choices": {
-                            "border-shelf-edition-2057": "canadian-edition-toque"
-                        },
-                        "part_count": 1,
-                        "word_count": 574,
-                        "reading_minutes": 3,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg"
                     }
                 ]
             }
@@ -4436,10 +4364,10 @@
                     "required_choices": {
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
-                    "part_count": 4,
-                    "word_count": 5280,
-                    "reading_minutes": 22,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg"
+                    "part_count": 3,
+                    "word_count": 4120,
+                    "reading_minutes": 17,
+                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                 },
                 {
                     "id": "cascadia-townships-bridge",
@@ -4475,8 +4403,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
         "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
@@ -4504,8 +4431,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "rejoinPrevBySegment": {
             "cascadia-townships-bridge": "/alex-chloe/paths/cascadia-townships-bridge/two-coasts-one-sanctuary/the-cascadia-cantons-bridge/part-2-snow-geese-between-puget-sound-and-lake-memphremagog",
@@ -4525,91 +4451,11 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
-        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger"
-    },
-    "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: Epilogue: The Timekeeper's Ledger",
-        "theme": "raggiesoft-books",
-        "filePath": "e019/c001/p003.md",
-        "defaultChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
-        },
-        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
-        "noNext": true,
-        "crossroads": {
-            "id": "border-shelf-edition-2057",
-            "trigger_part": "e019/c001/p003.md",
-            "trigger_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-            "kicker": "Final Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
-            "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
-            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which\u2014which side of the black line gets the very last word of eternity?",
-            "required_choices": [],
-            "options": [
-                {
-                    "id": "united-states-edition-beanie",
-                    "crossroads_id": "border-shelf-edition-2057",
-                    "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
-                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.",
-                    "entry_part": "paths/united-states-edition-beanie/e019/c001/p004.md",
-                    "entry_url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
-                    "required_choices": {
-                        "border-shelf-edition-2057": "united-states-edition-beanie"
-                    },
-                    "part_count": 1,
-                    "word_count": 524,
-                    "reading_minutes": 3,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg"
-                },
-                {
-                    "id": "canadian-edition-toque",
-                    "crossroads_id": "border-shelf-edition-2057",
-                    "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
-                    "subtitle": "Read the Canadian edition where\u2014even after Alex and Megan outvote Chlo\u00e9 two-to-one\u2014the narrator sets the record straight north of the 45th Parallel one last time.",
-                    "entry_part": "e019/c001/p004.md",
-                    "entry_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                    "required_choices": {
-                        "border-shelf-edition-2057": "canadian-edition-toque"
-                    },
-                    "part_count": 1,
-                    "word_count": 574,
-                    "reading_minutes": 3,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg"
-                }
-            ]
-        }
-    },
-    "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: The Final Word (Canadian Edition)",
-        "theme": "raggiesoft-books",
-        "filePath": "e019/c001/p004.md",
-        "pathId": "canadian-edition-toque",
-        "crossroadsId": "border-shelf-edition-2057",
-        "requiredChoices": {
-            "border-shelf-edition-2057": "canadian-edition-toque"
-        },
-        "defaultChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
-        },
-        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-        "noNext": true
+        "nextUrl": "/orchard-light",
+        "nextText": "Continue in Orchard Light"
     },
     "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -5281,44 +5127,6 @@
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
         "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
-    },
-    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Final Chapter",
-        "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|united-states-edition-beanie|0",
-        "pathId": "united-states-edition-beanie",
-        "crossroadsId": "border-shelf-edition-2057"
-    },
-    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Forever Yours (United States Edition)",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|united-states-edition-beanie|0|0",
-        "pathId": "united-states-edition-beanie",
-        "crossroadsId": "border-shelf-edition-2057"
-    },
-    "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: The Final Word (United States Edition)",
-        "theme": "raggiesoft-books",
-        "filePath": "paths/united-states-edition-beanie/e019/c001/p004.md",
-        "pathId": "united-states-edition-beanie",
-        "crossroadsId": "border-shelf-edition-2057",
-        "requiredChoices": {
-            "border-shelf-edition-2057": "united-states-edition-beanie"
-        },
-        "defaultChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
-            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
-            "townships-retirement-2030": "memphremagog-homestead-mainline"
-        },
-        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-        "noNext": true
     },
     "/alex-chloe/story-map": {
         "view": "pages/raggiesoft-books/books/viewer",

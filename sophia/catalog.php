@@ -72,7 +72,9 @@ foreach ($books as $bItem) {
     if (($bItem['library'] ?? '') === 'great-beyond') {
         $greatBeyondBooksCount++;
     }
-    if (!empty($bItem['is_crossroads']) || ($bItem['library'] ?? '') === 'story-crossroads') {
+    // Keep `"library": "great-beyond"` volumes strictly on The Great Beyond shelf (and All Volumes),
+    // even when a Great Beyond book (such as `orchard-light`) includes an internal Crossroads choice!
+    if (($bItem['library'] ?? '') !== 'great-beyond' && (!empty($bItem['is_crossroads']) || ($bItem['library'] ?? '') === 'story-crossroads')) {
         $storyCrossroadsBooksCount++;
     }
 }
@@ -82,7 +84,7 @@ foreach ($books as $bItem) {
 if ($activeGreatBeyondView) {
     $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => ($b['library'] ?? '') === 'great-beyond'));
 } elseif ($activeStoryCrossroadsView) {
-    $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => !empty($b['is_crossroads']) || ($b['library'] ?? '') === 'story-crossroads'));
+    $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => ($b['library'] ?? '') !== 'great-beyond' && (!empty($b['is_crossroads']) || ($b['library'] ?? '') === 'story-crossroads')));
 } else {
     $displayedBooks = $books;
 }

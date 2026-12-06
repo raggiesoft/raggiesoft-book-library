@@ -14,20 +14,20 @@
         "ebook_sizes": {
             "epub": "12.1 MB",
             "pdf": "16.2 MB",
-            "text_epub": "519 KB",
+            "text_epub": "520 KB",
             "text_pdf": "1.4 MB",
             "package_7z": "367 KB",
-            "epub_bytes": 12723285,
-            "pdf_bytes": 17001644,
-            "text_epub_bytes": 531746,
-            "text_pdf_bytes": 1416882,
-            "package_7z_bytes": 376109
+            "epub_bytes": 12723662,
+            "pdf_bytes": 17002532,
+            "text_epub_bytes": 532120,
+            "text_pdf_bytes": 1417785,
+            "package_7z_bytes": 376275
         },
         "illustration_count": 40,
         "word_stats": {
-            "story_word_count": 200707,
+            "story_word_count": 200775,
             "lore_word_count": 242,
-            "combined_word_count": 200949,
+            "combined_word_count": 201017,
             "story_page_count": 730,
             "combined_page_count": 731,
             "reading_hours": 13.4,
@@ -44,6 +44,13 @@
         },
         "story_arcs": [],
         "library": "story-crossroads",
+        "great_beyond_books": [
+            {
+                "slug": "harbor-line-bennetts",
+                "title": "Harbor Line",
+                "relationship": "Continue Patrick & Nichole's Journey in The Harbor Quarter"
+            }
+        ],
         "crossroads": [
             {
                 "id": "shenandoah-farm-sanctuary-2003",
@@ -65,7 +72,7 @@
                             "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                         },
                         "part_count": 3,
-                        "word_count": 2258,
+                        "word_count": 2275,
                         "reading_minutes": 10,
                         "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                     },
@@ -109,7 +116,7 @@
                             "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
                         },
                         "part_count": 3,
-                        "word_count": 1438,
+                        "word_count": 1455,
                         "reading_minutes": 6,
                         "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                     },
@@ -156,7 +163,7 @@
                             "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
                         },
                         "part_count": 3,
-                        "word_count": 1512,
+                        "word_count": 1529,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                     },
@@ -265,7 +272,7 @@
                             "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
                         },
                         "part_count": 3,
-                        "word_count": 4019,
+                        "word_count": 4036,
                         "reading_minutes": 17,
                         "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg"
                     }
@@ -662,7 +669,7 @@
                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                     },
                     "part_count": 3,
-                    "word_count": 2258,
+                    "word_count": 2275,
                     "reading_minutes": 10,
                     "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                 },
@@ -764,7 +771,7 @@
                         "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
                     },
                     "part_count": 3,
-                    "word_count": 1438,
+                    "word_count": 1455,
                     "reading_minutes": 6,
                     "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                 },
@@ -927,7 +934,7 @@
                         "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
                     },
                     "part_count": 3,
-                    "word_count": 1512,
+                    "word_count": 1529,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                 },
@@ -1879,7 +1886,7 @@
                         "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
                     },
                     "part_count": 3,
-                    "word_count": 4019,
+                    "word_count": 4036,
                     "reading_minutes": 17,
                     "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg"
                 }
@@ -1959,7 +1966,8 @@
             "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
         },
         "prevUrl": "/nichole/the-twilight-years/the-slow-rust/the-first-breakdown-the-final-perimeter",
-        "noNext": true
+        "nextUrl": "/harbor-line-bennetts",
+        "nextText": "Continue in Harbor Line"
     },
     "/nichole/book-14-silent-whispers": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2052,7 +2060,8 @@
             "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
         },
         "prevUrl": "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk",
-        "noNext": true
+        "nextUrl": "/harbor-line-bennetts",
+        "nextText": "Continue in Harbor Line"
     },
     "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2142,7 +2151,8 @@
             "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
         },
         "prevUrl": "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley/hampton-boulevard-shenandoah-weekends/hampton-boulevard-autumn-runs-to-annex",
-        "noNext": true
+        "nextUrl": "/harbor-line-bennetts",
+        "nextText": "Continue in Harbor Line"
     },
     "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2235,7 +2245,8 @@
             "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
         },
         "prevUrl": "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key/scarlet-engineers-midnight-tea-shenandoah-junes/scarlet-engineers-tea-at-midnight-the-brass-key",
-        "noNext": true
+        "nextUrl": "/harbor-line-bennetts",
+        "nextText": "Continue in Harbor Line"
     },
     "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq": {
         "view": "pages/raggiesoft-books/books/viewer",

@@ -2854,6 +2854,64 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
         </section>
         <?php endif; ?>
 
+        <?php
+        // ============================================================================
+        // SUBSYSTEM 12B: END-OF-MORTAL-TIMELINE "THE GREAT BEYOND LIBRARY" HANDOFF CARD
+        // ============================================================================
+        // Universe-Wide Separation Rule: All Great Beyond stories live in dedicated
+        // `"library": "great-beyond"` volumes separate from mortal-Earth novels.
+        // To keep landing pages (`landing.php`) and earlier chapters 100% spoiler-free
+        // for first-time readers, we render `$greatBeyondCompanionBooks` ONLY when the
+        // reader reaches a terminal mortal chapter (where `$partCrossroads` is empty and
+        // `$nextUrl` either ends or crosses out of `/$seriesSlug/` into the companion book!).
+        $greatBeyondCompanionBooks = is_array($toc_manifest['great_beyond_books'] ?? null)
+            ? $toc_manifest['great_beyond_books']
+            : (is_array($routeData['common']['great_beyond_books'] ?? null) ? $routeData['common']['great_beyond_books'] : []);
+        $isCrossSeriesNext = is_string($nextUrl) && $nextUrl !== ''
+            && strpos($nextUrl, '/' . $seriesSlug . '/') !== 0
+            && $nextUrl !== '/' . $seriesSlug;
+        $isTerminalMortalChapter = !$specialPageType
+            && $activeStoryArc === null
+            && empty($partCrossroads)
+            && !empty($greatBeyondCompanionBooks)
+            && ($nextUrl === null || $nextUrl === '' || $isCrossSeriesNext);
+        ?>
+        <?php if ($isTerminalMortalChapter): ?>
+        <section class="rs-great-beyond-handoff" aria-labelledby="rs-great-beyond-handoff-heading" style="margin-top: 2.5rem; padding: 1.45rem 1.5rem; border-radius: 14px; background: var(--rs-surface); border: 1px solid var(--rs-border); border-left: 5px solid #0f4c5c;">
+            <div style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary); margin-bottom: 0.45rem;">
+                <img src="<?php echo htmlspecialchars($cdnBaseUrl . '/raggiesoft-books/images/logos/great-beyond-library-seal.svg'); ?>" alt="" aria-hidden="true" style="width: 22px; height: 22px; object-fit: contain;" />
+                <span>The Great Beyond Library &bull; Grand Concourse Zero</span>
+            </div>
+            <h3 id="rs-great-beyond-handoff-heading" style="font-size: 1.25rem; font-weight: 800; margin: 0 0 0.45rem 0; color: var(--rs-heading);">
+                Continue Their Story in The Great Beyond
+            </h3>
+            <p style="font-size: 0.95rem; line-height: 1.65; margin: 0 0 1.05rem 0; color: var(--rs-text); opacity: 0.92;">
+                Every mortal timeline in the RaggieSoft universe concludes on Earth while eternity unfolds in its own dedicated volume after Check-In with The Timekeeper at Grand Concourse Zero. Step aboard their next chapter whenever you are ready:
+            </p>
+            <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+                <?php foreach ($greatBeyondCompanionBooks as $gbIdx => $gbBook):
+                    $gbSlug = preg_replace('/[^a-z0-9_-]/i', '', (string)($gbBook['slug'] ?? ''));
+                    $gbTitle = (string)($gbBook['title'] ?? $gbSlug);
+                    $gbRel = (string)($gbBook['relationship'] ?? '');
+                    if ($gbSlug === '') continue;
+                ?>
+                <a href="/<?php echo htmlspecialchars($gbSlug); ?>" class="rs-btn<?php echo $gbIdx === 0 ? ' rs-btn-primary' : ''; ?>" title="<?php echo htmlspecialchars($gbRel !== '' ? $gbRel : ('Read ' . $gbTitle)); ?>" style="font-size: 0.92rem; padding: 0.6rem 1.1rem; display: inline-flex; align-items: center; gap: 0.45rem;">
+                    <i class="ph-fill ph-train" aria-hidden="true"></i>
+                    <span><?php echo htmlspecialchars($gbTitle); ?><?php if ($gbRel !== ''): ?> <span style="opacity: 0.86; font-weight: 500; font-size: 0.88em;">&mdash; <?php echo htmlspecialchars($gbRel); ?></span><?php endif; ?></span>
+                </a>
+                <?php endforeach; ?>
+                <a href="/great-beyond" class="rs-btn" style="font-size: 0.92rem; padding: 0.6rem 1.05rem; display: inline-flex; align-items: center; gap: 0.45rem;">
+                    <i class="ph-fill ph-compass" aria-hidden="true"></i>
+                    <span>The Great Beyond Shelf</span>
+                </a>
+                <a href="https://greatbeyond.raggiesoft.com" data-no-spa="true" target="_blank" rel="noopener" class="rs-btn" style="font-size: 0.92rem; padding: 0.6rem 1.05rem; display: inline-flex; align-items: center; gap: 0.45rem;">
+                    <i class="ph-fill ph-buildings" aria-hidden="true"></i>
+                    <span>Visit Grand Concourse Zero</span>
+                </a>
+            </div>
+        </section>
+        <?php endif; ?>
+
         <!-- Share Section for Reader -->
         <?php if (!$specialPageType): ?>
         <?php 
@@ -2885,8 +2943,15 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
             </div>
 
             <div style="flex: 1; display: flex; justify-content: flex-end;">
+                <?php
+                // Prefer custom cross-series button text (`next_series_text` -> `$config['nextText']`, e.g.
+                // "Continue in Orchard Light") when not inside a `?arc=` playlist!
+                $resolvedNextButtonLabel = ($activeStoryArc === null && !empty($config['nextText']))
+                    ? (string)$config['nextText']
+                    : $activeArcNextLabel;
+                ?>
                 <?php if ($nextUrl): ?>
-                    <a href="<?php echo htmlspecialchars($nextUrl); ?>" class="rs-btn rs-btn-primary" id="reader-btn-next"><?php echo htmlspecialchars($activeArcNextLabel); ?> &rarr;</a>
+                    <a href="<?php echo htmlspecialchars($nextUrl); ?>" class="rs-btn rs-btn-primary" id="reader-btn-next"><?php echo htmlspecialchars($resolvedNextButtonLabel); ?> &rarr;</a>
                 <?php elseif (!empty($partCrossroads)): ?>
                     <a href="#rs-story-crossroads" data-no-spa="true" class="rs-btn rs-btn-primary" id="reader-btn-next">Choose Story Path &uarr;</a>
                 <?php elseif ($activeStoryArc !== null): ?>

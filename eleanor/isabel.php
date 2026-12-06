@@ -298,6 +298,24 @@ $legacyPartRedirects = [
     '/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix'
         => '/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s',
 
+    // Alex & Chloé / Beyond Words -> Orchard Light (Separated all Great Beyond & Timekeeper chapters into `/orchard-light`)
+    '/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger'
+        => '/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper',
+    '/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition'
+        => '/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition',
+    '/alex-chloe/paths/united-states-edition-beanie/the-final-chapter'
+        => '/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent',
+    '/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition'
+        => '/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger',
+    '/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition'
+        => '/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition',
+    '/orchard-light/episode-1-first-morning-in-the-blossoms'
+        => '/orchard-light/episode-1-grand-concourse-zero-blossom-crescent',
+    '/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch'
+        => '/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch',
+    '/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane'
+        => '/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane',
+
     // Nichole Story Crossroads trigger chapter splits (Sherry's Table, Aunt Carol's Offer, & Portsmouth Bridge Fund)
     '/nichole/college-tours/the-institution/part-4-the-morning-report-the-pivot'
         => '/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table',

@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "729 KB",
-            "pdf": "336 KB",
-            "text_epub": "7.7 KB",
-            "text_pdf": "18 KB",
-            "package_7z": "4.1 KB",
-            "epub_bytes": 746089,
-            "pdf_bytes": 344141,
-            "text_epub_bytes": 7931,
-            "text_pdf_bytes": 18313,
-            "package_7z_bytes": 4218
+            "epub": "4.1 MB",
+            "pdf": "1.7 MB",
+            "text_epub": "20 KB",
+            "text_pdf": "49 KB",
+            "package_7z": "12 KB",
+            "epub_bytes": 4303024,
+            "pdf_bytes": 1761421,
+            "text_epub_bytes": 20034,
+            "text_pdf_bytes": 50272,
+            "package_7z_bytes": 12203
         },
-        "illustration_count": 2,
+        "illustration_count": 16,
         "word_stats": {
-            "story_word_count": 674,
-            "lore_word_count": 211,
-            "combined_word_count": 885,
-            "story_page_count": 2,
-            "combined_page_count": 3,
-            "reading_hours": 0,
-            "reading_minutes": 3,
-            "novel_equivalent": 0.01,
+            "story_word_count": 2950,
+            "lore_word_count": 245,
+            "combined_word_count": 3195,
+            "story_page_count": 11,
+            "combined_page_count": 12,
+            "reading_hours": 0.2,
+            "reading_minutes": 12,
+            "novel_equivalent": 0.03,
             "scale_category": "Short Fiction & Novelette",
             "scale_badge": "Short Fiction",
             "benchmark_note": "Short story / novelette companion (< 17,500 words)",
             "era_count": 1,
-            "chapter_count": 1,
-            "part_count": 1,
-            "illustration_count": 2,
+            "chapter_count": 3,
+            "part_count": 4,
+            "illustration_count": 16,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -50,7 +50,52 @@
                 "title": "Beyond Words",
                 "relationship": "Where Alex Miller, Chlo\u00e9 Mason & Megan Carter Lived in Life"
             }
-        ]
+        ],
+        "crossroads": [
+            {
+                "id": "border-shelf-edition-2057",
+                "trigger_part": "e001/c001/p001.md",
+                "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
+                "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
+                "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
+                "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
+                "required_choices": [],
+                "options": [
+                    {
+                        "id": "united-states-edition-beanie",
+                        "crossroads_id": "border-shelf-edition-2057",
+                        "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
+                        "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
+                        "entry_part": "paths/united-states-edition-beanie/e001/c001/p002.md",
+                        "entry_url": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
+                        "required_choices": {
+                            "border-shelf-edition-2057": "united-states-edition-beanie"
+                        },
+                        "part_count": 1,
+                        "word_count": 524,
+                        "reading_minutes": 3,
+                        "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_us_beanie.jpg"
+                    },
+                    {
+                        "id": "canadian-edition-toque",
+                        "crossroads_id": "border-shelf-edition-2057",
+                        "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
+                        "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe\u2014and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.",
+                        "entry_part": "e001/c001/p002.md",
+                        "entry_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition",
+                        "required_choices": {
+                            "border-shelf-edition-2057": "canadian-edition-toque"
+                        },
+                        "part_count": 2,
+                        "word_count": 1248,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_canadian_toque.jpg"
+                    }
+                ]
+            }
+        ],
+        "story_crossroads_logo": "/raggiesoft-books/images/logos/story-crossroads-logo-2way-512.png",
+        "story_crossroads_seal": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg"
     },
     "/orchard-light": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -70,22 +115,137 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
-    "/orchard-light/episode-1-first-morning-in-the-blossoms": {
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Episode 1: First Morning in the Blossoms",
+        "title": "Episode 1: Grand Concourse Zero & Blossom Crescent",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch": {
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Three Rocking Chairs on the Porch",
+        "title": "The Timekeeper's Ledger",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane": {
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Checking In With the Timekeeper",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md",
+        "noPrev": true,
+        "noNext": true,
+        "crossroads": {
+            "id": "border-shelf-edition-2057",
+            "trigger_part": "e001/c001/p001.md",
+            "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
+            "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
+            "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
+            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
+            "required_choices": [],
+            "options": [
+                {
+                    "id": "united-states-edition-beanie",
+                    "crossroads_id": "border-shelf-edition-2057",
+                    "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
+                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
+                    "entry_part": "paths/united-states-edition-beanie/e001/c001/p002.md",
+                    "entry_url": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
+                    "required_choices": {
+                        "border-shelf-edition-2057": "united-states-edition-beanie"
+                    },
+                    "part_count": 1,
+                    "word_count": 524,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_us_beanie.jpg"
+                },
+                {
+                    "id": "canadian-edition-toque",
+                    "crossroads_id": "border-shelf-edition-2057",
+                    "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
+                    "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe\u2014and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.",
+                    "entry_part": "e001/c001/p002.md",
+                    "entry_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition",
+                    "required_choices": {
+                        "border-shelf-edition-2057": "canadian-edition-toque"
+                    },
+                    "part_count": 2,
+                    "word_count": 1248,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_canadian_toque.jpg"
+                }
+            ]
+        }
+    },
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Final Word (Canadian Edition)",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p002.md",
+        "pathId": "canadian-edition-toque",
+        "crossroadsId": "border-shelf-edition-2057",
+        "requiredChoices": {
+            "border-shelf-edition-2057": "canadian-edition-toque"
+        },
+        "defaultChoices": {
+            "border-shelf-edition-2057": "canadian-edition-toque"
+        },
+        "prevUrl": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
+        "nextUrl": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane"
+    },
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Rocking Chairs on the Porch",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|1"
+    },
+    "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "First Morning on Blossom Lane",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p001.md"
+        "filePath": "e001/c002/p001.md",
+        "defaultChoices": {
+            "border-shelf-edition-2057": "canadian-edition-toque"
+        },
+        "rejoinPrevBySegment": {
+            "united-states-edition-beanie": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
+            "canadian-edition-toque": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition"
+        },
+        "prevUrl": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
+        "noNext": true
+    },
+    "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 1: Grand Concourse Zero & Blossom Crescent",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|united-states-edition-beanie|0",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057"
+    },
+    "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Timekeeper's Ledger",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|united-states-edition-beanie|0|0",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057"
+    },
+    "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Final Word (United States Edition)",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/united-states-edition-beanie/e001/c001/p002.md",
+        "pathId": "united-states-edition-beanie",
+        "crossroadsId": "border-shelf-edition-2057",
+        "requiredChoices": {
+            "border-shelf-edition-2057": "united-states-edition-beanie"
+        },
+        "prevUrl": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
+        "nextUrl": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane"
+    },
+    "/orchard-light/story-map": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Story Map - Orchard Light",
+        "theme": "raggiesoft-books",
+        "filePath": "__STORY_MAP__"
     }
 }
