@@ -422,8 +422,10 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
         <script type="application/json" data-rs-shell-config>
         {
           "commands": [
-            { "id": "nav-home",          "menu": "Library",   "label": "Home",                    "shortLabel": "Home",          "icon": "home",             "href": "/",              "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "checked": <?= $headerActivePath === '/' ? 'true' : 'false' ?> },
-            { "id": "nav-library",       "menu": "Library",   "label": "All Books",               "shortLabel": "Library",       "icon": "book-open",        "href": "/library",       "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "primary": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?>, "checked": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?> },
+            { "id": "nav-home",          "menu": "Library",   "label": "Home",                    "shortLabel": "Home",          "icon": "home",             "href": "/",                 "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "checked": <?= $headerActivePath === '/' ? 'true' : 'false' ?> },
+            { "id": "nav-library",       "menu": "Library",   "label": "All Books",               "shortLabel": "Library",       "icon": "book-open",        "href": "/library",          "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "primary": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?>, "checked": <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'true' : 'false' ?> },
+            { "id": "nav-crossroads",    "menu": "Library",   "label": "Story Crossroads Shelf",  "shortLabel": "Crossroads",    "icon": "signpost",         "href": "/story-crossroads", "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "checked": <?= $headerActivePath === '/story-crossroads' ? 'true' : 'false' ?> },
+            { "id": "nav-great-beyond",  "menu": "Library",   "label": "The Great Beyond Shelf",  "shortLabel": "Great Beyond",  "icon": "wizard-compass",   "href": "/great-beyond",     "ribbonTab": "Home",                 "ribbonGroup": "Browse",     "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": false, "checked": <?= $headerActivePath === '/great-beyond' ? 'true' : 'false' ?> },
             { "id": "nav-arcs",          "menu": "Library",   "label": "Story Arcs",              "shortLabel": "Story Arcs",    "icon": "signpost",         "href": "/arcs",          "ribbonTab": "Story Routes",         "ribbonGroup": "Playlists",  "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": true,  "dividerBefore": true, "checked": <?= ($headerActivePath === '/arcs' || $headerActivePath === '/story-arcs') ? 'true' : 'false' ?> },
             { "id": "nav-illustrations", "menu": "Library",   "label": "Table of Illustrations",  "shortLabel": "Illustrations", "icon": "dialog-window",    "href": "/illustrations", "ribbonTab": "Reading & Appearance", "ribbonGroup": "Artwork",    "classicToolbar": true,  "classicShowLabel": true,  "compactStrip": false, "checked": <?= ($headerActivePath === '/illustrations' || $headerActivePath === '/table-of-illustrations') ? 'true' : 'false' ?> },
             { "id": "nav-stats",         "menu": "Library",   "label": "Library Totals",          "shortLabel": "Totals",        "icon": "check-shield",     "href": "/stats",         "ribbonTab": "Home",                 "ribbonGroup": "Insights",   "classicToolbar": true,  "classicShowLabel": false, "compactStrip": false, "checked": <?= ($headerActivePath === '/stats' || $headerActivePath === '/word-counts' || $headerActivePath === '/library-stats') ? 'true' : 'false' ?> },
@@ -463,9 +465,13 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
                 <i class="ph-fill ph-house"></i>
                 <span>Home</span>
             </a>
-            <a href="/library" class="rs-book-header-link <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'is-active' : '' ?>" <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'aria-current="page"' : '' ?>>
+            <a href="/library" class="rs-book-header-link <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog' || $headerActivePath === '/story-crossroads' || $headerActivePath === '/great-beyond') ? 'is-active' : '' ?>" <?= ($headerActivePath === '/library' || $headerActivePath === '/catalog') ? 'aria-current="page"' : '' ?>>
                 <i class="ph-fill ph-books"></i>
                 <span>Library</span>
+            </a>
+            <a href="/story-crossroads" class="rs-book-header-link <?= $headerActivePath === '/story-crossroads' ? 'is-active' : '' ?>" <?= $headerActivePath === '/story-crossroads' ? 'aria-current="page"' : '' ?> title="Browse Interactive Story Crossroads Editions">
+                <i class="ph-fill ph-signpost"></i>
+                <span>Crossroads</span>
             </a>
             <a href="/arcs" class="rs-book-header-link <?= ($headerActivePath === '/arcs' || $headerActivePath === '/story-arcs') ? 'is-active' : '' ?>" <?= ($headerActivePath === '/arcs' || $headerActivePath === '/story-arcs') ? 'aria-current="page"' : '' ?> title="Follow Curated Story Arc Reading Playlists">
                 <i class="ph-fill ph-playlist"></i>
@@ -513,6 +519,8 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
 
         <div id="header-navigation-panel" data-rs-collapsible="true" class="rs-book-mobile-drawer">
             <ul class="rs-book-mobile-quicklinks" aria-label="Book Reader More Sections">
+                <li><a href="/story-crossroads"><i class="ph-fill ph-signpost" aria-hidden="true"></i><span>Story Crossroads</span></a></li>
+                <li><a href="/great-beyond"><i class="ph-fill ph-compass" aria-hidden="true"></i><span>The Great Beyond</span></a></li>
                 <li><a href="/arcs"><i class="ph-fill ph-playlist" aria-hidden="true"></i><span>Story Arcs</span></a></li>
                 <li><a href="/illustrations"><i class="ph-fill ph-images" aria-hidden="true"></i><span>Illustrations</span></a></li>
                 <li><a href="/stats"><i class="ph-fill ph-chart-bar" aria-hidden="true"></i><span>Library Totals</span></a></li>

@@ -108,6 +108,7 @@ $platformAliasRedirects = [
     '/eleanor/isabel.php'     => '/',
     '/catalog'                => '/library',
     '/discover'               => '/library',
+    '/crossroads'             => '/story-crossroads',
     '/table-of-illustrations' => '/illustrations',
     '/word-counts'            => '/stats',
     '/library-stats'          => '/stats',
@@ -172,6 +173,46 @@ $legacyPartRedirects = [
     // Rachel (Era 18, Chapter 4, Part 1 & Era 19, Chapter 1, Part 2): Stripped house numbers from Canadian Arch & Rich Court
     '/rachel/the-shallow-end/the-open-door-sanctuary/part-1-the-keys-to-3701-the-dollar-lease'
         => '/rachel/the-shallow-end/the-open-door-sanctuary/part-1-the-keys-to-canadian-arch-the-dollar-lease',
+
+    // Samantha (Books 1–3 timeline alignment from 1997/1999 to 1998/2000 matching Senior Pit Captain Samantha in Aug 2001 /books/rachel)
+    '/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998',
+    '/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997/the-father-and-the-uncle'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle',
+    '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998',
+    '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-1-the-night-flight-across-virginia'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-1-the-night-flight-across-virginia',
+    '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-2-safe-harbor-in-virginia-beach'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-2-safe-harbor-in-virginia-beach',
+    '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-3-the-emergency-room'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-3-the-emergency-room',
+    '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-4-pediatric-recovery'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-4-pediatric-recovery',
+    '/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-15-1997'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-14-1998',
+    '/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-15-1997/the-night-watch'
+        => '/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-14-1998/the-night-watch',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-20-1999'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-25-2000',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-20-1999/the-matrix-anomaly'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-25-2000/the-matrix-anomaly',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-23-1999'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-23-1999/the-intent-to-enroll'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000/the-intent-to-enroll',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999/the-bureaucratic-disbelief'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000/the-bureaucratic-disbelief',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999/the-morrison-stand-off'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off',
+    '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000',
+    '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999/the-cosmic-collapse'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000/the-cosmic-collapse',
     '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-1802-perimeter'
         => '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-rich-court-perimeter',
 
@@ -256,6 +297,16 @@ $legacyPartRedirects = [
         => '/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered',
     '/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix'
         => '/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s',
+
+    // Nichole Story Crossroads trigger chapter splits (Sherry's Table, Aunt Carol's Offer, & Portsmouth Bridge Fund)
+    '/nichole/college-tours/the-institution/part-4-the-morning-report-the-pivot'
+        => '/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table',
+    '/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-the-ocean-state-option'
+        => '/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer',
+    '/nichole/college-tours/an-ocean-of-an-idea/part-3-the-ocean-state-arrival'
+        => '/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival',
+    '/nichole/the-gap-year/the-commuter-protocol/part-2-the-bridge-fund-the-zero-barrier-routine'
+        => '/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund',
 
     // Waystation (Norfolk cab update, Gate Four sweet-voice split, Colby, KS split, & Saturday morning intro Part 1 shift)
     '/waystation/book-one-beyond-the-studio-rift/chapter-1-two-names-on-one-studio-lease/part-10-rolling-out-past-the-lockers-fellow-passengers-and-safe-home-to-emerald-creek'
@@ -482,6 +533,7 @@ $localServerRoot = is_dir(dirname($basePath, 3) . '/raggiesoft-assets')
 // Boolean flags tracking which top-level screen (if any) the visitor requested.
 $isCatalog = false;
 $isGreatBeyondLibrary = false;
+$isStoryCrossroadsLibrary = false;
 $isHome = false;
 $isStoryArcs = false;
 $isKnox = false;
@@ -520,6 +572,11 @@ if ($requestUri === '/') {
     $isGreatBeyondLibrary = true;
     $isPlatformRoute = true;
     $pageConfig['title'] = 'The Great Beyond Library';
+} elseif ($requestUri === '/story-crossroads') {
+    $isCatalog = true;
+    $isStoryCrossroadsLibrary = true;
+    $isPlatformRoute = true;
+    $pageConfig['title'] = 'RaggieSoft Story Crossroads Library';
 } elseif ($requestUri === '/knox') {
     $isKnox = true;
     $isPlatformRoute = true;
@@ -954,6 +1011,12 @@ if ($isNotFound) {
     $ogDescription = 'Read stories set inside The Great Beyond and Grand Concourse Zero, each linked back to the book where those characters lived in life.';
     $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/covers/og/orchard-light.jpg';
     $ogImageAlt = 'The Great Beyond Library inside RaggieSoft Book Reader';
+} elseif ($isCatalog && $isStoryCrossroadsLibrary) {
+    $siteName = 'Story Crossroads Library | RaggieSoft Book Reader';
+    $ogTitle = 'Story Crossroads Library | RaggieSoft Book Reader';
+    $ogDescription = 'Browse interactive RaggieSoft Story Crossroads novels curated by Rowan and Iris Hawthorne—every route coequal, free in Book Reader.';
+    $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/covers/og/story-crossroads-imprint.jpg';
+    $ogImageAlt = 'RaggieSoft Story Crossroads interactive novel bookshelf inside RaggieSoft Book Reader';
 } elseif ($isCatalog) {
     $siteName = 'Fiction Library Catalog | Ocean View Archives';
     $ogTitle = 'Fiction Library Catalog | Ocean View Archives';

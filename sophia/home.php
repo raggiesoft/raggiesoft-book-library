@@ -604,6 +604,9 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                 <a href="/waystation" class="ova-btn-bronze">
                     <i class="ph-fill ph-compass"></i> Featured: The Uncharted Waystation
                 </a>
+                <a href="/story-crossroads" class="ova-btn-bronze">
+                    <i class="ph-fill ph-signpost"></i> Story Crossroads Library
+                </a>
                 <a href="/great-beyond" class="ova-btn-bronze">
                     <i class="ph-fill ph-train"></i> The Great Beyond Library
                 </a>
@@ -642,6 +645,9 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
             <div class="ova-library-gateway-actions">
                 <a href="/library" class="ova-gateway-primary-btn">
                     <i class="ph-fill ph-books"></i> Open the Library
+                </a>
+                <a href="/story-crossroads" class="ova-gateway-secondary-btn">
+                    <i class="ph-fill ph-signpost"></i> Story Crossroads Shelf
                 </a>
                 <a href="/great-beyond" class="ova-gateway-secondary-btn">
                     <i class="ph-fill ph-compass"></i> The Great Beyond Shelf

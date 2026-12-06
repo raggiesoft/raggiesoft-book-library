@@ -8,42 +8,272 @@
         "sidebar": "raggiesoft-books/sidebar-book",
         "headerMenu": "raggiesoft-books/header-books",
         "footer": "raggiesoft-books/footer-books",
-        "navbarBrandLogo": "/raggiesoft-books/images/logos/oceanview-archives.svg",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg",
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
             "epub": "7 MB",
-            "pdf": "7.5 MB",
-            "text_epub": "459 KB",
-            "text_pdf": "1.2 MB",
-            "package_7z": "337 KB",
-            "epub_bytes": 7304809,
-            "pdf_bytes": 7839522,
-            "text_epub_bytes": 469593,
-            "text_pdf_bytes": 1310319,
-            "package_7z_bytes": 344962
+            "pdf": "7.6 MB",
+            "text_epub": "519 KB",
+            "text_pdf": "1.4 MB",
+            "package_7z": "366 KB",
+            "epub_bytes": 7366814,
+            "pdf_bytes": 7946737,
+            "text_epub_bytes": 531691,
+            "text_pdf_bytes": 1416867,
+            "package_7z_bytes": 375058
         },
         "illustration_count": 34,
         "word_stats": {
-            "story_word_count": 192721,
-            "lore_word_count": 133,
-            "combined_word_count": 192854,
-            "story_page_count": 701,
-            "combined_page_count": 701,
-            "reading_hours": 12.8,
-            "reading_minutes": 771,
-            "novel_equivalent": 2.1,
-            "scale_category": "Epic Full-Length Novel",
-            "scale_badge": "Epic Novel",
-            "benchmark_note": "2.1\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
+            "story_word_count": 200683,
+            "lore_word_count": 242,
+            "combined_word_count": 200925,
+            "story_page_count": 730,
+            "combined_page_count": 731,
+            "reading_hours": 13.4,
+            "reading_minutes": 803,
+            "novel_equivalent": 2.2,
+            "scale_category": "Multi-Volume Epic Omnibus",
+            "scale_badge": "Multi-Volume Omnibus",
+            "benchmark_note": "2.2\u00d7 a standard 90,000-word contemporary novel (~2-volume print series)",
             "era_count": 14,
-            "chapter_count": 39,
-            "part_count": 77,
+            "chapter_count": 52,
+            "part_count": 94,
             "illustration_count": 34,
             "story_arc_count": 0
         },
         "story_arcs": [],
-        "library": "ocean-view-archives"
+        "library": "story-crossroads",
+        "crossroads": [
+            {
+                "id": "shenandoah-farm-sanctuary-2003",
+                "trigger_part": "e006/c002/p004.md",
+                "trigger_url": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
+                "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
+                "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
+                "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
+                "required_choices": [],
+                "options": [
+                    {
+                        "id": "shenandoah-farm-and-svu",
+                        "crossroads_id": "shenandoah-farm-sanctuary-2003",
+                        "label": "Drive Twenty-Eight Minutes Up I-81 to SVU & Build the West Pasture Farmhouse Wing",
+                        "subtitle": "Skip the cross-country gauntlet altogether\u2014claiming SVU's flat bluestone quad as Augusta County commuters, bringing Uncle Mark and Aunt Carol (with her red-twine brass key!) to frame a step-free suite overlooking Otis, Barnaby, Buster, and Scout, and living fifty-five unbroken Blue Ridge years side by side.",
+                        "entry_part": "paths/shenandoah-farm-and-svu/e006/c003/p001.md",
+                        "entry_url": "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley/bluestone-quad-the-west-pasture-wing",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+                        },
+                        "part_count": 3,
+                        "word_count": 2234,
+                        "reading_minutes": 9,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    },
+                    {
+                        "id": "pack-for-tidewater-and-vermont-mainline",
+                        "crossroads_id": "shenandoah-farm-sanctuary-2003",
+                        "label": "Keep Sherry's Standing Offer in Reserve & Run the Norfolk and New England Gauntlet",
+                        "subtitle": "Thank Sherry warmly, roll east past Exit 91 to Virginia Beach to wash off Fishersville in your own shower, benchmark Virginia Dominion University on Monday, and put the glossy Putney prospectus to the test.",
+                        "entry_part": "e006/c002/p005.md",
+                        "entry_url": "/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                        },
+                        "part_count": 4,
+                        "word_count": 8918,
+                        "reading_minutes": 36,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "vdu-tidewater-homefront-2003",
+                "trigger_part": "e006/c003/p003.md",
+                "trigger_url": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
+                "kicker": "Story Crossroads \u2022 Monday Afternoon, June 30, 2003 \u2014 Merging Onto Hampton Boulevard, Norfolk, Virginia",
+                "title": "Twenty-Five Minutes From Delaney Street: Claim VDU as Local Monarch Commuters, or Roll North to Vermont at Dawn?",
+                "prompt": "Transferred out of her rigid wheelchair onto the cool van bench with her head resting on Patrick's chest, Nichole knows Virginia Dominion University just handed them three-hundred-seat lecture-hall anonymity, a campus motherboard counter, and Megan's zero-fluff respect twenty-five minutes from their adapted Delaney Street bedroom. Do they deploy Grandma Helen's Bridge Fund right here in Tidewater and call off the thirteen-hour Vermont trek, or still gas up for Putney at 6:00 AM?",
+                "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                },
+                "options": [
+                    {
+                        "id": "claim-vdu-delaney-stronghold",
+                        "crossroads_id": "vdu-tidewater-homefront-2003",
+                        "label": "Unpack the Winter Coats & Claim Virginia Dominion University From Delaney Street",
+                        "subtitle": "File VDU's Local Tidewater Commuter Exemption immediately, outfit the silver van with dual-compressor air-conditioning and shaded medical bay permits, earn Patrick's evening CCHR nursing pin, visit Sherry and Otis every autumn, and build fifty-five years of Bennett Dynamics ten minutes from Mom and Dad.",
+                        "entry_part": "paths/claim-vdu-delaney-stronghold/e006/c004/p001.md",
+                        "entry_url": "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street/calling-off-the-crusade-retrofitting-home/the-tidewater-stronghold-the-monarch-exemption",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+                        },
+                        "part_count": 3,
+                        "word_count": 1438,
+                        "reading_minutes": 6,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    },
+                    {
+                        "id": "head-north-to-vermont-mainline",
+                        "crossroads_id": "vdu-tidewater-homefront-2003",
+                        "label": "Keep VDU as the Benchmark & Roll North at Dawn Toward Vermont and New Jersey",
+                        "subtitle": "Hold VDU in your back pocket as a proven safety net while pushing north up the Eastern Seaboard to see whether Putney College\u2014or Aunt Carol's New Jersey backyard\u2014offers an even stronger launchpad.",
+                        "entry_part": "e006/c004/p001.md",
+                        "entry_url": "/nichole/college-tours/trek-up-the-east-coast/part-1-the-peninsula-run-the-new-jersey-layover",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                        },
+                        "part_count": 7,
+                        "word_count": 16706,
+                        "reading_minutes": 67,
+                        "image": "/raggiesoft-books/images/scenes/nichole/e006-c005-p003-deadlift-hug-carry.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "route-18-diner-aunt-carol-2003",
+                "trigger_part": "e006/c006/p002.md",
+                "trigger_url": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
+                "kicker": "Story Crossroads \u2022 Saturday Afternoon, July 5, 2003 \u2014 Route 18 Chrome Diner, New Brunswick, New Jersey",
+                "title": "Aunt Carol's Garden Condo Flyer: Become New Jersey Scarlet Roommates, or Decline & Call Uncle Mark in Rhode Island?",
+                "prompt": "Across a stack of diner pancakes after touring forty-thousand-student Raritan State University, Aunt Carol taps a real-estate flyer for Raritan Station Commons\u2014offering to sell her steep Highland Park Victorian and buy a mortgage-free ground-floor brick condo with a slate roll-in shower three level blocks from the six-minute campus lift-bus loop. Do Patrick and Nichole take Carol at her word and move in together as three New Jersey roommates, or decline out of reluctance to let her sell her house?",
+                "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                },
+                "options": [
+                    {
+                        "id": "accept-carol-raritan-condo",
+                        "crossroads_id": "route-18-diner-aunt-carol-2003",
+                        "label": "Take Aunt Carol at Her Word & Tour the Step-Free Garden Condo at Raritan Station Commons",
+                        "subtitle": "Bypass the hourly 810 bus completely three flat blocks from the Scarlet campus loop\u2014sharing chamomile-tea manuscript edits at Unit 102 with Aunt Carol, unlocking Sherry's Shenandoah farmhouse every June with Carol's red-twine brass key, and launching Bennett Dynamics between New York and Philadelphia.",
+                        "entry_part": "paths/accept-carol-raritan-condo/e006/c006/p003.md",
+                        "entry_url": "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol/three-flat-blocks-three-roommates/part-3-raritan-station-commons-three-roommates",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+                        },
+                        "part_count": 3,
+                        "word_count": 1512,
+                        "reading_minutes": 7,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    },
+                    {
+                        "id": "decline-condo-call-uncle-mark-mainline",
+                        "crossroads_id": "route-18-diner-aunt-carol-2003",
+                        "label": "Thank Aunt Carol Gently, Spare Her Highland Park Home & Pivot to Uncle Mark in Newport",
+                        "subtitle": "Refuse to let Carol sell her beloved Highland Park house on your account\u2014opening the door to her second bright idea across Narragansett Bay with Uncle Mark, the Newport Flyer ferry, and Braxton State University.",
+                        "entry_part": "e006/c006/p003.md",
+                        "entry_url": "/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                        },
+                        "part_count": 15,
+                        "word_count": 40672,
+                        "reading_minutes": 163,
+                        "image": "/raggiesoft-books/images/scenes/nichole/e006-c007-p001-narragansett-ferry.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "portsmouth-fortress-vs-foundry-2004",
+                "trigger_part": "e007/c002/p002.md",
+                "trigger_url": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
+                "kicker": "Story Crossroads \u2022 Thursday Afternoon, March 18, 2004 \u2014 Kitchen Table at The Fortress, Portsmouth, Rhode Island",
+                "title": "Two Rhode Island Strongholds: Stay in Uncle Mark's Portsmouth Fortress, or Prepay Nine Months at The Foundry Lofts?",
+                "prompt": "With all three acceptance envelopes on the table\u2014BSU Engineering, BSU Technical Communication, and Patrick's Accelerated LPN Track\u2014Tom opens Grandma Helen's $23,497.61 Bridge Fund passbook. Do Patrick and Nichole keep West Main Road as their permanent year-round headquarters alongside fifty-five-year-old Uncle Mark\u2014combining the Newport Flyer ferry, storm-day Red Quad parking, and Mark's gleaming hydrotherapy jetted tub while keeping $19,000 in reserve\u2014or drop $22,500 cash to lease Unit 404 underground in downtown Braxton?",
+                "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                    "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                },
+                "options": [
+                    {
+                        "id": "keep-portsmouth-fortress-with-uncle-mark",
+                        "crossroads_id": "portsmouth-fortress-vs-foundry-2004",
+                        "label": "Stay in the Portsmouth Fortress Alongside Uncle Mark & Keep Nineteen Thousand in Reserve",
+                        "subtitle": "Winterize the silver van with Sarah Mitchell's Red Quad Pass backing up the Newport Flyer ferry, ease post-procedure winter soreness in Uncle Mark's hydrotherapy jetted tub, and fill West Main Road with thirty-eight unbroken years of family dinners and garage lathes before reconverging at Junior Capstone.",
+                        "entry_part": "paths/keep-portsmouth-fortress-with-uncle-mark/e007/c003/p001.md",
+                        "entry_url": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq/all-weather-redundancy-uncle-mark-s-workshop/all-weather-redundancy-uncle-mark-s-workshop",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+                        },
+                        "part_count": 3,
+                        "word_count": 1331,
+                        "reading_minutes": 6,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    },
+                    {
+                        "id": "sign-foundry-lofts-lease-mainline",
+                        "crossroads_id": "portsmouth-fortress-vs-foundry-2004",
+                        "label": "Prepay Nine Months in Cash & Launch Independent Underground Life in Unit 404 of The Foundry Lofts",
+                        "subtitle": "Use Grandma Helen's Bridge Fund to lock down a sunlit fourth-floor mill loft connected directly by elevator to the Blue Line subway and The Bull Run tunnels, keeping Portsmouth as your holiday island retreat.",
+                        "entry_part": "e007/c002/p003.md",
+                        "entry_url": "/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine",
+                        "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+                        },
+                        "part_count": 23,
+                        "word_count": 51752,
+                        "reading_minutes": 208,
+                        "image": "/raggiesoft-books/images/scenes/nichole/e007-c002-p002-foundry-garage-carry.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "magnapad-voice-revolution-2010",
+                "trigger_part": "e011/c001/p001.md",
+                "trigger_url": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
+                "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
+                "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
+                "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
+                "required_choices": [],
+                "options": [
+                    {
+                        "id": "launch-cornerstone-voice-app",
+                        "crossroads_id": "magnapad-voice-revolution-2010",
+                        "label": "Ship 'Cornerstone Voice' Worldwide for $29.99 While Keeping Zero Employees",
+                        "subtitle": "Turn ten-year-old Patrick's 1995 black cutting-board layout into a global touchscreen standard\u2014waking up to four thousand downloads overnight, rejecting a fourteen-million-dollar corporate subscription buyout, and giving over one hundred thousand non-speaking kids a voice while guarding your 4:30 PM sanctuary.",
+                        "entry_part": "paths/launch-cornerstone-voice-app/e011/c002/p001.md",
+                        "entry_url": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0",
+                        "required_choices": {
+                            "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+                        },
+                        "part_count": 2,
+                        "word_count": 1141,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    },
+                    {
+                        "id": "keep-boutique-manual-studio-mainline",
+                        "crossroads_id": "magnapad-voice-revolution-2010",
+                        "label": "Keep the Custom MagnaPad Board Private & Stay an Invitation-Only Two-Person Consultancy",
+                        "subtitle": "Preserve Nichole's tablet voice as a bespoke one-of-one organ of the Bennett Machine\u2014spending three quiet decades translating complex medical hardware into human English without public spotlight.",
+                        "entry_part": "e012/c001/p001.md",
+                        "entry_url": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
+                        "required_choices": {
+                            "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+                        },
+                        "part_count": 3,
+                        "word_count": 4019,
+                        "reading_minutes": 17,
+                        "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg"
+                    }
+                ]
+            }
+        ],
+        "story_crossroads_logo": "/raggiesoft-books/images/logos/story-crossroads-logo-2way-512.png",
+        "story_crossroads_seal": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg"
     },
     "/nichole": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -79,13 +309,17 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: White Fences & The Ramp",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p001.md"
+        "filePath": "e001/c001/p001.md",
+        "noPrev": true,
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships"
     },
     "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Maggie, Otis & Cloud Ships",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p002.md"
+        "filePath": "e001/c001/p002.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis"
     },
     "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -97,13 +331,17 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Puppy School & Old Otis",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c002/p001.md"
+        "filePath": "e001/c002/p001.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key"
     },
     "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Boxes for Highland Park & The Brass Key",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c002/p002.md"
+        "filePath": "e001/c002/p002.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch"
     },
     "/nichole/early-childhood-elementary-school/the-newport-vacation": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -115,25 +353,33 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Bachelor Pad & The Pitch",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p001.md"
+        "filePath": "e001/c003/p001.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit"
     },
     "/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Circuit Barn & The Park Summit",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p002.md"
+        "filePath": "e001/c003/p002.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy"
     },
     "/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Quiet Convoy",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p003.md"
+        "filePath": "e001/c003/p003.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
+        "nextUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon"
     },
     "/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: BayFront Creamery & The Bennett Beacon",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p004.md"
+        "filePath": "e001/c003/p004.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
+        "nextUrl": "/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha"
     },
     "/nichole/early-childhood-elementary-school/project-alpha": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -145,7 +391,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Origin Story: Project Alpha",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p001.md"
+        "filePath": "e001/c004/p001.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
+        "nextUrl": "/nichole/middle-school/the-test-run/the-curb-trap"
     },
     "/nichole/middle-school": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -163,7 +411,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Curb Trap",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c001/p001.md"
+        "filePath": "e002/c001/p001.md",
+        "prevUrl": "/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha",
+        "nextUrl": "/nichole/middle-school/the-yellow-wall/arrival-at-morrison-middle-school"
     },
     "/nichole/middle-school/the-yellow-wall": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -175,7 +425,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Arrival at Morrison Middle School",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c002/p001.md"
+        "filePath": "e002/c002/p001.md",
+        "prevUrl": "/nichole/middle-school/the-test-run/the-curb-trap",
+        "nextUrl": "/nichole/middle-school/middle-school-life/part-1-the-fire-alarm"
     },
     "/nichole/middle-school/middle-school-life": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -187,19 +439,25 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Fire Alarm",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c003/p001.md"
+        "filePath": "e002/c003/p001.md",
+        "prevUrl": "/nichole/middle-school/the-yellow-wall/arrival-at-morrison-middle-school",
+        "nextUrl": "/nichole/middle-school/middle-school-life/part-2-the-call"
     },
     "/nichole/middle-school/middle-school-life/part-2-the-call": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Call",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c003/p002.md"
+        "filePath": "e002/c003/p002.md",
+        "prevUrl": "/nichole/middle-school/middle-school-life/part-1-the-fire-alarm",
+        "nextUrl": "/nichole/middle-school/middle-school-life/part-3-the-federal-hammer-the-architect-and-the-laborer"
     },
     "/nichole/middle-school/middle-school-life/part-3-the-federal-hammer-the-architect-and-the-laborer": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Federal Hammer & The Architect and the Laborer",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c003/p003.md"
+        "filePath": "e002/c003/p003.md",
+        "prevUrl": "/nichole/middle-school/middle-school-life/part-2-the-call",
+        "nextUrl": "/nichole/freshman-year/welcome-to-northwood-high-school/part-1-the-5-am-alarm-the-escort"
     },
     "/nichole/freshman-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -217,13 +475,17 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The 5 AM Alarm & The Escort",
         "theme": "raggiesoft-books",
-        "filePath": "e003/c001/p001.md"
+        "filePath": "e003/c001/p001.md",
+        "prevUrl": "/nichole/middle-school/middle-school-life/part-3-the-federal-hammer-the-architect-and-the-laborer",
+        "nextUrl": "/nichole/freshman-year/welcome-to-northwood-high-school/part-2-the-return-the-hand-off"
     },
     "/nichole/freshman-year/welcome-to-northwood-high-school/part-2-the-return-the-hand-off": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Return & The Hand-Off",
         "theme": "raggiesoft-books",
-        "filePath": "e003/c001/p002.md"
+        "filePath": "e003/c001/p002.md",
+        "prevUrl": "/nichole/freshman-year/welcome-to-northwood-high-school/part-1-the-5-am-alarm-the-escort",
+        "nextUrl": "/nichole/freshman-year/the-smoke-test/the-area-of-rescue-the-return"
     },
     "/nichole/freshman-year/the-smoke-test": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -235,7 +497,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Area of Rescue & The Return",
         "theme": "raggiesoft-books",
-        "filePath": "e003/c002/p001.md"
+        "filePath": "e003/c002/p001.md",
+        "prevUrl": "/nichole/freshman-year/welcome-to-northwood-high-school/part-2-the-return-the-hand-off",
+        "nextUrl": "/nichole/junior-year/planning-for-the-future/transitioning-nichole-s-iep-the-offer"
     },
     "/nichole/junior-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -253,7 +517,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Transitioning Nichole\u2019s IEP & The Offer",
         "theme": "raggiesoft-books",
-        "filePath": "e004/c001/p001.md"
+        "filePath": "e004/c001/p001.md",
+        "prevUrl": "/nichole/freshman-year/the-smoke-test/the-area-of-rescue-the-return",
+        "nextUrl": "/nichole/junior-year/the-handover/part-1-the-first-shift"
     },
     "/nichole/junior-year/the-handover": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -265,13 +531,17 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The First Shift",
         "theme": "raggiesoft-books",
-        "filePath": "e004/c002/p001.md"
+        "filePath": "e004/c002/p001.md",
+        "prevUrl": "/nichole/junior-year/planning-for-the-future/transitioning-nichole-s-iep-the-offer",
+        "nextUrl": "/nichole/junior-year/the-handover/part-2-the-certification-the-maintenance-crew"
     },
     "/nichole/junior-year/the-handover/part-2-the-certification-the-maintenance-crew": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Certification & The Maintenance Crew",
         "theme": "raggiesoft-books",
-        "filePath": "e004/c002/p002.md"
+        "filePath": "e004/c002/p002.md",
+        "prevUrl": "/nichole/junior-year/the-handover/part-1-the-first-shift",
+        "nextUrl": "/nichole/senior-year/graduation/part-1-the-breach-the-search"
     },
     "/nichole/senior-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -289,13 +559,17 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Breach & The Search",
         "theme": "raggiesoft-books",
-        "filePath": "e005/c001/p001.md"
+        "filePath": "e005/c001/p001.md",
+        "prevUrl": "/nichole/junior-year/the-handover/part-2-the-certification-the-maintenance-crew",
+        "nextUrl": "/nichole/senior-year/graduation/part-2-the-promise"
     },
     "/nichole/senior-year/graduation/part-2-the-promise": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Promise",
         "theme": "raggiesoft-books",
-        "filePath": "e005/c001/p002.md"
+        "filePath": "e005/c001/p002.md",
+        "prevUrl": "/nichole/senior-year/graduation/part-1-the-breach-the-search",
+        "nextUrl": "/nichole/senior-year/the-reset/damage-control-the-war-room"
     },
     "/nichole/senior-year/the-reset": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -307,7 +581,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Damage Control & The War Room",
         "theme": "raggiesoft-books",
-        "filePath": "e005/c002/p001.md"
+        "filePath": "e005/c002/p001.md",
+        "prevUrl": "/nichole/senior-year/graduation/part-2-the-promise",
+        "nextUrl": "/nichole/college-tours/the-misfit-tour/the-free-laptop-trap-the-commuter-special"
     },
     "/nichole/college-tours": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -325,7 +601,9 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The 'Free' Laptop Trap & The Commuter Special",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c001/p001.md"
+        "filePath": "e006/c001/p001.md",
+        "prevUrl": "/nichole/senior-year/the-reset/damage-control-the-war-room",
+        "nextUrl": "/nichole/college-tours/the-institution/part-1-the-valley-of-hope-the-barracks"
     },
     "/nichole/college-tours/the-institution": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -337,25 +615,87 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Valley of Hope & The Barracks",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c002/p001.md"
+        "filePath": "e006/c002/p001.md",
+        "prevUrl": "/nichole/college-tours/the-misfit-tour/the-free-laptop-trap-the-commuter-special",
+        "nextUrl": "/nichole/college-tours/the-institution/part-2-the-rec-hall-the-safe-house"
     },
     "/nichole/college-tours/the-institution/part-2-the-rec-hall-the-safe-house": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Rec Hall & The Safe House",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c002/p002.md"
+        "filePath": "e006/c002/p002.md",
+        "prevUrl": "/nichole/college-tours/the-institution/part-1-the-valley-of-hope-the-barracks",
+        "nextUrl": "/nichole/college-tours/the-institution/part-3-the-pasture-the-night-watch"
     },
     "/nichole/college-tours/the-institution/part-3-the-pasture-the-night-watch": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Pasture & The Night Watch",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c002/p003.md"
+        "filePath": "e006/c002/p003.md",
+        "prevUrl": "/nichole/college-tours/the-institution/part-2-the-rec-hall-the-safe-house",
+        "nextUrl": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table"
     },
-    "/nichole/college-tours/the-institution/part-4-the-morning-report-the-pivot": {
+    "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: The Morning Report & The Pivot",
+        "title": "Part 4: The Morning Report & Sherry's Table",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c002/p004.md"
+        "filePath": "e006/c002/p004.md",
+        "prevUrl": "/nichole/college-tours/the-institution/part-3-the-pasture-the-night-watch",
+        "noNext": true,
+        "crossroads": {
+            "id": "shenandoah-farm-sanctuary-2003",
+            "trigger_part": "e006/c002/p004.md",
+            "trigger_url": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
+            "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
+            "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
+            "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
+            "required_choices": [],
+            "options": [
+                {
+                    "id": "shenandoah-farm-and-svu",
+                    "crossroads_id": "shenandoah-farm-sanctuary-2003",
+                    "label": "Drive Twenty-Eight Minutes Up I-81 to SVU & Build the West Pasture Farmhouse Wing",
+                    "subtitle": "Skip the cross-country gauntlet altogether\u2014claiming SVU's flat bluestone quad as Augusta County commuters, bringing Uncle Mark and Aunt Carol (with her red-twine brass key!) to frame a step-free suite overlooking Otis, Barnaby, Buster, and Scout, and living fifty-five unbroken Blue Ridge years side by side.",
+                    "entry_part": "paths/shenandoah-farm-and-svu/e006/c003/p001.md",
+                    "entry_url": "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley/bluestone-quad-the-west-pasture-wing",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+                    },
+                    "part_count": 3,
+                    "word_count": 2234,
+                    "reading_minutes": 9,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                },
+                {
+                    "id": "pack-for-tidewater-and-vermont-mainline",
+                    "crossroads_id": "shenandoah-farm-sanctuary-2003",
+                    "label": "Keep Sherry's Standing Offer in Reserve & Run the Norfolk and New England Gauntlet",
+                    "subtitle": "Thank Sherry warmly, roll east past Exit 91 to Virginia Beach to wash off Fishersville in your own shower, benchmark Virginia Dominion University on Monday, and put the glossy Putney prospectus to the test.",
+                    "entry_part": "e006/c002/p005.md",
+                    "entry_url": "/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                    },
+                    "part_count": 4,
+                    "word_count": 8918,
+                    "reading_minutes": 36,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                }
+            ]
+        }
+    },
+    "/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: The Drive East & The Putney Prospectus",
+        "theme": "raggiesoft-books",
+        "filePath": "e006/c002/p005.md",
+        "pathId": "pack-for-tidewater-and-vermont-mainline",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
+        "nextUrl": "/nichole/college-tours/virginia-dominion-university/part-1-the-thirteen-hour-problem-the-tower-of-words"
     },
     "/nichole/college-tours/virginia-dominion-university": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -367,19 +707,85 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Thirteen-Hour Problem & The Tower of Words",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c003/p001.md"
+        "filePath": "e006/c003/p001.md",
+        "pathId": "pack-for-tidewater-and-vermont-mainline",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus",
+        "nextUrl": "/nichole/college-tours/virginia-dominion-university/part-2-the-sanctuary-the-dealbreaker"
     },
     "/nichole/college-tours/virginia-dominion-university/part-2-the-sanctuary-the-dealbreaker": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Sanctuary & The Dealbreaker",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c003/p002.md"
+        "filePath": "e006/c003/p002.md",
+        "pathId": "pack-for-tidewater-and-vermont-mainline",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/virginia-dominion-university/part-1-the-thirteen-hour-problem-the-tower-of-words",
+        "nextUrl": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat"
     },
     "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Retreat",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c003/p003.md"
+        "filePath": "e006/c003/p003.md",
+        "pathId": "pack-for-tidewater-and-vermont-mainline",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/virginia-dominion-university/part-2-the-sanctuary-the-dealbreaker",
+        "noNext": true,
+        "crossroads": {
+            "id": "vdu-tidewater-homefront-2003",
+            "trigger_part": "e006/c003/p003.md",
+            "trigger_url": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
+            "kicker": "Story Crossroads \u2022 Monday Afternoon, June 30, 2003 \u2014 Merging Onto Hampton Boulevard, Norfolk, Virginia",
+            "title": "Twenty-Five Minutes From Delaney Street: Claim VDU as Local Monarch Commuters, or Roll North to Vermont at Dawn?",
+            "prompt": "Transferred out of her rigid wheelchair onto the cool van bench with her head resting on Patrick's chest, Nichole knows Virginia Dominion University just handed them three-hundred-seat lecture-hall anonymity, a campus motherboard counter, and Megan's zero-fluff respect twenty-five minutes from their adapted Delaney Street bedroom. Do they deploy Grandma Helen's Bridge Fund right here in Tidewater and call off the thirteen-hour Vermont trek, or still gas up for Putney at 6:00 AM?",
+            "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+            },
+            "options": [
+                {
+                    "id": "claim-vdu-delaney-stronghold",
+                    "crossroads_id": "vdu-tidewater-homefront-2003",
+                    "label": "Unpack the Winter Coats & Claim Virginia Dominion University From Delaney Street",
+                    "subtitle": "File VDU's Local Tidewater Commuter Exemption immediately, outfit the silver van with dual-compressor air-conditioning and shaded medical bay permits, earn Patrick's evening CCHR nursing pin, visit Sherry and Otis every autumn, and build fifty-five years of Bennett Dynamics ten minutes from Mom and Dad.",
+                    "entry_part": "paths/claim-vdu-delaney-stronghold/e006/c004/p001.md",
+                    "entry_url": "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street/calling-off-the-crusade-retrofitting-home/the-tidewater-stronghold-the-monarch-exemption",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+                    },
+                    "part_count": 3,
+                    "word_count": 1438,
+                    "reading_minutes": 6,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                },
+                {
+                    "id": "head-north-to-vermont-mainline",
+                    "crossroads_id": "vdu-tidewater-homefront-2003",
+                    "label": "Keep VDU as the Benchmark & Roll North at Dawn Toward Vermont and New Jersey",
+                    "subtitle": "Hold VDU in your back pocket as a proven safety net while pushing north up the Eastern Seaboard to see whether Putney College\u2014or Aunt Carol's New Jersey backyard\u2014offers an even stronger launchpad.",
+                    "entry_part": "e006/c004/p001.md",
+                    "entry_url": "/nichole/college-tours/trek-up-the-east-coast/part-1-the-peninsula-run-the-new-jersey-layover",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                    },
+                    "part_count": 7,
+                    "word_count": 16706,
+                    "reading_minutes": 67,
+                    "image": "/raggiesoft-books/images/scenes/nichole/e006-c005-p003-deadlift-hug-carry.jpg"
+                }
+            ]
+        }
     },
     "/nichole/college-tours/trek-up-the-east-coast": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -391,13 +797,29 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Peninsula Run & The New Jersey Layover",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c004/p001.md"
+        "filePath": "e006/c004/p001.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
+        "nextUrl": "/nichole/college-tours/trek-up-the-east-coast/part-2-the-machine-at-rest-the-hopeful-morning"
     },
     "/nichole/college-tours/trek-up-the-east-coast/part-2-the-machine-at-rest-the-hopeful-morning": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Machine at Rest & The Hopeful Morning",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c004/p002.md"
+        "filePath": "e006/c004/p002.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/trek-up-the-east-coast/part-1-the-peninsula-run-the-new-jersey-layover",
+        "nextUrl": "/nichole/college-tours/vermont/part-1-the-green-mountain-haul"
     },
     "/nichole/college-tours/vermont": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -409,19 +831,43 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Green Mountain Haul",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c005/p001.md"
+        "filePath": "e006/c005/p001.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/trek-up-the-east-coast/part-2-the-machine-at-rest-the-hopeful-morning",
+        "nextUrl": "/nichole/college-tours/vermont/part-2-putney-college-open-house"
     },
     "/nichole/college-tours/vermont/part-2-putney-college-open-house": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Putney College Open House",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c005/p002.md"
+        "filePath": "e006/c005/p002.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/vermont/part-1-the-green-mountain-haul",
+        "nextUrl": "/nichole/college-tours/vermont/part-3-the-drive-back-the-fuel-stop"
     },
     "/nichole/college-tours/vermont/part-3-the-drive-back-the-fuel-stop": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Drive Back & The Fuel Stop",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c005/p003.md"
+        "filePath": "e006/c005/p003.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/vermont/part-2-putney-college-open-house",
+        "nextUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-1-the-new-jersey-pivot"
     },
     "/nichole/college-tours/an-ocean-of-an-idea": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -433,19 +879,107 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The New Jersey Pivot",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c006/p001.md"
+        "filePath": "e006/c006/p001.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/vermont/part-3-the-drive-back-the-fuel-stop",
+        "nextUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer"
     },
-    "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-the-ocean-state-option": {
+    "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Juggernaut & The Ocean State Option",
+        "title": "Part 2: The Juggernaut & Aunt Carol's Offer",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c006/p002.md"
+        "filePath": "e006/c006/p002.md",
+        "pathId": "head-north-to-vermont-mainline",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-1-the-new-jersey-pivot",
+        "noNext": true,
+        "crossroads": {
+            "id": "route-18-diner-aunt-carol-2003",
+            "trigger_part": "e006/c006/p002.md",
+            "trigger_url": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
+            "kicker": "Story Crossroads \u2022 Saturday Afternoon, July 5, 2003 \u2014 Route 18 Chrome Diner, New Brunswick, New Jersey",
+            "title": "Aunt Carol's Garden Condo Flyer: Become New Jersey Scarlet Roommates, or Decline & Call Uncle Mark in Rhode Island?",
+            "prompt": "Across a stack of diner pancakes after touring forty-thousand-student Raritan State University, Aunt Carol taps a real-estate flyer for Raritan Station Commons\u2014offering to sell her steep Highland Park Victorian and buy a mortgage-free ground-floor brick condo with a slate roll-in shower three level blocks from the six-minute campus lift-bus loop. Do Patrick and Nichole take Carol at her word and move in together as three New Jersey roommates, or decline out of reluctance to let her sell her house?",
+            "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+            },
+            "options": [
+                {
+                    "id": "accept-carol-raritan-condo",
+                    "crossroads_id": "route-18-diner-aunt-carol-2003",
+                    "label": "Take Aunt Carol at Her Word & Tour the Step-Free Garden Condo at Raritan Station Commons",
+                    "subtitle": "Bypass the hourly 810 bus completely three flat blocks from the Scarlet campus loop\u2014sharing chamomile-tea manuscript edits at Unit 102 with Aunt Carol, unlocking Sherry's Shenandoah farmhouse every June with Carol's red-twine brass key, and launching Bennett Dynamics between New York and Philadelphia.",
+                    "entry_part": "paths/accept-carol-raritan-condo/e006/c006/p003.md",
+                    "entry_url": "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol/three-flat-blocks-three-roommates/part-3-raritan-station-commons-three-roommates",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+                    },
+                    "part_count": 3,
+                    "word_count": 1512,
+                    "reading_minutes": 7,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                },
+                {
+                    "id": "decline-condo-call-uncle-mark-mainline",
+                    "crossroads_id": "route-18-diner-aunt-carol-2003",
+                    "label": "Thank Aunt Carol Gently, Spare Her Highland Park Home & Pivot to Uncle Mark in Newport",
+                    "subtitle": "Refuse to let Carol sell her beloved Highland Park house on your account\u2014opening the door to her second bright idea across Narragansett Bay with Uncle Mark, the Newport Flyer ferry, and Braxton State University.",
+                    "entry_part": "e006/c006/p003.md",
+                    "entry_url": "/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                    },
+                    "part_count": 15,
+                    "word_count": 40672,
+                    "reading_minutes": 163,
+                    "image": "/raggiesoft-books/images/scenes/nichole/e006-c007-p001-narragansett-ferry.jpg"
+                }
+            ]
+        }
     },
-    "/nichole/college-tours/an-ocean-of-an-idea/part-3-the-ocean-state-arrival": {
+    "/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Ocean State Arrival",
+        "title": "Part 3: The Napkin Math & The Ocean State Option",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c006/p003.md"
+        "filePath": "e006/c006/p003.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
+        "nextUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival"
+    },
+    "/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: The Ocean State Arrival",
+        "theme": "raggiesoft-books",
+        "filePath": "e006/c006/p004.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option",
+        "nextUrl": "/nichole/college-tours/the-commuter-loop/part-1-the-holy-cow-the-bull-run"
     },
     "/nichole/college-tours/the-commuter-loop": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -457,13 +991,31 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Holy Cow & The Bull Run",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c007/p001.md"
+        "filePath": "e006/c007/p001.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival",
+        "nextUrl": "/nichole/college-tours/the-commuter-loop/part-2-the-braxton-link-the-upgrade"
     },
     "/nichole/college-tours/the-commuter-loop/part-2-the-braxton-link-the-upgrade": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Braxton Link & The Upgrade",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c007/p002.md"
+        "filePath": "e006/c007/p002.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-commuter-loop/part-1-the-holy-cow-the-bull-run",
+        "nextUrl": "/nichole/college-tours/the-gap-year-protocol/part-1-the-disassembly-the-departure"
     },
     "/nichole/college-tours/the-gap-year-protocol": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -475,19 +1027,46 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Disassembly & The Departure",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c008/p001.md"
+        "filePath": "e006/c008/p001.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-commuter-loop/part-2-the-braxton-link-the-upgrade",
+        "nextUrl": "/nichole/college-tours/the-gap-year-protocol/part-2-the-visitor-the-hydrostatic-lock"
     },
     "/nichole/college-tours/the-gap-year-protocol/part-2-the-visitor-the-hydrostatic-lock": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Visitor & The Hydrostatic Lock",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c008/p002.md"
+        "filePath": "e006/c008/p002.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-gap-year-protocol/part-1-the-disassembly-the-departure",
+        "nextUrl": "/nichole/college-tours/the-gap-year-protocol/part-3-the-milestone-payment-the-credential-hunt"
     },
     "/nichole/college-tours/the-gap-year-protocol/part-3-the-milestone-payment-the-credential-hunt": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Milestone Payment & The Credential Hunt",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c008/p003.md"
+        "filePath": "e006/c008/p003.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-gap-year-protocol/part-2-the-visitor-the-hydrostatic-lock",
+        "nextUrl": "/nichole/college-tours/the-independent-grid/part-1-the-commute-the-mole-lifestyle"
     },
     "/nichole/college-tours/the-independent-grid": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -499,19 +1078,46 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Commute & The Mole Lifestyle",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c009/p001.md"
+        "filePath": "e006/c009/p001.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-gap-year-protocol/part-3-the-milestone-payment-the-credential-hunt",
+        "nextUrl": "/nichole/college-tours/the-independent-grid/part-2-the-commuter-waiver-the-credential-check"
     },
     "/nichole/college-tours/the-independent-grid/part-2-the-commuter-waiver-the-credential-check": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Commuter Waiver & The Credential Check",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c009/p002.md"
+        "filePath": "e006/c009/p002.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-independent-grid/part-1-the-commute-the-mole-lifestyle",
+        "nextUrl": "/nichole/college-tours/the-independent-grid/part-3-the-detour-and-the-grid-the-debrief"
     },
     "/nichole/college-tours/the-independent-grid/part-3-the-detour-and-the-grid-the-debrief": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Detour and The Grid & The Debrief",
         "theme": "raggiesoft-books",
-        "filePath": "e006/c009/p003.md"
+        "filePath": "e006/c009/p003.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-independent-grid/part-2-the-commuter-waiver-the-credential-check",
+        "nextUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-1-the-dual-grid-dilemma-the-christmas-compiler"
     },
     "/nichole/the-gap-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -529,19 +1135,46 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Dual-Grid Dilemma & The Christmas Compiler",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c001/p001.md"
+        "filePath": "e007/c001/p001.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/college-tours/the-independent-grid/part-3-the-detour-and-the-grid-the-debrief",
+        "nextUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-2-the-winter-test-the-silent-investor"
     },
     "/nichole/the-gap-year/the-fleet-upgrade/part-2-the-winter-test-the-silent-investor": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Winter Test & The Silent Investor",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c001/p002.md"
+        "filePath": "e007/c001/p002.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-1-the-dual-grid-dilemma-the-christmas-compiler",
+        "nextUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-3-the-final-transfer"
     },
     "/nichole/the-gap-year/the-fleet-upgrade/part-3-the-final-transfer": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Final Transfer",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c001/p003.md"
+        "filePath": "e007/c001/p003.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-2-the-winter-test-the-silent-investor",
+        "nextUrl": "/nichole/the-gap-year/the-commuter-protocol/part-1-the-intake-the-liability-lie"
     },
     "/nichole/the-gap-year/the-commuter-protocol": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -553,13 +1186,104 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Intake & The Liability Lie",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c002/p001.md"
+        "filePath": "e007/c002/p001.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-fleet-upgrade/part-3-the-final-transfer",
+        "nextUrl": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund"
     },
-    "/nichole/the-gap-year/the-commuter-protocol/part-2-the-bridge-fund-the-zero-barrier-routine": {
+    "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Bridge Fund & The Zero-Barrier Routine",
+        "title": "Part 2: The Triple Crown & The Bridge Fund",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c002/p002.md"
+        "filePath": "e007/c002/p002.md",
+        "pathId": "decline-condo-call-uncle-mark-mainline",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-commuter-protocol/part-1-the-intake-the-liability-lie",
+        "noNext": true,
+        "crossroads": {
+            "id": "portsmouth-fortress-vs-foundry-2004",
+            "trigger_part": "e007/c002/p002.md",
+            "trigger_url": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
+            "kicker": "Story Crossroads \u2022 Thursday Afternoon, March 18, 2004 \u2014 Kitchen Table at The Fortress, Portsmouth, Rhode Island",
+            "title": "Two Rhode Island Strongholds: Stay in Uncle Mark's Portsmouth Fortress, or Prepay Nine Months at The Foundry Lofts?",
+            "prompt": "With all three acceptance envelopes on the table\u2014BSU Engineering, BSU Technical Communication, and Patrick's Accelerated LPN Track\u2014Tom opens Grandma Helen's $23,497.61 Bridge Fund passbook. Do Patrick and Nichole keep West Main Road as their permanent year-round headquarters alongside fifty-five-year-old Uncle Mark\u2014combining the Newport Flyer ferry, storm-day Red Quad parking, and Mark's gleaming hydrotherapy jetted tub while keeping $19,000 in reserve\u2014or drop $22,500 cash to lease Unit 404 underground in downtown Braxton?",
+            "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+            },
+            "options": [
+                {
+                    "id": "keep-portsmouth-fortress-with-uncle-mark",
+                    "crossroads_id": "portsmouth-fortress-vs-foundry-2004",
+                    "label": "Stay in the Portsmouth Fortress Alongside Uncle Mark & Keep Nineteen Thousand in Reserve",
+                    "subtitle": "Winterize the silver van with Sarah Mitchell's Red Quad Pass backing up the Newport Flyer ferry, ease post-procedure winter soreness in Uncle Mark's hydrotherapy jetted tub, and fill West Main Road with thirty-eight unbroken years of family dinners and garage lathes before reconverging at Junior Capstone.",
+                    "entry_part": "paths/keep-portsmouth-fortress-with-uncle-mark/e007/c003/p001.md",
+                    "entry_url": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq/all-weather-redundancy-uncle-mark-s-workshop/all-weather-redundancy-uncle-mark-s-workshop",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+                    },
+                    "part_count": 3,
+                    "word_count": 1331,
+                    "reading_minutes": 6,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                },
+                {
+                    "id": "sign-foundry-lofts-lease-mainline",
+                    "crossroads_id": "portsmouth-fortress-vs-foundry-2004",
+                    "label": "Prepay Nine Months in Cash & Launch Independent Underground Life in Unit 404 of The Foundry Lofts",
+                    "subtitle": "Use Grandma Helen's Bridge Fund to lock down a sunlit fourth-floor mill loft connected directly by elevator to the Blue Line subway and The Bull Run tunnels, keeping Portsmouth as your holiday island retreat.",
+                    "entry_part": "e007/c002/p003.md",
+                    "entry_url": "/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine",
+                    "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+                    },
+                    "part_count": 23,
+                    "word_count": 51752,
+                    "reading_minutes": 208,
+                    "image": "/raggiesoft-books/images/scenes/nichole/e007-c002-p002-foundry-garage-carry.jpg"
+                }
+            ]
+        }
+    },
+    "/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Foundry & The Zero-Barrier Routine",
+        "theme": "raggiesoft-books",
+        "filePath": "e007/c002/p003.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
+        "nextUrl": "/nichole/the-gap-year/exploring-braxton/part-1-the-zero-friction-protocol-the-safe-harbor"
     },
     "/nichole/the-gap-year/exploring-braxton": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -571,13 +1295,45 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Zero-Friction Protocol & The Safe Harbor",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c003/p001.md"
+        "filePath": "e007/c003/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine",
+        "nextUrl": "/nichole/the-gap-year/exploring-braxton/part-2-the-gen-ed-pact"
     },
     "/nichole/the-gap-year/exploring-braxton/part-2-the-gen-ed-pact": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Gen-Ed Pact",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c003/p002.md"
+        "filePath": "e007/c003/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/exploring-braxton/part-1-the-zero-friction-protocol-the-safe-harbor",
+        "nextUrl": "/nichole/the-gap-year/the-sync/the-war-room"
     },
     "/nichole/the-gap-year/the-sync": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -589,7 +1345,23 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The War Room",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c004/p001.md"
+        "filePath": "e007/c004/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/exploring-braxton/part-2-the-gen-ed-pact",
+        "nextUrl": "/nichole/the-gap-year/the-fortress-test/the-severed-link-the-sacred-trust"
     },
     "/nichole/the-gap-year/the-fortress-test": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -601,7 +1373,23 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Severed Link & The Sacred Trust",
         "theme": "raggiesoft-books",
-        "filePath": "e007/c005/p001.md"
+        "filePath": "e007/c005/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-sync/the-war-room",
+        "nextUrl": "/nichole/braxton-freshman/the-first-semester/part-1-the-sorting-failure-the-tactical-retreat"
     },
     "/nichole/braxton-freshman": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -619,13 +1407,45 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Sorting Failure & The Tactical Retreat",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c001/p001.md"
+        "filePath": "e008/c001/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-fortress-test/the-severed-link-the-sacred-trust",
+        "nextUrl": "/nichole/braxton-freshman/the-first-semester/part-2-the-fortress-weekend"
     },
     "/nichole/braxton-freshman/the-first-semester/part-2-the-fortress-weekend": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Fortress Weekend",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c001/p002.md"
+        "filePath": "e008/c001/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-first-semester/part-1-the-sorting-failure-the-tactical-retreat",
+        "nextUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-1-the-zero-friction-morning-the-transit-chase"
     },
     "/nichole/braxton-freshman/the-machine-in-motion": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -637,25 +1457,89 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Zero-Friction Morning & The Transit Chase",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c002/p001.md"
+        "filePath": "e008/c002/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-first-semester/part-2-the-fortress-weekend",
+        "nextUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-2-the-checkpoint-failure-the-treatment-protocol"
     },
     "/nichole/braxton-freshman/the-machine-in-motion/part-2-the-checkpoint-failure-the-treatment-protocol": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Checkpoint Failure & The Treatment Protocol",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c002/p002.md"
+        "filePath": "e008/c002/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-1-the-zero-friction-morning-the-transit-chase",
+        "nextUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-3-the-double-ambush-the-filing"
     },
     "/nichole/braxton-freshman/the-machine-in-motion/part-3-the-double-ambush-the-filing": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: The Double Ambush & The Filing",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c002/p003.md"
+        "filePath": "e008/c002/p003.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-2-the-checkpoint-failure-the-treatment-protocol",
+        "nextUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-4-the-loudmouth"
     },
     "/nichole/braxton-freshman/the-machine-in-motion/part-4-the-loudmouth": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: The Loudmouth",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c002/p004.md"
+        "filePath": "e008/c002/p004.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-3-the-double-ambush-the-filing",
+        "nextUrl": "/nichole/braxton-freshman/nichole-adapts/part-1-engine-failure"
     },
     "/nichole/braxton-freshman/nichole-adapts": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -667,13 +1551,45 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Engine Failure",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c003/p001.md"
+        "filePath": "e008/c003/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-machine-in-motion/part-4-the-loudmouth",
+        "nextUrl": "/nichole/braxton-freshman/nichole-adapts/part-2-the-malpractice-shield-the-integration"
     },
     "/nichole/braxton-freshman/nichole-adapts/part-2-the-malpractice-shield-the-integration": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Malpractice Shield & The Integration",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c003/p002.md"
+        "filePath": "e008/c003/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/nichole-adapts/part-1-engine-failure",
+        "nextUrl": "/nichole/braxton-freshman/the-procedure-the-tune-up/part-1-the-handover-the-separation"
     },
     "/nichole/braxton-freshman/the-procedure-the-tune-up": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -685,13 +1601,45 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Handover & The Separation",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c004/p001.md"
+        "filePath": "e008/c004/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/nichole-adapts/part-2-the-malpractice-shield-the-integration",
+        "nextUrl": "/nichole/braxton-freshman/the-procedure-the-tune-up/part-2-the-war-room"
     },
     "/nichole/braxton-freshman/the-procedure-the-tune-up/part-2-the-war-room": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The War Room",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c004/p002.md"
+        "filePath": "e008/c004/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-procedure-the-tune-up/part-1-the-handover-the-separation",
+        "nextUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-1-the-recovery-room-the-discharge"
     },
     "/nichole/braxton-freshman/nichole-s-recovery": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -703,19 +1651,67 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Recovery Room & The Discharge",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c005/p001.md"
+        "filePath": "e008/c005/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-procedure-the-tune-up/part-2-the-war-room",
+        "nextUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-2-the-stiff-leg-transfer-the-night-shift"
     },
     "/nichole/braxton-freshman/nichole-s-recovery/part-2-the-stiff-leg-transfer-the-night-shift": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The 'Stiff Leg' Transfer & The Night Shift",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c005/p002.md"
+        "filePath": "e008/c005/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-1-the-recovery-room-the-discharge",
+        "nextUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-3-new-year-s-eve"
     },
     "/nichole/braxton-freshman/nichole-s-recovery/part-3-new-year-s-eve": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: New Year's Eve",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c005/p003.md"
+        "filePath": "e008/c005/p003.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-2-the-stiff-leg-transfer-the-night-shift",
+        "nextUrl": "/nichole/braxton-freshman/the-routine/part-1-the-winter-siege-the-physical-toll"
     },
     "/nichole/braxton-freshman/the-routine": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -727,13 +1723,45 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The Winter Siege & The Physical Toll",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c006/p001.md"
+        "filePath": "e008/c006/p001.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/nichole-s-recovery/part-3-new-year-s-eve",
+        "nextUrl": "/nichole/braxton-freshman/the-routine/part-2-the-downgrade"
     },
     "/nichole/braxton-freshman/the-routine/part-2-the-downgrade": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: The Downgrade",
         "theme": "raggiesoft-books",
-        "filePath": "e008/c006/p002.md"
+        "filePath": "e008/c006/p002.md",
+        "pathId": "sign-foundry-lofts-lease-mainline",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-freshman/the-routine/part-1-the-winter-siege-the-physical-toll",
+        "nextUrl": "/nichole/braxton-junior-year/concept-the-joint-defense/the-outcome"
     },
     "/nichole/braxton-junior-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -751,7 +1779,19 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Outcome",
         "theme": "raggiesoft-books",
-        "filePath": "e009/c001/p001.md"
+        "filePath": "e009/c001/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "rejoinPrevBySegment": {
+            "keep-portsmouth-fortress-with-uncle-mark": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/the-island-machine/the-island-machine-narragansett-sunsets",
+            "sign-foundry-lofts-lease-mainline": "/nichole/braxton-freshman/the-routine/part-2-the-downgrade"
+        },
+        "prevUrl": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/the-island-machine/the-island-machine-narragansett-sunsets",
+        "nextUrl": "/nichole/braxton-senior-year/graduation/the-protocol-negotiation-the-cool-suit-modification"
     },
     "/nichole/braxton-senior-year": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -769,7 +1809,15 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Protocol Negotiation & The 'Cool Suit' Modification",
         "theme": "raggiesoft-books",
-        "filePath": "e010/c001/p001.md"
+        "filePath": "e010/c001/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-junior-year/concept-the-joint-defense/the-outcome",
+        "nextUrl": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution"
     },
     "/nichole/bennett-dynamics": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -787,7 +1835,56 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Incorporation & The Tablet Revolution",
         "theme": "raggiesoft-books",
-        "filePath": "e011/c001/p001.md"
+        "filePath": "e011/c001/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/braxton-senior-year/graduation/the-protocol-negotiation-the-cool-suit-modification",
+        "noNext": true,
+        "crossroads": {
+            "id": "magnapad-voice-revolution-2010",
+            "trigger_part": "e011/c001/p001.md",
+            "trigger_url": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
+            "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
+            "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
+            "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
+            "required_choices": [],
+            "options": [
+                {
+                    "id": "launch-cornerstone-voice-app",
+                    "crossroads_id": "magnapad-voice-revolution-2010",
+                    "label": "Ship 'Cornerstone Voice' Worldwide for $29.99 While Keeping Zero Employees",
+                    "subtitle": "Turn ten-year-old Patrick's 1995 black cutting-board layout into a global touchscreen standard\u2014waking up to four thousand downloads overnight, rejecting a fourteen-million-dollar corporate subscription buyout, and giving over one hundred thousand non-speaking kids a voice while guarding your 4:30 PM sanctuary.",
+                    "entry_part": "paths/launch-cornerstone-voice-app/e011/c002/p001.md",
+                    "entry_url": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0",
+                    "required_choices": {
+                        "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+                    },
+                    "part_count": 2,
+                    "word_count": 1141,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                },
+                {
+                    "id": "keep-boutique-manual-studio-mainline",
+                    "crossroads_id": "magnapad-voice-revolution-2010",
+                    "label": "Keep the Custom MagnaPad Board Private & Stay an Invitation-Only Two-Person Consultancy",
+                    "subtitle": "Preserve Nichole's tablet voice as a bespoke one-of-one organ of the Bennett Machine\u2014spending three quiet decades translating complex medical hardware into human English without public spotlight.",
+                    "entry_part": "e012/c001/p001.md",
+                    "entry_url": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
+                    "required_choices": {
+                        "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+                    },
+                    "part_count": 3,
+                    "word_count": 4019,
+                    "reading_minutes": 17,
+                    "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg"
+                }
+            ]
+        }
     },
     "/nichole/the-twilight-years": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -805,7 +1902,18 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Last Funeral & The Return",
         "theme": "raggiesoft-books",
-        "filePath": "e012/c001/p001.md"
+        "filePath": "e012/c001/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "rejoinPrevBySegment": {
+            "launch-cornerstone-voice-app": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-2-ten-thousand-voices-the-closed-loop-pledge"
+        },
+        "prevUrl": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
+        "nextUrl": "/nichole/the-twilight-years/the-slow-rust/the-first-breakdown-the-final-perimeter"
     },
     "/nichole/the-twilight-years/the-slow-rust": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -817,7 +1925,15 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The First Breakdown & The Final Perimeter",
         "theme": "raggiesoft-books",
-        "filePath": "e012/c002/p001.md"
+        "filePath": "e012/c002/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
+        "nextUrl": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy"
     },
     "/nichole/the-end": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -835,12 +1951,438 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Master Suite & The Legacy",
         "theme": "raggiesoft-books",
-        "filePath": "e013/c001/p001.md"
+        "filePath": "e013/c001/p001.md",
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/the-twilight-years/the-slow-rust/the-first-breakdown-the-final-perimeter",
+        "noNext": true
     },
     "/nichole/book-14-silent-whispers": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Book 14: Silent Whispers",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|13"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Shenandoah Sanctuary: The Farm & The Bluestone Quad",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|shenandoah-farm-and-svu|0",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Twenty-Eight Minutes Up the Valley",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|shenandoah-farm-and-svu|0|0",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley/bluestone-quad-the-west-pasture-wing": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Bluestone Quad & The West Pasture Wing",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/shenandoah-farm-and-svu/e006/c003/p001.md",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+        },
+        "prevUrl": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
+        "nextUrl": "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Valley Years: Bluestone, Haptics & First Editions",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|shenandoah-farm-and-svu|1",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Valley Machine & Barnaby's Desk",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|shenandoah-farm-and-svu|1|0",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Valley Machine & Barnaby's Desk",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/shenandoah-farm-and-svu/e008/c001/p001.md",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+        },
+        "prevUrl": "/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley/bluestone-quad-the-west-pasture-wing",
+        "nextUrl": "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon/blue-ridge-twilight-the-clover-horizon"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Blue Ridge Twilight: Fifty-Five Years on the Farm",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|shenandoah-farm-and-svu|2",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Cedar Barn & The Clover Horizon",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|shenandoah-farm-and-svu|2|0",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003"
+    },
+    "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon/blue-ridge-twilight-the-clover-horizon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Blue Ridge Twilight & The Clover Horizon",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/shenandoah-farm-and-svu/e012/c001/p001.md",
+        "pathId": "shenandoah-farm-and-svu",
+        "crossroadsId": "shenandoah-farm-sanctuary-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+        },
+        "prevUrl": "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk",
+        "noNext": true
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Tidewater Stronghold: Monarchs From Delaney Street",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|claim-vdu-delaney-stronghold|0",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street/calling-off-the-crusade-retrofitting-home": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Calling Off the Crusade & Retrofitting Home",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|claim-vdu-delaney-stronghold|0|0",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street/calling-off-the-crusade-retrofitting-home/the-tidewater-stronghold-the-monarch-exemption": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Tidewater Stronghold & The Monarch Exemption",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/claim-vdu-delaney-stronghold/e006/c004/p001.md",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+        },
+        "prevUrl": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
+        "nextUrl": "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley/hampton-boulevard-shenandoah-weekends/hampton-boulevard-autumn-runs-to-annex"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Monarch Engineers & Autumn Runs to the Valley",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|claim-vdu-delaney-stronghold|1",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley/hampton-boulevard-shenandoah-weekends": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Hampton Boulevard & Shenandoah Weekends",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|claim-vdu-delaney-stronghold|1|0",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley/hampton-boulevard-shenandoah-weekends/hampton-boulevard-autumn-runs-to-annex": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Hampton Boulevard & Autumn Runs to Annex",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/claim-vdu-delaney-stronghold/e008/c001/p001.md",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+        },
+        "prevUrl": "/nichole/paths/claim-vdu-delaney-stronghold/tidewater-stronghold-monarchs-from-delaney-street/calling-off-the-crusade-retrofitting-home/the-tidewater-stronghold-the-monarch-exemption",
+        "nextUrl": "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide/chesapeake-breeze-the-delaney-harbor"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chesapeake Breeze: Fifty-Five Years by the Bay",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|claim-vdu-delaney-stronghold|2",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Shore Drive Sanctuary & Valentine's Tide",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|claim-vdu-delaney-stronghold|2|0",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003"
+    },
+    "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide/chesapeake-breeze-the-delaney-harbor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chesapeake Breeze & The Delaney Harbor",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/claim-vdu-delaney-stronghold/e012/c001/p001.md",
+        "pathId": "claim-vdu-delaney-stronghold",
+        "crossroadsId": "vdu-tidewater-homefront-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+        },
+        "prevUrl": "/nichole/paths/claim-vdu-delaney-stronghold/monarch-engineers-autumn-runs-to-the-valley/hampton-boulevard-shenandoah-weekends/hampton-boulevard-autumn-runs-to-annex",
+        "noNext": true
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Raritan Station Commons: Scarlet Commuters With Aunt Carol",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|accept-carol-raritan-condo|0",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol/three-flat-blocks-three-roommates": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Flat Blocks & Three Roommates",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|accept-carol-raritan-condo|0|0",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol/three-flat-blocks-three-roommates/part-3-raritan-station-commons-three-roommates": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Raritan Station Commons & Three Roommates",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-carol-raritan-condo/e006/c006/p003.md",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+        },
+        "prevUrl": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
+        "nextUrl": "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key/scarlet-engineers-midnight-tea-shenandoah-junes/scarlet-engineers-tea-at-midnight-the-brass-key"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Scarlet Years: Forty Thousand Peers & The Brass Key",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|accept-carol-raritan-condo|1",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key/scarlet-engineers-midnight-tea-shenandoah-junes": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Scarlet Engineers, Midnight Tea & Shenandoah Junes",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|accept-carol-raritan-condo|1|0",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key/scarlet-engineers-midnight-tea-shenandoah-junes/scarlet-engineers-tea-at-midnight-the-brass-key": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Scarlet Engineers, Tea at Midnight & The Brass Key",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-carol-raritan-condo/e008/c001/p001.md",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+        },
+        "prevUrl": "/nichole/paths/accept-carol-raritan-condo/raritan-station-commons-scarlet-commuters-with-aunt-carol/three-flat-blocks-three-roommates/part-3-raritan-station-commons-three-roommates",
+        "nextUrl": "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk/northeast-corridor-the-garden-courtyard"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Raritan Esplanade: Fifty-Five Years on the Corridor",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|accept-carol-raritan-condo|2",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Garden Courtyard & Valentine's Dusk",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|accept-carol-raritan-condo|2|0",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003"
+    },
+    "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk/northeast-corridor-the-garden-courtyard": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Northeast Corridor & The Garden Courtyard",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-carol-raritan-condo/e012/c001/p001.md",
+        "pathId": "accept-carol-raritan-condo",
+        "crossroadsId": "route-18-diner-aunt-carol-2003",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+        },
+        "prevUrl": "/nichole/paths/accept-carol-raritan-condo/scarlet-years-forty-thousand-peers-the-brass-key/scarlet-engineers-midnight-tea-shenandoah-junes/scarlet-engineers-tea-at-midnight-the-brass-key",
+        "noNext": true
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Portsmouth Fortress: All-Weather Island HQ",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|keep-portsmouth-fortress-with-uncle-mark|0",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq/all-weather-redundancy-uncle-mark-s-workshop": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "All-Weather Redundancy & Uncle Mark's Workshop",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|keep-portsmouth-fortress-with-uncle-mark|0|0",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq/all-weather-redundancy-uncle-mark-s-workshop/all-weather-redundancy-uncle-mark-s-workshop": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "All-Weather Redundancy & Uncle Mark's Workshop",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/keep-portsmouth-fortress-with-uncle-mark/e007/c003/p001.md",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+        },
+        "prevUrl": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
+        "nextUrl": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/harbor-crossings-the-hydrotherapy-cure/ferry-wakes-bull-run-tunnels-the-hydrotherapy-cure"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Aquidneck Freshman: Ferry Wakes & The Jetted Tub",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|keep-portsmouth-fortress-with-uncle-mark|1",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/harbor-crossings-the-hydrotherapy-cure": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Harbor Crossings & The Hydrotherapy Cure",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|keep-portsmouth-fortress-with-uncle-mark|1|0",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/harbor-crossings-the-hydrotherapy-cure/ferry-wakes-bull-run-tunnels-the-hydrotherapy-cure": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Ferry Wakes, Bull Run Tunnels & The Hydrotherapy Cure",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/keep-portsmouth-fortress-with-uncle-mark/e008/c001/p001.md",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+        },
+        "prevUrl": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/the-portsmouth-fortress-all-weather-island-hq/all-weather-redundancy-uncle-mark-s-workshop/all-weather-redundancy-uncle-mark-s-workshop",
+        "nextUrl": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/the-island-machine/the-island-machine-narragansett-sunsets"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/the-island-machine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Island Machine",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|keep-portsmouth-fortress-with-uncle-mark|1|1",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004"
+    },
+    "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/the-island-machine/the-island-machine-narragansett-sunsets": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Island Machine & Narragansett Sunsets",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/keep-portsmouth-fortress-with-uncle-mark/e008/c006/p001.md",
+        "pathId": "keep-portsmouth-fortress-with-uncle-mark",
+        "crossroadsId": "portsmouth-fortress-vs-foundry-2004",
+        "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+        },
+        "prevUrl": "/nichole/paths/keep-portsmouth-fortress-with-uncle-mark/aquidneck-freshman-ferry-wakes-the-jetted-tub/harbor-crossings-the-hydrotherapy-cure/ferry-wakes-bull-run-tunnels-the-hydrotherapy-cure",
+        "nextUrl": "/nichole/braxton-junior-year/concept-the-joint-defense/the-outcome"
+    },
+    "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Cornerstone Voice: From Cutting Board to World Standard",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|launch-cornerstone-voice-app|0",
+        "pathId": "launch-cornerstone-voice-app",
+        "crossroadsId": "magnapad-voice-revolution-2010"
+    },
+    "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Cutting-Board Geometry & Ten Thousand Voices",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|launch-cornerstone-voice-app|0|0",
+        "pathId": "launch-cornerstone-voice-app",
+        "crossroadsId": "magnapad-voice-revolution-2010"
+    },
+    "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Cutting-Board Geometry & Version 1.0",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/launch-cornerstone-voice-app/e011/c002/p001.md",
+        "pathId": "launch-cornerstone-voice-app",
+        "crossroadsId": "magnapad-voice-revolution-2010",
+        "requiredChoices": {
+            "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
+        "nextUrl": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-2-ten-thousand-voices-the-closed-loop-pledge"
+    },
+    "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-2-ten-thousand-voices-the-closed-loop-pledge": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Ten Thousand Voices & The Closed-Loop Pledge",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/launch-cornerstone-voice-app/e011/c002/p002.md",
+        "pathId": "launch-cornerstone-voice-app",
+        "crossroadsId": "magnapad-voice-revolution-2010",
+        "requiredChoices": {
+            "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+        },
+        "defaultChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+        },
+        "prevUrl": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0",
+        "nextUrl": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return"
+    },
+    "/nichole/story-map": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Story Map - Nichole",
+        "theme": "raggiesoft-books",
+        "filePath": "__STORY_MAP__"
     }
 }
