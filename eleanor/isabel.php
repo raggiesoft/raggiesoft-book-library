@@ -202,9 +202,13 @@ $legacyPartRedirects = [
     '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-23-1999/the-intent-to-enroll'
         => '/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000/the-intent-to-enroll',
     '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999'
-        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000',
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000',
     '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999/the-bureaucratic-disbelief'
-        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000/the-bureaucratic-disbelief',
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000/part-1-the-bureaucratic-disbelief',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000',
+    '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000/the-bureaucratic-disbelief'
+        => '/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000/part-1-the-bureaucratic-disbelief',
     '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999'
         => '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000',
     '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999/the-morrison-stand-off'
