@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "6.1 MB",
-            "pdf": "3 MB",
-            "text_epub": "105 KB",
-            "text_pdf": "293 KB",
-            "package_7z": "87 KB",
-            "epub_bytes": 6425997,
-            "pdf_bytes": 3115154,
-            "text_epub_bytes": 107242,
-            "text_pdf_bytes": 299904,
-            "package_7z_bytes": 88782
+            "epub": "6.4 MB",
+            "pdf": "3.1 MB",
+            "text_epub": "111 KB",
+            "text_pdf": "311 KB",
+            "package_7z": "92 KB",
+            "epub_bytes": 6726307,
+            "pdf_bytes": 3257307,
+            "text_epub_bytes": 113995,
+            "text_pdf_bytes": 318103,
+            "package_7z_bytes": 94188
         },
-        "illustration_count": 25,
+        "illustration_count": 26,
         "word_stats": {
-            "story_word_count": 40479,
-            "lore_word_count": 11996,
-            "combined_word_count": 52475,
-            "story_page_count": 147,
-            "combined_page_count": 191,
-            "reading_hours": 2.7,
-            "reading_minutes": 162,
-            "novel_equivalent": 0.4,
+            "story_word_count": 43104,
+            "lore_word_count": 12638,
+            "combined_word_count": 55742,
+            "story_page_count": 157,
+            "combined_page_count": 203,
+            "reading_hours": 2.9,
+            "reading_minutes": 172,
+            "novel_equivalent": 0.5,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
             "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 4,
-            "chapter_count": 12,
-            "part_count": 19,
-            "illustration_count": 25,
+            "chapter_count": 13,
+            "part_count": 20,
+            "illustration_count": 26,
             "story_arc_count": 1
         },
         "story_arcs": [
@@ -57,8 +57,8 @@
                 "part_count": 19,
                 "backstage_count": 5,
                 "stop_count": 24,
-                "word_count": 49290,
-                "reading_minutes": 198,
+                "word_count": 49737,
+                "reading_minutes": 199,
                 "reading_hours": 3.3,
                 "stops": [
                     {
@@ -315,7 +315,7 @@
                         "series_title": "Samantha",
                         "backstage_slug": "books/samantha/number-one-in-the-city-why-heron-lakes-panicked",
                         "title": "Number One of 76,400: Why Virginia Beach Central Office Was Desperate for Toby Mercer \u2014 And Why Only Samantha Mattered",
-                        "subtitle": "April 25 \u2013 May 11, 2000 \u2014 Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Toby's Unmovable Rule",
+                        "subtitle": "April 25 \u2013 September 19, 2000 \u2014 Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Principal Bernard Morgan's Stand",
                         "era_title": "Behind the Scenes",
                         "chap_title": "Samantha \u2014 Behind the Scenes",
                         "date": "2000-05-11",
@@ -324,8 +324,8 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
                         "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked/",
                         "arc_url": "/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1603,
-                        "reading_minutes": 7
+                        "word_count": 2037,
+                        "reading_minutes": 9
                     },
                     {
                         "stop_num": 15,
@@ -400,7 +400,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c002-p001-sixty-day-vdoe-finding.jpg",
                         "url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1847,
+                        "word_count": 1850,
                         "reading_minutes": 8
                     },
                     {
@@ -495,7 +495,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg",
                         "url": "/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-1-fifty-feet-away-the-fence-line",
                         "arc_url": "/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-1-fifty-feet-away-the-fence-line?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 2207,
+                        "word_count": 2217,
                         "reading_minutes": 9
                     },
                     {
@@ -725,6 +725,18 @@
         "title": "Part 2: Measure Twelve & Nothing Special",
         "theme": "raggiesoft-books",
         "filePath": "e003/c004/p002.md"
+    },
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Bernard\u2019s Building (Tuesday, September 19, 2000)",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|4"
+    },
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Just Call Me Bernard",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c005/p001.md"
     },
     "/samantha/book-4-silent-whispers": {
         "view": "pages/raggiesoft-books/books/viewer",
