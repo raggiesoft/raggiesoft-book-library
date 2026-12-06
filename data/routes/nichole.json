@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "5.1 MB",
-            "pdf": "5.8 MB",
-            "text_epub": "446 KB",
+            "epub": "6.8 MB",
+            "pdf": "7.3 MB",
+            "text_epub": "459 KB",
             "text_pdf": "1.2 MB",
-            "package_7z": "326 KB",
-            "epub_bytes": 5299248,
-            "pdf_bytes": 6132564,
-            "text_epub_bytes": 456200,
-            "text_pdf_bytes": 1274768,
-            "package_7z_bytes": 333554
+            "package_7z": "337 KB",
+            "epub_bytes": 7096439,
+            "pdf_bytes": 7630786,
+            "text_epub_bytes": 469593,
+            "text_pdf_bytes": 1310319,
+            "package_7z_bytes": 344850
         },
-        "illustration_count": 27,
+        "illustration_count": 33,
         "word_stats": {
-            "story_word_count": 187399,
+            "story_word_count": 192721,
             "lore_word_count": 133,
-            "combined_word_count": 187532,
-            "story_page_count": 681,
-            "combined_page_count": 682,
-            "reading_hours": 12.5,
-            "reading_minutes": 750,
+            "combined_word_count": 192854,
+            "story_page_count": 701,
+            "combined_page_count": 701,
+            "reading_hours": 12.8,
+            "reading_minutes": 771,
             "novel_equivalent": 2.1,
             "scale_category": "Epic Full-Length Novel",
             "scale_badge": "Epic Novel",
             "benchmark_note": "2.1\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
             "era_count": 14,
-            "chapter_count": 37,
-            "part_count": 73,
-            "illustration_count": 27,
+            "chapter_count": 39,
+            "part_count": 77,
+            "illustration_count": 33,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -63,53 +63,89 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
-    "/nichole/elementary-school": {
+    "/nichole/early-childhood-elementary-school": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Elementary School",
+        "title": "Early Childhood & Elementary School",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/nichole/elementary-school/the-newport-vacation": {
+    "/nichole/early-childhood-elementary-school/the-farm-in-the-valley": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Newport Vacation",
+        "title": "The Farm in the Valley",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch": {
+    "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Bachelor Pad & The Pitch",
+        "title": "Part 1: White Fences & The Ramp",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/nichole/elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit": {
+    "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Circuit Barn & The Park Summit",
+        "title": "Part 2: Maggie, Otis & Cloud Ships",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p002.md"
     },
-    "/nichole/elementary-school/the-newport-vacation/part-3-the-quiet-convoy": {
+    "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Quiet Convoy",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p003.md"
-    },
-    "/nichole/elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 4: BayFront Creamery & The Bennett Beacon",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c001/p004.md"
-    },
-    "/nichole/elementary-school/project-alpha": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Project Alpha",
+        "title": "The Apprentices & The Brass Key",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/nichole/elementary-school/project-alpha/origin-story-project-alpha": {
+    "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Puppy School & Old Otis",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p001.md"
+    },
+    "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Boxes for Highland Park & The Brass Key",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p002.md"
+    },
+    "/nichole/early-childhood-elementary-school/the-newport-vacation": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Newport Vacation",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|2"
+    },
+    "/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Bachelor Pad & The Pitch",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p001.md"
+    },
+    "/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Circuit Barn & The Park Summit",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p002.md"
+    },
+    "/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Quiet Convoy",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p003.md"
+    },
+    "/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: BayFront Creamery & The Bennett Beacon",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p004.md"
+    },
+    "/nichole/early-childhood-elementary-school/project-alpha": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Project Alpha",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|3"
+    },
+    "/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Origin Story: Project Alpha",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c002/p001.md"
+        "filePath": "e001/c004/p001.md"
     },
     "/nichole/middle-school": {
         "view": "pages/raggiesoft-books/books/viewer",
