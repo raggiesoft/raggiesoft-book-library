@@ -214,9 +214,19 @@ $legacyPartRedirects = [
     '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999/the-morrison-stand-off'
         => '/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off',
     '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999'
-        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000',
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000',
     '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999/the-cosmic-collapse'
-        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000/the-cosmic-collapse',
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000/part-1-the-cosmic-collapse',
+    '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000',
+    '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000/the-cosmic-collapse'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000/part-1-the-cosmic-collapse',
+    '/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000',
+    '/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet',
+    '/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special',
     '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-1802-perimeter'
         => '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-rich-court-perimeter',
 
