@@ -12,18 +12,18 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "76 KB",
-            "pdf": "214 KB",
+            "epub": "3.4 MB",
+            "pdf": "1.6 MB",
             "text_epub": "76 KB",
             "text_pdf": "214 KB",
-            "package_7z": "57 KB",
-            "epub_bytes": 77832,
-            "pdf_bytes": 219134,
-            "text_epub_bytes": 77831,
+            "package_7z": "59 KB",
+            "epub_bytes": 3523486,
+            "pdf_bytes": 1686016,
+            "text_epub_bytes": 77836,
             "text_pdf_bytes": 219134,
-            "package_7z_bytes": 58840
+            "package_7z_bytes": 60591
         },
-        "illustration_count": 0,
+        "illustration_count": 13,
         "word_stats": {
             "story_word_count": 28966,
             "lore_word_count": 1691,
@@ -39,7 +39,7 @@
             "era_count": 4,
             "chapter_count": 9,
             "part_count": 13,
-            "illustration_count": 0,
+            "illustration_count": 13,
             "story_arc_count": 0
         },
         "story_arcs": [],
