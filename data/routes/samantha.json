@@ -14,28 +14,28 @@
         "ebook_sizes": {
             "epub": "6.2 MB",
             "pdf": "2.9 MB",
-            "text_epub": "103 KB",
-            "text_pdf": "288 KB",
-            "package_7z": "85 KB",
-            "epub_bytes": 6492380,
-            "pdf_bytes": 3002351,
-            "text_epub_bytes": 105741,
-            "text_pdf_bytes": 294940,
-            "package_7z_bytes": 87491
+            "text_epub": "104 KB",
+            "text_pdf": "290 KB",
+            "package_7z": "86 KB",
+            "epub_bytes": 6513247,
+            "pdf_bytes": 3015551,
+            "text_epub_bytes": 106671,
+            "text_pdf_bytes": 297352,
+            "package_7z_bytes": 88330
         },
         "illustration_count": 25,
         "word_stats": {
-            "story_word_count": 39834,
-            "lore_word_count": 11433,
-            "combined_word_count": 51267,
-            "story_page_count": 145,
-            "combined_page_count": 186,
+            "story_word_count": 40210,
+            "lore_word_count": 11504,
+            "combined_word_count": 51714,
+            "story_page_count": 146,
+            "combined_page_count": 188,
             "reading_hours": 2.7,
-            "reading_minutes": 159,
+            "reading_minutes": 161,
             "novel_equivalent": 0.4,
-            "scale_category": "Novella",
-            "scale_badge": "Novella",
-            "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
+            "scale_category": "Compact Novel",
+            "scale_badge": "Compact Novel",
+            "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 4,
             "chapter_count": 12,
             "part_count": 19,
@@ -57,9 +57,9 @@
                 "part_count": 19,
                 "backstage_count": 5,
                 "stop_count": 24,
-                "word_count": 48374,
-                "reading_minutes": 194,
-                "reading_hours": 3.2,
+                "word_count": 48799,
+                "reading_minutes": 196,
+                "reading_hours": 3.3,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -400,7 +400,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c002-p001-sixty-day-vdoe-finding.jpg",
                         "url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1831,
+                        "word_count": 1847,
                         "reading_minutes": 8
                     },
                     {
@@ -419,8 +419,8 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c003-p001-fairlawn-pool-zero-gravity.jpg",
                         "url": "/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1349,
-                        "reading_minutes": 6
+                        "word_count": 1709,
+                        "reading_minutes": 7
                     },
                     {
                         "stop_num": 20,
@@ -438,7 +438,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c001-p002-galaxy-fitness-lobby-mutiny.jpg",
                         "url": "https://backstage.raggiesoft.com/books/samantha/critic-free-hypocrisy-the-brute-siren-and-fairlawn-sanctuary/",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1849,
+                        "word_count": 1898,
                         "reading_minutes": 8
                     },
                     {
