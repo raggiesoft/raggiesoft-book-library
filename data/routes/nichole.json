@@ -12,22 +12,22 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "7 MB",
-            "pdf": "7.6 MB",
+            "epub": "12.1 MB",
+            "pdf": "16.2 MB",
             "text_epub": "519 KB",
             "text_pdf": "1.4 MB",
-            "package_7z": "366 KB",
-            "epub_bytes": 7366814,
-            "pdf_bytes": 7946737,
-            "text_epub_bytes": 531691,
-            "text_pdf_bytes": 1416867,
-            "package_7z_bytes": 375044
+            "package_7z": "367 KB",
+            "epub_bytes": 12723285,
+            "pdf_bytes": 17001644,
+            "text_epub_bytes": 531746,
+            "text_pdf_bytes": 1416882,
+            "package_7z_bytes": 375995
         },
-        "illustration_count": 34,
+        "illustration_count": 40,
         "word_stats": {
-            "story_word_count": 200683,
+            "story_word_count": 200707,
             "lore_word_count": 242,
-            "combined_word_count": 200925,
+            "combined_word_count": 200949,
             "story_page_count": 730,
             "combined_page_count": 731,
             "reading_hours": 13.4,
@@ -39,7 +39,7 @@
             "era_count": 14,
             "chapter_count": 52,
             "part_count": 94,
-            "illustration_count": 34,
+            "illustration_count": 40,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -65,9 +65,9 @@
                             "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                         },
                         "part_count": 3,
-                        "word_count": 2234,
-                        "reading_minutes": 9,
-                        "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                        "word_count": 2258,
+                        "reading_minutes": 10,
+                        "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                     },
                     {
                         "id": "pack-for-tidewater-and-vermont-mainline",
@@ -662,9 +662,9 @@
                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                     },
                     "part_count": 3,
-                    "word_count": 2234,
-                    "reading_minutes": 9,
-                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    "word_count": 2258,
+                    "reading_minutes": 10,
+                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                 },
                 {
                     "id": "pack-for-tidewater-and-vermont-mainline",
