@@ -12,22 +12,22 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "6.2 MB",
-            "pdf": "2.9 MB",
+            "epub": "6.1 MB",
+            "pdf": "3 MB",
             "text_epub": "104 KB",
             "text_pdf": "290 KB",
             "package_7z": "86 KB",
-            "epub_bytes": 6513247,
-            "pdf_bytes": 3015551,
-            "text_epub_bytes": 106671,
-            "text_pdf_bytes": 297352,
-            "package_7z_bytes": 88330
+            "epub_bytes": 6409097,
+            "pdf_bytes": 3108738,
+            "text_epub_bytes": 106717,
+            "text_pdf_bytes": 297465,
+            "package_7z_bytes": 88382
         },
         "illustration_count": 25,
         "word_stats": {
-            "story_word_count": 40210,
+            "story_word_count": 40240,
             "lore_word_count": 11504,
-            "combined_word_count": 51714,
+            "combined_word_count": 51744,
             "story_page_count": 146,
             "combined_page_count": 188,
             "reading_hours": 2.7,
@@ -57,7 +57,7 @@
                 "part_count": 19,
                 "backstage_count": 5,
                 "stop_count": 24,
-                "word_count": 48799,
+                "word_count": 48829,
                 "reading_minutes": 196,
                 "reading_hours": 3.3,
                 "stops": [
@@ -419,7 +419,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c003-p001-fairlawn-pool-zero-gravity.jpg",
                         "url": "/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1709,
+                        "word_count": 1739,
                         "reading_minutes": 7
                     },
                     {
