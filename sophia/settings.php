@@ -157,11 +157,11 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     </select>
                 </div>
 
-                <!-- 4B. READING FLOW (Book Pages with Left/Right Arrows vs. Continuous Scroll) -->
+                <!-- 4B. READING FLOW (Book Pages with Arrow Keys / Scroll Wheel / Trackpad vs. Continuous Scroll) -->
                 <div>
                     <label for="rs-settings-reading-flow" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Reading Mode</label>
                     <select id="rs-settings-reading-flow" class="rs-input" style="width: 100%; padding: 0.75rem; font-size: 1rem;">
-                        <option value="paged">Book Pages — Turn with Left &amp; Right Arrows or Tap/Swipe (Default)</option>
+                        <option value="paged">Book Pages — Turn with Arrow Keys, Scroll Wheel, Trackpad, or Swipe (Default)</option>
                         <option value="scroll">Continuous Vertical Scroll</option>
                     </select>
                 </div>
