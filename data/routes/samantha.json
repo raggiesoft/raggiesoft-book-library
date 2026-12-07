@@ -17,21 +17,21 @@
             "text_epub": "120 KB",
             "text_pdf": "336 KB",
             "package_7z": "99 KB",
-            "epub_bytes": 7050894,
-            "pdf_bytes": 3417903,
-            "text_epub_bytes": 122382,
-            "text_pdf_bytes": 343675,
-            "package_7z_bytes": 101097
+            "epub_bytes": 7045348,
+            "pdf_bytes": 3416593,
+            "text_epub_bytes": 122630,
+            "text_pdf_bytes": 344274,
+            "package_7z_bytes": 101302
         },
         "illustration_count": 27,
         "word_stats": {
-            "story_word_count": 46836,
-            "lore_word_count": 12950,
-            "combined_word_count": 59786,
-            "story_page_count": 170,
-            "combined_page_count": 217,
+            "story_word_count": 46948,
+            "lore_word_count": 13001,
+            "combined_word_count": 59949,
+            "story_page_count": 171,
+            "combined_page_count": 218,
             "reading_hours": 3.1,
-            "reading_minutes": 187,
+            "reading_minutes": 188,
             "novel_equivalent": 0.5,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
@@ -57,7 +57,7 @@
                 "part_count": 19,
                 "backstage_count": 5,
                 "stop_count": 24,
-                "word_count": 49882,
+                "word_count": 49916,
                 "reading_minutes": 200,
                 "reading_hours": 3.3,
                 "stops": [
@@ -324,7 +324,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
                         "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked/",
                         "arc_url": "/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 2182,
+                        "word_count": 2217,
                         "reading_minutes": 9
                     },
                     {
@@ -400,7 +400,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e003-c002-p001-sixty-day-vdoe-finding.jpg",
                         "url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding",
                         "arc_url": "/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 1850,
+                        "word_count": 1849,
                         "reading_minutes": 8
                     },
                     {
@@ -732,9 +732,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|4"
     },
-    "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-brass-elevator-key": {
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-elevator-pass": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Blue Awning & The Brass Elevator Key",
+        "title": "Part 1: The Blue Awning & The Elevator Pass",
         "theme": "raggiesoft-books",
         "filePath": "e003/c005/p001.md"
     },

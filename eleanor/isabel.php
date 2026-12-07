@@ -231,6 +231,8 @@ $legacyPartRedirects = [
         => '/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000',
     '/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard'
         => '/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard',
+    '/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-brass-elevator-key'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-elevator-pass',
     '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-1802-perimeter'
         => '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-rich-court-perimeter',
 
