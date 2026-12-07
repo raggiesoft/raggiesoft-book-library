@@ -227,6 +227,10 @@ $legacyPartRedirects = [
         => '/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet',
     '/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special'
         => '/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special',
+    '/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000',
+    '/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard'
+        => '/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard',
     '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-1802-perimeter'
         => '/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-rich-court-perimeter',
 

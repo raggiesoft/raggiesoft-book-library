@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "6.4 MB",
-            "pdf": "3.1 MB",
-            "text_epub": "111 KB",
-            "text_pdf": "311 KB",
-            "package_7z": "92 KB",
-            "epub_bytes": 6726307,
-            "pdf_bytes": 3257307,
-            "text_epub_bytes": 113995,
-            "text_pdf_bytes": 318103,
-            "package_7z_bytes": 94188
+            "epub": "6.7 MB",
+            "pdf": "3.3 MB",
+            "text_epub": "120 KB",
+            "text_pdf": "336 KB",
+            "package_7z": "99 KB",
+            "epub_bytes": 7050894,
+            "pdf_bytes": 3417903,
+            "text_epub_bytes": 122382,
+            "text_pdf_bytes": 343675,
+            "package_7z_bytes": 101097
         },
-        "illustration_count": 26,
+        "illustration_count": 27,
         "word_stats": {
-            "story_word_count": 43104,
-            "lore_word_count": 12638,
-            "combined_word_count": 55742,
-            "story_page_count": 157,
-            "combined_page_count": 203,
-            "reading_hours": 2.9,
-            "reading_minutes": 172,
+            "story_word_count": 46836,
+            "lore_word_count": 12950,
+            "combined_word_count": 59786,
+            "story_page_count": 170,
+            "combined_page_count": 217,
+            "reading_hours": 3.1,
+            "reading_minutes": 187,
             "novel_equivalent": 0.5,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
             "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 4,
-            "chapter_count": 13,
-            "part_count": 20,
-            "illustration_count": 26,
+            "chapter_count": 14,
+            "part_count": 22,
+            "illustration_count": 27,
             "story_arc_count": 1
         },
         "story_arcs": [
@@ -57,8 +57,8 @@
                 "part_count": 19,
                 "backstage_count": 5,
                 "stop_count": 24,
-                "word_count": 49737,
-                "reading_minutes": 199,
+                "word_count": 49882,
+                "reading_minutes": 200,
                 "reading_hours": 3.3,
                 "stops": [
                     {
@@ -324,7 +324,7 @@
                         "image": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
                         "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked/",
                         "arc_url": "/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off?arc=rueger-street-fortress-and-northwood-pit",
-                        "word_count": 2037,
+                        "word_count": 2182,
                         "reading_minutes": 9
                     },
                     {
@@ -726,17 +726,35 @@
         "theme": "raggiesoft-books",
         "filePath": "e003/c004/p002.md"
     },
-    "/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000": {
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 5: Bernard\u2019s Building (Tuesday, September 19, 2000)",
+        "title": "Chapter 5: Fifteen Feet Under the Blue Awning (August 10 \u2013 31, 2000)",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|4"
     },
-    "/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard": {
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-brass-elevator-key": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Blue Awning & The Brass Elevator Key",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c005/p001.md"
+    },
+    "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-2-twenty-feet-in-the-commons-the-brass-kickstop": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Twenty Feet in the Commons & The Brass Kickstop",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c005/p002.md"
+    },
+    "/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Bernard\u2019s Building (Tuesday, September 19, 2000)",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|5"
+    },
+    "/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Just Call Me Bernard",
         "theme": "raggiesoft-books",
-        "filePath": "e003/c005/p001.md"
+        "filePath": "e003/c006/p001.md"
     },
     "/samantha/book-4-silent-whispers": {
         "view": "pages/raggiesoft-books/books/viewer",
