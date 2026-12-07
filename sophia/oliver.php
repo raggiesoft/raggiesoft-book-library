@@ -1325,12 +1325,24 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
       data-location="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['location'] ?? '') : ''); ?>"
       data-scene-date="<?php echo htmlspecialchars($oliverSceneDateLabel); ?>"
       data-characters="<?php echo htmlspecialchars(json_encode($oliverCharList, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)); ?>"
+      data-book-words="<?php echo (int)($toc_manifest['word_stats']['story_word_count'] ?? 0); ?>"
       data-audio-anchor="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['audio_anchor'] ?? '') : ''); ?>"
       style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
     <div class="book-page reader-page">
-        <!-- Hierarchical Breadcrumbs & Sidebar Menu Toggle -->
+        <!-- Hierarchical Breadcrumbs, Desktop Sidebar Collapse Toggle (`[`), Line Focus Strip (`L`), & Controls Card (`?`) -->
         <div class="reader-nav" style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;">
-            <nav aria-label="Breadcrumb" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1; line-height: 1.45;">
+            <div style="display: flex; align-items: center; gap: 0.55rem; min-width: 0; flex: 1;">
+                <button type="button"
+                        id="rs-desktop-sidebar-toggle"
+                        class="rs-btn rs-desktop-sidebar-btn"
+                        data-rs-toggle-desktop-sidebar="true"
+                        aria-pressed="false"
+                        aria-label="Hide or show the left sidebar"
+                        title="Hide or show the left sidebar ([)"
+                        style="padding: 0.42rem 0.62rem; font-size: 0.84rem; flex-shrink: 0;">
+                    <i class="ph ph-sidebar-simple" aria-hidden="true"></i>
+                </button>
+                <nav aria-label="Breadcrumb" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1; line-height: 1.45;">
                 <a href="/library" style="text-decoration: none; color: var(--rs-primary);">Library</a>
                 <?php if ($specialPageType === 'landing'): ?>
                     <span aria-hidden="true">&raquo;</span> <strong aria-current="page" style="color: var(--rs-text); font-weight: 600;"><?php echo htmlspecialchars($seriesTitle); ?></strong>
@@ -1358,14 +1370,22 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                         <?php endif; ?>
                     <?php endif; ?>
                 <?php endif; ?>
-            </nav>
-            <div style="display: flex; gap: 0.55rem; flex-shrink: 0; align-items: center;">
+                </nav>
+            </div>
+            <div style="display: flex; gap: 0.45rem; flex-shrink: 0; align-items: center;">
                 <?php if (!$specialPageType): ?>
+                <button type="button" id="rs-nav-line-focus-toggle" class="rs-btn" data-rs-toggle-line-focus="true" aria-pressed="false" title="Toggle Guided Line Focus Strip (L)" style="padding: 0.45rem 0.68rem; font-size: 0.82rem; white-space: nowrap;">
+                    <i class="ph ph-arrows-in-line-vertical" aria-hidden="true"></i>
+                    <span class="hide-on-mobile" id="rs-nav-line-focus-label">Line Guide</span>
+                </button>
                 <button type="button" id="rs-nav-flow-toggle" class="rs-btn" data-rs-toggle-reading-flow="true" title="Switch between Book Pages and Continuous Scroll" style="padding: 0.45rem 0.8rem; font-size: 0.82rem; white-space: nowrap;">
                     <i class="ph ph-book-open-text" aria-hidden="true"></i>
                     <span id="rs-nav-flow-label">Book Pages</span>
                 </button>
                 <?php endif; ?>
+                <button type="button" id="rs-open-controls-guide-btn" class="rs-btn" data-rs-open-controls-guide="true" title="Keyboard, mouse &amp; trackpad controls (?)" aria-label="Open keyboard, mouse, and trackpad controls guide" style="padding: 0.45rem 0.62rem; font-size: 0.84rem;">
+                    <i class="ph-bold ph-question" aria-hidden="true"></i>
+                </button>
                 <button id="stardust-sidebar-toggle" class="rs-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; white-space: nowrap;"><i class="ph ph-list" aria-hidden="true"></i> Menu</button>
             </div>
         </div>
@@ -2971,10 +2991,13 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                 <span class="rs-page-turn-btn-label">Prev</span>
             </button>
             <div class="rs-page-turn-center">
-                <div class="rs-page-turn-readout">
+                <button type="button"
+                        id="rs-page-readout-btn"
+                        class="rs-page-turn-readout rs-page-readout-btn"
+                        title="Click to switch between page numbers, estimated reading time left, or minimal view">
                     <span id="rs-page-status" aria-live="polite">Page 1 of 1</span>
                     <span id="rs-page-chapter-pct" class="rs-page-turn-pct"></span>
-                </div>
+                </button>
                 <input type="range" id="rs-page-scrubber" class="rs-page-scrubber" min="1" max="1" value="1" step="1" aria-label="Jump to page in this chapter">
             </div>
             <button type="button" id="rs-page-next-btn" class="rs-btn rs-page-turn-btn" aria-label="Next page" title="Next page (Right Arrow)">

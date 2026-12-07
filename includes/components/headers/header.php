@@ -530,10 +530,10 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261203d">
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261206a">
-    <script src="/scripts/pwa.js?v=20261206a"></script>
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261207a">
+    <script src="/scripts/pwa.js?v=20261207a"></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261203d" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261206a" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261207a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
@@ -597,6 +597,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             }
             document.documentElement.setAttribute('data-reading-flow', readingFlow);
             document.documentElement.setAttribute('data-page-spread', pageSpread);
+            if (localStorage.getItem('rs-sidebar-collapsed') === '1') {
+                document.documentElement.setAttribute('data-sidebar-collapsed', 'true');
+            }
             if (eveningWindDown && activeTheme !== 'dark' && activeTheme !== 'dark-sepia') {
                 const now = new Date();
                 const mins = now.getHours() * 60 + now.getMinutes();

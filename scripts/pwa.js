@@ -289,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Immediately delete any old pre-`v29` `ova-*` cache drawers from the page thread
     // while keeping `'ova-offline-books-v1'` intact so novels saved offline stay ready!
     if ('caches' in window) {
-        const activeBins = new Set(['ova-cache-v29', 'ova-dynamic-v29', 'ova-images-v29', 'ova-offline-books-v1']);
+        const activeBins = new Set(['ova-cache-v30', 'ova-dynamic-v30', 'ova-images-v30', 'ova-offline-books-v1']);
         caches.keys().then(names => {
             names.forEach(name => {
                 if (name.startsWith('ova-') && !activeBins.has(name)) {
@@ -305,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // instead of trusting stale HTTP disk cache.
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js?v=29', { scope: '/', updateViaCache: 'none' }).then(registration => {
+            navigator.serviceWorker.register('/sw.js?v=30', { scope: '/', updateViaCache: 'none' }).then(registration => {
                 registration.update();
                 console.log('ServiceWorker registration successful with scope: ', registration.scope);
             }, err => {

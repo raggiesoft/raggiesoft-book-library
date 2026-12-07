@@ -255,6 +255,25 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
         </button>
     </div>
 
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem; margin-bottom: 0.45rem;">
+        <button type="button"
+                data-rs-cycle-sleep-timer="true"
+                class="rs-btn"
+                title="Set a cozy Sleep Timer for Read-Aloud and chapter music (gently fades out and saves a bookmark)"
+                style="display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.4rem 0.45rem; border-radius: 7px; font-size: 0.74rem; font-weight: 700; background: var(--rs-surface); border: 1px solid var(--rs-border); color: var(--rs-heading);">
+            <i class="ph ph-moon" style="color: var(--rs-primary); font-size: 0.92rem;" aria-hidden="true"></i>
+            <span data-rs-sidebar-sleep-label="true">Sleep Timer</span>
+        </button>
+        <button type="button"
+                data-rs-open-controls-guide="true"
+                class="rs-btn"
+                title="View keyboard, mouse wheel, and trackpad controls (?)"
+                style="display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.4rem 0.45rem; border-radius: 7px; font-size: 0.74rem; font-weight: 700; background: var(--rs-surface); border: 1px solid var(--rs-border); color: var(--rs-heading);">
+            <i class="ph ph-keyboard" style="color: var(--rs-primary); font-size: 0.92rem;" aria-hidden="true"></i>
+            <span>Controls (?)</span>
+        </button>
+    </div>
+
     <form action="/search" method="GET" class="search-container" style="position: relative; margin-bottom: 0.65rem;">
         <input type="text" id="rs-book-search" name="q" placeholder="Search all books..." style="width: 100%; padding: 0.5rem 0.75rem; border-radius: 7px; border: 1px solid var(--rs-border); background: var(--rs-surface); color: var(--rs-text); font-size: 0.86rem;">
         <div id="rs-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 6px; max-height: 320px; overflow-y: auto; z-index: 1000; box-shadow: 0 8px 24px rgba(0,0,0,0.15); margin-top: 4px;"></div>
@@ -312,6 +331,20 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
             </span>
             <span style="font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary); flex-shrink: 0;"><?php echo $sbHasActivePath ? 'Active' : count($sbCrossroads[0]['options'] ?? []) . ' Paths'; ?></span>
         </a>
+        <button type="button"
+                data-rs-open-walkthroughs="true"
+                data-rs-walkthrough-book="<?php echo htmlspecialchars($seriesSlug); ?>"
+                data-rs-walkthrough-title="<?php echo htmlspecialchars($sidebarSeriesTitle); ?>"
+                data-rs-walkthrough-forks="<?php echo count($sbCrossroads); ?>"
+                class="sidebar-nav-link"
+                title="Save, name, and switch between up to 3 independent Story Crossroads walkthrough slots"
+                style="width: 100%; background: transparent; border: 0; cursor: pointer; font-family: inherit; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; padding: 0.45rem 0.55rem; border-radius: 6px; color: var(--rs-text); font-size: 0.88rem; font-weight: 600;">
+            <span style="display: inline-flex; align-items: center; gap: 0.6rem; min-width: 0;">
+                <i class="ph ph-bookmarks-simple" style="font-size: 1.1rem; flex-shrink: 0;"></i>
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Saved Walkthroughs</span>
+            </span>
+            <span data-rs-walkthrough-count-pill="<?php echo htmlspecialchars($seriesSlug); ?>" style="font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary); flex-shrink: 0;">Slots</span>
+        </button>
         <?php endif; ?>
         
         <!-- 6. Side-by-Side Previous / Next Part Flipper (Disabled `<span>` when at first/last chapter or Crossroads gate) -->

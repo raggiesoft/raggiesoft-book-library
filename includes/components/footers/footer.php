@@ -45,6 +45,9 @@
             <button type="button" class="rs-swatch-btn rs-swatch-rose" data-rs-hl-color="rose" title="Highlight in Dusty Rose" aria-label="Highlight in Dusty Rose"></button>
         </div>
         <span class="rs-selection-sep" aria-hidden="true"></span>
+        <button type="button" class="rs-selection-action-btn" data-rs-sel-action="lookup" title="Spoiler-safe character, place, or lore refresher up through this chapter">
+            <i class="ph ph-compass" aria-hidden="true"></i><span>Who / Where?</span>
+        </button>
         <button type="button" class="rs-selection-action-btn" data-rs-sel-action="note" title="Add a personal margin note">
             <i class="ph ph-note-pencil" aria-hidden="true"></i><span>Note</span>
         </button>
@@ -248,6 +251,94 @@
         <div id="rs-reading-journal-body" class="rs-inbook-search-results" style="max-height: calc(85vh - 80px); padding: 1rem 1.25rem;" role="region" aria-live="polite"></div>
     </dialog>
 
+    <!-- G. Guided Reading Strip ("Line Focus Ruler") Overlay (`pointer-events: none` so clicks & selection pass right through!) -->
+    <div id="rs-line-focus-overlay" class="rs-line-focus-overlay" aria-hidden="true" hidden>
+        <div class="rs-line-focus-shade rs-line-focus-shade-top"></div>
+        <div class="rs-line-focus-window"></div>
+        <div class="rs-line-focus-shade rs-line-focus-shade-bottom"></div>
+    </div>
+
+    <!-- H. Keyboard, Mouse Wheel & Trackpad Controls Cheat-Sheet Dialog (`?` Shortcut) -->
+    <dialog id="rs-controls-guide-dialog" closedby="any" aria-labelledby="rs-controls-guide-title" class="rs-inbook-search-dialog" style="width: min(680px, 95vw);">
+        <div class="rs-inbook-search-header">
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary);">
+                    Comfort &amp; Navigation Guide
+                </div>
+                <h2 id="rs-controls-guide-title" style="margin: 0.15rem 0 0 0; font-size: 1.2rem; font-weight: 800; color: var(--rs-heading);">
+                    Keyboard, Mouse &amp; Trackpad Controls
+                </h2>
+            </div>
+            <button type="button" id="rs-controls-guide-close" class="rs-btn" aria-label="Close Controls Guide">
+                <i class="ph ph-x" aria-hidden="true"></i> Close
+            </button>
+        </div>
+        <div class="rs-inbook-search-results" style="max-height: calc(85vh - 80px); padding: 1.1rem 1.25rem;">
+            <div class="rs-controls-grid">
+                <div class="rs-controls-section">
+                    <h3 class="rs-controls-heading"><i class="ph-fill ph-book-open-text" aria-hidden="true"></i> Turning Pages (Book Pages Mode)</h3>
+                    <dl class="rs-controls-list">
+                        <div><dt><kbd>&rarr;</kbd> <kbd>&darr;</kbd> <kbd>Space</kbd></dt><dd>Next page or spread</dd></div>
+                        <div><dt><kbd>&larr;</kbd> <kbd>&uarr;</kbd> <kbd>Shift</kbd>+<kbd>Space</kbd></dt><dd>Previous page or spread</dd></div>
+                        <div><dt><kbd>Home</kbd> / <kbd>End</kbd></dt><dd>First or final page of chapter</dd></div>
+                        <div><dt>Scroll Wheel</dt><dd>Roll down for next spread, up for previous</dd></div>
+                        <div><dt>Trackpad Swipe</dt><dd>Two-finger flick (1 spread per flick; pauses gently at chapter edges)</dd></div>
+                        <div><dt>Page Margins</dt><dd>Click or tap outer left or right margin</dd></div>
+                        <div><dt>Story Crossroads</dt><dd>Dedicated full-page stop so you never skip a choice</dd></div>
+                    </dl>
+                </div>
+                <div class="rs-controls-section">
+                    <h3 class="rs-controls-heading"><i class="ph-fill ph-sliders-horizontal" aria-hidden="true"></i> Comfort, Layout &amp; Tools</h3>
+                    <dl class="rs-controls-list">
+                        <div><dt><kbd>[</kbd></dt><dd>Hide or show left sidebar for centered spreads</dd></div>
+                        <div><dt><kbd>L</kbd></dt><dd>Toggle Guided Line Focus Strip (Off / Single / Wide)</dd></div>
+                        <div><dt><kbd>T</kbd></dt><dd>Cycle reading color themes</dd></div>
+                        <div><dt><kbd>N</kbd> / <kbd>P</kbd></dt><dd>Next or previous chapter</dd></div>
+                        <div><dt><kbd>F</kbd></dt><dd>Enter or exit full screen</dd></div>
+                        <div><dt>Page Counter</dt><dd>Click bottom page count to see reading time left</dd></div>
+                        <div><dt><kbd>?</kbd></dt><dd>Open or close this controls card</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- I. Plain-Text Selection "Quick Look" Dialog (Spoiler-Safe Character & Place Refresher) -->
+    <dialog id="rs-quick-look-dialog" closedby="any" aria-labelledby="rs-quick-look-title" class="rs-inbook-search-dialog" style="width: min(620px, 95vw);">
+        <div class="rs-inbook-search-header">
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary);">
+                    Spoiler-Safe Quick Look
+                </div>
+                <h2 id="rs-quick-look-title" style="margin: 0.15rem 0 0 0; font-size: 1.2rem; font-weight: 800; color: var(--rs-heading);">
+                    Story Refresher
+                </h2>
+            </div>
+            <button type="button" id="rs-quick-look-close" class="rs-btn" aria-label="Close Quick Look">
+                <i class="ph ph-x" aria-hidden="true"></i> Close
+            </button>
+        </div>
+        <div id="rs-quick-look-body" class="rs-inbook-search-results" style="max-height: calc(82vh - 80px); padding: 1rem 1.25rem;" role="region" aria-live="polite"></div>
+    </dialog>
+
+    <!-- J. Saved Story Walkthroughs Dialog (Up to 3 Named Playthrough Slots per Story Crossroads Novel) -->
+    <dialog id="rs-walkthroughs-dialog" closedby="any" aria-labelledby="rs-walkthroughs-title" class="rs-inbook-search-dialog" style="width: min(660px, 95vw);">
+        <div class="rs-inbook-search-header">
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary);">
+                    RaggieSoft Story Crossroads
+                </div>
+                <h2 id="rs-walkthroughs-title" style="margin: 0.15rem 0 0 0; font-size: 1.2rem; font-weight: 800; color: var(--rs-heading);">
+                    Saved Story Walkthroughs
+                </h2>
+            </div>
+            <button type="button" id="rs-walkthroughs-close" class="rs-btn" aria-label="Close Saved Story Walkthroughs">
+                <i class="ph ph-x" aria-hidden="true"></i> Close
+            </button>
+        </div>
+        <div id="rs-walkthroughs-body" class="rs-inbook-search-results" style="max-height: calc(84vh - 80px); padding: 1rem 1.25rem;" role="region" aria-live="polite"></div>
+    </dialog>
+
     <!--
       1. Stardust Engine Vanilla ES2024 SPA Router (`stardust-spa.min.js` compiled from `library/js/src/stardust-spa.js`):
          Intercepts internal `<a href>` clicks, fetches next HTML via `fetch()` + `DOMParser`,
@@ -265,7 +356,7 @@
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js?v=27', { scope: '/', updateViaCache: 'none' }).catch(err => {
+                navigator.serviceWorker.register('/sw.js?v=30', { scope: '/', updateViaCache: 'none' }).catch(err => {
                     console.log('ServiceWorker registration failed: ', err);
                 });
             });

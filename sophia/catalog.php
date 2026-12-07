@@ -224,13 +224,54 @@ foreach ($displayedBooks as $dispItem) {
         </div>
         <?php endif; ?>
 
-        <search style="position: relative; width: 100%; margin-bottom: 2rem; display: block;">
+        <search style="position: relative; width: 100%; margin-bottom: 1.15rem; display: block;">
             <div style="position: relative; display: flex; align-items: center;">
                 <i class="ph ph-magnifying-glass" aria-hidden="true" style="position: absolute; left: 1rem; color: var(--rs-text-muted); font-size: 1.25rem;"></i>
                 <input type="search" id="rs-book-search" aria-label="Search titles, characters, or lore" placeholder="Search titles, characters, or lore..." style="width: 100%; padding: 0.85rem 1rem 0.85rem 2.75rem; border-radius: 12px; border: 1px solid var(--rs-border); background: var(--rs-surface); color: var(--rs-text); font-size: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); outline: none; -webkit-appearance: none;">
             </div>
             <div id="rs-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 12px; max-height: 350px; overflow-y: auto; z-index: 1000; box-shadow: 0 8px 30px rgba(0,0,0,0.12); margin-top: 8px;"></div>
         </search>
+
+        <!-- Shared-World & Reading Mood Browse Filter Pills (Client-Side Instant Filtering) -->
+        <div class="rs-filter-pills-bar" id="rs-world-filter-bar" role="toolbar" aria-label="Filter library by shared world or reading length">
+            <button type="button" class="rs-world-filter-pill is-active" data-rs-world-filter="all" aria-pressed="true">
+                <i class="ph-fill ph-books" aria-hidden="true"></i> All Shown
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="queue" aria-pressed="false">
+                <i class="ph-fill ph-push-pin" aria-hidden="true"></i> Up Next &amp; Reading
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="crossroads" aria-pressed="false">
+                <i class="ph-fill ph-signpost" aria-hidden="true"></i> Story Crossroads
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="northwood" aria-pressed="false">
+                <i class="ph-fill ph-graduation-cap" aria-hidden="true"></i> Northwood High
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="blacksburg" aria-pressed="false">
+                <i class="ph-fill ph-compass" aria-hidden="true"></i> Blacksburg &amp; Commonwealth Poly
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="vaeloria" aria-pressed="false">
+                <i class="ph-fill ph-planet" aria-hidden="true"></i> Vaeloria &amp; Fantasy
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="short" aria-pressed="false">
+                <i class="ph-fill ph-clock" aria-hidden="true"></i> Short Reads (&lt; 90 min)
+            </button>
+        </div>
+
+        <!-- "My Reading Queue & Currently Reading" Shelf Strip (Hydrated client-side by `reader.js` when >= 1 book is pinned or in progress) -->
+        <section id="rs-reading-queue-strip" aria-label="My Reading Queue and Currently Reading" hidden style="margin-bottom: 1.85rem; padding: 1.1rem 1.25rem; border-radius: 14px; background: var(--rs-surface); border: 1px solid var(--rs-border); box-shadow: 0 4px 16px rgba(0,0,0,0.05);">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.85rem;">
+                <div>
+                    <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary);">
+                        Personal Reading Shelf
+                    </div>
+                    <h2 style="margin: 0.1rem 0 0 0; font-size: 1.15rem; font-weight: 800; color: var(--rs-heading);">
+                        Currently Reading &amp; Up Next
+                    </h2>
+                </div>
+                <span id="rs-reading-queue-meta" style="font-size: 0.78rem; color: var(--rs-text-muted); font-weight: 600;"></span>
+            </div>
+            <div id="rs-reading-queue-cards" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.85rem;"></div>
+        </section>
         
     </div>
 
@@ -306,12 +347,29 @@ foreach ($displayedBooks as $dispItem) {
                           - Cards 0–5 load eagerly above the fold; Card 6+ (`$bookIdx >= 6`) get `loading="lazy"`
                             so off-screen covers only download as the reader scrolls down!
                         -->
-                        <a href="<?php echo htmlspecialchars($readLink); ?>" class="rs-book-card" data-slug="<?php echo htmlspecialchars($slug); ?>" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform 0.2s ease;">
+                        <?php
+                            $isCrossroadsCard = (!empty($book['is_crossroads']) || $bookLibrary === 'story-crossroads');
+                        ?>
+                        <a href="<?php echo htmlspecialchars($readLink); ?>"
+                           class="rs-book-card"
+                           data-slug="<?php echo htmlspecialchars($slug); ?>"
+                           data-words="<?php echo (int)$bookStoryWords; ?>"
+                           data-is-crossroads="<?php echo $isCrossroadsCard ? '1' : '0'; ?>"
+                           style="text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform 0.2s ease;">
                             <!-- 2:3 Cover Image Frame (`aspect-ratio: 2/3` reserves exact layout space before the image loads, preventing layout shift) -->
                             <div style="width: 100%; aspect-ratio: 2/3; background-color: var(--rs-surface); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); position: relative; margin-bottom: 0.75rem; border: 1px solid rgba(255,255,255,0.05);">
                                 <img src="<?php echo htmlspecialchars($imgSrc); ?>" alt="<?php echo htmlspecialchars($title); ?>" width="400" height="600" <?php if ($bookIdx === 0): ?>fetchpriority="high"<?php elseif ($bookIdx >= 6): ?>loading="lazy"<?php endif; ?> decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none;">
-                                <!-- Top-left "Continue • X%" Reading Progress Badge + Saved Offline Pill (hydrated client-side by reader.js) -->
+                                <!-- Top-left "Continue • X%" / "Finished" Reading Progress Badge + Saved Offline Pill (hydrated client-side by reader.js) -->
                                 <div class="rs-card-progress-badge" data-progress-badge="<?php echo htmlspecialchars($slug); ?>" style="display: none;"></div>
+                                <!-- Top-right "Pin to Up Next" Reading Queue Toggle Button -->
+                                <button type="button"
+                                        class="rs-queue-pin-btn"
+                                        data-rs-queue-toggle="<?php echo htmlspecialchars($slug); ?>"
+                                        aria-pressed="false"
+                                        aria-label="Pin <?php echo htmlspecialchars($title); ?> to Up Next queue"
+                                        title="Pin to Up Next reading queue">
+                                    <i class="ph-bold ph-push-pin" aria-hidden="true"></i>
+                                </button>
                                 <div class="rs-card-offline-badge" data-offline-badge="<?php echo htmlspecialchars($slug); ?>" style="display: none;" title="Saved for offline reading">
                                     <i class="ph-fill ph-check-circle" aria-hidden="true"></i> Offline
                                 </div>
@@ -346,7 +404,7 @@ foreach ($displayedBooks as $dispItem) {
                                 </div>
                                 <?php elseif (!empty($book['is_crossroads']) || $bookLibrary === 'story-crossroads'): ?>
                                 <div style="margin-top: 0.4rem; font-size: 0.72rem; font-weight: 700; color: var(--rs-primary);">
-                                    <i class="ph-fill ph-signpost" aria-hidden="true"></i> Interactive Story Crossroads Edition
+                                    <i class="ph-fill ph-signpost" aria-hidden="true"></i> <span data-rs-cx-explored-badge="<?php echo htmlspecialchars($slug); ?>">Interactive Story Crossroads Edition</span>
                                 </div>
                                 <?php endif; ?>
                             </div>

@@ -175,6 +175,26 @@ global $cdnBaseUrl, $siteName, $requestUri;
                     </select>
                 </div>
 
+                <!-- 4D. GUIDED LINE FOCUS STRIP ("Line Focus Ruler" across wide 2-page spreads) -->
+                <div>
+                    <label for="rs-settings-line-focus" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Guided Line Focus Strip</label>
+                    <select id="rs-settings-line-focus" class="rs-input" style="width: 100%; padding: 0.75rem; font-size: 1rem;">
+                        <option value="off">Off (Default)</option>
+                        <option value="narrow">Focused Band (1–2 Lines)</option>
+                        <option value="wide">Paragraph Band (3–5 Lines)</option>
+                    </select>
+                </div>
+
+                <!-- 4E. BOTTOM PAGE COUNTER STYLE (Pages & %, Time Left in Chapter/Book, or Minimal) -->
+                <div>
+                    <label for="rs-settings-footer-status" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Bottom Page Counter Display</label>
+                    <select id="rs-settings-footer-status" class="rs-input" style="width: 100%; padding: 0.75rem; font-size: 1rem;">
+                        <option value="pages">Page Numbers &amp; Percent (Default)</option>
+                        <option value="time">Estimated Time Left in Chapter &amp; Book</option>
+                        <option value="minimal">Minimal Quiet Percent</option>
+                    </select>
+                </div>
+
                 <!-- 5. ARTICLE MEASURE / PAGE WIDTH SELECTOR (Desktop & Tablet) -->
                 <div>
                     <label for="rs-settings-width" style="display: block; font-weight: bold; margin-bottom: 0.5rem; font-size: 0.95rem;">Page Width (Desktop / Tablet)</label>
@@ -528,6 +548,12 @@ global $cdnBaseUrl, $siteName, $requestUri;
         pageSpreadGroup.style.opacity = readingFlowSelect.value === 'paged' ? '1' : '0.55';
     }
     
+    const lineFocusSelect = document.getElementById('rs-settings-line-focus');
+    if (lineFocusSelect) lineFocusSelect.value = settings.lineFocusMode || 'off';
+
+    const footerStatusSelect = document.getElementById('rs-settings-footer-status');
+    if (footerStatusSelect) footerStatusSelect.value = settings.footerStatusMode || 'pages';
+
     const transSelect = document.getElementById('rs-settings-translation');
     if (transSelect) transSelect.value = settings.translationMode || 'original';
 
@@ -654,6 +680,28 @@ global $cdnBaseUrl, $siteName, $requestUri;
             document.documentElement.setAttribute('data-page-spread', s.pageSpread);
             if (typeof window.applyPageSpread === 'function') {
                 window.applyPageSpread(s.pageSpread, false);
+            }
+        });
+    }
+
+    if (lineFocusSelect) {
+        lineFocusSelect.addEventListener('change', (e) => {
+            const s = getReaderSettings();
+            s.lineFocusMode = (e.target.value === 'narrow' || e.target.value === 'wide') ? e.target.value : 'off';
+            saveReaderSettings(s);
+            if (typeof window.rsApplyLineFocusMode === 'function') {
+                window.rsApplyLineFocusMode(s.lineFocusMode);
+            }
+        });
+    }
+
+    if (footerStatusSelect) {
+        footerStatusSelect.addEventListener('change', (e) => {
+            const s = getReaderSettings();
+            s.footerStatusMode = (e.target.value === 'time' || e.target.value === 'minimal') ? e.target.value : 'pages';
+            saveReaderSettings(s);
+            if (typeof window.rsSchedulePaginationRecalc === 'function') {
+                window.rsSchedulePaginationRecalc(true);
             }
         });
     }
