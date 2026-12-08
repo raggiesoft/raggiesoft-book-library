@@ -14,24 +14,24 @@
         "ebook_sizes": {
             "epub": "23.3 MB",
             "pdf": "21.9 MB",
-            "text_epub": "100 KB",
-            "text_pdf": "291 KB",
+            "text_epub": "99 KB",
+            "text_pdf": "289 KB",
             "package_7z": "82 KB",
-            "epub_bytes": 24428799,
-            "pdf_bytes": 23000180,
-            "text_epub_bytes": 102624,
-            "text_pdf_bytes": 298094,
-            "package_7z_bytes": 84438
+            "epub_bytes": 24427811,
+            "pdf_bytes": 22997974,
+            "text_epub_bytes": 101613,
+            "text_pdf_bytes": 295843,
+            "package_7z_bytes": 83710
         },
         "illustration_count": 21,
         "word_stats": {
-            "story_word_count": 39464,
-            "lore_word_count": 30652,
-            "combined_word_count": 70116,
-            "story_page_count": 144,
-            "combined_page_count": 255,
+            "story_word_count": 39121,
+            "lore_word_count": 30679,
+            "combined_word_count": 69800,
+            "story_page_count": 142,
+            "combined_page_count": 254,
             "reading_hours": 2.6,
-            "reading_minutes": 158,
+            "reading_minutes": 156,
             "novel_equivalent": 0.4,
             "scale_category": "Novella",
             "scale_badge": "Novella",
@@ -237,15 +237,15 @@
         "theme": "raggiesoft-books",
         "filePath": "e002/c001/p001.md"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-august-14-1999": {
+    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-december-18-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: The Red Pointing Stick \u2013 Saturday, August 14, 1999",
+        "title": "Chapter 2: The Red Pointing Stick \u2013 Saturday, December 18, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|1"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-august-14-1999/moving-blankets-courtney-s-pitch-syntax-error-take-one": {
+    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-december-18-1999/winter-break-in-the-garage-the-flight-path-syntax-error": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Moving Blankets, Courtney's Pitch & Syntax Error \u2014 Take One",
+        "title": "Winter Break in the Garage, The Flight Path & Syntax Error",
         "theme": "raggiesoft-books",
         "filePath": "e002/c002/p001.md"
     }
