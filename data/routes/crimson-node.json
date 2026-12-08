@@ -14,28 +14,28 @@
         "ebook_sizes": {
             "epub": "23.5 MB",
             "pdf": "22.1 MB",
-            "text_epub": "99 KB",
-            "text_pdf": "284 KB",
-            "package_7z": "82 KB",
-            "epub_bytes": 24633023,
-            "pdf_bytes": 23199515,
-            "text_epub_bytes": 101559,
-            "text_pdf_bytes": 291059,
-            "package_7z_bytes": 83995
+            "text_epub": "101 KB",
+            "text_pdf": "290 KB",
+            "package_7z": "84 KB",
+            "epub_bytes": 24635229,
+            "pdf_bytes": 23204819,
+            "text_epub_bytes": 103781,
+            "text_pdf_bytes": 296600,
+            "package_7z_bytes": 85723
         },
         "illustration_count": 22,
         "word_stats": {
-            "story_word_count": 39242,
+            "story_word_count": 40100,
             "lore_word_count": 33475,
-            "combined_word_count": 72717,
-            "story_page_count": 143,
-            "combined_page_count": 264,
-            "reading_hours": 2.6,
-            "reading_minutes": 157,
+            "combined_word_count": 73575,
+            "story_page_count": 146,
+            "combined_page_count": 268,
+            "reading_hours": 2.7,
+            "reading_minutes": 160,
             "novel_equivalent": 0.4,
-            "scale_category": "Novella",
-            "scale_badge": "Novella",
-            "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
+            "scale_category": "Compact Novel",
+            "scale_badge": "Compact Novel",
+            "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 2,
             "chapter_count": 13,
             "part_count": 16,
@@ -69,13 +69,13 @@
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999": {
+    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1: The Approach \u2013 Friday, April 23, 1999",
+        "title": "Chapter 1: The Approach \u2013 Friday, April 9, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies": {
+    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Anomalies",
         "theme": "raggiesoft-books",
