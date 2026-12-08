@@ -278,6 +278,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <meta property="og:locale" content="en_US">
     <meta property="og:type" content="<?= htmlspecialchars($resolvedOgType) ?>">
     <meta property="og:site_name" content="Ocean View Archives — RaggieSoft Book Reader">
+    <meta property="og:logo" content="https://books.raggiesoft.com/icons/icon-512.png">
 
     <?php if (!empty($ogTitle)): ?>
     <meta property="og:title" content="<?= htmlspecialchars($ogTitle) ?>">
