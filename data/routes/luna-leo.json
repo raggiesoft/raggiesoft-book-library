@@ -16,22 +16,22 @@
             "pdf": "48.2 MB",
             "text_epub": "1 MB",
             "text_pdf": "2.9 MB",
-            "package_7z": "624 KB",
-            "epub_bytes": 46670941,
-            "pdf_bytes": 50548891,
-            "text_epub_bytes": 1070507,
-            "text_pdf_bytes": 2989546,
-            "package_7z_bytes": 639123
+            "package_7z": "625 KB",
+            "epub_bytes": 46672477,
+            "pdf_bytes": 50552630,
+            "text_epub_bytes": 1072045,
+            "text_pdf_bytes": 2993235,
+            "package_7z_bytes": 640309
         },
         "illustration_count": 30,
         "word_stats": {
-            "story_word_count": 413792,
+            "story_word_count": 414420,
             "lore_word_count": 3693,
-            "combined_word_count": 417485,
-            "story_page_count": 1505,
-            "combined_page_count": 1518,
+            "combined_word_count": 418113,
+            "story_page_count": 1507,
+            "combined_page_count": 1520,
             "reading_hours": 27.6,
-            "reading_minutes": 1655,
+            "reading_minutes": 1658,
             "novel_equivalent": 4.6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
@@ -417,7 +417,7 @@
                             "sibling-weekend-2003": "endure-sibling-weekend-2003"
                         },
                         "part_count": 4,
-                        "word_count": 2580,
+                        "word_count": 2538,
                         "reading_minutes": 11,
                         "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                     }
@@ -553,8 +553,8 @@
                             "nashville-terminal-tty-2003": "nashville-tty-extraction-2003"
                         },
                         "part_count": 2,
-                        "word_count": 1132,
-                        "reading_minutes": 5,
+                        "word_count": 1253,
+                        "reading_minutes": 6,
                         "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                     },
                     {
@@ -568,7 +568,7 @@
                             "nashville-terminal-tty-2003": "stay-on-coach-past-nashville-2003"
                         },
                         "part_count": 1,
-                        "word_count": 474,
+                        "word_count": 475,
                         "reading_minutes": 2,
                         "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                     }
@@ -580,13 +580,13 @@
                 "trigger_url": "/luna-leo/the-clarissa-nightmare/the-trip-proposal/part-4-the-colby-turn",
                 "kicker": "Story Crossroads \u2022 Saturday, November 22, 2003, 1:45 PM \u2014 Interstate 70 Travel Plaza, Colby, KS",
                 "title": "The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies?",
-                "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea for rescue right now, or stay silent?",
+                "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?",
                 "required_choices": [],
                 "options": [
                     {
                         "id": "colby-plaza-rescue-2003",
                         "crossroads_id": "colby-travel-plaza-2003",
-                        "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Police",
+                        "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach",
                         "subtitle": "Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.",
                         "entry_part": "paths/colby-plaza-rescue-2003/e012/c004/p005.md",
                         "entry_url": "/luna-leo/paths/colby-plaza-rescue-2003/the-colby-turnaround/the-high-plains-driver-kansas-highway-patrol-escort/part-5-the-relief-driver-the-kansas-highway-patrol",
@@ -594,7 +594,7 @@
                             "colby-travel-plaza-2003": "colby-plaza-rescue-2003"
                         },
                         "part_count": 2,
-                        "word_count": 874,
+                        "word_count": 1000,
                         "reading_minutes": 4,
                         "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                     },
@@ -602,15 +602,15 @@
                         "id": "endure-pathfinder-to-kent-2003",
                         "crossroads_id": "colby-travel-plaza-2003",
                         "label": "Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington",
-                        "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, locking in the agonizing climb over the Rockies, Salt Lake City, Pasco, Kent, and Olivia's pre-dawn rescue across Puget Sound.",
+                        "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.",
                         "entry_part": "e012/c004/p005.md",
                         "entry_url": "/luna-leo/the-clarissa-nightmare/the-trip-proposal/part-5-mile-high",
                         "required_choices": {
                             "colby-travel-plaza-2003": "endure-pathfinder-to-kent-2003"
                         },
                         "part_count": 80,
-                        "word_count": 140238,
-                        "reading_minutes": 561,
+                        "word_count": 140660,
+                        "reading_minutes": 563,
                         "image": "/raggiesoft-books/images/scenes/luna-leo/e012-c005-p006-seatac-airside-sanctuary-2003.jpg"
                     }
                 ]
@@ -2423,7 +2423,7 @@
                         "sibling-weekend-2003": "endure-sibling-weekend-2003"
                     },
                     "part_count": 4,
-                    "word_count": 2580,
+                    "word_count": 2538,
                     "reading_minutes": 11,
                     "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                 }
@@ -2532,8 +2532,8 @@
                         "nashville-terminal-tty-2003": "nashville-tty-extraction-2003"
                     },
                     "part_count": 2,
-                    "word_count": 1132,
-                    "reading_minutes": 5,
+                    "word_count": 1253,
+                    "reading_minutes": 6,
                     "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                 },
                 {
@@ -2547,7 +2547,7 @@
                         "nashville-terminal-tty-2003": "stay-on-coach-past-nashville-2003"
                     },
                     "part_count": 1,
-                    "word_count": 474,
+                    "word_count": 475,
                     "reading_minutes": 2,
                     "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                 }
@@ -2582,13 +2582,13 @@
             "trigger_url": "/luna-leo/the-clarissa-nightmare/the-trip-proposal/part-4-the-colby-turn",
             "kicker": "Story Crossroads \u2022 Saturday, November 22, 2003, 1:45 PM \u2014 Interstate 70 Travel Plaza, Colby, KS",
             "title": "The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies?",
-            "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea for rescue right now, or stay silent?",
+            "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?",
             "required_choices": [],
             "options": [
                 {
                     "id": "colby-plaza-rescue-2003",
                     "crossroads_id": "colby-travel-plaza-2003",
-                    "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Police",
+                    "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach",
                     "subtitle": "Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.",
                     "entry_part": "paths/colby-plaza-rescue-2003/e012/c004/p005.md",
                     "entry_url": "/luna-leo/paths/colby-plaza-rescue-2003/the-colby-turnaround/the-high-plains-driver-kansas-highway-patrol-escort/part-5-the-relief-driver-the-kansas-highway-patrol",
@@ -2596,7 +2596,7 @@
                         "colby-travel-plaza-2003": "colby-plaza-rescue-2003"
                     },
                     "part_count": 2,
-                    "word_count": 874,
+                    "word_count": 1000,
                     "reading_minutes": 4,
                     "image": "/raggiesoft-books/images/covers/og/luna-leo.jpg"
                 },
@@ -2604,15 +2604,15 @@
                     "id": "endure-pathfinder-to-kent-2003",
                     "crossroads_id": "colby-travel-plaza-2003",
                     "label": "Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington",
-                    "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, locking in the agonizing climb over the Rockies, Salt Lake City, Pasco, Kent, and Olivia's pre-dawn rescue across Puget Sound.",
+                    "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.",
                     "entry_part": "e012/c004/p005.md",
                     "entry_url": "/luna-leo/the-clarissa-nightmare/the-trip-proposal/part-5-mile-high",
                     "required_choices": {
                         "colby-travel-plaza-2003": "endure-pathfinder-to-kent-2003"
                     },
                     "part_count": 80,
-                    "word_count": 140238,
-                    "reading_minutes": 561,
+                    "word_count": 140660,
+                    "reading_minutes": 563,
                     "image": "/raggiesoft-books/images/scenes/luna-leo/e012-c005-p006-seatac-airside-sanctuary-2003.jpg"
                 }
             ]
