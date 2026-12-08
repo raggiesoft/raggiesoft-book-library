@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "21.9 MB",
-            "pdf": "21 MB",
-            "text_epub": "59 KB",
-            "text_pdf": "177 KB",
-            "package_7z": "50 KB",
-            "epub_bytes": 22962514,
-            "pdf_bytes": 21991682,
-            "text_epub_bytes": 60298,
-            "text_pdf_bytes": 181474,
-            "package_7z_bytes": 50779
+            "epub": "22.2 MB",
+            "pdf": "21.1 MB",
+            "text_epub": "68 KB",
+            "text_pdf": "203 KB",
+            "package_7z": "57 KB",
+            "epub_bytes": 23315806,
+            "pdf_bytes": 22173445,
+            "text_epub_bytes": 69477,
+            "text_pdf_bytes": 208291,
+            "package_7z_bytes": 58357
         },
-        "illustration_count": 16,
+        "illustration_count": 17,
         "word_stats": {
-            "story_word_count": 22926,
-            "lore_word_count": 27759,
-            "combined_word_count": 50685,
-            "story_page_count": 83,
-            "combined_page_count": 184,
-            "reading_hours": 1.5,
-            "reading_minutes": 92,
+            "story_word_count": 26720,
+            "lore_word_count": 27943,
+            "combined_word_count": 54663,
+            "story_page_count": 97,
+            "combined_page_count": 199,
+            "reading_hours": 1.8,
+            "reading_minutes": 107,
             "novel_equivalent": 0.3,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
             "era_count": 1,
-            "chapter_count": 8,
-            "part_count": 11,
-            "illustration_count": 16,
+            "chapter_count": 9,
+            "part_count": 12,
+            "illustration_count": 17,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -182,5 +182,17 @@
         "title": "The Drop-Off & The Victory",
         "theme": "raggiesoft-books",
         "filePath": "e001/c008/p001.md"
+    },
+    "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 9: Senior Honors Night \u2013 June 2\u20133, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|8"
+    },
+    "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-the-wire-eighty-two-t-shirts": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Fitting, The Wire & Eighty-Two T-Shirts",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c009/p001.md"
     }
 }
