@@ -539,7 +539,7 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
         <div class="ova-imprint-hero-inner">
             <div class="ova-cobrand-lockup" role="group" aria-label="RaggieSoft Book Reader App and Ocean View Archives Imprint">
                 <div class="ova-cobrand-item">
-                    <img src="/icons/icon-512.png?v=4"
+                    <img src="/icons/icon-512.png?v=20261207"
                          alt="RaggieSoft Book Reader App Icon"
                          class="ova-app-icon-hero">
                     <span class="ova-cobrand-caption">Book Reader App</span>
@@ -576,7 +576,7 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                         </div>
                         <div>
                             <span style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #f6d5a8; margin-bottom: 0.2rem;">
-                                <img src="/icons/icon-192.png?v=4" alt="" aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px;">
+                                <img src="/icons/icon-192.png?v=20261207" alt="" aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px;">
                                 <span>Welcome Back &bull; Active Reading Session</span>
                             </span>
                             <h2 id="rs-jump-series" style="font-size: 1.2rem; margin: 0 0 0.15rem 0; font-weight: 800; color: #ffffff;">Loading...</h2>
@@ -670,6 +670,90 @@ $homeTotalIllustrations = (int)($homeTotals['total_illustrations'] ?? 457);
                 <a href="/settings" class="ova-gateway-secondary-btn">
                     <i class="ph-fill ph-text-aa"></i> Reader Settings
                 </a>
+            </div>
+        </section>
+
+        <!--
+          COMPANION RAGGIESOFT EXPERIENCES SWITCHER
+          Lets readers switch in one tap from the Book Reader home screen to
+          The Listening Room (music.raggiesoft.com) or RaggieSoft Backstage (backstage.raggiesoft.com).
+        -->
+        <section style="margin-bottom: 2.25rem;" aria-labelledby="ova-companion-apps-heading">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.9rem;">
+                <h2 id="ova-companion-apps-heading" style="font-size: 1.25rem; font-weight: 800; color: var(--rs-heading); margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph-fill ph-compass" style="color: var(--rs-primary);"></i> Switch to Companion RaggieSoft Experiences
+                </h2>
+                <span style="font-size: 0.84rem; color: var(--rs-text-muted);">Music, sing-along lyrics &amp; behind-the-scenes bonus stories</span>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.15rem;">
+                <!-- Companion 1: The Listening Room -->
+                <article style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 16px; padding: 1.25rem 1.35rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+                    <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                        <img src="<?= htmlspecialchars($cdnBaseUrl) ?>/engine-room-records/images/pwa-icons/icon-192.png?v=20261207"
+                             alt="The Listening Room App Icon"
+                             width="64"
+                             height="64"
+                             loading="lazy"
+                             style="width: 64px; height: 64px; border-radius: 15px; object-fit: cover; flex-shrink: 0; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);">
+                        <div>
+                            <span style="display: block; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary); margin-bottom: 0.15rem;">
+                                Engine Room Records &bull; Music &amp; Lyrics
+                            </span>
+                            <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--rs-heading); margin: 0 0 0.3rem 0;">
+                                The Listening Room
+                            </h3>
+                            <p style="font-size: 0.88rem; line-height: 1.5; color: var(--rs-text); opacity: 0.9; margin: 0;">
+                                Stream or save offline Rock Operas, concept albums, radio blocks, and synchronized sing-along lyrics connected to these novels.
+                            </p>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center;">
+                        <a href="https://music.raggiesoft.com" class="ova-gateway-primary-btn" style="padding: 0.52rem 0.95rem; font-size: 0.86rem;">
+                            <i class="ph-fill ph-headphones"></i> Open The Listening Room
+                        </a>
+                        <a href="https://music.raggiesoft.com/radio" class="ova-gateway-secondary-btn" style="padding: 0.48rem 0.8rem; font-size: 0.82rem;">
+                            <i class="ph-fill ph-broadcast"></i> Radio
+                        </a>
+                        <a href="https://music.raggiesoft.com/playlists" class="ova-gateway-secondary-btn" style="padding: 0.48rem 0.8rem; font-size: 0.82rem;">
+                            <i class="ph-fill ph-playlist"></i> Story Playlists
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Companion 2: RaggieSoft Backstage -->
+                <article style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 16px; padding: 1.25rem 1.35rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+                    <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                        <img src="<?= htmlspecialchars($cdnBaseUrl) ?>/raggiesoft-backstage/images/pwa-icons/icon-192.png?v=20261207"
+                             alt="RaggieSoft Backstage App Icon"
+                             width="64"
+                             height="64"
+                             loading="lazy"
+                             style="width: 64px; height: 64px; border-radius: 15px; object-fit: cover; flex-shrink: 0; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);">
+                        <div>
+                            <span style="display: block; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary); margin-bottom: 0.15rem;">
+                                RaggieSoft Media &bull; Behind the Scenes
+                            </span>
+                            <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--rs-heading); margin: 0 0 0.3rem 0;">
+                                RaggieSoft Backstage
+                            </h3>
+                            <p style="font-size: 0.88rem; line-height: 1.5; color: var(--rs-text); opacity: 0.9; margin: 0;">
+                                Explore illustrated bonus scenes, character correspondence dossiers, campus guides, and multi-book Story Arc reading playlists.
+                            </p>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center;">
+                        <a href="https://backstage.raggiesoft.com" class="ova-gateway-primary-btn" style="padding: 0.52rem 0.95rem; font-size: 0.86rem;">
+                            <i class="ph-fill ph-film-slate"></i> Open Backstage
+                        </a>
+                        <a href="https://backstage.raggiesoft.com/arcs" class="ova-gateway-secondary-btn" style="padding: 0.48rem 0.8rem; font-size: 0.82rem;">
+                            <i class="ph-fill ph-path"></i> Story Arcs
+                        </a>
+                        <a href="https://backstage.raggiesoft.com/books/rachel" class="ova-gateway-secondary-btn" style="padding: 0.48rem 0.8rem; font-size: 0.82rem;">
+                            <i class="ph-fill ph-folder-open"></i> Bonus Dossiers
+                        </a>
+                    </div>
+                </article>
             </div>
         </section>
 

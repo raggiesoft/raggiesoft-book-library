@@ -136,8 +136,8 @@ def make_maskable_icon(img_rgba, size, safe_padding_ratio=0.10):
     canvas.paste(resized, (offset, offset), resized)
     return canvas
 
-# 1. Generate SVG Favicon (embeds a base64-encoded 128x128 PNG squircle inside `<svg>`)
-fav_png = make_rounded_squircle(app_icon, 128, radius_ratio=0.22, border_rgba=(227, 178, 124, 140))
+# 1. Generate SVG Favicon (embeds a base64-encoded 128x128 borderless PNG squircle inside `<svg>`)
+fav_png = make_rounded_squircle(app_icon, 128, radius_ratio=0.22, border_rgba=None)
 buf = io.BytesIO()
 fav_png.save(buf, format="PNG", optimize=True)
 b64_fav = base64.b64encode(buf.getvalue()).decode("ascii")
@@ -151,22 +151,26 @@ with open(os.path.join(cdn_pwa_dir, "icon.svg"), "w") as f:
     f.write(svg_favicon)
 
 # 2. Generate Multi-Resolution `favicon.ico` bundling 16x16, 32x32, and 48x48 frames in one `.ico` file
-ico_base = make_rounded_squircle(app_icon, 256, radius_ratio=0.22, border_rgba=(227, 178, 124, 160))
+ico_base = make_rounded_squircle(app_icon, 256, radius_ratio=0.22, border_rgba=None)
 ico_base.save(os.path.join(books_root, "favicon.ico"), format="ICO", sizes=[(16, 16), (32, 32), (48, 48)])
 ico_base.save(os.path.join(cdn_pwa_dir, "favicon.ico"), format="ICO", sizes=[(16, 16), (32, 32), (48, 48)])
 
-# 3. Generate iOS Home Screen Icon (`180x180` opaque RGB; iOS Safari applies Apple's hardware squircle mask automatically)
+# 3. Generate iOS & macOS Safari Dock Touch Icons (`180x180` & `512x512` full-bleed opaque RGB; OS applies hardware squircle mask)
 apple_180 = app_icon.resize((180, 180), Image.Resampling.LANCZOS).convert("RGB")
+apple_512 = app_icon.resize((512, 512), Image.Resampling.LANCZOS).convert("RGB")
 apple_180.save(os.path.join(cdn_pwa_dir, "apple-icon-180.png"), format="PNG", optimize=True)
+apple_512.save(os.path.join(cdn_pwa_dir, "apple-icon-512.png"), format="PNG", optimize=True)
 
-# 4. Generate Standard ("any") & Maskable ("maskable") Web App Manifest Icons (`192x192` & `512x512`)
-icon_192_any = make_rounded_squircle(app_icon, 192, radius_ratio=0.22, border_rgba=(227, 178, 124, 120))
-icon_512_any = make_rounded_squircle(app_icon, 512, radius_ratio=0.22, border_rgba=(227, 178, 124, 120))
+# 4. Generate Full-Bleed Standard ("any") & Maskable ("maskable") Web App Manifest Icons (`192`, `512`, `1024`)
+icon_192_any = app_icon.resize((192, 192), Image.Resampling.LANCZOS).convert("RGB")
+icon_512_any = app_icon.resize((512, 512), Image.Resampling.LANCZOS).convert("RGB")
+icon_1024_any = app_icon.resize((1024, 1024), Image.Resampling.LANCZOS).convert("RGB")
 icon_192_any.save(os.path.join(cdn_pwa_dir, "icon-192.png"), format="PNG", optimize=True)
 icon_512_any.save(os.path.join(cdn_pwa_dir, "icon-512.png"), format="PNG", optimize=True)
+icon_1024_any.save(os.path.join(cdn_pwa_dir, "icon-1024.png"), format="PNG", optimize=True)
 
-icon_192_mask = make_maskable_icon(app_icon, 192, safe_padding_ratio=0.10)
-icon_512_mask = make_maskable_icon(app_icon, 512, safe_padding_ratio=0.10)
+icon_192_mask = make_maskable_icon(app_icon, 192, safe_padding_ratio=0.09)
+icon_512_mask = make_maskable_icon(app_icon, 512, safe_padding_ratio=0.09)
 icon_192_mask.save(os.path.join(cdn_pwa_dir, "manifest-icon-192.maskable.png"), format="PNG", optimize=True)
 icon_512_mask.save(os.path.join(cdn_pwa_dir, "manifest-icon-512.maskable.png"), format="PNG", optimize=True)
 
@@ -304,9 +308,11 @@ EOF
 mkdir -p icons
 cp "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/icon-192.png" \
    "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/icon-512.png" \
+   "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/icon-1024.png" \
    "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/manifest-icon-192.maskable.png" \
    "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/manifest-icon-512.maskable.png" \
    "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/apple-icon-180.png" \
+   "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/apple-icon-512.png" \
    "../../../raggiesoft-assets/raggiesoft-books/images/pwa-icons/icon.svg" \
    icons/
 

@@ -21,7 +21,7 @@
             "pdf_bytes": 1761421,
             "text_epub_bytes": 20034,
             "text_pdf_bytes": 50272,
-            "package_7z_bytes": 12206
+            "package_7z_bytes": 12204
         },
         "illustration_count": 16,
         "word_stats": {
@@ -59,7 +59,7 @@
                 "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
                 "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
                 "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
-                "required_choices": [],
+                "required_choices": {},
                 "options": [
                     {
                         "id": "united-states-edition-beanie",
@@ -141,7 +141,7 @@
             "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
             "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
             "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "united-states-edition-beanie",
