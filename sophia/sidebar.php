@@ -422,7 +422,7 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
 </style>
 
 <!-- Mobile Backdrop: Semi-transparent overlay toggled by `reader.js` when the off-canvas sidebar opens on phones/tablets -->
-<div id="reader-sidebar-backdrop" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 999; backdrop-filter: blur(2px);"></div>
+<div id="reader-sidebar-backdrop" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1110; backdrop-filter: blur(2px);"></div>
 
 <?php
 // Pre-compute ordered active-route URLs from `$sbFilteredKeys` (`sidebar.php` Step 4)
