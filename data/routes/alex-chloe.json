@@ -21,7 +21,7 @@
             "pdf_bytes": 47778316,
             "text_epub_bytes": 839015,
             "text_pdf_bytes": 2147461,
-            "package_7z_bytes": 569780
+            "package_7z_bytes": 569772
         },
         "illustration_count": 62,
         "word_stats": {
@@ -1488,7 +1488,7 @@
                 "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
                 "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
                 "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "chloe-stays-at-cchr-together",
@@ -1703,7 +1703,7 @@
                 "kicker": "Story Crossroads \u2022 Sunday, February 28, 2010, 5:15 PM EST \u2014 La Taverne des Voyageurs, Montr\u00e9al",
                 "title": "Sudden-Death Overtime With the Whole Tavern Watching: Who Scores the Golden Goal?",
                 "prompt": "With the championship tied 2\u20132 after a frantic final-minute American goal, Chlo\u00e9, Alex, and Megan have just shaken on a public contract in front of a hundred roaring Montr\u00e9alais: whoever loses overtime wears the winner's colors head-to-toe for the rest of the trip\u2014through Stanstead, the Canadian bank, and U.S. Customs Preclearance at Montr\u00e9al-Trudeau Airport.",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "canada-golden-goal-mainline",
@@ -1744,7 +1744,7 @@
                 "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
                 "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
                 "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the three founders wield their hard-won leverage?",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "pinnacle-reform-mandate",
@@ -1785,7 +1785,7 @@
                 "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
                 "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
                 "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9 and Megan by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the three musketeers shape their sanctuary?",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "memphremagog-homestead-mainline",
@@ -2301,7 +2301,7 @@
             "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
             "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
             "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "chloe-stays-at-cchr-together",
@@ -3668,7 +3668,7 @@
             "kicker": "Story Crossroads \u2022 Sunday, February 28, 2010, 5:15 PM EST \u2014 La Taverne des Voyageurs, Montr\u00e9al",
             "title": "Sudden-Death Overtime With the Whole Tavern Watching: Who Scores the Golden Goal?",
             "prompt": "With the championship tied 2\u20132 after a frantic final-minute American goal, Chlo\u00e9, Alex, and Megan have just shaken on a public contract in front of a hundred roaring Montr\u00e9alais: whoever loses overtime wears the winner's colors head-to-toe for the rest of the trip\u2014through Stanstead, the Canadian bank, and U.S. Customs Preclearance at Montr\u00e9al-Trudeau Airport.",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "canada-golden-goal-mainline",
@@ -4236,7 +4236,7 @@
             "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
             "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the three founders wield their hard-won leverage?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "pinnacle-reform-mandate",
@@ -4352,7 +4352,7 @@
             "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
             "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
             "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9 and Megan by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the three musketeers shape their sanctuary?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "memphremagog-homestead-mainline",

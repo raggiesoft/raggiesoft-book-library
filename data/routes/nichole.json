@@ -21,7 +21,7 @@
             "pdf_bytes": 22569713,
             "text_epub_bytes": 532196,
             "text_pdf_bytes": 1417998,
-            "package_7z_bytes": 377107
+            "package_7z_bytes": 377102
         },
         "illustration_count": 44,
         "word_stats": {
@@ -59,7 +59,7 @@
                 "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
                 "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
                 "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "shenandoah-farm-and-svu",
@@ -244,7 +244,7 @@
                 "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
                 "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
                 "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
-                "required_choices": {},
+                "required_choices": [],
                 "options": [
                     {
                         "id": "launch-cornerstone-voice-app",
@@ -656,7 +656,7 @@
             "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
             "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
             "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "shenandoah-farm-and-svu",
@@ -1858,7 +1858,7 @@
             "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
             "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
             "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "launch-cornerstone-voice-app",

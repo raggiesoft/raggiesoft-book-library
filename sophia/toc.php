@@ -143,8 +143,8 @@ $renderTocEraCards = static function (array $erasSubset, bool $openFirstEraAndCh
                             // Smart single-part chapter collapse: render directly as a 1-click row
                             $singlePart = $partList[0];
                             $singleHref = $fileToUrl[$singlePart['file_path']] ?? ($singlePart['url'] ?? $singlePart['file_path']);
-                            $rawChapTitle = (string)($chap['chap_title'] ?? '');
-                            $rawPartTitle = (string)($singlePart['part_title'] ?? '');
+                            $rawChapTitle = html_entity_decode((string)($chap['chap_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                            $rawPartTitle = html_entity_decode((string)($singlePart['part_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
                             $cleanPartSub = trim((string)preg_replace('/^Part\s+\d+\s*:\s*/i', '', $rawPartTitle));
                             $showPartSub = ($cleanPartSub !== '' && stripos($rawChapTitle, $cleanPartSub) === false && strcasecmp($cleanPartSub, 'Untitled Chapter') !== 0 && !preg_match('/^Part\s+\d+$/i', $cleanPartSub));
                             $singleHasImage = !empty($singlePart['image']) || !empty($singlePart['images']);
@@ -184,7 +184,7 @@ $renderTocEraCards = static function (array $erasSubset, bool $openFirstEraAndCh
                             <summary style="cursor: pointer; list-style: none; font-size: 1.2rem; font-weight: 600; padding: 0.5rem 0; border-bottom: 1px dashed var(--rs-border); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
                                 <span style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
                                     <i class="ph ph-folder" aria-hidden="true"></i>
-                                    <span><?php echo htmlspecialchars($chap['chap_title']); ?></span>
+                                    <span><?php echo htmlspecialchars(html_entity_decode((string)($chap['chap_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8')); ?></span>
                                     <?php if ($chapIllusCount > 0): ?>
                                         <span title="<?php echo $chapIllusCount; ?> Illustrated <?php echo $chapIllusCount === 1 ? 'Scene' : 'Scenes'; ?>" style="font-size: 0.74rem; font-weight: 600; padding: 0.12rem 0.45rem; border-radius: 999px; background: rgba(227, 178, 124, 0.16); color: var(--rs-primary); display: inline-flex; align-items: center; gap: 0.25rem;">
                                             <i class="ph ph-image" aria-hidden="true"></i>
@@ -202,7 +202,7 @@ $renderTocEraCards = static function (array $erasSubset, bool $openFirstEraAndCh
                                 <?php if ($chapOverviewHref !== ''): ?>
                                     <li>
                                         <a href="<?php echo htmlspecialchars($chapOverviewHref); ?>" style="font-size: 0.82rem; font-weight: 700; color: var(--rs-text-muted); text-decoration: underline; text-underline-offset: 3px;">
-                                            Chapter Overview: <?php echo htmlspecialchars($chap['chap_title']); ?> &rarr;
+                                            Chapter Overview: <?php echo htmlspecialchars(html_entity_decode((string)($chap['chap_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8')); ?> &rarr;
                                         </a>
                                     </li>
                                 <?php endif; ?>

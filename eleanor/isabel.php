@@ -99,6 +99,14 @@ if ($requestUri !== '/' && str_ends_with($requestUri, '/')) {
     exit;
 }
 
+// 2B-2. Redirect any legacy `/luna-leo/the-delores-nightmare...` bookmark to `/luna-leo/the-clarissa-nightmare...`
+//       so every pre-rename link resolves seamlessly in one permanent HTTP 301 hop!
+if (str_starts_with($requestUri, '/luna-leo/the-delores-nightmare')) {
+    $requestUriRenamed = '/luna-leo/the-clarissa-nightmare' . substr($requestUri, strlen('/luna-leo/the-delores-nightmare'));
+    header('Location: ' . $requestUriRenamed, true, 301);
+    exit;
+}
+
 // 2C. Canonicalize friendly or legacy platform aliases to their single official URL.
 //     Notice PHP's associative array syntax `['key' => 'value']`—this works just like
 //     a JavaScript `const platformAliasRedirects = { '/catalog': '/library', ... }` lookup map!
@@ -150,9 +158,15 @@ $legacyPartRedirects = [
     '/katie/seventeen-senior-year-greenway-court/greenway-court-apartment-a6-the-square-closet-sanctuary/part-3-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road'
         => '/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/brenda-in-the-back-alley-the-square-closet-sanctuary-hurricane-isabel/part-2-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road',
 
-    // Luna & Leo (Era 12, Chapter 3, Part 2): Split into Parts 2 & 3 right after the Kaleidoscope Sun flute signal
-    '/luna-leo/the-delores-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-a-forceful-kiss-leftovers-bus-schedules-and-locked-doors'
-        => '/luna-leo/the-delores-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal',
+    // Luna & Leo (Era 12, Chapter 3): Legacy 3-part Sibling Weekend routes redirected to the 5-part Story Crossroads layout
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-a-forceful-kiss-leftovers-bus-schedules-and-locked-doors'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-invite-luna-s-guardianship-fury',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-a-forceful-kiss-locked-doors-tuesday-morning-departure',
 
     // Katie & Nathaniel (Era 10, Chapter 3, Part 2): Stripped street number from Victoria Boulevard
     '/katie/across-the-rotunda-the-senate-of-virginia/the-accessibility-project-riding-every-bus-across-the-commonwealth-for-the-united-states-senate/part-2-the-jammed-ramp-at-3400-victoria-boulevard-shoreline-transit-across-the-bay-wearing-the-nfa-s-f-grade-in-fairfax'
@@ -509,6 +523,11 @@ foreach ($waystationPrefixRedirects as $oldPfx => $newPfx) {
         header('Location: ' . $newPfx . substr($normalizedRequestUri, strlen($oldPfx)), true, 301);
         exit;
     }
+}
+// Permanently redirect legacy `/crimson-node/...-ndash-...` chapter/part slugs (generated before `&ndash;` entities were decoded to UTF-8 `–`)
+if (str_starts_with($normalizedRequestUri, '/crimson-node/') && str_contains($normalizedRequestUri, '-ndash-')) {
+    header('Location: ' . str_replace('-ndash-', '-', $normalizedRequestUri), true, 301);
+    exit;
 }
 
 // =============================================================================
@@ -1233,7 +1252,11 @@ if ($isNotFound) {
             $eraObj = $toc_manifest['eras'][$eraIdx] ?? null;
         }
         $chapObj = $eraObj['chapters'][$chapIdx] ?? null;
-        $chapTitle = !empty($chapObj['chap_title']) ? trim((string)$chapObj['chap_title']) : trim((string)($pageConfig['title'] ?? 'Chapter'));
+        $chapTitle = html_entity_decode(
+            !empty($chapObj['chap_title']) ? trim((string)$chapObj['chap_title']) : trim((string)($pageConfig['title'] ?? 'Chapter')),
+            ENT_QUOTES | ENT_HTML5,
+            'UTF-8'
+        );
         $chapParts = is_array($chapObj['parts'] ?? null) ? $chapObj['parts'] : [];
         $firstChapPart = $chapParts[0] ?? null;
         $chapBaseDesc = "Read {$chapTitle} (" . count($chapParts) . ' ' . (count($chapParts) === 1 ? 'part' : 'parts') . ") in {$seriesTitle}: " . ($firstChapPart['excerpt'] ?? $seriesShortDesc);
@@ -1267,8 +1290,8 @@ if ($isNotFound) {
                 foreach (($cItem['parts'] ?? []) as $pItem) {
                     if (($pItem['file_path'] ?? '') === $actualFilePath) {
                         $matchedTocPart = $pItem;
-                        $matchedEraTitle = (string)($eItem['era_title'] ?? '');
-                        $matchedChapTitle = (string)($cItem['chap_title'] ?? '');
+                        $matchedEraTitle = html_entity_decode((string)($eItem['era_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                        $matchedChapTitle = html_entity_decode((string)($cItem['chap_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
                         break 3;
                     }
                 }

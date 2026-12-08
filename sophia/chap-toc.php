@@ -71,13 +71,14 @@ if (!$chap) {
     <!-- CHAPTER HEADER: Parent Era Eyebrow Link + Chapter Title -->
     <div style="margin-bottom: 2rem; border-bottom: 2px solid var(--rs-border); padding-bottom: 1rem;">
         <div style="font-size: 0.9rem; color: var(--rs-text-muted); margin-bottom: 0.5rem;">
+            <?php $decodedEraTitle = html_entity_decode((string)($era['era_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8'); ?>
             <?php if ($parentEraHref !== ''): ?>
-                <a href="<?php echo htmlspecialchars($parentEraHref); ?>" style="color: var(--rs-text-muted); text-decoration: underline; text-underline-offset: 3px;"><?php echo htmlspecialchars($era['era_title']); ?></a>
+                <a href="<?php echo htmlspecialchars($parentEraHref); ?>" style="color: var(--rs-text-muted); text-decoration: underline; text-underline-offset: 3px;"><?php echo htmlspecialchars($decodedEraTitle); ?></a>
             <?php else: ?>
-                <?php echo htmlspecialchars($era['era_title']); ?>
+                <?php echo htmlspecialchars($decodedEraTitle); ?>
             <?php endif; ?>
         </div>
-        <h1 style="margin: 0; color: var(--rs-primary);"><?php echo htmlspecialchars($chap['chap_title']); ?></h1>
+        <h1 style="margin: 0; color: var(--rs-primary);"><?php echo htmlspecialchars(html_entity_decode((string)($chap['chap_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8')); ?></h1>
     </div>
 
     <!-- CHAPTER PARTS LIST CARD -->

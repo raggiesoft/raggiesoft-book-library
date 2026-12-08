@@ -1071,6 +1071,13 @@ if ($specialPageType === 'era_toc') {
     }
 }
 
+// Normalize any HTML named entities (such as `&ndash;` or `&mdash;`) into clean UTF-8 characters
+// before JSON-LD serialization or `htmlspecialchars(...)` breadcrumb/eyebrow rendering.
+$seriesTitle = html_entity_decode($seriesTitle, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+$eraTitle = html_entity_decode($eraTitle, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+$chapTitle = html_entity_decode($chapTitle, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+$title = html_entity_decode((string)$title, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+
 $rawReqPath = parse_url($_SERVER['REQUEST_URI'] ?? ('/' . $seriesSlug), PHP_URL_PATH);
 $cleanReqPath = (is_string($rawReqPath) && $rawReqPath !== '' && $rawReqPath !== '/') ? rtrim($rawReqPath, '/') : ('/' . $seriesSlug);
 $oliverCanonicalUrl = 'https://books.raggiesoft.com' . $cleanReqPath;
@@ -2253,13 +2260,32 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                                         <i class="ph ph-headphones" style="font-size: 1.2rem;" aria-hidden="true"></i>
                                     </a>
                                 </div>
-
-                                <!-- Live Time-Synced Song Lyric Line (`aria-live="polite"` updates smoothly as the song plays) -->
-                                <div id="narrative-audio-live-lyric" class="rs-live-lyric-bar" aria-live="polite" style="display: none;">
-                                    <i class="ph-fill ph-music-notes-simple" aria-hidden="true"></i>
-                                    <span id="narrative-audio-live-lyric-text"></span>
-                                </div>
                             </div>
+                        </div>
+
+                        <!--
+                          3-LINE SING-ALONG LYRIC TELEPROMPTER (`#narrative-audio-live-lyric`):
+                          Shows (1) previous line, (2) current line being sung, and (3) upcoming line
+                          in a fixed-height full-width strip so readers learning the lyrics can see the
+                          next cue ahead of the beat—with zero multi-column reflow jitter in Book Pages mode!
+                          Tapping the previous or upcoming line jumps playback straight to that vocal phrase.
+                        -->
+                        <div id="narrative-audio-live-lyric" class="rs-live-lyric-bar" role="region" aria-label="Sing-along synchronized lyrics" style="<?php echo !empty($vttUrl) ? '' : 'display: none;'; ?>">
+                            <div class="rs-live-lyric-lines">
+                                <button type="button" id="narrative-audio-lyric-prev" class="rs-lyric-line-btn rs-lyric-row-prev" disabled aria-label="Previous lyric line">
+                                    <span class="rs-lyric-row-placeholder">&mdash;</span>
+                                </button>
+                                <div id="narrative-audio-lyric-curr-wrap" class="rs-lyric-row-curr is-instrumental" aria-live="polite">
+                                    <i class="ph-fill ph-music-notes-simple" aria-hidden="true"></i>
+                                    <span id="narrative-audio-live-lyric-text"><?php echo !empty($vttUrl) ? 'Sing-along lyrics ready — press Play to follow along' : ''; ?></span>
+                                </div>
+                                <button type="button" id="narrative-audio-lyric-next" class="rs-lyric-line-btn rs-lyric-row-next" disabled aria-label="Upcoming lyric line">
+                                    <span class="rs-lyric-row-placeholder">&mdash;</span>
+                                </button>
+                            </div>
+                            <button type="button" id="narrative-audio-lyric-mode-btn" class="rs-lyric-mode-toggle" title="Switch between 3-line sing-along view and compact 1-line view" aria-label="Switch between 3-line sing-along view and compact 1-line view">
+                                3-Line
+                            </button>
                         </div>
 
                         <?php if ($queueCount > 1): ?>
