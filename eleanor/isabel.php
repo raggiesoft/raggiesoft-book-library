@@ -158,15 +158,25 @@ $legacyPartRedirects = [
     '/katie/seventeen-senior-year-greenway-court/greenway-court-apartment-a6-the-square-closet-sanctuary/part-3-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road'
         => '/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/brenda-in-the-back-alley-the-square-closet-sanctuary-hurricane-isabel/part-2-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road',
 
-    // Luna & Leo (Era 12, Chapter 3): Legacy 3-part Sibling Weekend routes redirected to the 5-part Story Crossroads layout
+    // Luna & Leo (Era 11 & Era 12): Legacy routes redirected to expanded Story Crossroads titles
+    '/luna-leo/the-end-of-the-line/a-grieving-departure/part-3-the-long-night-begins-the-feast-of-homecoming'
+        => '/luna-leo/the-end-of-the-line/a-grieving-departure/part-3-the-long-night-begins-a-sanity-of-a-sponge-bath',
+    '/luna-leo/the-end-of-the-line/the-return-home/the-shadow-on-the-platform'
+        => '/luna-leo/the-end-of-the-line/the-return-home/the-shadow-on-the-platform-luna-moves-into-leo-s-room',
+    '/luna-leo/the-clarissa-nightmare/the-tutor/part-2-a-sleepless-resolve-a-fragile-normalcy'
+        => '/luna-leo/the-clarissa-nightmare/the-tutor/part-2-a-sleepless-resolve-a-fragile-normalcy-the-forgotten-badge',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-a-forceful-kiss-leftovers-bus-schedules-and-locked-doors'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict'
         => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-invite-luna-s-guardianship-fury',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-a-forceful-kiss-locked-doors-tuesday-morning-departure',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-a-forceful-kiss-locked-doors-tuesday-morning-departure'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure',
 
     // Katie & Nathaniel (Era 10, Chapter 3, Part 2): Stripped street number from Victoria Boulevard
     '/katie/across-the-rotunda-the-senate-of-virginia/the-accessibility-project-riding-every-bus-across-the-commonwealth-for-the-united-states-senate/part-2-the-jammed-ramp-at-3400-victoria-boulevard-shoreline-transit-across-the-bay-wearing-the-nfa-s-f-grade-in-fairfax'
