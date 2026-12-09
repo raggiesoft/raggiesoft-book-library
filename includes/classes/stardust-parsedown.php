@@ -24,6 +24,8 @@
  *     - Foreign language hover/screen-reader spans (`<lang="es" trans="...">`)
  *     - Accessible dialogue tags for AAC tablets (`<aac>`), Sign Language
  *       (`<asl>`, `<sgn>`), text messages (`<sms>`), and PA speakers (`<pa>`)
+ *     - Screen-reader-friendly capitals: shouting (`<shout>`) and sign/screen
+ *       text (`<caps>`), written in normal case and turned into CAPITALS by CSS
  *     - Authentic amber LED bus destination matrix signs (`<led>913 | ...</led>`)
  *     - Zoë Wren Brooks's C#/.NET cognitive kernel logs (`ZOË.Systems.Logs.*`)
  *
@@ -541,8 +543,11 @@ class StardustParsedown extends Parsedown {
             $langCode = htmlspecialchars($matches[1]);
             $translated = htmlspecialchars($matches[2]);
             $original = $matches[3];
+            // `data-original` is plain text that `reader.js` may show on its own, so we strip any
+            // `<shout>` / `<caps>` wrappers out of THAT copy only (the visible text keeps them).
+            $originalPlain = preg_replace('/<\/?(?:shout|caps)>/i', '', $original);
             
-            return '<span class="foreign-language" lang="' . $langCode . '" data-original="' . htmlspecialchars($original) . '" data-translation="' . $translated . '">' . $original . '</span>';
+            return '<span class="foreign-language" lang="' . $langCode . '" data-original="' . htmlspecialchars($originalPlain) . '" data-translation="' . $translated . '">' . $original . '</span>';
         }, $text);
         
         // 5. Multimodal & Accessible Dialogue Semantic Tags (`<aac>`, `<asl>`, `<sgn>`, `<sms>`, `<pa>`):
@@ -556,6 +561,20 @@ class StardustParsedown extends Parsedown {
         $text = preg_replace('/<sgn>(.*?)<\/sgn>/is', '<span class="visually-hidden">Signed: </span><em class="generic-sign">$1</em>', $text);
         $text = preg_replace('/<sms>(.*?)<\/sms>/is', '<span class="visually-hidden">Text Message: </span><em class="sms-message">$1</em>', $text);
         $text = preg_replace('/<pa>(.*?)<\/pa>/is', '<span class="visually-hidden">Public Address System: </span><em class="pa-announcement">$1</em>', $text);
+
+        // 5b. Screen-Reader-Friendly Capitals (`<shout>` & `<caps>`):
+        //    WHY: Text typed in ALL CAPS is hard to read, and screen readers sometimes spell
+        //    capitalized words out letter by letter ("N-O S-T-O-P") or read them as acronyms.
+        //    So authors write the words in normal sentence case, and CSS (`text-transform:
+        //    uppercase` in `03-typography.css`, just like Bootstrap's `.text-uppercase`)
+        //    draws them as CAPITALS on screen. Screen readers still read the normal words.
+        //      - `<shout>No! Stop!</shout>` -> `<span class="text-shout">` (capitals + bold: yelling)
+        //      - `<caps>Push to open</caps>` -> `<span class="text-caps">` (capitals only: signs,
+        //        screens, and system alerts)
+        //    This runs AFTER step 5, so the tags work nested inside `<aac>`, `<asl>`, `<sms>`, etc.
+        //    No hidden screen-reader label is added: the shouting is already clear from the words.
+        $text = preg_replace('/<shout>(.*?)<\/shout>/is', '<span class="text-shout">$1</span>', $text);
+        $text = preg_replace('/<caps>(.*?)<\/caps>/is', '<span class="text-caps">$1</span>', $text);
 
         // 6. Transit Destination LED Matrix Signs (`<led>...</led>` & `<led route="..." .../>`):
         //    Supports single-line headers (`<led>112 NNTC</led>`), two-line stacked headers
