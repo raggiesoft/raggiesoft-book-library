@@ -129,14 +129,14 @@ if (!function_exists('renderOliverNotFoundCard')) {
         ?>
         <main id="stardust-reading-pane" tabindex="-1" style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
             <div class="book-page reader-page" style="max-width: 800px; margin: 0 auto; padding-top: max(2rem, calc(env(safe-area-inset-top, 0px) + 1rem));">
-                <div class="reader-nav" style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rs-border);">
-                    <div style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1;">
+                <div class="reader-nav">
+                    <div class="reader-nav-breadcrumbs" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1;">
                         <a href="/library" style="text-decoration: none; color: var(--rs-primary);">Library</a>
                         <?php if ($hasValidBook): ?>
                             &raquo; <a href="/<?php echo $safeSlug; ?>" style="text-decoration: none; color: var(--rs-primary); font-weight: 600;"><?php echo $safeBookTitle; ?></a>
                         <?php endif; ?>
                     </div>
-                    <div style="flex-shrink: 0;">
+                    <div class="reader-nav-actions">
                         <button id="stardust-sidebar-toggle" class="rs-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; white-space: nowrap;">
                             <i class="ph ph-list" aria-hidden="true"></i> Menu
                         </button>
@@ -1337,8 +1337,8 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
       style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
     <div class="book-page reader-page">
         <!-- Hierarchical Breadcrumbs, Desktop Sidebar Collapse Toggle (`[`), Line Focus Strip (`L`), & Controls Card (`?`) -->
-        <div class="reader-nav" style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;">
-            <div style="display: flex; align-items: center; gap: 0.55rem; min-width: 0; flex: 1;">
+        <div class="reader-nav">
+            <div class="reader-nav-breadcrumbs">
                 <button type="button"
                         id="rs-desktop-sidebar-toggle"
                         class="rs-btn rs-desktop-sidebar-btn"
@@ -1349,7 +1349,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                         style="padding: 0.42rem 0.62rem; font-size: 0.84rem; flex-shrink: 0;">
                     <i class="ph ph-sidebar-simple" aria-hidden="true"></i>
                 </button>
-                <nav aria-label="Breadcrumb" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1; line-height: 1.45;">
+                <nav aria-label="Breadcrumb" class="reader-breadcrumb-trail" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1; line-height: 1.45;">
                 <a href="/library" style="text-decoration: none; color: var(--rs-primary);">Library</a>
                 <?php if ($specialPageType === 'landing'): ?>
                     <span aria-hidden="true">&raquo;</span> <strong aria-current="page" style="color: var(--rs-text); font-weight: 600;"><?php echo htmlspecialchars($seriesTitle); ?></strong>
@@ -1379,7 +1379,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                 <?php endif; ?>
                 </nav>
             </div>
-            <div style="display: flex; gap: 0.45rem; flex-shrink: 0; align-items: center;">
+            <div class="reader-nav-actions">
                 <?php if (!$specialPageType): ?>
                 <button type="button" id="rs-nav-line-focus-toggle" class="rs-btn" data-rs-toggle-line-focus="true" aria-pressed="false" title="Toggle Guided Line Focus Strip (L)" style="padding: 0.45rem 0.68rem; font-size: 0.82rem; white-space: nowrap;">
                     <i class="ph ph-arrows-in-line-vertical" aria-hidden="true"></i>
