@@ -16,12 +16,12 @@
             "pdf": "3.7 KB",
             "text_epub": "5.3 KB",
             "text_pdf": "3.7 KB",
-            "package_7z": "2.1 KB",
+            "package_7z": "3.3 KB",
             "epub_bytes": 5454,
             "pdf_bytes": 3838,
             "text_epub_bytes": 5457,
             "text_pdf_bytes": 3838,
-            "package_7z_bytes": 2188
+            "package_7z_bytes": 3358
         },
         "illustration_count": 0,
         "word_stats": {
@@ -37,7 +37,7 @@
             "scale_badge": "Lore & Outline",
             "benchmark_note": "In-development series outline & canonical lore treatment",
             "era_count": 5,
-            "chapter_count": 0,
+            "chapter_count": 20,
             "part_count": 0,
             "illustration_count": 0,
             "story_arc_count": 0
@@ -69,11 +69,53 @@
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
+    "/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clip Four and Clip Seven",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Easy A",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|1"
+    },
     "/pieralta/episode-2-the-ninety-six-euro-scam": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Episode 2: The Ninety-Six-Euro Scam",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|1"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Shred Sunday Stack",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|0"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Two Columns on WritePad",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|1"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clip Seven",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|2"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Jointly and Severally",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|3"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Two Queens of Last-Chance Mercy",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|4"
     },
     "/pieralta/episode-3-sixty-days-to-pieralta": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -81,16 +123,94 @@
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|2"
     },
+    "/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Zero Turnstiles",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|0"
+    },
+    "/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Shaft Behind the Buttery",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|1"
+    },
+    "/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Hail Off a Tin Porch Roof in Sherbrooke",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|2"
+    },
+    "/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Roll of Succession and the Forty-Two Chests",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|3"
+    },
+    "/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Bernard's Final Stage",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|4"
+    },
     "/pieralta/episode-4-the-living-fortress": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Episode 4: The Living Fortress",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|3"
     },
+    "/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Limestone, Slate, and Two Queen Beds",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|0"
+    },
+    "/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Thirty-Nine Minutes Door to Door",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|1"
+    },
+    "/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Maintenance Monday Above Checkpoint Delta",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|2"
+    },
+    "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "La Galaria del Tes\u00f2r and Torchlight in the Bailey",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|3"
+    },
     "/pieralta/episode-5-the-sanctuary-count": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Episode 5: The Sanctuary Count",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|4"
+    },
+    "/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Golden Star Protocol",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|4|0"
+    },
+    "/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Platform One Preclearance Into Bohemia",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|4|1"
+    },
+    "/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Bug List for Pendragon Interactive",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|4|2"
+    },
+    "/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "L'Anatomia de la Tirania",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|4|3"
     }
 }
