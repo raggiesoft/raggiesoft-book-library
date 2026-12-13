@@ -1586,6 +1586,60 @@ if ($hasValidBookSeries && !empty($pageConfig['filePath'])) {
 $metaDescription = $ogDescription;
 
 // =============================================================================
+// STEP 9B: RESOLVE EXACT OPENGRAPH IMAGE DIMENSIONS & MIME TYPE FOR FACEBOOK
+// =============================================================================
+// Why declare `og:image:width`, `og:image:height`, `og:image:type`, and
+// `og:image:secure_url` explicitly inside `<head>`?
+//   According to Meta / Facebook's Sharing Crawler documentation (`facebookexternalhit`),
+//   the very first time a brand-new URL is pasted into a Facebook Group or post,
+//   Facebook refuses to block the composer box waiting for an asynchronous image
+//   download unless the exact pixel `width` and `height` are already declared in
+//   `<meta property="og:image:width">` and `<meta property="og:image:height">`!
+//
+//   PHP's built-in `getimagesize()` inspects only the tiny binary header at the
+//   very start of a local `.jpg`, `.png`, or `.webp` file on disk (taking < 0.1 ms
+//   without decoding pixels into RAM) to give us exact dimensions like `1200x675`
+//   for `waystation.jpg` or `1200x630` for `stardust-engine.jpg`.
+$ogImageWidth  = 1200;
+$ogImageHeight = 630;
+$cleanOgPathForMime = strtolower((string)parse_url($ogImage, PHP_URL_PATH));
+if (str_ends_with($cleanOgPathForMime, '.png')) {
+    $ogImageType = 'image/png';
+} elseif (str_ends_with($cleanOgPathForMime, '.webp')) {
+    $ogImageType = 'image/webp';
+} elseif (str_ends_with($cleanOgPathForMime, '.gif')) {
+    $ogImageType = 'image/gif';
+} elseif (str_ends_with($cleanOgPathForMime, '.svg')) {
+    $ogImageType = 'image/svg+xml';
+} else {
+    $ogImageType = 'image/jpeg';
+}
+
+if (!empty($ogImage)) {
+    // Strip any cache-busting query string (`?v=...`) before mapping the URL to a local file on disk.
+    $ogUrlNoQuery = (string)preg_replace('/[?#].*$/', '', $ogImage);
+    $candidateLocalOgFile = '';
+    if (str_starts_with($ogUrlNoQuery, $cdnBaseUrl . '/')) {
+        $relOgAsset = ltrim(substr($ogUrlNoQuery, strlen($cdnBaseUrl)), '/');
+        $candidateLocalOgFile = $localServerRoot . '/raggiesoft-assets/' . $relOgAsset;
+    } elseif (str_starts_with($ogUrlNoQuery, 'https://books.raggiesoft.com/')) {
+        $relLocalBookAsset = ltrim(substr($ogUrlNoQuery, strlen('https://books.raggiesoft.com')), '/');
+        $candidateLocalOgFile = $basePath . '/' . $relLocalBookAsset;
+    }
+
+    if ($candidateLocalOgFile !== '' && is_file($candidateLocalOgFile)) {
+        $imgSizeInfo = @getimagesize($candidateLocalOgFile);
+        if (is_array($imgSizeInfo) && !empty($imgSizeInfo[0]) && !empty($imgSizeInfo[1])) {
+            $ogImageWidth  = (int)$imgSizeInfo[0];
+            $ogImageHeight = (int)$imgSizeInfo[1];
+            if (!empty($imgSizeInfo['mime']) && is_string($imgSizeInfo['mime'])) {
+                $ogImageType = $imgSizeInfo['mime'];
+            }
+        }
+    }
+}
+
+// =============================================================================
 // STEP 10: ASSEMBLE & RENDER THE HTML DOCUMENT (HEADER -> VIEW -> FOOTER)
 // =============================================================================
 // Show the Co-Branded Top Application Header Bar (`app-header.php`) on all platform

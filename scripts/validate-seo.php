@@ -348,6 +348,7 @@ $representativeRoutes = array_values(array_filter([
     '/library',
     '/stats',
     '/illustrations',
+    '/waystation',
     '/fractured-prisms',
     '/stardust-engine',
     '/katie',
@@ -416,6 +417,26 @@ foreach ($representativeRoutes as $uri) {
     } else {
         assertSeo(false, "Missing og:title on '{$uri}'");
     }
+    assertSeo(
+        (bool)preg_match('/<meta\s+property="og:logo"\s+content="https:\/\/[^"]+"/i', $html),
+        "Missing HTTPS og:logo on '{$uri}'"
+    );
+    assertSeo(
+        (bool)preg_match('/<meta\s+property="og:image:secure_url"\s+content="https:\/\/[^"]+"/i', $html),
+        "Missing HTTPS og:image:secure_url on '{$uri}'"
+    );
+    assertSeo(
+        (bool)preg_match('/<meta\s+property="og:image:type"\s+content="image\/[a-z0-9.+-]+"/i', $html),
+        "Missing valid og:image:type on '{$uri}'"
+    );
+    assertSeo(
+        (bool)preg_match('/<meta\s+property="og:image:width"\s+content="[1-9][0-9]*"/i', $html),
+        "Missing positive integer og:image:width on '{$uri}'"
+    );
+    assertSeo(
+        (bool)preg_match('/<meta\s+property="og:image:height"\s+content="[1-9][0-9]*"/i', $html),
+        "Missing positive integer og:image:height on '{$uri}'"
+    );
     assertSeo(
         (bool)preg_match('/<meta\s+property="og:image:alt"\s+content="[^"]+"/i', $html),
         "Missing non-empty og:image:alt on '{$uri}'"

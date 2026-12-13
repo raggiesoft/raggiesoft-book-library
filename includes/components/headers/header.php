@@ -291,7 +291,17 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <?php endif; ?>
     
     <?php if (!empty($ogImage)): ?>
+    <!--
+      Complete OpenGraph Image Block (`og:image`, `secure_url`, `type`, `width`, `height`, `alt`):
+      Declaring `og:image:width` and `og:image:height` up front lets Facebook's `facebookexternalhit`
+      crawler render the full-width cover card immediately on the very first share in a Facebook Group
+      without waiting for an asynchronous second scrape!
+    -->
     <meta property="og:image" content="<?= htmlspecialchars($ogImage) ?>">
+    <meta property="og:image:secure_url" content="<?= htmlspecialchars($ogImage) ?>">
+    <meta property="og:image:type" content="<?= htmlspecialchars($ogImageType ?? 'image/jpeg') ?>">
+    <meta property="og:image:width" content="<?= (int)($ogImageWidth ?? 1200) ?>">
+    <meta property="og:image:height" content="<?= (int)($ogImageHeight ?? 630) ?>">
     <meta property="og:image:alt" content="<?= htmlspecialchars($resolvedOgImgAlt) ?>">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="<?= htmlspecialchars($ogImage) ?>">
