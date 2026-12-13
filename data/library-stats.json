@@ -1,23 +1,23 @@
 {
-    "generated_at": "2026-12-12T03:34:38+00:00",
-    "volume_count": 37,
+    "generated_at": "2026-12-13T01:09:22+00:00",
+    "volume_count": 38,
     "active_story_volume_count": 34,
-    "total_eras": 212,
-    "total_chapters": 1021,
-    "total_parts": 1799,
-    "total_illustrations": 711,
-    "total_story_words": 3842266,
-    "total_book_lore_words": 490229,
+    "total_eras": 219,
+    "total_chapters": 1035,
+    "total_parts": 1813,
+    "total_illustrations": 728,
+    "total_story_words": 3872826,
+    "total_book_lore_words": 490807,
     "total_shared_universe_lore_words": 179941,
-    "total_curated_lore_words": 670170,
+    "total_curated_lore_words": 670748,
     "total_lyrics_words": 143315,
-    "total_combined_words": 4512436,
-    "total_combined_with_lyrics_words": 4655751,
-    "total_story_pages": 13972,
-    "total_combined_pages": 16409,
-    "total_reading_hours": 256.2,
-    "total_novel_equivalents": 42.7,
-    "total_combined_novel_equivalents": 50.1,
+    "total_combined_words": 4543574,
+    "total_combined_with_lyrics_words": 4686889,
+    "total_story_pages": 14083,
+    "total_combined_pages": 16522,
+    "total_reading_hours": 258.2,
+    "total_novel_equivalents": 43,
+    "total_combined_novel_equivalents": 50.5,
     "shared_lore_breakdown": [
         {
             "label": "Universal Lore Archive (CPI, Transit, Cities & Institutions)",
@@ -60,7 +60,7 @@
                 "pdf_bytes": 87724550,
                 "text_epub_bytes": 1304448,
                 "text_pdf_bytes": 3587156,
-                "package_7z_bytes": 894037
+                "package_7z_bytes": 894043
             },
             "word_stats": {
                 "story_word_count": 531397,
@@ -96,7 +96,7 @@
                 "pdf_bytes": 50550611,
                 "text_epub_bytes": 1070566,
                 "text_pdf_bytes": 2991264,
-                "package_7z_bytes": 639229
+                "package_7z_bytes": 639246
             },
             "word_stats": {
                 "story_word_count": 414419,
@@ -132,7 +132,7 @@
                 "pdf_bytes": 57382270,
                 "text_epub_bytes": 1005466,
                 "text_pdf_bytes": 5143930,
-                "package_7z_bytes": 726498
+                "package_7z_bytes": 726512
             },
             "word_stats": {
                 "story_word_count": 413346,
@@ -204,7 +204,7 @@
                 "pdf_bytes": 63773151,
                 "text_epub_bytes": 749579,
                 "text_pdf_bytes": 2037660,
-                "package_7z_bytes": 566102
+                "package_7z_bytes": 566104
             },
             "word_stats": {
                 "story_word_count": 304194,
@@ -240,7 +240,7 @@
                 "pdf_bytes": 1746485,
                 "text_epub_bytes": 603690,
                 "text_pdf_bytes": 1746485,
-                "package_7z_bytes": 422630
+                "package_7z_bytes": 422616
             },
             "word_stats": {
                 "story_word_count": 258944,
@@ -276,7 +276,7 @@
                 "pdf_bytes": 1444031,
                 "text_epub_bytes": 507291,
                 "text_pdf_bytes": 1444031,
-                "package_7z_bytes": 370559
+                "package_7z_bytes": 370566
             },
             "word_stats": {
                 "story_word_count": 214373,
@@ -312,7 +312,7 @@
                 "pdf_bytes": 22569553,
                 "text_epub_bytes": 532183,
                 "text_pdf_bytes": 1417850,
-                "package_7z_bytes": 377123
+                "package_7z_bytes": 377124
             },
             "word_stats": {
                 "story_word_count": 200805,
@@ -348,7 +348,7 @@
                 "pdf_bytes": 5056900,
                 "text_epub_bytes": 407482,
                 "text_pdf_bytes": 1261855,
-                "package_7z_bytes": 304967
+                "package_7z_bytes": 304974
             },
             "word_stats": {
                 "story_word_count": 169221,
@@ -384,7 +384,7 @@
                 "pdf_bytes": 23443745,
                 "text_epub_bytes": 535941,
                 "text_pdf_bytes": 1272944,
-                "package_7z_bytes": 288933
+                "package_7z_bytes": 288938
             },
             "word_stats": {
                 "story_word_count": 154789,
@@ -420,7 +420,7 @@
                 "pdf_bytes": 857574,
                 "text_epub_bytes": 301927,
                 "text_pdf_bytes": 857574,
-                "package_7z_bytes": 229116
+                "package_7z_bytes": 229113
             },
             "word_stats": {
                 "story_word_count": 132594,
@@ -456,7 +456,7 @@
                 "pdf_bytes": 663654,
                 "text_epub_bytes": 237662,
                 "text_pdf_bytes": 663654,
-                "package_7z_bytes": 172184
+                "package_7z_bytes": 172182
             },
             "word_stats": {
                 "story_word_count": 94123,
@@ -478,6 +478,42 @@
             }
         },
         {
+            "slug": "crimson-node",
+            "title": "Crimson Node",
+            "image": "/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
+            "short_description": "From Virginia Beach to Albemarle County, Matt Miller, his protective cousins, and Courtney build a rock sanctuary.",
+            "ebook_sizes": {
+                "epub": "24.9 MB",
+                "pdf": "23.2 MB",
+                "text_epub": "129 KB",
+                "text_pdf": "365 KB",
+                "package_7z": "168 KB",
+                "epub_bytes": 26144855,
+                "pdf_bytes": 24350188,
+                "text_epub_bytes": 131743,
+                "text_pdf_bytes": 373419,
+                "package_7z_bytes": 172423
+            },
+            "word_stats": {
+                "story_word_count": 82811,
+                "lore_word_count": 37672,
+                "combined_word_count": 120483,
+                "story_page_count": 301,
+                "combined_page_count": 438,
+                "reading_hours": 5.5,
+                "reading_minutes": 331,
+                "novel_equivalent": 0.9,
+                "scale_category": "Full-Length Contemporary Novel",
+                "scale_badge": "Full-Length Novel",
+                "benchmark_note": "0.9× a standard 90,000-word contemporary novel (70k–110k trade benchmark)",
+                "era_count": 4,
+                "chapter_count": 28,
+                "part_count": 31,
+                "illustration_count": 46,
+                "story_arc_count": 0
+            }
+        },
+        {
             "slug": "jack-sarah",
             "title": "Jack & Sarah",
             "image": "/raggiesoft-books/images/covers/2x3/jack-sarah.jpg",
@@ -492,7 +528,7 @@
                 "pdf_bytes": 3364960,
                 "text_epub_bytes": 189423,
                 "text_pdf_bytes": 3364958,
-                "package_7z_bytes": 144850
+                "package_7z_bytes": 144858
             },
             "word_stats": {
                 "story_word_count": 81433,
@@ -564,7 +600,7 @@
                 "pdf_bytes": 19649287,
                 "text_epub_bytes": 184651,
                 "text_pdf_bytes": 533389,
-                "package_7z_bytes": 142517
+                "package_7z_bytes": 142531
             },
             "word_stats": {
                 "story_word_count": 65186,
@@ -600,7 +636,7 @@
                 "pdf_bytes": 395013,
                 "text_epub_bytes": 140538,
                 "text_pdf_bytes": 395013,
-                "package_7z_bytes": 111952
+                "package_7z_bytes": 111961
             },
             "word_stats": {
                 "story_word_count": 57383,
@@ -622,42 +658,6 @@
             }
         },
         {
-            "slug": "crimson-node",
-            "title": "Crimson Node",
-            "image": "/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
-            "short_description": "At Northwood High in spring 1999, Matt Miller and his protective sister Sarah stand together against bureaucracy.",
-            "ebook_sizes": {
-                "epub": "24.7 MB",
-                "pdf": "23.1 MB",
-                "text_epub": "129 KB",
-                "text_pdf": "365 KB",
-                "package_7z": "106 KB",
-                "epub_bytes": 25859094,
-                "pdf_bytes": 24226145,
-                "text_epub_bytes": 131743,
-                "text_pdf_bytes": 373370,
-                "package_7z_bytes": 108812
-            },
-            "word_stats": {
-                "story_word_count": 52251,
-                "lore_word_count": 37381,
-                "combined_word_count": 89632,
-                "story_page_count": 190,
-                "combined_page_count": 326,
-                "reading_hours": 3.5,
-                "reading_minutes": 209,
-                "novel_equivalent": 0.6,
-                "scale_category": "Compact Novel",
-                "scale_badge": "Compact Novel",
-                "benchmark_note": "Compact single-volume trade paperback length (40,000–70,000 words)",
-                "era_count": 2,
-                "chapter_count": 14,
-                "part_count": 17,
-                "illustration_count": 29,
-                "story_arc_count": 0
-            }
-        },
-        {
             "slug": "samantha",
             "title": "Samantha",
             "image": "/raggiesoft-books/images/covers/2x3/samantha.jpg",
@@ -672,7 +672,7 @@
                 "pdf_bytes": 3418694,
                 "text_epub_bytes": 123336,
                 "text_pdf_bytes": 345917,
-                "package_7z_bytes": 101871
+                "package_7z_bytes": 101877
             },
             "word_stats": {
                 "story_word_count": 47298,
@@ -708,7 +708,7 @@
                 "pdf_bytes": 256359,
                 "text_epub_bytes": 87031,
                 "text_pdf_bytes": 256359,
-                "package_7z_bytes": 70755
+                "package_7z_bytes": 70754
             },
             "word_stats": {
                 "story_word_count": 34948,
@@ -744,7 +744,7 @@
                 "pdf_bytes": 234787,
                 "text_epub_bytes": 85521,
                 "text_pdf_bytes": 234787,
-                "package_7z_bytes": 63755
+                "package_7z_bytes": 63758
             },
             "word_stats": {
                 "story_word_count": 33772,
@@ -780,7 +780,7 @@
                 "pdf_bytes": 240591,
                 "text_epub_bytes": 83735,
                 "text_pdf_bytes": 240591,
-                "package_7z_bytes": 68230
+                "package_7z_bytes": 68232
             },
             "word_stats": {
                 "story_word_count": 32378,
@@ -816,7 +816,7 @@
                 "pdf_bytes": 5510845,
                 "text_epub_bytes": 79016,
                 "text_pdf_bytes": 5510845,
-                "package_7z_bytes": 61372
+                "package_7z_bytes": 61371
             },
             "word_stats": {
                 "story_word_count": 30410,
@@ -852,7 +852,7 @@
                 "pdf_bytes": 2159999,
                 "text_epub_bytes": 83457,
                 "text_pdf_bytes": 262204,
-                "package_7z_bytes": 67747
+                "package_7z_bytes": 67749
             },
             "word_stats": {
                 "story_word_count": 28837,
@@ -888,7 +888,7 @@
                 "pdf_bytes": 206087,
                 "text_epub_bytes": 74044,
                 "text_pdf_bytes": 206087,
-                "package_7z_bytes": 57861
+                "package_7z_bytes": 57863
             },
             "word_stats": {
                 "story_word_count": 28762,
@@ -924,7 +924,7 @@
                 "pdf_bytes": 203530,
                 "text_epub_bytes": 71031,
                 "text_pdf_bytes": 203530,
-                "package_7z_bytes": 54049
+                "package_7z_bytes": 54043
             },
             "word_stats": {
                 "story_word_count": 27138,
@@ -960,7 +960,7 @@
                 "pdf_bytes": 41824,
                 "text_epub_bytes": 14621,
                 "text_pdf_bytes": 41824,
-                "package_7z_bytes": 46351
+                "package_7z_bytes": 46352
             },
             "word_stats": {
                 "story_word_count": 18401,
@@ -996,7 +996,7 @@
                 "pdf_bytes": 121729,
                 "text_epub_bytes": 41112,
                 "text_pdf_bytes": 121729,
-                "package_7z_bytes": 32553
+                "package_7z_bytes": 32554
             },
             "word_stats": {
                 "story_word_count": 15245,
@@ -1032,7 +1032,7 @@
                 "pdf_bytes": 1181987,
                 "text_epub_bytes": 31203,
                 "text_pdf_bytes": 77363,
-                "package_7z_bytes": 20973
+                "package_7z_bytes": 20971
             },
             "word_stats": {
                 "story_word_count": 7149,
@@ -1068,7 +1068,7 @@
                 "pdf_bytes": 73850,
                 "text_epub_bytes": 20271,
                 "text_pdf_bytes": 73850,
-                "package_7z_bytes": 15308
+                "package_7z_bytes": 15310
             },
             "word_stats": {
                 "story_word_count": 5538,
@@ -1104,7 +1104,7 @@
                 "pdf_bytes": 785826,
                 "text_epub_bytes": 15393,
                 "text_pdf_bytes": 47154,
-                "package_7z_bytes": 13935
+                "package_7z_bytes": 13933
             },
             "word_stats": {
                 "story_word_count": 3489,
@@ -1176,7 +1176,7 @@
                 "pdf_bytes": 25934,
                 "text_epub_bytes": 9640,
                 "text_pdf_bytes": 25934,
-                "package_7z_bytes": 4955
+                "package_7z_bytes": 4956
             },
             "word_stats": {
                 "story_word_count": 1337,
@@ -1356,7 +1356,7 @@
                 "pdf_bytes": 3759,
                 "text_epub_bytes": 5425,
                 "text_pdf_bytes": 3759,
-                "package_7z_bytes": 2074
+                "package_7z_bytes": 2070
             },
             "word_stats": {
                 "story_word_count": 0,
@@ -1372,6 +1372,42 @@
                 "benchmark_note": "In-development series outline & canonical lore treatment",
                 "era_count": 5,
                 "chapter_count": 18,
+                "part_count": 0,
+                "illustration_count": 0,
+                "story_arc_count": 0
+            }
+        },
+        {
+            "slug": "pieralta",
+            "title": "The Keys to Pieralta",
+            "image": "/raggiesoft-books/images/covers/2x3/pieralta.jpg",
+            "short_description": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
+            "ebook_sizes": {
+                "epub": "",
+                "pdf": "",
+                "text_epub": "",
+                "text_pdf": "",
+                "package_7z": "2.1 KB",
+                "epub_bytes": 0,
+                "pdf_bytes": 0,
+                "text_epub_bytes": 0,
+                "text_pdf_bytes": 0,
+                "package_7z_bytes": 2188
+            },
+            "word_stats": {
+                "story_word_count": 0,
+                "lore_word_count": 287,
+                "combined_word_count": 287,
+                "story_page_count": 0,
+                "combined_page_count": 1,
+                "reading_hours": 0,
+                "reading_minutes": 0,
+                "novel_equivalent": 0,
+                "scale_category": "Lore & Outline Archive",
+                "scale_badge": "Lore & Outline",
+                "benchmark_note": "In-development series outline & canonical lore treatment",
+                "era_count": 5,
+                "chapter_count": 0,
                 "part_count": 0,
                 "illustration_count": 0,
                 "story_arc_count": 0

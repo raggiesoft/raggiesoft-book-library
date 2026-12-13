@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "24.9 MB",
-            "pdf": "23.2 MB",
-            "text_epub": "129 KB",
-            "text_pdf": "365 KB",
-            "package_7z": "106 KB",
-            "epub_bytes": 26144855,
-            "pdf_bytes": 24350188,
-            "text_epub_bytes": 131743,
-            "text_pdf_bytes": 373419,
-            "package_7z_bytes": 108812
+            "epub": "30.4 MB",
+            "pdf": "25.8 MB",
+            "text_epub": "211 KB",
+            "text_pdf": "579 KB",
+            "package_7z": "168 KB",
+            "epub_bytes": 31870487,
+            "pdf_bytes": 27033408,
+            "text_epub_bytes": 215993,
+            "text_pdf_bytes": 592919,
+            "package_7z_bytes": 172423
         },
-        "illustration_count": 29,
+        "illustration_count": 46,
         "word_stats": {
-            "story_word_count": 52251,
-            "lore_word_count": 37381,
-            "combined_word_count": 89632,
-            "story_page_count": 190,
-            "combined_page_count": 326,
-            "reading_hours": 3.5,
-            "reading_minutes": 209,
-            "novel_equivalent": 0.6,
-            "scale_category": "Compact Novel",
-            "scale_badge": "Compact Novel",
-            "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
-            "era_count": 2,
-            "chapter_count": 14,
-            "part_count": 17,
-            "illustration_count": 29,
+            "story_word_count": 82811,
+            "lore_word_count": 37672,
+            "combined_word_count": 120483,
+            "story_page_count": 301,
+            "combined_page_count": 438,
+            "reading_hours": 5.5,
+            "reading_minutes": 331,
+            "novel_equivalent": 0.9,
+            "scale_category": "Full-Length Contemporary Novel",
+            "scale_badge": "Full-Length Novel",
+            "benchmark_note": "0.9\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "era_count": 4,
+            "chapter_count": 28,
+            "part_count": 31,
+            "illustration_count": 46,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -63,202 +63,382 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
-    "/crimson-node/book-1-the-illusion": {
+    "/crimson-node/book-1-one-of-the-girls": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Book 1: The Illusion",
+        "title": "Book 1: One of the Girls",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1: The Approach \u2013 Friday, April 9, 1999",
+        "title": "Chapter 1: Going to Charlottesville \u2013 May 1991",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Anomalies",
+        "title": "The Plastic Grid, Crayon Circuits & One of the Girls",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: The Core Ecosystem \u2013 Friday, April 30, 1999",
+        "title": "Chapter 2: The First-Floor Anchor \u2013 1995 to 1997",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Commons & The Fallout",
+        "title": "Room 108, The Wide Table & Parallel Vectors",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 3: The Triple Birthday \u2013 Sunday, May 2, 1999",
+        "title": "Chapter 3: Let Him Cook & The Flock \u2013 1998 to March 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|2"
     },
-    "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Morning Routine & Player Two",
+        "title": "Fourth-Period Physics, Passing-Bell Chess & The Guardian ad Litem",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md"
     },
-    "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad": {
+    "/crimson-node/book-2-the-illusion": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Legal Baseline & The Triad",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p002.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 4: The Failed Apology \u2013 Monday, May 3, 1999",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|3"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Final Transfer",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p002.md"
-    },
-    "/crimson-node/book-1-the-illusion/interlude-the-reckoning": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Interlude: The Reckoning",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|4"
-    },
-    "/crimson-node/book-1-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The New Hierarchy & The Thunderstorm",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 6: The Senior Prom \u2013 May 1999",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|5"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Request & The Sealed Envelope",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c006/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Aftermath",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c006/p002.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-7-the-blueprint": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 7: The Blueprint",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|6"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "A New Day & The Plan",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c007/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-8-the-administration": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 8: The Administration",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|7"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Drop-Off & The Victory",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 9: Senior Honors Night \u2013 June 2\u20133, 1999",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|8"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Fitting & Eighty-Two T-Shirts",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c009/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 10: Commencement \u2013 Saturday, June 12, 1999",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|9"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Caps, Cotton & The Albemarle Blueprint",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c010/p001.md"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 11: The Virginia Beach Test Drive \u2013 June 13\u201314, 1999",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|10"
-    },
-    "/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
-        "theme": "raggiesoft-books",
-        "filePath": "e001/c011/p001.md"
-    },
-    "/crimson-node/book-2-the-albemarle-sanctuary": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Book 2: The Albemarle Sanctuary",
+        "title": "Book 2: The Illusion",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|1"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999": {
+    "/crimson-node/book-2-the-illusion/chapter-1-the-approach-friday-april-9-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1: Two Houses Off Route 29 \u2013 Saturday, July 17, 1999",
+        "title": "Chapter 1: The Approach \u2013 Friday, April 9, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|0"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp": {
+    "/crimson-node/book-2-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
+        "title": "Anomalies",
         "theme": "raggiesoft-books",
         "filePath": "e002/c001/p001.md"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999": {
+    "/crimson-node/book-2-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: The Red Pointing Stick \u2013 December 18\u201320, 1999",
+        "title": "Chapter 2: The Core Ecosystem \u2013 Friday, April 30, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|1"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape": {
+    "/crimson-node/book-2-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
+        "title": "The Commons & The Fallout",
         "theme": "raggiesoft-books",
         "filePath": "e002/c002/p001.md"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000": {
+    "/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 3: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
+        "title": "Chapter 3: The Triple Birthday \u2013 Sunday, May 2, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|2"
     },
-    "/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four": {
+    "/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Morning Routine & Player Two",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c003/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Legal Baseline & The Triad",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c003/p002.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: The Failed Apology \u2013 Monday, May 3, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|3"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c004/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Final Transfer",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c004/p002.md"
+    },
+    "/crimson-node/book-2-the-illusion/interlude-the-reckoning": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Interlude: The Reckoning",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|4"
+    },
+    "/crimson-node/book-2-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The New Hierarchy & The Thunderstorm",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c005/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-5-fifty-feet-of-integrity-may-7-13-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Fifty Feet of Integrity \u2013 May 7\u201313, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|5"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-5-fifty-feet-of-integrity-may-7-13-1999/the-commons-line-the-diner-booth-the-caregiving-notebook": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Commons Line, The Diner Booth & The Caregiving Notebook",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c006/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: The Senior Prom \u2013 May 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|6"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: The Request & The Sealed Envelope",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c007/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Aftermath",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c007/p002.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-7-the-blueprint": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: The Blueprint",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|7"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "A New Day & The Plan",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c008/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-8-the-administration": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 8: The Administration",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|8"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-8-the-administration/the-drop-off-the-victory": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Drop-Off & The Victory",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c009/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-9-shelter-one-off-providence-road-may-19-22-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 9: Shelter One Off Providence Road \u2013 May 19\u201322, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|9"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-9-shelter-one-off-providence-road-may-19-22-1999/the-twin-barrows-veto-shelter-one": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Twin Barrows Veto & Shelter One",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c010/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 10: Senior Honors Night \u2013 June 2\u20133, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|10"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Fitting & Eighty-Two T-Shirts",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c011/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-11-commencement-saturday-june-12-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 11: Commencement \u2013 Saturday, June 12, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|11"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-11-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Caps, Cotton & The Albemarle Blueprint",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c012/p001.md"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 12: The Virginia Beach Test Drive \u2013 June 13\u201314, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|12"
+    },
+    "/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c013/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 3: The Albemarle Sanctuary",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|2"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Two Houses Off Route 29 \u2013 Saturday, July 17, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|0"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c001/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-2-automated-security-friday-october-22-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 2: Automated Security \u2013 Friday, October 22, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|1"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-2-automated-security-friday-october-22-1999/the-tactical-briefing-honey-chicken-the-see-saw-fulcrum": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Tactical Briefing, Honey Chicken & The See-Saw Fulcrum",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c002/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 3: The Red Pointing Stick \u2013 December 18\u201320, 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|2"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c003/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|3"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c003/p001.md"
+        "filePath": "e003/c004/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: The Synchronized Transfer \u2013 Spring 2000",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|4"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The CCC Quad, Five Garage Candidates & Terminal State",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c005/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Err 6: Overflow \u2013 May 2000",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|5"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c006/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Six Tracks in Blacksburg \u2013 August 2000",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|6"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Commonwealth Green, Two Wheelchairs & Engine Room Records",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c007/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 4: Safe Mode & Forever",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|3"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-1-enemy-territory-paired-devices-2000-to-2001": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Enemy Territory & Paired Devices \u2013 2000 to 2001",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|0"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-1-enemy-territory-paired-devices-2000-to-2001/transferring-to-the-up-stop-time-one-of-the-girls": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Transferring to The UP, Stop-Time & One of the Girls",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c001/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 2: Clearances Two and Three \u2013 2001 to Spring 2002",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|1"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002/astronomy-lab-dual-profiles-the-clearance-protocol": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Astronomy Lab, Dual Profiles & The Clearance Protocol",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c002/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-3-live-at-the-chancellery-release-day-may-to-september-2002": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 3: Live at The Chancellery & Release Day \u2013 May to September 2002",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|2"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-3-live-at-the-chancellery-release-day-may-to-september-2002/two-drum-kits-midnight-fm-rachel-s-birthday": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Two Drum Kits, Midnight FM & Rachel's Birthday",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c003/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: With Distinction \u2013 May 2003 to September 2004",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|3"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004/open-doors-five-years-earned-the-circuit-court-petition": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Open Doors, Five Years Earned & The Circuit Court Petition",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c004/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Cotton, Clover & Forever \u2013 Saturday, September 25, 2004",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|4"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004/zero-collars-two-rings-the-commitment-ceremony": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Zero Collars, Two Rings & The Commitment Ceremony",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c005/p001.md"
     }
 }

@@ -1,0 +1,96 @@
+{
+    "common": {
+        "site": "raggiesoft-books",
+        "theme": "oceanview",
+        "siteName": "Ocean View Archives",
+        "isSequential": true,
+        "showSidebar": true,
+        "sidebar": "raggiesoft-books/sidebar-book",
+        "headerMenu": "raggiesoft-books/header-books",
+        "footer": "raggiesoft-books/footer-books",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/oceanview-archives.svg",
+        "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
+        "navbarBrandLink": "/raggiesoft-books",
+        "ebook_sizes": {
+            "epub": "5.3 KB",
+            "pdf": "3.7 KB",
+            "text_epub": "5.3 KB",
+            "text_pdf": "3.7 KB",
+            "package_7z": "2.1 KB",
+            "epub_bytes": 5454,
+            "pdf_bytes": 3838,
+            "text_epub_bytes": 5457,
+            "text_pdf_bytes": 3838,
+            "package_7z_bytes": 2188
+        },
+        "illustration_count": 0,
+        "word_stats": {
+            "story_word_count": 0,
+            "lore_word_count": 287,
+            "combined_word_count": 287,
+            "story_page_count": 0,
+            "combined_page_count": 1,
+            "reading_hours": 0,
+            "reading_minutes": 0,
+            "novel_equivalent": 0,
+            "scale_category": "Lore & Outline Archive",
+            "scale_badge": "Lore & Outline",
+            "benchmark_note": "In-development series outline & canonical lore treatment",
+            "era_count": 5,
+            "chapter_count": 0,
+            "part_count": 0,
+            "illustration_count": 0,
+            "story_arc_count": 0
+        },
+        "story_arcs": [],
+        "library": "ocean-view-archives"
+    },
+    "/pieralta": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Keys to Pieralta",
+        "theme": "raggiesoft-books",
+        "filePath": "__SERIES_LANDING__"
+    },
+    "/pieralta/toc": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Contents - The Keys to Pieralta",
+        "theme": "raggiesoft-books",
+        "filePath": "__TOC__"
+    },
+    "/pieralta/illustrations": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Illustrations - The Keys to Pieralta",
+        "theme": "raggiesoft-books",
+        "filePath": "__ILLUSTRATIONS__"
+    },
+    "/pieralta/episode-1-two-houses-in-kempsville": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 1: Two Houses in Kempsville",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 2: The Ninety-Six-Euro Scam",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|1"
+    },
+    "/pieralta/episode-3-sixty-days-to-pieralta": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 3: Sixty Days to Pieralta",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|2"
+    },
+    "/pieralta/episode-4-the-living-fortress": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 4: The Living Fortress",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|3"
+    },
+    "/pieralta/episode-5-the-sanctuary-count": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Episode 5: The Sanctuary Count",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|4"
+    }
+}
