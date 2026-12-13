@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "5.3 KB",
-            "pdf": "3.7 KB",
-            "text_epub": "5.3 KB",
-            "text_pdf": "3.7 KB",
-            "package_7z": "3.3 KB",
-            "epub_bytes": 5454,
-            "pdf_bytes": 3838,
-            "text_epub_bytes": 5457,
-            "text_pdf_bytes": 3838,
-            "package_7z_bytes": 3358
+            "epub": "611 KB",
+            "pdf": "378 KB",
+            "text_epub": "47 KB",
+            "text_pdf": "139 KB",
+            "package_7z": "38 KB",
+            "epub_bytes": 625978,
+            "pdf_bytes": 386717,
+            "text_epub_bytes": 47629,
+            "text_pdf_bytes": 142003,
+            "package_7z_bytes": 39124
         },
-        "illustration_count": 0,
+        "illustration_count": 2,
         "word_stats": {
-            "story_word_count": 0,
+            "story_word_count": 13637,
             "lore_word_count": 287,
-            "combined_word_count": 287,
-            "story_page_count": 0,
-            "combined_page_count": 1,
-            "reading_hours": 0,
-            "reading_minutes": 0,
-            "novel_equivalent": 0,
-            "scale_category": "Lore & Outline Archive",
-            "scale_badge": "Lore & Outline",
-            "benchmark_note": "In-development series outline & canonical lore treatment",
+            "combined_word_count": 13924,
+            "story_page_count": 50,
+            "combined_page_count": 51,
+            "reading_hours": 0.9,
+            "reading_minutes": 55,
+            "novel_equivalent": 0.15,
+            "scale_category": "Short Fiction & Novelette",
+            "scale_badge": "Short Fiction",
+            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
             "era_count": 5,
             "chapter_count": 20,
-            "part_count": 0,
-            "illustration_count": 0,
+            "part_count": 6,
+            "illustration_count": 2,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -75,11 +75,29 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
+    "/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven/sixty-feet-of-daylight": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Sixty Feet of Daylight",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md"
+    },
     "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Easy A",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
+    },
+    "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-1-fourth-period-french": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Fourth-Period French",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p001.md"
+    },
+    "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-2-educator-to-educator": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Educator to Educator",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p002.md"
     },
     "/pieralta/episode-2-the-ninety-six-euro-scam": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -93,17 +111,35 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|0"
     },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Ninety-Six Euros and Forty Cents",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c001/p001.md"
+    },
     "/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Two Columns on WritePad",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|1"
     },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad/the-1912-pocket-compass": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The 1912 Pocket Compass",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c002/p001.md"
+    },
     "/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Clip Seven",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|1|2"
+    },
+    "/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven/what-belongs-to-you": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "What Belongs to You",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c003/p001.md"
     },
     "/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally": {
         "view": "pages/raggiesoft-books/books/viewer",
