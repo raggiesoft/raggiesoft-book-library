@@ -13,32 +13,32 @@
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
             "epub": "30.1 MB",
-            "pdf": "25.6 MB",
-            "text_epub": "211 KB",
-            "text_pdf": "579 KB",
-            "package_7z": "168 KB",
-            "epub_bytes": 31529096,
-            "pdf_bytes": 26883821,
-            "text_epub_bytes": 215868,
-            "text_pdf_bytes": 592566,
-            "package_7z_bytes": 172152
+            "pdf": "25.7 MB",
+            "text_epub": "244 KB",
+            "text_pdf": "670 KB",
+            "package_7z": "192 KB",
+            "epub_bytes": 31563119,
+            "pdf_bytes": 26977520,
+            "text_epub_bytes": 249810,
+            "text_pdf_bytes": 686233,
+            "package_7z_bytes": 197007
         },
         "illustration_count": 45,
         "word_stats": {
-            "story_word_count": 82808,
-            "lore_word_count": 37380,
-            "combined_word_count": 120188,
-            "story_page_count": 301,
-            "combined_page_count": 437,
-            "reading_hours": 5.5,
-            "reading_minutes": 331,
-            "novel_equivalent": 0.9,
+            "story_word_count": 95113,
+            "lore_word_count": 37434,
+            "combined_word_count": 132547,
+            "story_page_count": 346,
+            "combined_page_count": 482,
+            "reading_hours": 6.3,
+            "reading_minutes": 380,
+            "novel_equivalent": 1.1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "0.9\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 4,
-            "chapter_count": 28,
-            "part_count": 31,
+            "chapter_count": 33,
+            "part_count": 36,
             "illustration_count": 45,
             "story_arc_count": 0
         },
@@ -81,29 +81,53 @@
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: The First-Floor Anchor \u2013 1995 to 1997",
+        "title": "Chapter 2: Super Nova Sixteen & The Matt Test \u2013 November 1994",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994/mode-seven-vectors-two-player-co-op-the-living-room-firewall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Room 108, The Wide Table & Parallel Vectors",
+        "title": "Mode-Seven Vectors, Two-Player Co-Op & The Living-Room Firewall",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 3: Let Him Cook & The Flock \u2013 1998 to March 1999",
+        "title": "Chapter 3: The First-Floor Anchor \u2013 1995 to 1997",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|2"
     },
-    "/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem": {
+    "/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Room 108, The Wide Table & Parallel Vectors",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p001.md"
+    },
+    "/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Voltage City & The Cow-Spotted Box \u2013 August 1998",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|3"
+    },
+    "/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998/corporate-surplus-the-virginia-store-anthem-deleting-the-paperclip": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Corporate Surplus, The Virginia Store Anthem & Deleting the Paperclip",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c004/p001.md"
+    },
+    "/crimson-node/book-1-one-of-the-girls/chapter-5-let-him-cook-the-flock-march-1999": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Let Him Cook & The Flock \u2013 March 1999",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|4"
+    },
+    "/crimson-node/book-1-one-of-the-girls/chapter-5-let-him-cook-the-flock-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Fourth-Period Physics, Passing-Bell Chess & The Guardian ad Litem",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p001.md"
+        "filePath": "e001/c005/p001.md"
     },
     "/crimson-node/book-2-the-illusion": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -315,65 +339,77 @@
         "theme": "raggiesoft-books",
         "filePath": "e003/c002/p001.md"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 3: The Red Pointing Stick \u2013 December 18\u201320, 1999",
+        "title": "Chapter 3: Two Directories on Drive A \u2013 November 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|2"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999/shared-floppies-eleven-by-seventeen-ledgers-defeating-the-three-file-wizard": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
+        "title": "Shared Floppies, Eleven-by-Seventeen Ledgers & Defeating the Three-File Wizard",
         "theme": "raggiesoft-books",
         "filePath": "e003/c003/p001.md"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 4: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
+        "title": "Chapter 4: The Red Pointing Stick \u2013 December 18\u201320, 1999",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|3"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
+        "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
         "theme": "raggiesoft-books",
         "filePath": "e003/c004/p001.md"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 5: The Synchronized Transfer \u2013 Spring 2000",
+        "title": "Chapter 5: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|4"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The CCC Quad, Five Garage Candidates & Terminal State",
+        "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
         "theme": "raggiesoft-books",
         "filePath": "e003/c005/p001.md"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 6: Err 6: Overflow \u2013 May 2000",
+        "title": "Chapter 6: The Synchronized Transfer \u2013 Spring 2000",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|5"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed",
+        "title": "The CCC Quad, Five Garage Candidates & Terminal State",
         "theme": "raggiesoft-books",
         "filePath": "e003/c006/p001.md"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-err-6-overflow-may-2000": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 7: Six Tracks in Blacksburg \u2013 August 2000",
+        "title": "Chapter 7: Err 6: Overflow \u2013 May 2000",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|2|6"
     },
-    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records": {
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c007/p001.md"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-8-six-tracks-in-blacksburg-august-2000": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 8: Six Tracks in Blacksburg \u2013 August 2000",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|7"
+    },
+    "/crimson-node/book-3-the-albemarle-sanctuary/chapter-8-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Commonwealth Green, Two Wheelchairs & Engine Room Records",
         "theme": "raggiesoft-books",
-        "filePath": "e003/c007/p001.md"
+        "filePath": "e003/c008/p001.md"
     },
     "/crimson-node/book-4-safe-mode-forever": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -440,5 +476,29 @@
         "title": "Zero Collars, Two Rings & The Commitment Ceremony",
         "theme": "raggiesoft-books",
         "filePath": "e004/c005/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: The Ghost Hugs \u2013 October 2009 to April 2010",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|5"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010/lead-doors-four-hours-of-stillness-richmond-honey-chicken": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Lead Doors, Four Hours of Stillness & Richmond Honey Chicken",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c006/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Man of Honor & The Crimson Node Profile \u2013 2011",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|6"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011/the-bridal-suite-anchor-the-swivel-mpad-the-one-minute-synth-loop": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Bridal Suite Anchor, The Swivel mPad & The One-Minute Synth Loop",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c007/p001.md"
     }
 }
