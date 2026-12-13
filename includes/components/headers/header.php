@@ -382,9 +382,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <link rel="stylesheet" href="<?= $assetsUrl ?>/raggiesoft-books/library/css/stardust-engine.min.css?v=20261118a">
     <!-- 3. Active Brand Theme (`theme-oceanview.min.css` by default) -->
     <link rel="stylesheet" href="<?= $assetsUrl ?>/raggiesoft-books/library/css/theme-<?= htmlspecialchars($resolvedThemeCss) ?>.min.css?v=20261114b">
-    <!-- 4. Cross-site RaggieSoft Network Top Bar ( + memorial ribbon logic in `raggiesoft-network.js`) -->
-    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261203b">
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261203b" defer></script>
+    <!-- 4. Cross-site RaggieSoft Network Top Bar ( + memorial & seasonal greeting ribbon logic in `raggiesoft-network.js`) -->
+    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261213a">
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261213a" defer></script>
     <style>
         /* Native PWA Immersion Guard: Hide cross-site network bar in installed PWA display modes
            and offset reading/sidebar panes below iOS Dynamic Island (`env(safe-area-inset-top)`) */
@@ -535,7 +535,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261207b">
     <script src="/scripts/pwa.js?v=20261207b"></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261203d" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261207b" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261213a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
