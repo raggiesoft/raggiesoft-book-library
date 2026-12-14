@@ -394,8 +394,8 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <link rel="stylesheet" href="<?= $assetsUrl ?>/raggiesoft-books/library/css/theme-<?= htmlspecialchars($resolvedThemeCss) ?>.min.css?v=20261114b">
     <!-- 4. Cross-site RaggieSoft Network Top Bar & Unified Settings Engine (`raggiesoft-network.js` + `raggiesoft-settings.js`) -->
     <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261213h">
-    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261213a">
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261213a" defer></script>
+    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261213b">
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261213b" defer></script>
     <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261213h" defer></script>
     <style>
         /* Native PWA Immersion Guard: Hide cross-site network bar in installed PWA display modes
