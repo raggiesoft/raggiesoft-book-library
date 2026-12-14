@@ -417,7 +417,7 @@ $isBooksValdauranUi = ($activeBooksLocale === 'x-valdauran');
     <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261214a">
     <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261214a">
     <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261214a" defer></script>
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261214a" defer></script>
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261214c" defer></script>
     <style>
         /* Native PWA Immersion Guard: Hide cross-site network bar in installed PWA display modes
            and offset reading/sidebar panes below iOS Dynamic Island (`env(safe-area-inset-top)`) */
