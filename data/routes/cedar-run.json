@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "2.4 MB",
-            "pdf": "1.1 MB",
-            "text_epub": "30 KB",
-            "text_pdf": "76 KB",
-            "package_7z": "20 KB",
-            "epub_bytes": 2466638,
-            "pdf_bytes": 1181987,
-            "text_epub_bytes": 31203,
-            "text_pdf_bytes": 77363,
-            "package_7z_bytes": 20969
+            "epub": "7.5 MB",
+            "pdf": "3.5 MB",
+            "text_epub": "77 KB",
+            "text_pdf": "179 KB",
+            "package_7z": "51 KB",
+            "epub_bytes": 7853176,
+            "pdf_bytes": 3669354,
+            "text_epub_bytes": 78991,
+            "text_pdf_bytes": 183447,
+            "package_7z_bytes": 52377
         },
-        "illustration_count": 6,
+        "illustration_count": 19,
         "word_stats": {
-            "story_word_count": 7149,
+            "story_word_count": 21424,
             "lore_word_count": 142,
-            "combined_word_count": 7291,
-            "story_page_count": 26,
-            "combined_page_count": 27,
-            "reading_hours": 0.5,
-            "reading_minutes": 29,
-            "novel_equivalent": 0.08,
-            "scale_category": "Short Fiction & Novelette",
-            "scale_badge": "Short Fiction",
-            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+            "combined_word_count": 21566,
+            "story_page_count": 78,
+            "combined_page_count": 78,
+            "reading_hours": 1.4,
+            "reading_minutes": 86,
+            "novel_equivalent": 0.2,
+            "scale_category": "Novella",
+            "scale_badge": "Novella",
+            "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
             "era_count": 1,
-            "chapter_count": 5,
-            "part_count": 6,
-            "illustration_count": 6,
+            "chapter_count": 14,
+            "part_count": 16,
+            "illustration_count": 19,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -51,53 +51,109 @@
                 "trigger_url": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
                 "kicker": "Story Crossroads \u2022 Thursday, June 22, 2000, 6:40 PM",
                 "title": "Three Footholds in Cedar Run Valley: Where Do Luke, Tessa, and Sadie Build?",
-                "prompt": "With four days of pantry oats left in their packs and zero intention of walking back out to a town, the triplets have scouted three completely wild footholds inside the Cedar Run basin\u2014each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories.",
+                "prompt": "Having ruled out the low sandy cove beside the water so they never sleep inside a narrow mountain flood chute, the triplets have scouted three high, wild footholds inside the Cedar Run basin\u2014each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories that reconverge when July's big mountain weather arrives.",
                 "required_choices": [],
                 "options": [
                     {
                         "id": "creek-bend-cedar-frame",
                         "crossroads_id": "first-shelter-and-forage-2000",
                         "label": "The Creek-Bend Cedar Bench",
-                        "subtitle": "Stay above the emerald trout pools beside the eighty-foot windfall red cedar\u2014splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.",
+                        "subtitle": "Build thirty-five feet above the emerald trout pools on the high bedrock terrace beside the eighty-foot windfall red cedar\u2014splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.",
                         "entry_part": "paths/creek-bend-cedar-frame/e001/c003/p001.md",
                         "entry_url": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-3-straight-grain-and-cutthroat-pools/splitting-the-windfall-giant",
                         "required_choices": {
                             "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
                         },
-                        "part_count": 1,
-                        "word_count": 868,
-                        "reading_minutes": 4,
+                        "part_count": 2,
+                        "word_count": 2619,
+                        "reading_minutes": 11,
                         "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route1_creek_bend_splitting_cedar_shakes.jpg"
                     },
                     {
                         "id": "granite-overhang-hearth",
                         "crossroads_id": "first-shelter-and-forage-2000",
                         "label": "The South-Facing Granite Overhang",
-                        "subtitle": "Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions\u2014walling in the front with flat granite slabs so sun-baked stone radiates warmth all night.",
+                        "subtitle": "Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions\u2014walling in the front with flat granite slabs and gray seep-clay mortar so sun-baked stone radiates warmth all night.",
                         "entry_part": "paths/granite-overhang-hearth/e001/c003/p001.md",
                         "entry_url": "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-3-living-stone-and-huckleberry-sun/three-walls-already-standing",
                         "required_choices": {
                             "first-shelter-and-forage-2000": "granite-overhang-hearth"
                         },
-                        "part_count": 1,
-                        "word_count": 831,
-                        "reading_minutes": 4,
+                        "part_count": 2,
+                        "word_count": 2269,
+                        "reading_minutes": 10,
                         "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route2_granite_overhang_stone_wall_huckleberries.jpg"
                     },
                     {
                         "id": "old-lookout-ridge",
                         "crossroads_id": "first-shelter-and-forage-2000",
                         "label": "The Forgotten Stone Springhouse",
-                        "subtitle": "Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough\u2014raising new fir rafters beside golden chanterelle and berry woods.",
+                        "subtitle": "Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough\u2014raising new fir rafters and triple-layered cedar-bark eaves beside golden chanterelle woods.",
                         "entry_part": "paths/old-lookout-ridge/e001/c003/p001.md",
                         "entry_url": "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-3-cold-spring-and-tamarack-rafters/sixty-years-under-the-moss",
                         "required_choices": {
                             "first-shelter-and-forage-2000": "old-lookout-ridge"
                         },
-                        "part_count": 1,
-                        "word_count": 800,
-                        "reading_minutes": 4,
+                        "part_count": 2,
+                        "word_count": 2222,
+                        "reading_minutes": 9,
                         "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route3_forgotten_stone_springhouse_rafters.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "august-larder-and-craft-2000",
+                "trigger_part": "e001/c006/p001.md",
+                "trigger_url": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+                "kicker": "Story Crossroads \u2022 Monday, July 24, 2000, 7:15 PM",
+                "title": "Peak August in the Deep Timber: Which Homestead Craft Do Luke, Tessa, and Sadie Build?",
+                "prompt": "Thirty-five days past the back boundary wire\u2014with their roof proven against forty hours of floodwater, their last pinch of store-bought salt spent, and all four hundred and twelve dollars still untouched\u2014August brings peak abundance across Cedar Run Valley. Which major homestead craft and preservation project do all three triplets pour their six hands into before September cools the high ridges?",
+                "required_choices": [],
+                "options": [
+                    {
+                        "id": "alder-smokehouse-and-weir",
+                        "crossroads_id": "august-larder-and-craft-2000",
+                        "label": "The Sweet-Alder Smokehouse & Split-Willow Drying Racks",
+                        "subtitle": "Dig a stone-roofed trench feeding a six-foot cedar-bark cold-smokehouse teepee alongside raised split-willow sun tables\u2014curing golden smoked cutthroat trout and rolled bark cylinders of purple huckleberry leather without a grain of store salt.",
+                        "entry_part": "paths/alder-smokehouse-and-weir/e001/c007/p001.md",
+                        "entry_url": "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather/cold-smoke-and-woven-willow-racks",
+                        "required_choices": {
+                            "august-larder-and-craft-2000": "alder-smokehouse-and-weir"
+                        },
+                        "part_count": 1,
+                        "word_count": 1110,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft1_alder_smokehouse_drying_racks.jpg"
+                    },
+                    {
+                        "id": "creek-clay-kiln-and-root-cellar",
+                        "crossroads_id": "august-larder-and-craft-2000",
+                        "label": "The Flood-Bank Clay Kiln & Slate Storage Cache",
+                        "subtitle": "Mine the pure blue-gray glacial clay scoured clean by the July flood, temper and pit-fire airtight earthenware storage crocks with pine-pitch slate lids, and sink a cool moss-lined stone cache for roasted camas bulbs and dried wild onions.",
+                        "entry_part": "paths/creek-clay-kiln-and-root-cellar/e001/c007/p001.md",
+                        "entry_url": "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln/chapter-7-glacial-clay-and-slate-root-crocks/firing-the-flood-bank-crocks",
+                        "required_choices": {
+                            "august-larder-and-craft-2000": "creek-clay-kiln-and-root-cellar"
+                        },
+                        "part_count": 1,
+                        "word_count": 1198,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft2_creek_clay_pottery_kiln_slate_cache.jpg"
+                    },
+                    {
+                        "id": "ash-lye-soap-and-cordwood-shed",
+                        "crossroads_id": "august-larder-and-craft-2000",
+                        "label": "Wood-Ash Mint Soap, Forest Apothecary & The Four-Cord Shed",
+                        "subtitle": "Leach white alder hearth-ash through a tilted cedar hopper to render creamy wild-mint and pine-resin camp soap, hang fragrant rafters of rosehip and peppermint tea, and frame a bone-dry four-cord split-tamarack woodshed under bark eaves.",
+                        "entry_part": "paths/ash-lye-soap-and-cordwood-shed/e001/c007/p001.md",
+                        "entry_url": "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed/chapter-7-wild-mint-soap-and-split-tamarack/the-cedar-hopper-and-four-cords-under-eaves",
+                        "required_choices": {
+                            "august-larder-and-craft-2000": "ash-lye-soap-and-cordwood-shed"
+                        },
+                        "part_count": 1,
+                        "word_count": 1150,
+                        "reading_minutes": 5,
+                        "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft3_mint_soap_herbs_four_cord_woodshed.jpg"
                     }
                 ]
             }
@@ -170,56 +226,184 @@
             "trigger_url": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
             "kicker": "Story Crossroads \u2022 Thursday, June 22, 2000, 6:40 PM",
             "title": "Three Footholds in Cedar Run Valley: Where Do Luke, Tessa, and Sadie Build?",
-            "prompt": "With four days of pantry oats left in their packs and zero intention of walking back out to a town, the triplets have scouted three completely wild footholds inside the Cedar Run basin\u2014each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories.",
+            "prompt": "Having ruled out the low sandy cove beside the water so they never sleep inside a narrow mountain flood chute, the triplets have scouted three high, wild footholds inside the Cedar Run basin\u2014each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories that reconverge when July's big mountain weather arrives.",
             "required_choices": [],
             "options": [
                 {
                     "id": "creek-bend-cedar-frame",
                     "crossroads_id": "first-shelter-and-forage-2000",
                     "label": "The Creek-Bend Cedar Bench",
-                    "subtitle": "Stay above the emerald trout pools beside the eighty-foot windfall red cedar\u2014splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.",
+                    "subtitle": "Build thirty-five feet above the emerald trout pools on the high bedrock terrace beside the eighty-foot windfall red cedar\u2014splitting straight cedar planks and roof shakes with Grandpa Owen's froe while weaving willow traps for cutthroat trout.",
                     "entry_part": "paths/creek-bend-cedar-frame/e001/c003/p001.md",
                     "entry_url": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-3-straight-grain-and-cutthroat-pools/splitting-the-windfall-giant",
                     "required_choices": {
                         "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
                     },
-                    "part_count": 1,
-                    "word_count": 868,
-                    "reading_minutes": 4,
+                    "part_count": 2,
+                    "word_count": 2619,
+                    "reading_minutes": 11,
                     "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route1_creek_bend_splitting_cedar_shakes.jpg"
                 },
                 {
                     "id": "granite-overhang-hearth",
                     "crossroads_id": "first-shelter-and-forage-2000",
                     "label": "The South-Facing Granite Overhang",
-                    "subtitle": "Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions\u2014walling in the front with flat granite slabs so sun-baked stone radiates warmth all night.",
+                    "subtitle": "Climb half a mile upslope to the bone-dry bedrock cliff alcove overlooking five acres of wild mountain huckleberries and wild onions\u2014walling in the front with flat granite slabs and gray seep-clay mortar so sun-baked stone radiates warmth all night.",
                     "entry_part": "paths/granite-overhang-hearth/e001/c003/p001.md",
                     "entry_url": "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-3-living-stone-and-huckleberry-sun/three-walls-already-standing",
                     "required_choices": {
                         "first-shelter-and-forage-2000": "granite-overhang-hearth"
                     },
-                    "part_count": 1,
-                    "word_count": 831,
-                    "reading_minutes": 4,
+                    "part_count": 2,
+                    "word_count": 2269,
+                    "reading_minutes": 10,
                     "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route2_granite_overhang_stone_wall_huckleberries.jpg"
                 },
                 {
                     "id": "old-lookout-ridge",
                     "crossroads_id": "first-shelter-and-forage-2000",
                     "label": "The Forgotten Stone Springhouse",
-                    "subtitle": "Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough\u2014raising new fir rafters beside golden chanterelle and berry woods.",
+                    "subtitle": "Follow the cold spring up to the high tamarack saddle where sixty years of moss hide four intact 1930s fieldstone walls and a 42-degree indoor spring trough\u2014raising new fir rafters and triple-layered cedar-bark eaves beside golden chanterelle woods.",
                     "entry_part": "paths/old-lookout-ridge/e001/c003/p001.md",
                     "entry_url": "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-3-cold-spring-and-tamarack-rafters/sixty-years-under-the-moss",
                     "required_choices": {
                         "first-shelter-and-forage-2000": "old-lookout-ridge"
                     },
-                    "part_count": 1,
-                    "word_count": 800,
-                    "reading_minutes": 4,
+                    "part_count": 2,
+                    "word_count": 2222,
+                    "reading_minutes": 9,
                     "image": "/raggiesoft-books/images/scenes/cedar-run/paths/jun_2000_route3_forgotten_stone_springhouse_rafters.jpg"
                 }
             ]
         }
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Forty Hours of Floodwater",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|2"
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: When the Sky Opened Over the Kettle Range",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c005/p001.md",
+        "defaultChoices": {
+            "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
+        },
+        "rejoinPrevBySegment": {
+            "creek-bend-cedar-frame": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-4-shakes-thimbleberries-and-the-porch-above-the-gorge/the-last-cup-of-oats-and-the-split-cedar-porch",
+            "granite-overhang-hearth": "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-4-clay-mortar-wild-camas-and-the-cliffside-hearth/sealing-the-bedrock-wall-and-drying-july-berries",
+            "old-lookout-ridge": "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-4-bark-eaves-apricot-gold-and-the-springhouse-terrace/finishing-the-saddle-roof-and-the-cold-water-pantry"
+        },
+        "prevUrl": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-4-shakes-thimbleberries-and-the-porch-above-the-gorge/the-last-cup-of-oats-and-the-split-cedar-porch",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-2-where-the-sandbar-used-to-be"
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-2-where-the-sandbar-used-to-be": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Where the Sandbar Used to Be",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c005/p002.md",
+        "defaultChoices": {
+            "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
+        },
+        "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road"
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Scoured Pools and High-Summer Plenty",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|3"
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Thirty-Five Days Without a Road",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c006/p001.md",
+        "defaultChoices": {
+            "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
+        },
+        "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-2-where-the-sandbar-used-to-be",
+        "noNext": true,
+        "crossroads": {
+            "id": "august-larder-and-craft-2000",
+            "trigger_part": "e001/c006/p001.md",
+            "trigger_url": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+            "kicker": "Story Crossroads \u2022 Monday, July 24, 2000, 7:15 PM",
+            "title": "Peak August in the Deep Timber: Which Homestead Craft Do Luke, Tessa, and Sadie Build?",
+            "prompt": "Thirty-five days past the back boundary wire\u2014with their roof proven against forty hours of floodwater, their last pinch of store-bought salt spent, and all four hundred and twelve dollars still untouched\u2014August brings peak abundance across Cedar Run Valley. Which major homestead craft and preservation project do all three triplets pour their six hands into before September cools the high ridges?",
+            "required_choices": [],
+            "options": [
+                {
+                    "id": "alder-smokehouse-and-weir",
+                    "crossroads_id": "august-larder-and-craft-2000",
+                    "label": "The Sweet-Alder Smokehouse & Split-Willow Drying Racks",
+                    "subtitle": "Dig a stone-roofed trench feeding a six-foot cedar-bark cold-smokehouse teepee alongside raised split-willow sun tables\u2014curing golden smoked cutthroat trout and rolled bark cylinders of purple huckleberry leather without a grain of store salt.",
+                    "entry_part": "paths/alder-smokehouse-and-weir/e001/c007/p001.md",
+                    "entry_url": "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather/cold-smoke-and-woven-willow-racks",
+                    "required_choices": {
+                        "august-larder-and-craft-2000": "alder-smokehouse-and-weir"
+                    },
+                    "part_count": 1,
+                    "word_count": 1110,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft1_alder_smokehouse_drying_racks.jpg"
+                },
+                {
+                    "id": "creek-clay-kiln-and-root-cellar",
+                    "crossroads_id": "august-larder-and-craft-2000",
+                    "label": "The Flood-Bank Clay Kiln & Slate Storage Cache",
+                    "subtitle": "Mine the pure blue-gray glacial clay scoured clean by the July flood, temper and pit-fire airtight earthenware storage crocks with pine-pitch slate lids, and sink a cool moss-lined stone cache for roasted camas bulbs and dried wild onions.",
+                    "entry_part": "paths/creek-clay-kiln-and-root-cellar/e001/c007/p001.md",
+                    "entry_url": "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln/chapter-7-glacial-clay-and-slate-root-crocks/firing-the-flood-bank-crocks",
+                    "required_choices": {
+                        "august-larder-and-craft-2000": "creek-clay-kiln-and-root-cellar"
+                    },
+                    "part_count": 1,
+                    "word_count": 1198,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft2_creek_clay_pottery_kiln_slate_cache.jpg"
+                },
+                {
+                    "id": "ash-lye-soap-and-cordwood-shed",
+                    "crossroads_id": "august-larder-and-craft-2000",
+                    "label": "Wood-Ash Mint Soap, Forest Apothecary & The Four-Cord Shed",
+                    "subtitle": "Leach white alder hearth-ash through a tilted cedar hopper to render creamy wild-mint and pine-resin camp soap, hang fragrant rafters of rosehip and peppermint tea, and frame a bone-dry four-cord split-tamarack woodshed under bark eaves.",
+                    "entry_part": "paths/ash-lye-soap-and-cordwood-shed/e001/c007/p001.md",
+                    "entry_url": "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed/chapter-7-wild-mint-soap-and-split-tamarack/the-cedar-hopper-and-four-cords-under-eaves",
+                    "required_choices": {
+                        "august-larder-and-craft-2000": "ash-lye-soap-and-cordwood-shed"
+                    },
+                    "part_count": 1,
+                    "word_count": 1150,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft3_mint_soap_herbs_four_cord_woodshed.jpg"
+                }
+            ]
+        }
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 8: First Gold on the High Larches",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|4"
+    },
+    "/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches/seventy-five-days-past-the-wire": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Seventy-Five Days Past the Wire",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c008/p001.md",
+        "defaultChoices": {
+            "august-larder-and-craft-2000": "alder-smokehouse-and-weir"
+        },
+        "rejoinPrevBySegment": {
+            "alder-smokehouse-and-weir": "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather/cold-smoke-and-woven-willow-racks",
+            "creek-clay-kiln-and-root-cellar": "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln/chapter-7-glacial-clay-and-slate-root-crocks/firing-the-flood-bank-crocks",
+            "ash-lye-soap-and-cordwood-shed": "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed/chapter-7-wild-mint-soap-and-split-tamarack/the-cedar-hopper-and-four-cords-under-eaves"
+        },
+        "prevUrl": "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather/cold-smoke-and-woven-willow-racks",
+        "noNext": true
     },
     "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -248,7 +432,28 @@
             "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
         },
         "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
-        "noNext": true
+        "nextUrl": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-4-shakes-thimbleberries-and-the-porch-above-the-gorge/the-last-cup-of-oats-and-the-split-cedar-porch"
+    },
+    "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-4-shakes-thimbleberries-and-the-porch-above-the-gorge": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Shakes, Thimbleberries, and the Porch Above the Gorge",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|creek-bend-cedar-frame|0|1",
+        "pathId": "creek-bend-cedar-frame",
+        "crossroadsId": "first-shelter-and-forage-2000"
+    },
+    "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-4-shakes-thimbleberries-and-the-porch-above-the-gorge/the-last-cup-of-oats-and-the-split-cedar-porch": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Last Cup of Oats and the Split-Cedar Porch",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/creek-bend-cedar-frame/e001/c004/p001.md",
+        "pathId": "creek-bend-cedar-frame",
+        "crossroadsId": "first-shelter-and-forage-2000",
+        "requiredChoices": {
+            "first-shelter-and-forage-2000": "creek-bend-cedar-frame"
+        },
+        "prevUrl": "/cedar-run/paths/creek-bend-cedar-frame/route-1-the-creek-bend-cedar-bench/chapter-3-straight-grain-and-cutthroat-pools/splitting-the-windfall-giant",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range"
     },
     "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -277,7 +482,28 @@
             "first-shelter-and-forage-2000": "granite-overhang-hearth"
         },
         "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
-        "noNext": true
+        "nextUrl": "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-4-clay-mortar-wild-camas-and-the-cliffside-hearth/sealing-the-bedrock-wall-and-drying-july-berries"
+    },
+    "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-4-clay-mortar-wild-camas-and-the-cliffside-hearth": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Clay Mortar, Wild Camas, and the Cliffside Hearth",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|granite-overhang-hearth|0|1",
+        "pathId": "granite-overhang-hearth",
+        "crossroadsId": "first-shelter-and-forage-2000"
+    },
+    "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-4-clay-mortar-wild-camas-and-the-cliffside-hearth/sealing-the-bedrock-wall-and-drying-july-berries": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Sealing the Bedrock Wall and Drying July Berries",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/granite-overhang-hearth/e001/c004/p001.md",
+        "pathId": "granite-overhang-hearth",
+        "crossroadsId": "first-shelter-and-forage-2000",
+        "requiredChoices": {
+            "first-shelter-and-forage-2000": "granite-overhang-hearth"
+        },
+        "prevUrl": "/cedar-run/paths/granite-overhang-hearth/route-2-the-south-facing-granite-overhang/chapter-3-living-stone-and-huckleberry-sun/three-walls-already-standing",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range"
     },
     "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -306,7 +532,115 @@
             "first-shelter-and-forage-2000": "old-lookout-ridge"
         },
         "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-2-three-footholds-in-the-valley/food-timber-and-the-fork-in-the-drainage",
-        "noNext": true
+        "nextUrl": "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-4-bark-eaves-apricot-gold-and-the-springhouse-terrace/finishing-the-saddle-roof-and-the-cold-water-pantry"
+    },
+    "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-4-bark-eaves-apricot-gold-and-the-springhouse-terrace": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Bark Eaves, Apricot Gold, and the Springhouse Terrace",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|old-lookout-ridge|0|1",
+        "pathId": "old-lookout-ridge",
+        "crossroadsId": "first-shelter-and-forage-2000"
+    },
+    "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-4-bark-eaves-apricot-gold-and-the-springhouse-terrace/finishing-the-saddle-roof-and-the-cold-water-pantry": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Finishing the Saddle Roof and the Cold-Water Pantry",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/old-lookout-ridge/e001/c004/p001.md",
+        "pathId": "old-lookout-ridge",
+        "crossroadsId": "first-shelter-and-forage-2000",
+        "requiredChoices": {
+            "first-shelter-and-forage-2000": "old-lookout-ridge"
+        },
+        "prevUrl": "/cedar-run/paths/old-lookout-ridge/route-3-the-forgotten-stone-springhouse/chapter-3-cold-spring-and-tamarack-rafters/sixty-years-under-the-moss",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range"
+    },
+    "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "August Craft 1: The Sweet-Alder Smokehouse",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|alder-smokehouse-and-weir|0",
+        "pathId": "alder-smokehouse-and-weir",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Green Alder Smoke and Berry Leather",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|alder-smokehouse-and-weir|0|0",
+        "pathId": "alder-smokehouse-and-weir",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/alder-smokehouse-and-weir/august-craft-1-the-sweet-alder-smokehouse/chapter-7-green-alder-smoke-and-berry-leather/cold-smoke-and-woven-willow-racks": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Cold Smoke and Woven Willow Racks",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/alder-smokehouse-and-weir/e001/c007/p001.md",
+        "pathId": "alder-smokehouse-and-weir",
+        "crossroadsId": "august-larder-and-craft-2000",
+        "requiredChoices": {
+            "august-larder-and-craft-2000": "alder-smokehouse-and-weir"
+        },
+        "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches/seventy-five-days-past-the-wire"
+    },
+    "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "August Craft 2: The Flood-Bank Clay Kiln",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|creek-clay-kiln-and-root-cellar|0",
+        "pathId": "creek-clay-kiln-and-root-cellar",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln/chapter-7-glacial-clay-and-slate-root-crocks": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Glacial Clay and Slate Root Crocks",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|creek-clay-kiln-and-root-cellar|0|0",
+        "pathId": "creek-clay-kiln-and-root-cellar",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/creek-clay-kiln-and-root-cellar/august-craft-2-the-flood-bank-clay-kiln/chapter-7-glacial-clay-and-slate-root-crocks/firing-the-flood-bank-crocks": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Firing the Flood-Bank Crocks",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/creek-clay-kiln-and-root-cellar/e001/c007/p001.md",
+        "pathId": "creek-clay-kiln-and-root-cellar",
+        "crossroadsId": "august-larder-and-craft-2000",
+        "requiredChoices": {
+            "august-larder-and-craft-2000": "creek-clay-kiln-and-root-cellar"
+        },
+        "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches/seventy-five-days-past-the-wire"
+    },
+    "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "August Craft 3: Wood-Ash Soap and the Four-Cord Shed",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|ash-lye-soap-and-cordwood-shed|0",
+        "pathId": "ash-lye-soap-and-cordwood-shed",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed/chapter-7-wild-mint-soap-and-split-tamarack": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 7: Wild-Mint Soap and Split Tamarack",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|ash-lye-soap-and-cordwood-shed|0|0",
+        "pathId": "ash-lye-soap-and-cordwood-shed",
+        "crossroadsId": "august-larder-and-craft-2000"
+    },
+    "/cedar-run/paths/ash-lye-soap-and-cordwood-shed/august-craft-3-wood-ash-soap-and-the-four-cord-shed/chapter-7-wild-mint-soap-and-split-tamarack/the-cedar-hopper-and-four-cords-under-eaves": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Cedar Hopper and Four Cords Under Eaves",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/ash-lye-soap-and-cordwood-shed/e001/c007/p001.md",
+        "pathId": "ash-lye-soap-and-cordwood-shed",
+        "crossroadsId": "august-larder-and-craft-2000",
+        "requiredChoices": {
+            "august-larder-and-craft-2000": "ash-lye-soap-and-cordwood-shed"
+        },
+        "prevUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+        "nextUrl": "/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches/seventy-five-days-past-the-wire"
     },
     "/cedar-run/story-map": {
         "view": "pages/raggiesoft-books/books/viewer",
