@@ -68,31 +68,13 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     $detectedClientOs = 'linux';
 }
 
-// Resolve active 9-language UI chrome locale (`rs_valdaura_locale` cookie or `?lang=<code>`)
-// so `<html lang="...">` and Valdauràn `notranslate` protection are stamped on byte 1!
-$booksSupportedLocales = [
-    'en-us' => 'en-US',
-    'x-valdauran' => 'x-valdauran',
-    'fr-ca' => 'fr-CA',
-    'en-gb' => 'en-GB',
-    'en-ca' => 'en-CA',
-    'de' => 'de-DE',
-    'fr' => 'fr-FR',
-    'cs' => 'cs-CZ',
-    'la' => 'la',
-];
-$rawBooksLocale = strtolower(trim((string)($_GET['lang'] ?? ($_COOKIE['rs_valdaura_locale'] ?? 'en-us'))));
-$activeBooksLocale = isset($booksSupportedLocales[$rawBooksLocale]) ? $rawBooksLocale : 'en-us';
-$activeBooksHtmlLang = $booksSupportedLocales[$activeBooksLocale];
-$isBooksValdauranUi = ($activeBooksLocale === 'x-valdauran');
+// Standardize UI application chrome on `en-US` (in-story `<span class="foreign-language">`
+// character dialogue glosses remain 100% controlled by `reader.js`!).
 ?>
 <!DOCTYPE html>
-<html lang="<?= htmlspecialchars($activeBooksHtmlLang) ?>" data-site-locale="<?= htmlspecialchars($activeBooksLocale) ?>"<?= $isBooksValdauranUi ? ' translate="no" class="notranslate"' : '' ?> data-os="<?= htmlspecialchars($detectedClientOs) ?>" style="color-scheme: light dark;">
+<html lang="en-US" data-site-locale="en-us" data-os="<?= htmlspecialchars($detectedClientOs) ?>" style="color-scheme: light dark;">
 <head>
     <meta charset="UTF-8">
-    <?php if ($isBooksValdauranUi): ?>
-    <meta name="google" content="notranslate">
-    <?php endif; ?>
     <!--
       Responsive Viewport:
       - `width=device-width, initial-scale=1.0` matches mobile screen width instead of shrinking a 980px desktop page.
