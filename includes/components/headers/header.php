@@ -525,7 +525,17 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
         }
     </style>
 
-    <!-- Google Analytics 4 (GA4) Telemetry Integration -->
+    <!--
+      Google Analytics 4 (GA4) Telemetry + Social Click-ID (`fbclid`) Attribution:
+      Why detect `fbclid` (Facebook), `igshid` (Instagram), `ttclid` (TikTok), `li_fat_id` (LinkedIn),
+      `twclid` (X), and `rdt_cid` (Reddit) synchronously before `gtag('config', ...)`?
+        1. Mobile social apps (especially Facebook Groups & Messenger in-app webviews) attach
+           `?fbclid=...` while often stripping `document.referrer`, which causes stock GA4 to
+           misbucket Facebook readers as `(direct) / (none)` instead of `facebook / social`.
+        2. Setting `campaign_source`, `campaign_medium`, and a scrubbed `page_location` gives
+           GA4 accurate Facebook/Social attribution AND prevents unique 200-character `fbclid`
+           tokens from fragmenting one book URL into hundreds of separate rows in Page Reports!
+    -->
     <?php
     $gaEnabled = $settings['analytics']['enabled'] ?? true;
     $gaTrackingId = $settings['analytics']['trackingId'] ?? 'G-P9RG9JVYB6';
@@ -536,8 +546,69 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', '<?= htmlspecialchars($gaTrackingId) ?>');
+      (function () {
+        var cfg = {};
+        var socialEvt = null;
+        try {
+          var u = new URL(window.location.href);
+          var sp = u.searchParams;
+          var ref = (document.referrer || '').toLowerCase();
+          var fbSrc = ref.indexOf('instagram.com') !== -1 ? 'instagram' : (ref.indexOf('threads.net') !== -1 ? 'threads' : 'facebook');
+          var clickMap = [
+            ['fbclid', fbSrc, 'social'],
+            ['mibextid', 'facebook', 'social'],
+            ['sfnsn', 'facebook', 'social'],
+            ['fb_source', 'facebook', 'social'],
+            ['fb_ref', 'facebook', 'social'],
+            ['igshid', 'instagram', 'social'],
+            ['igsh', 'instagram', 'social'],
+            ['ttclid', 'tiktok', 'social'],
+            ['li_fat_id', 'linkedin', 'social'],
+            ['twclid', 'x', 'social'],
+            ['rdt_cid', 'reddit', 'social'],
+            ['msclkid', 'bing', 'cpc']
+          ];
+          for (var i = 0; i < clickMap.length; i++) {
+            if (sp.has(clickMap[i][0])) {
+              if (!sp.has('utm_source')) cfg.campaign_source = clickMap[i][1];
+              if (!sp.has('utm_medium')) cfg.campaign_medium = clickMap[i][2];
+              if (!sp.has('utm_campaign')) cfg.campaign_name = clickMap[i][1] + '_share';
+              socialEvt = {
+                social_network: clickMap[i][1],
+                click_id_param: clickMap[i][0],
+                landing_path: u.pathname || '/'
+              };
+              break;
+            }
+          }
+          var noiseKeys = ['fbclid', 'mibextid', 'sfnsn', 'fb_action_ids', 'fb_action_types', 'fb_source', 'fb_ref', 'igshid', 'igsh', 'ttclid', 'li_fat_id', 'twclid', 'rdt_cid', 'msclkid'];
+          var stripped = false;
+          for (var j = 0; j < noiseKeys.length; j++) {
+            if (sp.has(noiseKeys[j])) {
+              sp.delete(noiseKeys[j]);
+              stripped = true;
+            }
+          }
+          if (stripped) {
+            var cleanQuery = sp.toString();
+            var cleanRel = u.pathname + (cleanQuery ? '?' + cleanQuery : '') + u.hash;
+            cfg.page_location = u.origin + cleanRel;
+            var cleanBar = function () {
+              try {
+                if (window.history && typeof window.history.replaceState === 'function') {
+                  window.history.replaceState(window.history.state, '', cleanRel);
+                }
+              } catch (e2) {}
+            };
+            if (document.readyState === 'complete') cleanBar();
+            else window.addEventListener('load', cleanBar, { once: true });
+          }
+        } catch (e) {}
+        gtag('config', '<?= htmlspecialchars($gaTrackingId) ?>', cfg);
+        if (socialEvt) {
+          gtag('event', 'social_click_arrival', socialEvt);
+        }
+      })();
     </script>
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
