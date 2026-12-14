@@ -12,26 +12,26 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "7.5 MB",
-            "pdf": "3.5 MB",
+            "epub": "8.6 MB",
+            "pdf": "4 MB",
             "text_epub": "77 KB",
             "text_pdf": "179 KB",
             "package_7z": "51 KB",
-            "epub_bytes": 7853176,
-            "pdf_bytes": 3669354,
-            "text_epub_bytes": 78991,
-            "text_pdf_bytes": 183447,
-            "package_7z_bytes": 52377
+            "epub_bytes": 9005250,
+            "pdf_bytes": 4180831,
+            "text_epub_bytes": 78773,
+            "text_pdf_bytes": 182924,
+            "package_7z_bytes": 52593
         },
-        "illustration_count": 19,
+        "illustration_count": 22,
         "word_stats": {
-            "story_word_count": 21424,
+            "story_word_count": 21332,
             "lore_word_count": 142,
-            "combined_word_count": 21566,
+            "combined_word_count": 21474,
             "story_page_count": 78,
             "combined_page_count": 78,
             "reading_hours": 1.4,
-            "reading_minutes": 86,
+            "reading_minutes": 85,
             "novel_equivalent": 0.2,
             "scale_category": "Novella",
             "scale_badge": "Novella",
@@ -39,7 +39,7 @@
             "era_count": 1,
             "chapter_count": 14,
             "part_count": 16,
-            "illustration_count": 19,
+            "illustration_count": 22,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -151,7 +151,7 @@
                             "august-larder-and-craft-2000": "ash-lye-soap-and-cordwood-shed"
                         },
                         "part_count": 1,
-                        "word_count": 1150,
+                        "word_count": 1068,
                         "reading_minutes": 5,
                         "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft3_mint_soap_herbs_four_cord_woodshed.jpg"
                     }
@@ -376,7 +376,7 @@
                         "august-larder-and-craft-2000": "ash-lye-soap-and-cordwood-shed"
                     },
                     "part_count": 1,
-                    "word_count": 1150,
+                    "word_count": 1068,
                     "reading_minutes": 5,
                     "image": "/raggiesoft-books/images/scenes/cedar-run/paths/aug_2000_craft3_mint_soap_herbs_four_cord_woodshed.jpg"
                 }

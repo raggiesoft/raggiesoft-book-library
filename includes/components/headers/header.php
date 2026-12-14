@@ -67,11 +67,32 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
 } elseif ($rawChPlatform === 'linux' || $rawChPlatform === 'chrome os' || $rawChPlatform === 'chromium os' || (strpos($rawUa, 'linux') !== false && strpos($rawUa, 'android') === false)) {
     $detectedClientOs = 'linux';
 }
+
+// Resolve active 9-language UI chrome locale (`rs_valdaura_locale` cookie or `?lang=<code>`)
+// so `<html lang="...">` and Valdauràn `notranslate` protection are stamped on byte 1!
+$booksSupportedLocales = [
+    'en-us' => 'en-US',
+    'x-valdauran' => 'x-valdauran',
+    'fr-ca' => 'fr-CA',
+    'en-gb' => 'en-GB',
+    'en-ca' => 'en-CA',
+    'de' => 'de-DE',
+    'fr' => 'fr-FR',
+    'cs' => 'cs-CZ',
+    'la' => 'la',
+];
+$rawBooksLocale = strtolower(trim((string)($_GET['lang'] ?? ($_COOKIE['rs_valdaura_locale'] ?? 'en-us'))));
+$activeBooksLocale = isset($booksSupportedLocales[$rawBooksLocale]) ? $rawBooksLocale : 'en-us';
+$activeBooksHtmlLang = $booksSupportedLocales[$activeBooksLocale];
+$isBooksValdauranUi = ($activeBooksLocale === 'x-valdauran');
 ?>
 <!DOCTYPE html>
-<html lang="en-US" data-os="<?= htmlspecialchars($detectedClientOs) ?>" style="color-scheme: light dark;">
+<html lang="<?= htmlspecialchars($activeBooksHtmlLang) ?>" data-site-locale="<?= htmlspecialchars($activeBooksLocale) ?>"<?= $isBooksValdauranUi ? ' translate="no" class="notranslate"' : '' ?> data-os="<?= htmlspecialchars($detectedClientOs) ?>" style="color-scheme: light dark;">
 <head>
     <meta charset="UTF-8">
+    <?php if ($isBooksValdauranUi): ?>
+    <meta name="google" content="notranslate">
+    <?php endif; ?>
     <!--
       Responsive Viewport:
       - `width=device-width, initial-scale=1.0` matches mobile screen width instead of shrinking a 980px desktop page.
@@ -393,10 +414,10 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <!-- 3. Active Brand Theme (`theme-oceanview.min.css` by default) -->
     <link rel="stylesheet" href="<?= $assetsUrl ?>/raggiesoft-books/library/css/theme-<?= htmlspecialchars($resolvedThemeCss) ?>.min.css?v=20261114b">
     <!-- 4. Cross-site RaggieSoft Network Top Bar & Unified Settings Engine (`raggiesoft-network.js` + `raggiesoft-settings.js`) -->
-    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261213h">
-    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261213b">
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261213b" defer></script>
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261213h" defer></script>
+    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261214a">
+    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261214a">
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261214a" defer></script>
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261214a" defer></script>
     <style>
         /* Native PWA Immersion Guard: Hide cross-site network bar in installed PWA display modes
            and offset reading/sidebar panes below iOS Dynamic Island (`env(safe-area-inset-top)`) */
@@ -614,11 +635,12 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     </script>
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261203d">
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261214a">
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261213b">
     <script src="/scripts/pwa.js?v=20261207b"></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261203d" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261214a" defer></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261213b" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/books-ui-i18n.js?v=20261214a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
