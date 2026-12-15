@@ -96,7 +96,7 @@ foreach ($displayedBooks as $dispItem) {
 }
 ?>
 
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding-bottom: 4rem;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding-bottom: 4rem; outline: none;">
     
     <!-- Native App Style Header -->
     <div style="max-width: 1200px; margin: 0 auto; padding: calc(1.5rem + env(safe-area-inset-top, 0px)) 1.5rem 1rem;">

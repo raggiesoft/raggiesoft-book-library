@@ -55,7 +55,7 @@ global $cdnBaseUrl;
     breathing room below iPhone/iPad notches (`safe-area-inset-top`) and 6rem at the
     bottom so the last card never hides behind the fixed bottom tab bar.
 -->
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding: calc(1.25rem + env(safe-area-inset-top, 0px)) 1rem 6rem 1rem;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding: calc(1.25rem + env(safe-area-inset-top, 0px)) 1rem 6rem 1rem; outline: none;">
             <!-- CARD 1: DEVELOPER CREDITS (OVA SIBLINGS LORE) -->
             <!-- This section honors the lore that Isabel built this reader to preserve the family's narratives -->
         <div style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 2rem;">

@@ -128,6 +128,7 @@ if (!function_exists('renderOliverNotFoundCard')) {
         $safeMessage = htmlspecialchars($message, ENT_QUOTES, 'UTF-8');
         ?>
         <main id="stardust-reading-pane" tabindex="-1" style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
+            <div id="stardust-main-content" tabindex="-1" style="outline: none;"></div>
             <div class="book-page reader-page" style="max-width: 800px; margin: 0 auto; padding-top: max(2rem, calc(env(safe-area-inset-top, 0px) + 1rem));">
                 <div class="reader-nav">
                     <div class="reader-nav-breadcrumbs" style="color: var(--rs-text-muted); font-size: 0.9rem; min-width: 0; flex: 1;">
@@ -1335,6 +1336,8 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
       data-book-words="<?php echo (int)($toc_manifest['word_stats']['story_word_count'] ?? 0); ?>"
       data-audio-anchor="<?php echo htmlspecialchars(!$specialPageType ? (string)($frontmatter['audio_anchor'] ?? '') : ''); ?>"
       style="flex: 1; height: 100vh; height: 100dvh; overflow-y: auto;">
+    <!-- Target anchor for header.php's `#stardust-main-content` keyboard skip link while preserving `#stardust-reading-pane` for reader.js -->
+    <div id="stardust-main-content" tabindex="-1" style="outline: none;"></div>
     <div class="book-page reader-page">
         <!-- Hierarchical Breadcrumbs, Desktop Sidebar Collapse Toggle (`[`), Line Focus Strip (`L`), & Controls Card (`?`) -->
         <div class="reader-nav">

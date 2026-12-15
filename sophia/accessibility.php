@@ -51,7 +51,7 @@ global $cdnBaseUrl, $siteName, $requestUri;
   - `padding-bottom: 6rem` reserves space at the bottom so the final card is never
     covered up by the fixed bottom tab bar (`bottom-nav.php`) on phones.
 -->
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem; outline: none;">
     <!-- Centered readable column (`max-width: 800px`) with iOS notch clearance (`env(safe-area-inset-top, 0px)`) -->
     <div style="max-width: 800px; margin: 0 auto; padding: calc(1.5rem + env(safe-area-inset-top, 0px)) 1.5rem 1rem;">
         

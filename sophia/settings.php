@@ -37,7 +37,7 @@ global $cdnBaseUrl, $siteName, $requestUri;
   }
 </style>
 
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem; outline: none;">
     <div style="max-width: 1080px; margin: 0 auto; padding: calc(1.5rem + env(safe-area-inset-top, 0px)) 1.5rem 1rem;">
 
         <!-- SMART "BACK TO READING" NAVIGATION BAR (+ Browser-Only Portal Shortcut) -->

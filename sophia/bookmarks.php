@@ -61,7 +61,7 @@ if ($catalogData) {
   `flex: 1` fills the screen height; `padding-bottom: 6rem` keeps the bottom card
   above the fixed mobile tab bar (`bottom-nav.php`).
 -->
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding-bottom: 6rem; outline: none;">
     <!-- Centered content wrapper (`max-width: 1200px`) with notch-safe top padding -->
     <div style="max-width: 1200px; margin: 0 auto; padding: calc(1.5rem + env(safe-area-inset-top, 0px)) 1.5rem 1rem;">
         

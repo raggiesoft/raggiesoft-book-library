@@ -44,7 +44,7 @@
 global $cdnBaseUrl;
 ?>
 <!-- Outer scrollable flex wrapper centering the wizard card on desktop/tablet while clearing notches on mobile -->
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg); padding: calc(2rem + env(safe-area-inset-top, 0px)) 1rem 6rem 1rem; display: flex; justify-content: center; align-items: flex-start;">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); padding: calc(2rem + env(safe-area-inset-top, 0px)) 1rem 6rem 1rem; display: flex; justify-content: center; align-items: flex-start; outline: none;">
     <!--
       WIZARD ROOT ELEMENT:
       `data-cdn-url` exposes PHP's `$cdnBaseUrl` to JavaScript (`element.dataset.cdnUrl` in `reader.js`).

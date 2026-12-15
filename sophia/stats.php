@@ -488,7 +488,7 @@ foreach ($booksList as $bItem) {
     }
 </style>
 
-<div class="stardust-mobile-scroll" style="flex: 1; background: var(--rs-bg);">
+<div class="stardust-mobile-scroll" id="stardust-main-content" tabindex="-1" style="flex: 1; background: var(--rs-bg); outline: none;">
     <!-- HERO SUMMARY -->
     <section class="ova-stats-hero" aria-labelledby="ova-stats-main-heading">
         <div class="ova-stats-hero-inner">

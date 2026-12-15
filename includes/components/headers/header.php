@@ -718,7 +718,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
       3. `<audio id="stardust-bgm">`: Persistent HTML5 audio element managed by `reader.js`;
          because it sits outside `#stardust-app`, music never stops when `stardust-spa.js` swaps chapters!
     -->
-    <a href="#stardust-main-content" class="visually-hidden-focusable" style="position: absolute; z-index: 9999; padding: 1rem; background: var(--rs-primary); color: var(--rs-on-primary, #ffffff); text-decoration: none; border-radius: 4px; left: 1rem; top: 1rem; font-weight: 700;">Skip to main content</a>
+    <a href="#stardust-main-content" class="rs-skip-link visually-hidden-focusable" data-no-spa="true" style="position: fixed; z-index: 10000; padding: 0.75rem 1.15rem; background: var(--rs-primary, #1e3a8a); color: var(--rs-on-primary, #ffffff); text-decoration: none; border-radius: 0.55rem; left: 0.75rem; top: 0.75rem; font-weight: 700;">Skip to main content</a>
 
     <!-- Omnidirectional RaggieSoft Ecosystem Network Bar (Outside SPA Zone so it persists across book navigations) -->
     <nav class="rs-network-bar" aria-label="RaggieSoft Ecosystem Network">

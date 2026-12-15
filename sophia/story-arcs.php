@@ -91,6 +91,7 @@ if ($requestedBookFilter !== '' && !isset($bookSeriesFilterMap[$requestedBookFil
 
 <!-- Primary `<main>` landmark (`tabindex="-1"` lets keyboard skip-links move focus here cleanly) -->
 <main id="stardust-reading-pane" tabindex="-1" class="rs-platform-main">
+    <div id="stardust-main-content" tabindex="-1" style="outline: none;"></div>
     <div class="book-page rs-arcs-hub-shell">
         <!-- HERO BANNER & SUMMARY STAT PILLS -->
         <header class="rs-arcs-hero">
