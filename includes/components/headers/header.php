@@ -620,9 +620,8 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/css/raggiesoft-ui-shell.css?v=20261214a">
     <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261213b">
     <script src="/scripts/pwa.js?v=20261207b"></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261214a" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/common/js/raggiesoft-ui-shell.js?v=20261216a" defer></script>
     <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261213b" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/books-ui-i18n.js?v=20261214a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
