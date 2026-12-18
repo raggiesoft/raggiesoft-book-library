@@ -14,32 +14,32 @@
         "ebook_sizes": {
             "epub": "37.6 MB",
             "pdf": "45.8 MB",
-            "text_epub": "826 KB",
+            "text_epub": "832 KB",
             "text_pdf": "2.1 MB",
-            "package_7z": "562 KB",
-            "epub_bytes": 39458524,
-            "pdf_bytes": 48004992,
-            "text_epub_bytes": 845747,
-            "text_pdf_bytes": 2169536,
-            "package_7z_bytes": 575511
+            "package_7z": "566 KB",
+            "epub_bytes": 39465158,
+            "pdf_bytes": 48024715,
+            "text_epub_bytes": 852146,
+            "text_pdf_bytes": 2186872,
+            "package_7z_bytes": 580003
         },
-        "illustration_count": 62,
+        "illustration_count": 65,
         "word_stats": {
-            "story_word_count": 312849,
-            "lore_word_count": 6430,
-            "combined_word_count": 319279,
-            "story_page_count": 1138,
-            "combined_page_count": 1161,
-            "reading_hours": 20.9,
-            "reading_minutes": 1251,
+            "story_word_count": 314700,
+            "lore_word_count": 8005,
+            "combined_word_count": 322705,
+            "story_page_count": 1144,
+            "combined_page_count": 1173,
+            "reading_hours": 21,
+            "reading_minutes": 1259,
             "novel_equivalent": 3.5,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
             "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
             "chapter_count": 92,
-            "part_count": 147,
-            "illustration_count": 62,
+            "part_count": 153,
+            "illustration_count": 65,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -57,8 +57,8 @@
                 "part_count": 28,
                 "backstage_count": 1,
                 "stop_count": 29,
-                "word_count": 67465,
-                "reading_minutes": 270,
+                "word_count": 67648,
+                "reading_minutes": 271,
                 "reading_hours": 4.5,
                 "stops": [
                     {
@@ -438,7 +438,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1393,
+                        "word_count": 1424,
                         "reading_minutes": 6
                     },
                     {
@@ -533,8 +533,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2618,
-                        "reading_minutes": 11
+                        "word_count": 2770,
+                        "reading_minutes": 12
                     },
                     {
                         "stop_num": 26,
@@ -628,7 +628,7 @@
                 "part_count": 21,
                 "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 53982,
+                "word_count": 53995,
                 "reading_minutes": 216,
                 "reading_hours": 3.6,
                 "stops": [
@@ -705,7 +705,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3516,
+                        "word_count": 3529,
                         "reading_minutes": 15
                     },
                     {
@@ -1500,8 +1500,8 @@
                         "required_choices": {
                             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                         },
-                        "part_count": 3,
-                        "word_count": 4722,
+                        "part_count": 4,
+                        "word_count": 4730,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                     },
@@ -1515,8 +1515,8 @@
                         "required_choices": {
                             "senior-college-fork-2002": "both-enroll-at-vdu-together"
                         },
-                        "part_count": 3,
-                        "word_count": 4717,
+                        "part_count": 4,
+                        "word_count": 4728,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                     },
@@ -1530,8 +1530,8 @@
                         "required_choices": {
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
-                        "part_count": 3,
-                        "word_count": 5317,
+                        "part_count": 4,
+                        "word_count": 5331,
                         "reading_minutes": 22,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
@@ -1539,14 +1539,14 @@
                         "id": "two-coast-plan-mainline",
                         "crossroads_id": "senior-college-fork-2002",
                         "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
-                        "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
+                        "subtitle": "Promise daily Omni-Q chats, webcam snapshots, and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                         "entry_part": "e006/c004/p001.md",
                         "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
                         "required_choices": {
                             "senior-college-fork-2002": "two-coast-plan-mainline"
                         },
                         "part_count": 7,
-                        "word_count": 13936,
+                        "word_count": 13971,
                         "reading_minutes": 56,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg"
                     }
@@ -1574,9 +1574,9 @@
                             "senior-college-fork-2002": "two-coast-plan-mainline",
                             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                         },
-                        "part_count": 3,
-                        "word_count": 4671,
-                        "reading_minutes": 19,
+                        "part_count": 5,
+                        "word_count": 5656,
+                        "reading_minutes": 23,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                     },
                     {
@@ -1621,8 +1621,8 @@
                             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                             "portsmouth-overnight-2003": "megan-intercepts-vera"
                         },
-                        "part_count": 3,
-                        "word_count": 4510,
+                        "part_count": 4,
+                        "word_count": 4666,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                     },
@@ -1639,8 +1639,8 @@
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
                         "part_count": 14,
-                        "word_count": 36547,
-                        "reading_minutes": 147,
+                        "word_count": 37048,
+                        "reading_minutes": 149,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                     }
                 ]
@@ -1650,8 +1650,8 @@
                 "trigger_part": "e008/c007/p001.md",
                 "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
                 "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
-                "title": "The Thanksgiving Eve Video Call: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
-                "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
+                "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
+                "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
                 "required_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -1690,7 +1690,7 @@
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
                         "part_count": 33,
-                        "word_count": 78770,
+                        "word_count": 78911,
                         "reading_minutes": 316,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                     }
@@ -2313,8 +2313,8 @@
                     "required_choices": {
                         "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                     },
-                    "part_count": 3,
-                    "word_count": 4722,
+                    "part_count": 4,
+                    "word_count": 4730,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                 },
@@ -2328,8 +2328,8 @@
                     "required_choices": {
                         "senior-college-fork-2002": "both-enroll-at-vdu-together"
                     },
-                    "part_count": 3,
-                    "word_count": 4717,
+                    "part_count": 4,
+                    "word_count": 4728,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                 },
@@ -2343,8 +2343,8 @@
                     "required_choices": {
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
-                    "part_count": 3,
-                    "word_count": 5317,
+                    "part_count": 4,
+                    "word_count": 5331,
                     "reading_minutes": 22,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
@@ -2352,14 +2352,14 @@
                     "id": "two-coast-plan-mainline",
                     "crossroads_id": "senior-college-fork-2002",
                     "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
-                    "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
+                    "subtitle": "Promise daily Omni-Q chats, webcam snapshots, and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                     "entry_part": "e006/c004/p001.md",
                     "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
                     "required_choices": {
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     },
                     "part_count": 7,
-                    "word_count": 13936,
+                    "word_count": 13971,
                     "reading_minutes": 56,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg"
                 }
@@ -2526,9 +2526,9 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline",
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
-                    "part_count": 3,
-                    "word_count": 4671,
-                    "reading_minutes": 19,
+                    "part_count": 5,
+                    "word_count": 5656,
+                    "reading_minutes": 23,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
                 {
@@ -2587,8 +2587,8 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
-                    "part_count": 3,
-                    "word_count": 4510,
+                    "part_count": 4,
+                    "word_count": 4666,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
@@ -2605,8 +2605,8 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
                     "part_count": 14,
-                    "word_count": 36547,
-                    "reading_minutes": 147,
+                    "word_count": 37048,
+                    "reading_minutes": 149,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
             ]
@@ -2646,7 +2646,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-video-call-interruption-a-secret-rebellion"
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-interrupted-call-a-secret-rebellion"
     },
     "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2654,9 +2654,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|7|2"
     },
-    "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-video-call-interruption-a-secret-rebellion": {
+    "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-interrupted-call-a-secret-rebellion": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Video Call Interruption & A Secret Rebellion",
+        "title": "The Interrupted Call & A Secret Rebellion",
         "theme": "raggiesoft-books",
         "filePath": "e008/c003/p001.md",
         "pathId": "portsmouth-trap-mainline",
@@ -2687,7 +2687,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-video-call-interruption-a-secret-rebellion",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-interrupted-call-a-secret-rebellion",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour"
     },
     "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour": {
@@ -2703,11 +2703,11 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-1-the-cavalry-arrives-a-taste-of-normalcy",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call"
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood"
     },
-    "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call": {
+    "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: The Residential Tour & The Second Video Call",
+        "title": "Part 3: The Residential Tour & The Second Call to Lynnwood",
         "theme": "raggiesoft-books",
         "filePath": "e008/c004/p003.md",
         "pathId": "portsmouth-trap-mainline",
@@ -2732,7 +2732,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie"
     },
     "/alex-chloe/separate-coast-separate-lives/the-longest-road": {
@@ -2862,8 +2862,8 @@
             "trigger_part": "e008/c007/p001.md",
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
-            "title": "The Thanksgiving Eve Video Call: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
-            "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
+            "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
+            "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
             "required_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -2902,7 +2902,7 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 33,
-                    "word_count": 78770,
+                    "word_count": 78911,
                     "reading_minutes": 316,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
@@ -4514,7 +4514,7 @@
             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
         },
         "prevUrl": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-        "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant"
+        "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-1-that-seat-is-taken-sarah-s-study-table-le-r-veillon"
     },
     "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4532,9 +4532,9 @@
         "pathId": "chloe-stays-at-cchr-together",
         "crossroadsId": "senior-college-fork-2002"
     },
-    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant": {
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-1-that-seat-is-taken-sarah-s-study-table-le-r-veillon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "That Seat Is Taken, Sarah's Study Table & Our Practical Covenant",
+        "title": "Part 1: That Seat Is Taken, Sarah's Study Table & Le R\u00e9veillon",
         "theme": "raggiesoft-books",
         "filePath": "paths/chloe-stays-at-cchr-together/e008/c001/p001.md",
         "pathId": "chloe-stays-at-cchr-together",
@@ -4543,6 +4543,19 @@
             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
         },
         "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+        "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-2-our-practical-covenant-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-2-our-practical-covenant-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Our Practical Covenant & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/chloe-stays-at-cchr-together/e008/c001/p002.md",
+        "pathId": "chloe-stays-at-cchr-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+        },
+        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-1-that-seat-is-taken-sarah-s-study-table-le-r-veillon",
         "nextUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp"
     },
     "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall": {
@@ -4571,7 +4584,7 @@
         "requiredChoices": {
             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
         },
-        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant",
+        "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/part-2-our-practical-covenant-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
     "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school": {
@@ -4601,7 +4614,7 @@
             "senior-college-fork-2002": "both-enroll-at-vdu-together"
         },
         "prevUrl": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-        "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant"
+        "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-1-morning-commutes-from-lisa-court-shutting-down-vera-le-r-veillon"
     },
     "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4619,9 +4632,9 @@
         "pathId": "both-enroll-at-vdu-together",
         "crossroadsId": "senior-college-fork-2002"
     },
-    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant": {
+    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-1-morning-commutes-from-lisa-court-shutting-down-vera-le-r-veillon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant",
+        "title": "Part 1: Morning Commutes From Lisa Court, Shutting Down Vera & Le R\u00e9veillon",
         "theme": "raggiesoft-books",
         "filePath": "paths/both-enroll-at-vdu-together/e008/c001/p001.md",
         "pathId": "both-enroll-at-vdu-together",
@@ -4630,6 +4643,19 @@
             "senior-college-fork-2002": "both-enroll-at-vdu-together"
         },
         "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+        "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-2-courthouse-rings-paper-armor"
+    },
+    "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-2-courthouse-rings-paper-armor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Courthouse Rings & Paper Armor",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/both-enroll-at-vdu-together/e008/c001/p002.md",
+        "pathId": "both-enroll-at-vdu-together",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "both-enroll-at-vdu-together"
+        },
+        "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-1-morning-commutes-from-lisa-court-shutting-down-vera-le-r-veillon",
         "nextUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement"
     },
     "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia": {
@@ -4658,7 +4684,7 @@
         "requiredChoices": {
             "senior-college-fork-2002": "both-enroll-at-vdu-together"
         },
-        "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant",
+        "prevUrl": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/part-2-courthouse-rings-paper-armor",
         "nextUrl": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure"
     },
     "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact": {
@@ -4688,7 +4714,7 @@
             "senior-college-fork-2002": "virginia-dominion-trio"
         },
         "prevUrl": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-        "nextUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/monarch-commons-shutting-down-vera-a-practical-covenant"
+        "nextUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-1-monarch-commons-shutting-down-vera-le-r-veillon"
     },
     "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4706,9 +4732,9 @@
         "pathId": "virginia-dominion-trio",
         "crossroadsId": "senior-college-fork-2002"
     },
-    "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/monarch-commons-shutting-down-vera-a-practical-covenant": {
+    "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-1-monarch-commons-shutting-down-vera-le-r-veillon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Monarch Commons, Shutting Down Vera & A Practical Covenant",
+        "title": "Part 1: Monarch Commons, Shutting Down Vera & Le R\u00e9veillon",
         "theme": "raggiesoft-books",
         "filePath": "paths/virginia-dominion-trio/e008/c001/p001.md",
         "pathId": "virginia-dominion-trio",
@@ -4717,6 +4743,19 @@
             "senior-college-fork-2002": "virginia-dominion-trio"
         },
         "prevUrl": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
+        "nextUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-2-a-practical-covenant-crushed-on-paper"
+    },
+    "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-2-a-practical-covenant-crushed-on-paper": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: A Practical Covenant & Crushed on Paper",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/virginia-dominion-trio/e008/c001/p002.md",
+        "pathId": "virginia-dominion-trio",
+        "crossroadsId": "senior-college-fork-2002",
+        "requiredChoices": {
+            "senior-college-fork-2002": "virginia-dominion-trio"
+        },
+        "prevUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-1-monarch-commons-shutting-down-vera-le-r-veillon",
         "nextUrl": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia"
     },
     "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater": {
@@ -4745,7 +4784,7 @@
         "requiredChoices": {
             "senior-college-fork-2002": "virginia-dominion-trio"
         },
-        "prevUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/monarch-commons-shutting-down-vera-a-practical-covenant",
+        "prevUrl": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/part-2-a-practical-covenant-crushed-on-paper",
         "nextUrl": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure"
     },
     "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor": {
@@ -4776,7 +4815,7 @@
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
-        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/autumn-anchor-at-cchr-vdu-weekends-chlo-s-joyful-secret"
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones"
     },
     "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4786,9 +4825,9 @@
         "pathId": "accept-sarah-cchr-anchor",
         "crossroadsId": "sarah-library-lifeline-2003"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/autumn-anchor-at-cchr-vdu-weekends-chlo-s-joyful-secret": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Autumn Anchor at CCHR, VDU Weekends & Chlo\u00e9's Joyful Secret",
+        "title": "Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones",
         "theme": "raggiesoft-books",
         "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p001.md",
         "pathId": "accept-sarah-cchr-anchor",
@@ -4798,6 +4837,34 @@
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
         "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court"
+    },
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Chlo\u00e9's Christmas Eve Surprise & Le R\u00e9veillon on Lisa Court",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
+        "pathId": "accept-sarah-cchr-anchor",
+        "crossroadsId": "sarah-library-lifeline-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones",
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
+        "pathId": "accept-sarah-cchr-anchor",
+        "crossroadsId": "sarah-library-lifeline-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court",
         "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp"
     },
     "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary": {
@@ -4827,7 +4894,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
-        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/autumn-anchor-at-cchr-vdu-weekends-chlo-s-joyful-secret",
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
     "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield": {
@@ -4859,7 +4926,7 @@
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-3-the-presentation-and-the-friday-invitation",
-        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/chlo-s-christmas-eve-secret-a-practical-promise"
+        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court"
     },
     "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4869,9 +4936,9 @@
         "pathId": "megan-intercepts-vera",
         "crossroadsId": "portsmouth-overnight-2003"
     },
-    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/chlo-s-christmas-eve-secret-a-practical-promise": {
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chlo\u00e9's Christmas Eve Secret & A Practical Promise",
+        "title": "Part 1: Chlo\u00e9's Christmas Eve Secret & Le R\u00e9veillon on Lisa Court",
         "theme": "raggiesoft-books",
         "filePath": "paths/megan-intercepts-vera/e008/c010/p001.md",
         "pathId": "megan-intercepts-vera",
@@ -4882,6 +4949,21 @@
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
         "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
+        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/megan-intercepts-vera/e008/c010/p002.md",
+        "pathId": "megan-intercepts-vera",
+        "crossroadsId": "portsmouth-overnight-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "megan-intercepts-vera"
+        },
+        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court",
         "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary/paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds"
     },
     "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary": {
@@ -4912,7 +4994,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
-        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/chlo-s-christmas-eve-secret-a-practical-promise",
+        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
     "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound": {
