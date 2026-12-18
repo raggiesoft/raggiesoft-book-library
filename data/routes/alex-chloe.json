@@ -12,33 +12,33 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "37.5 MB",
-            "pdf": "45.6 MB",
-            "text_epub": "819 KB",
-            "text_pdf": "2 MB",
-            "package_7z": "556 KB",
-            "epub_bytes": 39332894,
-            "pdf_bytes": 47778316,
-            "text_epub_bytes": 839015,
-            "text_pdf_bytes": 2147461,
-            "package_7z_bytes": 569778
+            "epub": "37.6 MB",
+            "pdf": "45.8 MB",
+            "text_epub": "826 KB",
+            "text_pdf": "2.1 MB",
+            "package_7z": "562 KB",
+            "epub_bytes": 39458524,
+            "pdf_bytes": 48004992,
+            "text_epub_bytes": 845747,
+            "text_pdf_bytes": 2169536,
+            "package_7z_bytes": 575511
         },
         "illustration_count": 62,
         "word_stats": {
-            "story_word_count": 310685,
+            "story_word_count": 312849,
             "lore_word_count": 6430,
-            "combined_word_count": 317115,
-            "story_page_count": 1130,
-            "combined_page_count": 1153,
-            "reading_hours": 20.7,
-            "reading_minutes": 1243,
+            "combined_word_count": 319279,
+            "story_page_count": 1138,
+            "combined_page_count": 1161,
+            "reading_hours": 20.9,
+            "reading_minutes": 1251,
             "novel_equivalent": 3.5,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
             "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
             "chapter_count": 92,
-            "part_count": 145,
+            "part_count": 147,
             "illustration_count": 62,
             "story_arc_count": 3
         },
@@ -1501,7 +1501,7 @@
                             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                         },
                         "part_count": 3,
-                        "word_count": 4729,
+                        "word_count": 4722,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                     },
@@ -1516,7 +1516,7 @@
                             "senior-college-fork-2002": "both-enroll-at-vdu-together"
                         },
                         "part_count": 3,
-                        "word_count": 4716,
+                        "word_count": 4717,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                     },
@@ -1531,7 +1531,7 @@
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
                         "part_count": 3,
-                        "word_count": 5318,
+                        "word_count": 5317,
                         "reading_minutes": 22,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
@@ -1575,7 +1575,7 @@
                             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                         },
                         "part_count": 3,
-                        "word_count": 4668,
+                        "word_count": 4671,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                     },
@@ -1622,7 +1622,7 @@
                             "portsmouth-overnight-2003": "megan-intercepts-vera"
                         },
                         "part_count": 3,
-                        "word_count": 4518,
+                        "word_count": 4510,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                     },
@@ -1638,9 +1638,9 @@
                             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
-                        "part_count": 12,
-                        "word_count": 34400,
-                        "reading_minutes": 138,
+                        "part_count": 14,
+                        "word_count": 36547,
+                        "reading_minutes": 147,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                     }
                 ]
@@ -1651,7 +1651,7 @@
                 "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
                 "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
                 "title": "The Thanksgiving Eve Video Call: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
-                "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just five months before her VDU graduation, Alex realizes there are two ways to keep their family together forever.",
+                "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
                 "required_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -1662,7 +1662,7 @@
                         "id": "stay-west-lynnwood-2004",
                         "crossroads_id": "thanksgiving-lynnwood-2003",
                         "label": "Stay West in Puget Sound \u2014 Keep Chlo\u00e9 at NPU & Bring Megan Out in May",
-                        "subtitle": "Refuse to let Chlo\u00e9 give up her dream university or send Alex back near Portsmouth\u2014flying the parents out to help lease an accessible Lynnwood apartment now, mastering low-floor TAPS buses, and welcoming VDU graduate Megan off her Sea-Tac flight in May 2004.",
+                        "subtitle": "Refuse to let Chlo\u00e9 give up her dream university or send Alex back near Portsmouth\u2014flying the parents out to help lease an accessible Lynnwood apartment now, mastering low-floor TAPS buses, and welcoming VDU graduate Megan permanently off her Sea-Tac flight in May 2004 once her Norfolk lease wraps up.",
                         "entry_part": "paths/stay-west-lynnwood-2004/e009/c001/p001.md",
                         "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
                         "required_choices": {
@@ -1672,7 +1672,7 @@
                             "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                         },
                         "part_count": 3,
-                        "word_count": 4553,
+                        "word_count": 4584,
                         "reading_minutes": 19,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                     },
@@ -1690,7 +1690,7 @@
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
                         "part_count": 33,
-                        "word_count": 78772,
+                        "word_count": 78770,
                         "reading_minutes": 316,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                     }
@@ -2314,7 +2314,7 @@
                         "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                     },
                     "part_count": 3,
-                    "word_count": 4729,
+                    "word_count": 4722,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                 },
@@ -2329,7 +2329,7 @@
                         "senior-college-fork-2002": "both-enroll-at-vdu-together"
                     },
                     "part_count": 3,
-                    "word_count": 4716,
+                    "word_count": 4717,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                 },
@@ -2344,7 +2344,7 @@
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 3,
-                    "word_count": 5318,
+                    "word_count": 5317,
                     "reading_minutes": 22,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
@@ -2527,7 +2527,7 @@
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
                     "part_count": 3,
-                    "word_count": 4668,
+                    "word_count": 4671,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
@@ -2588,7 +2588,7 @@
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
                     "part_count": 3,
-                    "word_count": 4518,
+                    "word_count": 4510,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
@@ -2604,9 +2604,9 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
-                    "part_count": 12,
-                    "word_count": 34400,
-                    "reading_minutes": 138,
+                    "part_count": 14,
+                    "word_count": 36547,
+                    "reading_minutes": 147,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
             ]
@@ -2733,7 +2733,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-across-the-country-on-a-pathfinder"
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie"
     },
     "/alex-chloe/separate-coast-separate-lives/the-longest-road": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -2741,9 +2741,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|7|4"
     },
-    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-across-the-country-on-a-pathfinder": {
+    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The Vacuum & Across the Country on a Pathfinder",
+        "title": "Part 1: The Vacuum & The Thanksgiving Lie",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p001.md",
         "pathId": "portsmouth-trap-mainline",
@@ -2754,11 +2754,11 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-welcome-to-hell-welcome-to-kent"
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent"
     },
-    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-welcome-to-hell-welcome-to-kent": {
+    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Welcome to Hell, Welcome to Kent",
+        "title": "Part 2: Three Days Across a Continent",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p002.md",
         "pathId": "portsmouth-trap-mainline",
@@ -2768,7 +2768,37 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-across-the-country-on-a-pathfinder",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie",
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood"
+    },
+    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Pasco Lock & The Sign for Lynnwood",
+        "theme": "raggiesoft-books",
+        "filePath": "e008/c005/p003.md",
+        "pathId": "portsmouth-trap-mainline",
+        "crossroadsId": "portsmouth-overnight-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+        },
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent",
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent"
+    },
+    "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Welcome to Hell, Welcome to Kent",
+        "theme": "raggiesoft-books",
+        "filePath": "e008/c005/p004.md",
+        "pathId": "portsmouth-trap-mainline",
+        "crossroadsId": "portsmouth-overnight-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+        },
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent"
     },
     "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way": {
@@ -2789,7 +2819,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-welcome-to-hell-welcome-to-kent",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood"
     },
     "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood": {
@@ -2833,7 +2863,7 @@
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
             "title": "The Thanksgiving Eve Video Call: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
-            "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just five months before her VDU graduation, Alex realizes there are two ways to keep their family together forever.",
+            "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 shares her screen with the Millers, the Masons, and Megan\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to Megan's window in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
             "required_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -2844,7 +2874,7 @@
                     "id": "stay-west-lynnwood-2004",
                     "crossroads_id": "thanksgiving-lynnwood-2003",
                     "label": "Stay West in Puget Sound \u2014 Keep Chlo\u00e9 at NPU & Bring Megan Out in May",
-                    "subtitle": "Refuse to let Chlo\u00e9 give up her dream university or send Alex back near Portsmouth\u2014flying the parents out to help lease an accessible Lynnwood apartment now, mastering low-floor TAPS buses, and welcoming VDU graduate Megan off her Sea-Tac flight in May 2004.",
+                    "subtitle": "Refuse to let Chlo\u00e9 give up her dream university or send Alex back near Portsmouth\u2014flying the parents out to help lease an accessible Lynnwood apartment now, mastering low-floor TAPS buses, and welcoming VDU graduate Megan permanently off her Sea-Tac flight in May 2004 once her Norfolk lease wraps up.",
                     "entry_part": "paths/stay-west-lynnwood-2004/e009/c001/p001.md",
                     "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
                     "required_choices": {
@@ -2854,7 +2884,7 @@
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     },
                     "part_count": 3,
-                    "word_count": 4553,
+                    "word_count": 4584,
                     "reading_minutes": 19,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                 },
@@ -2872,7 +2902,7 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 33,
-                    "word_count": 78772,
+                    "word_count": 78770,
                     "reading_minutes": 316,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
