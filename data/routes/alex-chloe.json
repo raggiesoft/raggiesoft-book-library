@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "40.8 MB",
-            "pdf": "50.8 MB",
-            "text_epub": "847 KB",
-            "text_pdf": "2.1 MB",
-            "package_7z": "576 KB",
-            "epub_bytes": 42807746,
-            "pdf_bytes": 53310269,
-            "text_epub_bytes": 867159,
-            "text_pdf_bytes": 2226245,
-            "package_7z_bytes": 590127
+            "epub": "40.9 MB",
+            "pdf": "51 MB",
+            "text_epub": "900 KB",
+            "text_pdf": "2.2 MB",
+            "package_7z": "593 KB",
+            "epub_bytes": 42863811,
+            "pdf_bytes": 53430624,
+            "text_epub_bytes": 921489,
+            "text_pdf_bytes": 2338433,
+            "package_7z_bytes": 607297
         },
-        "illustration_count": 72,
+        "illustration_count": 84,
         "word_stats": {
-            "story_word_count": 320289,
+            "story_word_count": 333472,
             "lore_word_count": 8200,
-            "combined_word_count": 328489,
-            "story_page_count": 1165,
-            "combined_page_count": 1195,
-            "reading_hours": 21.4,
-            "reading_minutes": 1281,
-            "novel_equivalent": 3.6,
+            "combined_word_count": 341672,
+            "story_page_count": 1213,
+            "combined_page_count": 1242,
+            "reading_hours": 22.2,
+            "reading_minutes": 1334,
+            "novel_equivalent": 3.7,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.6\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
+            "benchmark_note": "3.7\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
-            "chapter_count": 92,
-            "part_count": 155,
-            "illustration_count": 72,
+            "chapter_count": 100,
+            "part_count": 167,
+            "illustration_count": 84,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -1531,7 +1531,7 @@
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
                         "part_count": 4,
-                        "word_count": 5331,
+                        "word_count": 5373,
                         "reading_minutes": 22,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
@@ -1638,10 +1638,134 @@
                             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
-                        "part_count": 14,
-                        "word_count": 37048,
-                        "reading_minutes": 149,
+                        "part_count": 6,
+                        "word_count": 20105,
+                        "reading_minutes": 81,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "vdu-second-opinion-sarah-2003",
+                "trigger_part": "e008/c004/p003.md",
+                "trigger_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
+                "kicker": "Story Crossroads \u2022 Saturday, October 25, 2003, 8:20 PM \u2014 Dominion Village Apartment (VDU), Norfolk",
+                "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
+                "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+                "required_choices": {
+                    "senior-college-fork-2002": "two-coast-plan-mainline",
+                    "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                    "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+                },
+                "options": [
+                    {
+                        "id": "invite-sarah-vdu-second-opinion",
+                        "crossroads_id": "vdu-second-opinion-sarah-2003",
+                        "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
+                        "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels\u2014bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                        "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+                        "entry_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+                        "required_choices": {
+                            "senior-college-fork-2002": "two-coast-plan-mainline",
+                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+                        },
+                        "part_count": 1,
+                        "word_count": 2335,
+                        "reading_minutes": 10,
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    },
+                    {
+                        "id": "keep-weekend-cousins-only-mainline",
+                        "crossroads_id": "vdu-second-opinion-sarah-2003",
+                        "label": "Keep the Dorm Sanctuary Quiet \u2014 Handle Tomorrow's Talk One-on-One",
+                        "subtitle": "Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.",
+                        "entry_part": "e008/c004/p004.md",
+                        "entry_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath",
+                        "required_choices": {
+                            "senior-college-fork-2002": "two-coast-plan-mainline",
+                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+                        },
+                        "part_count": 8,
+                        "word_count": 17320,
+                        "reading_minutes": 70,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_speakerphone.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "vdu-sunday-lifeline-decision-2003",
+                "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+                "trigger_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+                "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:15 AM \u2014 Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
+                "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
+                "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
+                "required_choices": {
+                    "senior-college-fork-2002": "two-coast-plan-mainline",
+                    "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                    "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                    "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+                },
+                "options": [
+                    {
+                        "id": "vdu-escape-sarah-safe-harbor",
+                        "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                        "label": "Accept Both Lifelines \u2014 Leave Vera & Embrace Sarah's Platonic Sexual Safe Harbor",
+                        "subtitle": "End things with Vera cleanly Monday morning flanked by Megan and Sarah, and spend quiet autumn afternoons healing his confidence in a gentle, Chlo\u00e9-blessed platonic sexual relationship with Sarah while awaiting December graduation.",
+                        "entry_part": "paths/vdu-escape-sarah-safe-harbor/e008/c005/p001.md",
+                        "entry_url": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/clean-daylight-afternoon-safe-harbor/clean-daylight-at-kempsville-afternoon-safe-harbor",
+                        "required_choices": {
+                            "senior-college-fork-2002": "two-coast-plan-mainline",
+                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+                        },
+                        "part_count": 5,
+                        "word_count": 6012,
+                        "reading_minutes": 25,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
+                    },
+                    {
+                        "id": "vdu-escape-platonic-anchor",
+                        "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                        "label": "Accept Megan's Escape Plan \u2014 Leave Vera & Keep Sarah's Bond Purely Non-Sexual",
+                        "subtitle": "Let the revelation that Sarah genuinely wants him and Chlo\u00e9 blesses it shatter Vera's hold\u2014ending things Monday morning flanked by Megan and Sarah while taking a peaceful, non-sexual breather to heal through December.",
+                        "entry_part": "paths/vdu-escape-platonic-anchor/e008/c005/p001.md",
+                        "entry_url": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/clean-daylight-an-unhurried-autumn/clean-daylight-at-kempsville-room-to-breathe",
+                        "required_choices": {
+                            "senior-college-fork-2002": "two-coast-plan-mainline",
+                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+                        },
+                        "part_count": 5,
+                        "word_count": 3652,
+                        "reading_minutes": 15,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
+                    },
+                    {
+                        "id": "vdu-freeze-return-to-vera",
+                        "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                        "label": "Freeze Before Monday's Mountain \u2014 Decline to Pull the Trigger & Return Alone",
+                        "subtitle": "Thank Megan and Sarah through quiet tears, yet let fear of eight long weeks on campus before Megan's December graduation paralyze his resolve once he returns to an empty night on Lisa Court.",
+                        "entry_part": "paths/vdu-freeze-return-to-vera/e008/c004/p005.md",
+                        "entry_url": "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house/part-5-two-open-doors-the-quiet-house-on-lisa-court",
+                        "required_choices": {
+                            "senior-college-fork-2002": "two-coast-plan-mainline",
+                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                            "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+                        },
+                        "part_count": 1,
+                        "word_count": 619,
+                        "reading_minutes": 3,
+                        "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                     }
                 ]
             },
@@ -1652,11 +1776,7 @@
                 "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
                 "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
                 "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
-                "required_choices": {
-                    "senior-college-fork-2002": "two-coast-plan-mainline",
-                    "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                    "portsmouth-overnight-2003": "portsmouth-trap-mainline"
-                },
+                "required_choices": [],
                 "options": [
                     {
                         "id": "stay-west-lynnwood-2004",
@@ -1666,9 +1786,6 @@
                         "entry_part": "paths/stay-west-lynnwood-2004/e009/c001/p001.md",
                         "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
                         "required_choices": {
-                            "senior-college-fork-2002": "two-coast-plan-mainline",
-                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                             "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                         },
                         "part_count": 3,
@@ -1684,14 +1801,11 @@
                         "entry_part": "e008/c007/p002.md",
                         "entry_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
                         "required_choices": {
-                            "senior-college-fork-2002": "two-coast-plan-mainline",
-                            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
                         "part_count": 33,
-                        "word_count": 78906,
-                        "reading_minutes": 316,
+                        "word_count": 79052,
+                        "reading_minutes": 317,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                     }
                 ]
@@ -2344,7 +2458,7 @@
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 4,
-                    "word_count": 5331,
+                    "word_count": 5373,
                     "reading_minutes": 22,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
@@ -2604,9 +2718,9 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
-                    "part_count": 14,
-                    "word_count": 37048,
-                    "reading_minutes": 149,
+                    "part_count": 6,
+                    "word_count": 20105,
+                    "reading_minutes": 81,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
             ]
@@ -2718,19 +2832,77 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath"
+        "noNext": true,
+        "crossroads": {
+            "id": "vdu-second-opinion-sarah-2003",
+            "trigger_part": "e008/c004/p003.md",
+            "trigger_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
+            "kicker": "Story Crossroads \u2022 Saturday, October 25, 2003, 8:20 PM \u2014 Dominion Village Apartment (VDU), Norfolk",
+            "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
+            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+            "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            },
+            "options": [
+                {
+                    "id": "invite-sarah-vdu-second-opinion",
+                    "crossroads_id": "vdu-second-opinion-sarah-2003",
+                    "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
+                    "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels\u2014bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                    "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+                    "entry_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+                    "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+                    },
+                    "part_count": 1,
+                    "word_count": 2335,
+                    "reading_minutes": 10,
+                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                },
+                {
+                    "id": "keep-weekend-cousins-only-mainline",
+                    "crossroads_id": "vdu-second-opinion-sarah-2003",
+                    "label": "Keep the Dorm Sanctuary Quiet \u2014 Handle Tomorrow's Talk One-on-One",
+                    "subtitle": "Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.",
+                    "entry_part": "e008/c004/p004.md",
+                    "entry_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath",
+                    "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+                    },
+                    "part_count": 8,
+                    "word_count": 17320,
+                    "reading_minutes": 70,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_speakerphone.jpg"
+                }
+            ]
+        }
     },
     "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: Starship Sentinels & The Aftermath",
         "theme": "raggiesoft-books",
         "filePath": "e008/c004/p004.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
+        "pathId": "keep-weekend-cousins-only-mainline",
+        "crossroadsId": "vdu-second-opinion-sarah-2003",
         "requiredChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+        },
+        "defaultChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie"
@@ -2746,14 +2918,17 @@
         "title": "Part 1: The Vacuum & The Thanksgiving Lie",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p001.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath",
+        "rejoinPrevBySegment": {
+            "vdu-freeze-return-to-vera": "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house/part-5-two-open-doors-the-quiet-house-on-lisa-court",
+            "keep-weekend-cousins-only-mainline": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house/part-5-two-open-doors-the-quiet-house-on-lisa-court",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent"
     },
     "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent": {
@@ -2761,12 +2936,11 @@
         "title": "Part 2: Three Days Across a Continent",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p002.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood"
@@ -2776,12 +2950,11 @@
         "title": "Part 3: The Pasco Lock & The Sign for Lynnwood",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p003.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent"
@@ -2791,12 +2964,11 @@
         "title": "Part 4: Welcome to Hell, Welcome to Kent",
         "theme": "raggiesoft-books",
         "filePath": "e008/c005/p004.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent"
@@ -2812,12 +2984,11 @@
         "title": "Part 1: The Desperate Call & Race to Kent",
         "theme": "raggiesoft-books",
         "filePath": "e008/c006/p001.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood"
@@ -2827,12 +2998,11 @@
         "title": "Part 2: Confrontation and Choice & The Drive to Lynnwood",
         "theme": "raggiesoft-books",
         "filePath": "e008/c006/p002.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan"
@@ -2848,12 +3018,11 @@
         "title": "Part 1: An Urgent Call Home & A Healing Nap and a New Plan",
         "theme": "raggiesoft-books",
         "filePath": "e008/c007/p001.md",
-        "pathId": "portsmouth-trap-mainline",
-        "crossroadsId": "portsmouth-overnight-2003",
-        "requiredChoices": {
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-2-confrontation-and-choice-the-drive-to-lynnwood",
         "noNext": true,
@@ -2864,11 +3033,7 @@
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
             "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
             "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
-            "required_choices": {
-                "senior-college-fork-2002": "two-coast-plan-mainline",
-                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
-            },
+            "required_choices": [],
             "options": [
                 {
                     "id": "stay-west-lynnwood-2004",
@@ -2878,9 +3043,6 @@
                     "entry_part": "paths/stay-west-lynnwood-2004/e009/c001/p001.md",
                     "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
                     "required_choices": {
-                        "senior-college-fork-2002": "two-coast-plan-mainline",
-                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     },
                     "part_count": 3,
@@ -2896,14 +3058,11 @@
                     "entry_part": "e008/c007/p002.md",
                     "entry_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
                     "required_choices": {
-                        "senior-college-fork-2002": "two-coast-plan-mainline",
-                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 33,
-                    "word_count": 78906,
-                    "reading_minutes": 316,
+                    "word_count": 79052,
+                    "reading_minutes": 317,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
             ]
@@ -2917,15 +3076,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
@@ -2945,15 +3102,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
@@ -2967,15 +3122,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/reestablishing-alex-s-agency/part-1-a-quiet-conversation-the-weight-of-certainty",
@@ -2995,15 +3148,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/reestablishing-alex-s-agency/part-2-homeward-bound-for-graduation",
@@ -3017,15 +3168,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-journey-home/part-1-the-cavalry-arrives-magna-cum-laude",
@@ -3045,15 +3194,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-journey-home/part-2-the-three-way-escape-hatch",
@@ -3067,15 +3214,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-1-the-insurance-dilemma-and-a-loving-proposition-a-day-of-two-cultures",
@@ -3089,15 +3234,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born",
@@ -3123,15 +3266,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret",
@@ -3151,15 +3292,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/a-new-beginning/gearing-up-a-new-sanctuary",
@@ -3179,15 +3318,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-final-severance/the-empty-seat-the-letter",
@@ -3201,15 +3338,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-unraveling-lie/part-1-a-family-s-resolve-a-new-beginning",
@@ -3223,15 +3358,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-unraveling-lie/part-2-vera-s-reckoning-un-avenir-sans-fardeau",
@@ -3251,15 +3384,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-unraveling-lie/part-3-building-the-sanctuary",
@@ -3279,15 +3410,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point",
@@ -3301,15 +3430,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-apartment-hunt/part-1-the-excitement-and-the-learning-curve-the-discovery",
@@ -3329,15 +3456,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-apartment-hunt/part-2-project-freedom-shopping-for-a-van",
@@ -3357,15 +3482,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-three-musketeers",
@@ -3385,15 +3508,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
@@ -3407,15 +3528,13 @@
         "pathId": "return-virginia-2004-mainline",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
@@ -3442,12 +3561,15 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
             "chloe-stays-at-cchr-together": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
             "accept-sarah-cchr-anchor": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp",
             "megan-intercepts-vera": "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary/paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
+            "vdu-escape-sarah-safe-harbor": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
+            "vdu-escape-platonic-anchor": "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
             "return-virginia-2004-mainline": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval"
         },
         "prevUrl": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
@@ -3468,6 +3590,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
@@ -3488,6 +3611,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
@@ -3502,6 +3626,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
@@ -3516,6 +3641,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
@@ -3530,6 +3656,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk",
@@ -3550,6 +3677,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-4-the-long-road-home",
@@ -3564,6 +3692,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-1-operation-pacific-northwest-the-last-swim",
@@ -3590,6 +3719,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
@@ -3598,6 +3728,8 @@
             "virginia-dominion-trio": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia",
             "accept-sarah-cchr-anchor": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
             "megan-intercepts-vera": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
+            "vdu-escape-sarah-safe-harbor": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
+            "vdu-escape-platonic-anchor": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
             "return-virginia-2004-mainline": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm"
         },
         "prevUrl": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
@@ -3612,6 +3744,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
@@ -3632,6 +3765,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home",
@@ -3652,6 +3786,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
@@ -3678,6 +3813,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "rejoinPrevBySegment": {
@@ -3686,6 +3822,8 @@
             "virginia-dominion-trio": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "accept-sarah-cchr-anchor": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "megan-intercepts-vera": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+            "vdu-escape-sarah-safe-harbor": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+            "vdu-escape-platonic-anchor": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
             "stay-west-lynnwood-2004": "/alex-chloe/paths/stay-west-lynnwood-2004/spiral-ramps-peace-arch-horizons/cascadia-roots-the-shelter-beagle/the-ascending-path-npu-commencement-peace-arch-weekends",
             "return-virginia-2004-mainline": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream"
         },
@@ -3747,6 +3885,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3767,6 +3906,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3788,6 +3928,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3819,6 +3960,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3840,6 +3982,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3867,6 +4010,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3888,6 +4032,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3903,6 +4048,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3924,6 +4070,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3945,6 +4092,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3960,6 +4108,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3975,6 +4124,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -3996,6 +4146,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4023,6 +4174,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4050,6 +4202,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4065,6 +4218,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4086,6 +4240,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4107,6 +4262,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4134,6 +4290,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4155,6 +4312,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4176,6 +4334,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4197,6 +4356,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4218,6 +4378,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4239,6 +4400,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4254,6 +4416,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -4315,6 +4478,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -4337,6 +4501,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -4369,6 +4534,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -4431,6 +4597,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -4459,6 +4626,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -4479,6 +4647,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
@@ -5026,6 +5195,394 @@
         "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
+    "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Separate Coast, Trusted Second Opinion",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|invite-sarah-vdu-second-opinion|0",
+        "pathId": "invite-sarah-vdu-second-opinion",
+        "crossroadsId": "vdu-second-opinion-sarah-2003"
+    },
+    "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The VDU Open House & A Trusted Second Opinion",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|invite-sarah-vdu-second-opinion|0|0",
+        "pathId": "invite-sarah-vdu-second-opinion",
+        "crossroadsId": "vdu-second-opinion-sarah-2003"
+    },
+    "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Visitor Curfew, Sunday Bagels & Plain Spoken Rules",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+        "pathId": "invite-sarah-vdu-second-opinion",
+        "crossroadsId": "vdu-second-opinion-sarah-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+        },
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
+        "noNext": true,
+        "crossroads": {
+            "id": "vdu-sunday-lifeline-decision-2003",
+            "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+            "trigger_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+            "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:15 AM \u2014 Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
+            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
+            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
+            "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+            },
+            "options": [
+                {
+                    "id": "vdu-escape-sarah-safe-harbor",
+                    "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                    "label": "Accept Both Lifelines \u2014 Leave Vera & Embrace Sarah's Platonic Sexual Safe Harbor",
+                    "subtitle": "End things with Vera cleanly Monday morning flanked by Megan and Sarah, and spend quiet autumn afternoons healing his confidence in a gentle, Chlo\u00e9-blessed platonic sexual relationship with Sarah while awaiting December graduation.",
+                    "entry_part": "paths/vdu-escape-sarah-safe-harbor/e008/c005/p001.md",
+                    "entry_url": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/clean-daylight-afternoon-safe-harbor/clean-daylight-at-kempsville-afternoon-safe-harbor",
+                    "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+                    },
+                    "part_count": 5,
+                    "word_count": 6012,
+                    "reading_minutes": 25,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
+                },
+                {
+                    "id": "vdu-escape-platonic-anchor",
+                    "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                    "label": "Accept Megan's Escape Plan \u2014 Leave Vera & Keep Sarah's Bond Purely Non-Sexual",
+                    "subtitle": "Let the revelation that Sarah genuinely wants him and Chlo\u00e9 blesses it shatter Vera's hold\u2014ending things Monday morning flanked by Megan and Sarah while taking a peaceful, non-sexual breather to heal through December.",
+                    "entry_part": "paths/vdu-escape-platonic-anchor/e008/c005/p001.md",
+                    "entry_url": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/clean-daylight-an-unhurried-autumn/clean-daylight-at-kempsville-room-to-breathe",
+                    "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+                    },
+                    "part_count": 5,
+                    "word_count": 3652,
+                    "reading_minutes": 15,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
+                },
+                {
+                    "id": "vdu-freeze-return-to-vera",
+                    "crossroads_id": "vdu-sunday-lifeline-decision-2003",
+                    "label": "Freeze Before Monday's Mountain \u2014 Decline to Pull the Trigger & Return Alone",
+                    "subtitle": "Thank Megan and Sarah through quiet tears, yet let fear of eight long weeks on campus before Megan's December graduation paralyze his resolve once he returns to an empty night on Lisa Court.",
+                    "entry_part": "paths/vdu-freeze-return-to-vera/e008/c004/p005.md",
+                    "entry_url": "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house/part-5-two-open-doors-the-quiet-house-on-lisa-court",
+                    "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+                    },
+                    "part_count": 1,
+                    "word_count": 619,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                }
+            ]
+        }
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Separate Coasts, Safe Harbor",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|vdu-escape-sarah-safe-harbor|0",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/clean-daylight-afternoon-safe-harbor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clean Daylight & Afternoon Safe Harbor",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-sarah-safe-harbor|0|0",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/clean-daylight-afternoon-safe-harbor/clean-daylight-at-kempsville-afternoon-safe-harbor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clean Daylight at Kempsville & Afternoon Safe Harbor",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-sarah-safe-harbor/e008/c005/p001.md",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+        },
+        "prevUrl": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Autumn Days & Holidays on Lisa Court",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-sarah-safe-harbor|0|1",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-sarah-safe-harbor/e008/c006/p001.md",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/clean-daylight-afternoon-safe-harbor/clean-daylight-at-kempsville-afternoon-safe-harbor",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-open-hearted-grace-le-r-veillon"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-open-hearted-grace-le-r-veillon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Red-Twine Envelope, Open-Hearted Grace & Le R\u00e9veillon",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-sarah-safe-harbor/e008/c006/p002.md",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-sarah-safe-harbor/e008/c006/p003.md",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-open-hearted-grace-le-r-veillon",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Buckner Boulevard & Paper Armor",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|vdu-escape-sarah-safe-harbor|1",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Desks, Paper Armor & The Silver Wayfarer",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-sarah-safe-harbor|1|0",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Paper Armor, Buckner Boulevard & The Ramp Unfolds",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-sarah-safe-harbor/e009/c008/p001.md",
+        "pathId": "vdu-escape-sarah-safe-harbor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
+        "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Separate Coasts, Unbroken Anchor",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|vdu-escape-platonic-anchor|0",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/clean-daylight-an-unhurried-autumn": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clean Daylight & An Unhurried Autumn",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-platonic-anchor|0|0",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/clean-daylight-an-unhurried-autumn/clean-daylight-at-kempsville-room-to-breathe": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Clean Daylight at Kempsville & Room to Breathe",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-platonic-anchor/e008/c005/p001.md",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Autumn Days & Holidays on Lisa Court",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-platonic-anchor|0|1",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-platonic-anchor/e008/c006/p001.md",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/clean-daylight-an-unhurried-autumn/clean-daylight-at-kempsville-room-to-breathe",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: The Red-Twine Envelope & Le R\u00e9veillon",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-platonic-anchor/e008/c006/p002.md",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-platonic-anchor/e008/c006/p003.md",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon",
+        "nextUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Buckner Boulevard & Paper Armor",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|vdu-escape-platonic-anchor|1",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Three Desks, Paper Armor & The Silver Wayfarer",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-escape-platonic-anchor|1|0",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Paper Armor, Buckner Boulevard & The Ramp Unfolds",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-escape-platonic-anchor/e009/c008/p001.md",
+        "pathId": "vdu-escape-platonic-anchor",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
+        "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
+    },
+    "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Separate Coast, Separate Lives",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|vdu-freeze-return-to-vera|0",
+        "pathId": "vdu-freeze-return-to-vera",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Two Open Doors & The Quiet House",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|vdu-freeze-return-to-vera|0|0",
+        "pathId": "vdu-freeze-return-to-vera",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003"
+    },
+    "/alex-chloe/paths/vdu-freeze-return-to-vera/separate-coast-separate-lives/two-open-doors-the-quiet-house/part-5-two-open-doors-the-quiet-house-on-lisa-court": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Two Open Doors & The Quiet House on Lisa Court",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/vdu-freeze-return-to-vera/e008/c004/p005.md",
+        "pathId": "vdu-freeze-return-to-vera",
+        "crossroadsId": "vdu-sunday-lifeline-decision-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+            "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+        },
+        "prevUrl": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie"
+    },
     "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Already Home in Puget Sound",
@@ -5050,10 +5607,13 @@
         "pathId": "stay-west-lynnwood-2004",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
+            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+        },
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
         "nextUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west"
@@ -5082,10 +5642,13 @@
         "pathId": "stay-west-lynnwood-2004",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
+            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+        },
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
         "nextUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/spiral-ramps-peace-arch-horizons/cascadia-roots-the-shelter-beagle/the-ascending-path-npu-commencement-peace-arch-weekends"
@@ -5114,10 +5677,13 @@
         "pathId": "stay-west-lynnwood-2004",
         "crossroadsId": "thanksgiving-lynnwood-2003",
         "requiredChoices": {
+            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+        },
+        "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west",
         "nextUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet"
@@ -5152,6 +5718,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
@@ -5171,6 +5738,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-2-sudden-death-silence-in-montr-al-stars-and-stripes",
@@ -5206,6 +5774,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -5226,6 +5795,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline"
         },
@@ -5262,6 +5832,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
             "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"

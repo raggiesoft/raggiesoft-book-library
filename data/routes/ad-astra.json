@@ -14,31 +14,31 @@
         "ebook_sizes": {
             "epub": "3.8 MB",
             "pdf": "2.1 MB",
-            "text_epub": "81 KB",
-            "text_pdf": "256 KB",
-            "package_7z": "66 KB",
-            "epub_bytes": 3949584,
-            "pdf_bytes": 2159311,
-            "text_epub_bytes": 83407,
-            "text_pdf_bytes": 262051,
-            "package_7z_bytes": 67698
+            "text_epub": "103 KB",
+            "text_pdf": "306 KB",
+            "package_7z": "79 KB",
+            "epub_bytes": 3971419,
+            "pdf_bytes": 2210220,
+            "text_epub_bytes": 105239,
+            "text_pdf_bytes": 313434,
+            "package_7z_bytes": 81388
         },
         "illustration_count": 13,
         "word_stats": {
-            "story_word_count": 28900,
-            "lore_word_count": 3481,
-            "combined_word_count": 32381,
-            "story_page_count": 105,
-            "combined_page_count": 118,
-            "reading_hours": 1.9,
-            "reading_minutes": 116,
-            "novel_equivalent": 0.3,
+            "story_word_count": 34896,
+            "lore_word_count": 3488,
+            "combined_word_count": 38384,
+            "story_page_count": 127,
+            "combined_page_count": 140,
+            "reading_hours": 2.3,
+            "reading_minutes": 140,
+            "novel_equivalent": 0.4,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-            "era_count": 2,
-            "chapter_count": 13,
-            "part_count": 14,
+            "era_count": 5,
+            "chapter_count": 18,
+            "part_count": 19,
             "illustration_count": 13,
             "story_arc_count": 0
         },
@@ -63,17 +63,47 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
+    "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Origins: The Progress Street Barn Prototypes (1987\u20131988)",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust/102-4-kilometers-the-rigid-barn-the-x-1-stardust": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+        "theme": "raggiesoft-books",
+        "filePath": "e000/c001/p001.md"
+    },
+    "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|1"
+    },
+    "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring/340-kilometers-the-x-2-stardust-the-cyan-bow-ring": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+        "theme": "raggiesoft-books",
+        "filePath": "e000/c002/p001.md"
+    },
     "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Prologue: Escape Velocity (Movements I\u2013III \u2014 Earth to the Stars)",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|0"
+        "filePath": "__ERA_TOC__|1"
     },
     "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Movement I: The Cage (Industrial Park Road & Subterranean Silo Alpha)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|0"
+        "filePath": "__CHAP_TOC__|1|0"
     },
     "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -85,7 +115,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Movement II: Ignition (Ad Astra \u2014 Breaking the Tether & MECO)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|1"
+        "filePath": "__CHAP_TOC__|1|1"
     },
     "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-ii-ignition-ad-astra-breaking-the-tether-meco/ad-astra-breaking-the-tether-meco": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -97,7 +127,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Movement III: The Cosmos (Zero-G Hugs & The Nebula Stream)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|2"
+        "filePath": "__CHAP_TOC__|1|2"
     },
     "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-iii-the-cosmos-zero-g-hugs-the-nebula-stream/part-1-day-1-in-the-continuum-zero-g-hugs-unbuckling-the-tether": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -115,13 +145,13 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Book 1: Sanctuary on Caelum-IV (Movement IV \u2014 Stardate 49601)",
         "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|1"
+        "filePath": "__ERA_TOC__|2"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-1-aft-cargo-hatch-open-stardate-49601-0": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 1: Aft Cargo Hatch Open (Stardate 49601.0)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|0"
+        "filePath": "__CHAP_TOC__|2|0"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-1-aft-cargo-hatch-open-stardate-49601-0/aft-cargo-hatch-open": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -133,7 +163,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 2: The Acoustic Forest & Basaltic Shore (Stardate 49601.4)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|1"
+        "filePath": "__CHAP_TOC__|2|1"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-2-the-acoustic-forest-basaltic-shore-stardate-49601-4/the-acoustic-forest-basaltic-shore": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -145,7 +175,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 3: Hailing Frequencies at 120 BPM (Stardate 49601.8)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|2"
+        "filePath": "__CHAP_TOC__|2|2"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-3-hailing-frequencies-at-120-bpm-stardate-49601-8/hailing-frequencies-at-120-bpm": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -157,7 +187,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 4: The 48-Hour Orbit (Stardate 49601.5)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|3"
+        "filePath": "__CHAP_TOC__|2|3"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -169,7 +199,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 5: 0.88G Calibration, Water Scans & The Purple Sea (Stardate 49602.1)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|4"
+        "filePath": "__CHAP_TOC__|2|4"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-5-0-88g-calibration-water-scans-the-purple-sea-stardate-49602-1/0-88g-calibration-water-scans-the-purple-sea": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -181,7 +211,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 6: The Singing Lava-Tubes & The 95.5\u00b0F Obsidian Cove (Stardate 49602.3)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|5"
+        "filePath": "__CHAP_TOC__|2|5"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-6-the-singing-lava-tubes-the-95-5-f-obsidian-cove-stardate-49602-3/the-singing-lava-tubes-the-95-5-f-obsidian-cove": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -193,7 +223,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 7: Warm Ring-Shadow Rain, Sanctuary Hot Chocolate & The Family Stateroom (Stardate 49602.6)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|6"
+        "filePath": "__CHAP_TOC__|2|6"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-7-warm-ring-shadow-rain-sanctuary-hot-chocolate-the-family-stateroom-stardate-49602-6/warm-ring-shadow-rain-sanctuary-hot-chocolate-the-family-stateroom": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -205,7 +235,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 8: Syzygy Low Tide & The Three-Hour Glass Reef Window (Stardate 49603.1)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|7"
+        "filePath": "__CHAP_TOC__|2|7"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-8-syzygy-low-tide-the-three-hour-glass-reef-window-stardate-49603-1/syzygy-low-tide-the-three-hour-glass-reef-window": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -217,7 +247,7 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 9: The Mother-Grove Amphitheater, The Unburied Leitmotif & The Starfield Calibration Sessions (Stardate 49603.5)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|8"
+        "filePath": "__CHAP_TOC__|2|8"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -229,13 +259,61 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 10: Job Shadowing the Mission Commander \u2014 A Day in the Life of Holly on Caelum-IV (Stardate 49604.2)",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|1|9"
+        "filePath": "__CHAP_TOC__|2|9"
     },
     "/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-10-job-shadowing-the-mission-commander-a-day-in-the-life-of-holly-on-caelum-iv-stardate-49604-2/job-shadowing-the-mission-commander-a-day-in-the-life-of-holly-on-caelum-iv": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Job Shadowing the Mission Commander \u2014 A Day in the Life of Holly on Caelum-IV",
         "theme": "raggiesoft-books",
-        "filePath": "e002/c010/p001.md",
+        "filePath": "e002/c010/p001.md"
+    },
+    "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 2: Twin Moons \u2014 Sanctuary Zero-G & Star City Orbital Ward",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|3"
+    },
+    "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|0"
+    },
+    "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c001/p001.md"
+    },
+    "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|1"
+    },
+    "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+        "theme": "raggiesoft-books",
+        "filePath": "e003/c002/p001.md"
+    },
+    "/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 3: Flagship U.S.S. Aethelgard \u2014 65,000 Voices Over Caelum-IV",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|4"
+    },
+    "/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|4|0"
+    },
+    "/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c001/p001.md",
         "nextUrl": "/stardust-engine",
         "nextText": "Return to Earth: The Stardust Engine (1978\u20132018)"
     }
