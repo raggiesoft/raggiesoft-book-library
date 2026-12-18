@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T00:50:42+00:00",
+    "generated_at": "2026-12-18T03:25:02+00:00",
     "arc_count": 19,
     "book_count": 9,
     "arcs": [
@@ -5615,10 +5615,10 @@
             "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
             "start_url": "/rachel/base-camp/the-monday-war-monday-august-21st-1995/part-1-the-weight-of-september-the-gavel?arc=bear-and-bug-to-code-susquehanna",
             "part_count": 15,
-            "backstage_count": 4,
-            "stop_count": 19,
-            "word_count": 28955,
-            "reading_minutes": 116,
+            "backstage_count": 3,
+            "stop_count": 18,
+            "word_count": 27934,
+            "reading_minutes": 112,
             "reading_hours": 1.9,
             "stops": [
                 {
@@ -5727,35 +5727,16 @@
                     "era_title": "The End of Hell",
                     "chap_title": "The Escape Route",
                     "date": "2006-11-15",
-                    "location": "Kent, Washington",
-                    "excerpt": "Morning arrived with dull, gray Pacific Northwest light bleeding through the small upstairs bedroom window. Opening my eyes under the thick comforter on our Queen air mattress, the raw ammonia stench seeping…",
+                    "location": "",
+                    "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my sister on the air…",
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
                     "url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
                     "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1184,
-                    "reading_minutes": 5
+                    "word_count": 2010,
+                    "reading_minutes": 9
                 },
                 {
                     "stop_num": 7,
-                    "kind": "backstage",
-                    "series_slug": "rachel",
-                    "series_title": "The Rachel Narrative",
-                    "backstage_slug": "books/rachel/building-35-perimeter-alert-and-the-kent-extraction",
-                    "title": "Building 35 Perimeter Alert: Guardian Rank, The Five-Foot-Seven Hoodie Tripwire, & The Kent Extraction",
-                    "subtitle": "November 2004 – December 2006 — Behind Jessica Ragsdale's Three Holiday Crossroads Protocols Across Portsmouth, Rhode Island, & Kent",
-                    "era_title": "Behind the Scenes",
-                    "chap_title": "The Rachel Narrative — Story Crossroads Dossier",
-                    "date": "2006-11-15",
-                    "location": "Portsmouth, VA • Middletown & Providence, RI • Kent & Building 35, Redmond, WA",
-                    "excerpt": "Inside Jessica Ragsdale's unseen Building 35 contingency engineering across all four RaggieSoft Story Crossroads signposts in The Rachel Narrative—from Thanksgiving 2004 guardian authority in Portsmouth and the canceled Christmas 2004 solo flight to the 2005 five-foot-seven Rachel hoodie-size SMS tripwire in Rhode Island and the 2006 full-blast Kent shower and three-zone rail transfer.",
-                    "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg",
-                    "url": "https://backstage.raggiesoft.com/books/rachel/building-35-perimeter-alert-and-the-kent-extraction/",
-                    "arc_url": "/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1102,
-                    "reading_minutes": 5
-                },
-                {
-                    "stop_num": 8,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5770,11 +5751,11 @@
                     "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
                     "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1429,
-                    "reading_minutes": 6
+                    "word_count": 912,
+                    "reading_minutes": 4
                 },
                 {
-                    "stop_num": 9,
+                    "stop_num": 8,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5785,7 +5766,7 @@
                     "chap_title": "The Passcode & The Blackwater Extraction",
                     "date": "2009-05-11",
                     "location": "",
-                    "excerpt": "Three days after the Route 25 cutoff, Ashley reaches out with their childhood passcode to reunite the Virginia Beach perimeter.",
+                    "excerpt": "Three days after the Route 25 cutoff, Ashley reaches out with an emergency passcode and the pack executes the Blackwater Extraction.",
                     "image": "/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg",
                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-1-the-passcode-the-blackwater-extraction",
                     "arc_url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-1-the-passcode-the-blackwater-extraction?arc=bear-and-bug-to-code-susquehanna",
@@ -5793,7 +5774,7 @@
                     "reading_minutes": 8
                 },
                 {
-                    "stop_num": 10,
+                    "stop_num": 9,
                     "kind": "backstage",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5812,7 +5793,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 11,
+                    "stop_num": 10,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5831,7 +5812,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 12,
+                    "stop_num": 11,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5846,11 +5827,11 @@
                     "image": "/raggiesoft-books/images/scenes/rachel/b023/march_2024_crying_in_rachels_arms_secret_pact.jpg",
                     "url": "/rachel/code-susquehanna/the-wall-behind-the-desk-spring-2024-fall-2025/part-2-6-25-pm-crying-in-rachel-s-arms-the-secret-pact",
                     "arc_url": "/rachel/code-susquehanna/the-wall-behind-the-desk-spring-2024-fall-2025/part-2-6-25-pm-crying-in-rachel-s-arms-the-secret-pact?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1315,
-                    "reading_minutes": 6
+                    "word_count": 1169,
+                    "reading_minutes": 5
                 },
                 {
-                    "stop_num": 13,
+                    "stop_num": 12,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5865,11 +5846,11 @@
                     "image": "/raggiesoft-books/images/scenes/rachel/b023/april_2024_mutual_double_take_scan_station.jpg",
                     "url": "/rachel/code-susquehanna/the-wall-behind-the-desk-spring-2024-fall-2025/part-3-april-19-2024-ms-susan-the-mutual-double-take-anthony-s-tape-review",
                     "arc_url": "/rachel/code-susquehanna/the-wall-behind-the-desk-spring-2024-fall-2025/part-3-april-19-2024-ms-susan-the-mutual-double-take-anthony-s-tape-review?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1322,
-                    "reading_minutes": 6
+                    "word_count": 1240,
+                    "reading_minutes": 5
                 },
                 {
-                    "stop_num": 14,
+                    "stop_num": 13,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5888,7 +5869,7 @@
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 15,
+                    "stop_num": 14,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5907,7 +5888,7 @@
                     "reading_minutes": 7
                 },
                 {
-                    "stop_num": 16,
+                    "stop_num": 15,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5926,7 +5907,7 @@
                     "reading_minutes": 4
                 },
                 {
-                    "stop_num": 17,
+                    "stop_num": 16,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5945,7 +5926,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 18,
+                    "stop_num": 17,
                     "kind": "part",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5964,7 +5945,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 19,
+                    "stop_num": 18,
                     "kind": "backstage",
                     "series_slug": "rachel",
                     "series_title": "The Rachel Narrative",
@@ -5998,8 +5979,8 @@
             "part_count": 15,
             "backstage_count": 0,
             "stop_count": 15,
-            "word_count": 20951,
-            "reading_minutes": 84,
+            "word_count": 20626,
+            "reading_minutes": 83,
             "reading_hours": 1.4,
             "stops": [
                 {
@@ -6018,8 +5999,8 @@
                     "image": "/raggiesoft-books/images/scenes/rachel/b021/feb_2016_saacurc_cpi_steep_hill_rachel_struggling_push.jpg",
                     "url": "/rachel/the-mountain-conference-saacurc-2016/the-bear-the-bug-and-the-forger/part-1-friday-arrival-struggling-up-the-steep-hills-of-cpi-two-queen-beds-at-the-hotel-at-poly",
                     "arc_url": "/rachel/the-mountain-conference-saacurc-2016/the-bear-the-bug-and-the-forger/part-1-friday-arrival-struggling-up-the-steep-hills-of-cpi-two-queen-beds-at-the-hotel-at-poly?arc=open-roads-and-mountain-conferences",
-                    "word_count": 2621,
-                    "reading_minutes": 11
+                    "word_count": 2296,
+                    "reading_minutes": 10
                 },
                 {
                     "stop_num": 2,

@@ -138,15 +138,31 @@ if (isset($platformAliasRedirects[$requestUri])) {
  */
 $legacyPartRedirects = [
     // Katie & Nathaniel (Era 4 legacy slugs redirected to Graduation 2003 & Ten-Campus Summer Tour mainline)
-    // Rachel (Era 15, Chapter 7 -> Chapter 8 split: separated Morning Hell [p001–p002] from The Clarity Command Center [c008/p001–p004])
-    '/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter'
-        => '/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter',
-    '/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade'
-        => '/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade',
-    '/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence'
-        => '/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home',
-    '/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter'
-        => '/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter',
+    // Rachel (Parked Story Crossroads & unified Morning Hell / Decompression Day redirects back to linear mainline)
+    '/rachel/the-end-of-hell/the-clarity-command-center'
+        => '/rachel/the-end-of-hell/morning-hell',
+    '/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter'
+        => '/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter',
+    '/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade'
+        => '/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade',
+    '/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home'
+        => '/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence',
+    '/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter'
+        => '/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter',
+    '/rachel/the-end-of-hell/building-the-fortress/part-3-the-lost-sentinel-the-perimeter-holds'
+        => '/rachel/the-end-of-hell/decompression-day/part-3-the-lost-sentinel-the-perimeter-holds',
+    '/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened'
+        => '/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-ultimatum',
+    '/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline'
+        => '/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-ultimatum',
+    '/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire'
+        => '/rachel/delores/west-main-road/the-middletown-motel-route-60-north',
+    '/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north'
+        => '/rachel/delores/west-main-road/the-middletown-motel-route-60-north',
+    '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom'
+        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht',
+    '/rachel/the-end-of-hell/the-pasco-lock/part-4-afraid-of-her-anger-stille-nacht'
+        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht',
     '/katie/seventeen-senior-year-greenway-court/drunken-new-year/part-4-purple-gowns-at-the-pavilion-pomp-and-circumstance-one-chance-strictly-for-wesley'
         => '/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/drunken-new-year/part-5-cautious-ground-rules-wesley-s-cheer-under-the-canopy-staying-in-virginia',
     '/katie/seventeen-senior-year-greenway-court/drunken-new-year/part-4-purple-gowns-at-the-pavilion-pomp-and-circumstance-heather-s-apology'
@@ -158,25 +174,39 @@ $legacyPartRedirects = [
     '/katie/seventeen-senior-year-greenway-court/greenway-court-apartment-a6-the-square-closet-sanctuary/part-3-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road'
         => '/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/brenda-in-the-back-alley-the-square-closet-sanctuary-hurricane-isabel/part-2-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road',
 
-    // Luna & Leo (Era 11 & Era 12): Legacy routes redirected to expanded Story Crossroads titles
+    // Luna & Leo (Era 7, Era 11 & Era 12): Legacy & parked Story Crossroads routes redirected to linear mainline titles
+    '/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map-the-npu-envelope'
+        => '/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map',
     '/luna-leo/the-end-of-the-line/a-grieving-departure/part-3-the-long-night-begins-the-feast-of-homecoming'
-        => '/luna-leo/the-end-of-the-line/a-grieving-departure/part-3-the-long-night-begins-a-sanity-of-a-sponge-bath',
+        => '/luna-leo/emerald-endings/king-street-station/part-2-the-long-night-begins-a-sanity-of-a-sponge-bath',
+    '/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-at-king-street-station'
+        => '/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-a-sanctuary-in-the-storm',
+    '/luna-leo/emerald-endings/king-street-station/part-2-the-great-northern-tunnel-a-paper-shield'
+        => '/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-a-sanctuary-in-the-storm',
+    '/luna-leo/emerald-endings/king-street-station/part-3-the-long-night-begins-a-sanity-of-a-sponge-bath'
+        => '/luna-leo/emerald-endings/king-street-station/part-2-the-long-night-begins-a-sanity-of-a-sponge-bath',
     '/luna-leo/the-end-of-the-line/the-return-home/the-shadow-on-the-platform'
-        => '/luna-leo/the-end-of-the-line/the-return-home/the-shadow-on-the-platform-luna-moves-into-leo-s-room',
+        => '/luna-leo/emerald-endings/homecoming-shadows/the-shadow-on-the-platform-luna-moves-into-leo-s-room',
     '/luna-leo/the-clarissa-nightmare/the-tutor/part-2-a-sleepless-resolve-a-fragile-normalcy'
         => '/luna-leo/the-clarissa-nightmare/the-tutor/part-2-a-sleepless-resolve-a-fragile-normalcy-the-forgotten-badge',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-a-forceful-kiss-leftovers-bus-schedules-and-locked-doors'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
-    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-invite-luna-s-guardianship-fury',
-    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-invite-luna-s-guardianship-fury'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-the-stolen-front-seat-friday-dinner-the-pull-out-sofa-line'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-saturday-kitchen-fury-the-second-guardianship-warning'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-saturday-under-siege-olivia-s-call-magnabyte-conflict'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-printer-rage-guardianship-questions-and-the-flute-signal'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal',
-    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal',
     '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-a-forceful-kiss-locked-doors-tuesday-morning-departure'
-        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure',
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure',
+    '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure'
+        => '/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure',
 
     // Katie & Nathaniel (Era 10, Chapter 3, Part 2): Stripped street number from Victoria Boulevard
     '/katie/across-the-rotunda-the-senate-of-virginia/the-accessibility-project-riding-every-bus-across-the-commonwealth-for-the-united-states-senate/part-2-the-jammed-ramp-at-3400-victoria-boulevard-shoreline-transit-across-the-bay-wearing-the-nfa-s-f-grade-in-fairfax'
@@ -265,16 +295,6 @@ $legacyPartRedirects = [
         => '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-2-move-in-day-at-harbor-house-building-2-the-2-bed-2-bath-floor-plan-alternating-beds',
     '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-hampton-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room'
         => '/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-3-the-only-gih-pair-in-building-2-harbor-house-the-ra-s-look-in-the-hallway-the-1st-floor-laundry-room',
-
-    // Rachel (Era 15, Chapter 5): Split Part 3 before Stille Nacht for `kent-bathroom-2006` Story Crossroads
-    '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht'
-        => '/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom',
-
-    // Rachel (Story Crossroads `keep-siblings-together-2001` Era 9, Chapter 1: Expanded unabridged Emerald Creek Mall & Delaney St vacation into Parts 2–3, shifting Roper to Part 4)
-    '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call'
-        => '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody',
-    '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper'
-        => '/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper',
 
     // Rachel (Era 18, Chapter 4, Part 2): Honest Second-Geup Brown Belt placement on return to Lynnhaven
     '/rachel/the-shallow-end/the-open-door-sanctuary/part-2-the-three-room-geometry-the-open-door-policy-the-midnight-blue-belts'
@@ -716,9 +736,13 @@ if (!$isPlatformRoute && preg_match('#^/([^/]+)#', $requestUri, $matches)) {
         $pageConfig = array_merge($pageConfig, $common, $routeSpecific);
         if (empty($routeSpecific['filePath'])) {
             // If Story Crossroads are parked for this series (`crossroads.json` absent),
-            // gracefully 301-redirect any retired `/<series>/paths/...` URL to `/<series>`
-            // while automatically yielding to live Crossroads routes whenever active.
-            if (str_starts_with($requestUri, '/' . $seriesSlug . '/paths/')) {
+            // gracefully 301-redirect any retired `/<series>/paths/...` or `/<series>/story-map` URL
+            // to `/<series>` while automatically yielding to live Crossroads routes whenever active.
+            if (
+                str_starts_with($requestUri, '/' . $seriesSlug . '/paths/')
+                || $requestUri === '/' . $seriesSlug . '/story-map'
+                || $requestUri === '/' . $seriesSlug . '/sitemap'
+            ) {
                 header('Location: /' . $seriesSlug, true, 301);
                 exit;
             }
