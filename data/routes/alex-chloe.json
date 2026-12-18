@@ -14,32 +14,32 @@
         "ebook_sizes": {
             "epub": "37.6 MB",
             "pdf": "45.8 MB",
-            "text_epub": "832 KB",
+            "text_epub": "838 KB",
             "text_pdf": "2.1 MB",
-            "package_7z": "566 KB",
-            "epub_bytes": 39465158,
-            "pdf_bytes": 48024715,
-            "text_epub_bytes": 852146,
-            "text_pdf_bytes": 2186872,
-            "package_7z_bytes": 580003
+            "package_7z": "570 KB",
+            "epub_bytes": 39471096,
+            "pdf_bytes": 48041870,
+            "text_epub_bytes": 858002,
+            "text_pdf_bytes": 2202221,
+            "package_7z_bytes": 583594
         },
-        "illustration_count": 65,
+        "illustration_count": 66,
         "word_stats": {
-            "story_word_count": 314700,
-            "lore_word_count": 8005,
-            "combined_word_count": 322705,
-            "story_page_count": 1144,
-            "combined_page_count": 1173,
-            "reading_hours": 21,
-            "reading_minutes": 1259,
+            "story_word_count": 316802,
+            "lore_word_count": 8200,
+            "combined_word_count": 325002,
+            "story_page_count": 1152,
+            "combined_page_count": 1182,
+            "reading_hours": 21.1,
+            "reading_minutes": 1267,
             "novel_equivalent": 3.5,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
             "chapter_count": 92,
-            "part_count": 153,
-            "illustration_count": 65,
+            "part_count": 155,
+            "illustration_count": 66,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -1567,16 +1567,16 @@
                         "id": "accept-sarah-cchr-anchor",
                         "crossroads_id": "sarah-library-lifeline-2003",
                         "label": "Accept Sarah's Promise \u2014 Stay in the Carrel & Spend CCHR Days With Sarah",
-                        "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chlo\u00e9 unveils her joyful Christmas surprise.",
+                        "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.",
                         "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
                         "entry_url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
                         "required_choices": {
                             "senior-college-fork-2002": "two-coast-plan-mainline",
                             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                         },
-                        "part_count": 5,
-                        "word_count": 5656,
-                        "reading_minutes": 23,
+                        "part_count": 6,
+                        "word_count": 6848,
+                        "reading_minutes": 28,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                     },
                     {
@@ -1613,7 +1613,7 @@
                         "id": "megan-intercepts-vera",
                         "crossroads_id": "portsmouth-overnight-2003",
                         "label": "Sarah Texts Megan \u2014 Boardwalk Fries & Two Cars on Lisa Court",
-                        "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chlo\u00e9's joyful Christmas surprise.",
+                        "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.",
                         "entry_part": "paths/megan-intercepts-vera/e008/c002/p001.md",
                         "entry_url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
                         "required_choices": {
@@ -1621,9 +1621,9 @@
                             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                             "portsmouth-overnight-2003": "megan-intercepts-vera"
                         },
-                        "part_count": 4,
-                        "word_count": 4666,
-                        "reading_minutes": 19,
+                        "part_count": 5,
+                        "word_count": 5576,
+                        "reading_minutes": 23,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                     },
                     {
@@ -2519,16 +2519,16 @@
                     "id": "accept-sarah-cchr-anchor",
                     "crossroads_id": "sarah-library-lifeline-2003",
                     "label": "Accept Sarah's Promise \u2014 Stay in the Carrel & Spend CCHR Days With Sarah",
-                    "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chlo\u00e9 unveils her joyful Christmas surprise.",
+                    "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.",
                     "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
                     "entry_url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
                     "required_choices": {
                         "senior-college-fork-2002": "two-coast-plan-mainline",
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
-                    "part_count": 5,
-                    "word_count": 5656,
-                    "reading_minutes": 23,
+                    "part_count": 6,
+                    "word_count": 6848,
+                    "reading_minutes": 28,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
                 {
@@ -2579,7 +2579,7 @@
                     "id": "megan-intercepts-vera",
                     "crossroads_id": "portsmouth-overnight-2003",
                     "label": "Sarah Texts Megan \u2014 Boardwalk Fries & Two Cars on Lisa Court",
-                    "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chlo\u00e9's joyful Christmas surprise.",
+                    "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.",
                     "entry_part": "paths/megan-intercepts-vera/e008/c002/p001.md",
                     "entry_url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
                     "required_choices": {
@@ -2587,9 +2587,9 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
-                    "part_count": 4,
-                    "word_count": 4666,
-                    "reading_minutes": 19,
+                    "part_count": 5,
+                    "word_count": 5576,
+                    "reading_minutes": 23,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
                 {
@@ -4815,19 +4815,19 @@
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
-        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones"
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-1-monarch-commons-thanksgiving-speakerphone-finals-week"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Campus Days With Sarah & Christmas Eve on Lisa Court",
+        "title": "Autumn Days & Holidays on Lisa Court",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|accept-sarah-cchr-anchor|0|1",
         "pathId": "accept-sarah-cchr-anchor",
         "crossroadsId": "sarah-library-lifeline-2003"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-1-monarch-commons-thanksgiving-speakerphone-finals-week": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones",
+        "title": "Part 1: Monarch Commons, Thanksgiving Speakerphone & Finals Week",
         "theme": "raggiesoft-books",
         "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p001.md",
         "pathId": "accept-sarah-cchr-anchor",
@@ -4837,11 +4837,11 @@
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
         "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
-        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court"
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Chlo\u00e9's Christmas Eve Surprise & Le R\u00e9veillon on Lisa Court",
+        "title": "Part 2: Christmas Eve Afternoon on Lisa Court",
         "theme": "raggiesoft-books",
         "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
         "pathId": "accept-sarah-cchr-anchor",
@@ -4850,12 +4850,12 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
-        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones",
-        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine"
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-1-monarch-commons-thanksgiving-speakerphone-finals-week",
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: A Practical Promise & Courthouse Sunshine",
+        "title": "Part 3: The Red-Twine Envelope & Le R\u00e9veillon",
         "theme": "raggiesoft-books",
         "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
         "pathId": "accept-sarah-cchr-anchor",
@@ -4864,7 +4864,21 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
-        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court",
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court",
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-4-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-4-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/accept-sarah-cchr-anchor/e008/c004/p004.md",
+        "pathId": "accept-sarah-cchr-anchor",
+        "crossroadsId": "sarah-library-lifeline-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+        },
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon",
         "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp"
     },
     "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary": {
@@ -4894,7 +4908,7 @@
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
-        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
+        "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-4-a-practical-promise-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
     "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield": {
@@ -4926,19 +4940,19 @@
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-3-the-presentation-and-the-friday-invitation",
-        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court"
+        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon"
     },
-    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise": {
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The True Christmas Surprise",
+        "title": "Autumn Peace & Holidays on Lisa Court",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|megan-intercepts-vera|0|1",
         "pathId": "megan-intercepts-vera",
         "crossroadsId": "portsmouth-overnight-2003"
     },
-    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court": {
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: Chlo\u00e9's Christmas Eve Secret & Le R\u00e9veillon on Lisa Court",
+        "title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
         "theme": "raggiesoft-books",
         "filePath": "paths/megan-intercepts-vera/e008/c010/p001.md",
         "pathId": "megan-intercepts-vera",
@@ -4949,11 +4963,11 @@
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
         "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
-        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine"
+        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon"
     },
-    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine": {
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: A Practical Promise & Courthouse Sunshine",
+        "title": "Part 2: The Red-Twine Envelope & Le R\u00e9veillon",
         "theme": "raggiesoft-books",
         "filePath": "paths/megan-intercepts-vera/e008/c010/p002.md",
         "pathId": "megan-intercepts-vera",
@@ -4963,7 +4977,22 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
-        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court",
+        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
+        "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine"
+    },
+    "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: A Practical Promise & Courthouse Sunshine",
+        "theme": "raggiesoft-books",
+        "filePath": "paths/megan-intercepts-vera/e008/c010/p003.md",
+        "pathId": "megan-intercepts-vera",
+        "crossroadsId": "portsmouth-overnight-2003",
+        "requiredChoices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "megan-intercepts-vera"
+        },
+        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon",
         "nextUrl": "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary/paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds"
     },
     "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary": {
@@ -4994,7 +5023,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "megan-intercepts-vera"
         },
-        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine",
+        "prevUrl": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
         "nextUrl": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus"
     },
     "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound": {
