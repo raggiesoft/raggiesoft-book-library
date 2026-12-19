@@ -576,6 +576,27 @@ class StardustParsedown extends Parsedown {
         $text = preg_replace('/<shout>(.*?)<\/shout>/is', '<span class="text-shout">$1</span>', $text);
         $text = preg_replace('/<caps>(.*?)<\/caps>/is', '<span class="text-caps">$1</span>', $text);
 
+        // 5c. Accessible Pronunciation & Regional Dialect Spans (`<say as="...">...</say>`):
+        //    WHY: Sighted readers love seeing regional eye-dialect ("wicked smaht", "pahk the cah")
+        //    or authentic proper nouns ("Quincy", "Staunton") on the page, whereas screen readers
+        //    (VoiceOver, NVDA, JAWS, Narrator) either mispronounce non-standard spellings or say
+        //    "Kwin-see" instead of South Shore "Kwin-zee" and "Stawn-ton" instead of Virginia
+        //    "Stan-ton". Wrapping the word in `<say as="spoken form">visible text</say>` (or
+        //    shorthand `<say="spoken form">visible text</say>`) outputs an ARIA `role="text"` span
+        //    carrying `aria-label="spoken form"`, so assistive tech speaks the natural words aloud
+        //    while sighted readers see the clean printed text! Runs AFTER step 5 so `<say>` also
+        //    works nested inside `<aac>`, `<pa>`, `<sms>`, `<shout>`, etc.
+        $text = preg_replace_callback(
+            '/<say(?:\s+as|\s*)=\s*(?:"([^"]+)"|\'([^\']+)\')\s*>(.*?)<\/say>/isu',
+            function ($matches) {
+                $spokenRaw = ($matches[1] !== '') ? $matches[1] : ($matches[2] ?? '');
+                $spoken = htmlspecialchars(trim(html_entity_decode($spokenRaw, ENT_QUOTES | ENT_HTML5, 'UTF-8')), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+                $visible = $matches[3];
+                return '<span class="say-as" role="text" aria-label="' . $spoken . '">' . $visible . '</span>';
+            },
+            $text
+        );
+
         // 6. Transit Destination LED Matrix Signs (`<led>...</led>` & `<led route="..." .../>`):
         //    Supports single-line headers (`<led>112 NNTC</led>`), two-line stacked headers
         //    (`<led>OUT OF SERVICE | GARAGE</led>`), and full-height route numbers paired with

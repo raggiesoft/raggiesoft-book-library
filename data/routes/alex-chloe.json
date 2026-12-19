@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "46 MB",
-            "pdf": "53.2 MB",
-            "text_epub": "904 KB",
+            "epub": "44.9 MB",
+            "pdf": "52.3 MB",
+            "text_epub": "892 KB",
             "text_pdf": "2.2 MB",
-            "package_7z": "599 KB",
-            "epub_bytes": 48190995,
-            "pdf_bytes": 55743680,
-            "text_epub_bytes": 925448,
-            "text_pdf_bytes": 2348514,
-            "package_7z_bytes": 613454
+            "package_7z": "596 KB",
+            "epub_bytes": 47111889,
+            "pdf_bytes": 54857542,
+            "text_epub_bytes": 913546,
+            "text_pdf_bytes": 2313817,
+            "package_7z_bytes": 610196
         },
-        "illustration_count": 102,
+        "illustration_count": 101,
         "word_stats": {
-            "story_word_count": 335084,
-            "lore_word_count": 8200,
-            "combined_word_count": 343284,
-            "story_page_count": 1218,
-            "combined_page_count": 1248,
-            "reading_hours": 22.3,
-            "reading_minutes": 1340,
-            "novel_equivalent": 3.7,
+            "story_word_count": 326740,
+            "lore_word_count": 8417,
+            "combined_word_count": 335157,
+            "story_page_count": 1188,
+            "combined_page_count": 1219,
+            "reading_hours": 21.8,
+            "reading_minutes": 1307,
+            "novel_equivalent": 3.6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.7\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
+            "benchmark_note": "3.6\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
-            "chapter_count": 100,
-            "part_count": 167,
-            "illustration_count": 102,
+            "chapter_count": 99,
+            "part_count": 165,
+            "illustration_count": 101,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -49,16 +49,16 @@
                 "series_title": "Beyond Words",
                 "backstage_playlist_slug": "alex-chloe-alex-megan-chloe-foundations-and-sanctuary",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
-                "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
-                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, Story Crossroads & Coming Home",
-                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
+                "title": "The Four Companions: Childhood, Summer of 1999 & Surviving the Storm",
+                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Twin Barrows, Lisa Court, Northwood High, Story Crossroads & Coming Home",
+                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, lifelong best friend Sarah Jenkins, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, Twin Barrows gravity racing, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
                 "part_count": 28,
                 "backstage_count": 1,
                 "stop_count": 29,
-                "word_count": 69762,
-                "reading_minutes": 280,
+                "word_count": 70971,
+                "reading_minutes": 284,
                 "reading_hours": 4.7,
                 "stops": [
                     {
@@ -77,7 +77,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
                         "arc_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 709,
+                        "word_count": 744,
                         "reading_minutes": 3
                     },
                     {
@@ -96,8 +96,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                         "url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
                         "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3462,
-                        "reading_minutes": 14
+                        "word_count": 3571,
+                        "reading_minutes": 15
                     },
                     {
                         "stop_num": 3,
@@ -115,7 +115,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
                         "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
                         "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1630,
+                        "word_count": 1633,
                         "reading_minutes": 7
                     },
                     {
@@ -134,7 +134,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_gravity_racer_blueprint.jpg",
                         "url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
                         "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1612,
+                        "word_count": 1610,
                         "reading_minutes": 7
                     },
                     {
@@ -153,7 +153,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1998_riverbend_cinema_accessible_row_date_disaster.jpg",
                         "url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-1-the-dare-and-the-setup-the-fizzle",
                         "arc_url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-1-the-dare-and-the-setup-the-fizzle?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3994,
+                        "word_count": 3993,
                         "reading_minutes": 16
                     },
                     {
@@ -172,7 +172,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_sarah_handhold_cosmic_comics.jpg",
                         "url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school",
                         "arc_url": "/alex-chloe/alex-s-childhood/a-date-with-jennifer/part-2-a-better-kind-of-friendship-the-aftermath-at-school?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1411,
+                        "word_count": 1416,
                         "reading_minutes": 6
                     },
                     {
@@ -191,7 +191,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg",
                         "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
                         "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2976,
+                        "word_count": 2987,
                         "reading_minutes": 12
                     },
                     {
@@ -229,7 +229,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-2-sandwiches-and-shared-worlds-the-sweetness-of-a-hug",
                         "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-2-sandwiches-and-shared-worlds-the-sweetness-of-a-hug?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2689,
+                        "word_count": 2694,
                         "reading_minutes": 11
                     },
                     {
@@ -248,7 +248,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_chloe_mirror_protective_embrace.jpg",
                         "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-4-electives-echoes-of-french-and-an-informal-tutor-the-first-sleepover",
                         "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-4-electives-echoes-of-french-and-an-informal-tutor-the-first-sleepover?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3066,
+                        "word_count": 3069,
                         "reading_minutes": 13
                     },
                     {
@@ -267,8 +267,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_virginia_beach_boardwalk_slushies.jpg",
                         "url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders",
                         "arc_url": "/alex-chloe/summer-of-discovery-1999/the-house-next-door/part-5-the-morning-after-oceanfront-wonders?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3635,
-                        "reading_minutes": 15
+                        "word_count": 3833,
+                        "reading_minutes": 16
                     },
                     {
                         "stop_num": 12,
@@ -286,7 +286,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-1-the-unofficial-orientation-bonjour-madame-beaumont",
                         "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-1-the-unofficial-orientation-bonjour-madame-beaumont?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2305,
+                        "word_count": 2319,
                         "reading_minutes": 10
                     },
                     {
@@ -305,7 +305,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_northwood_cafeteria_multilingual_justice.jpg",
                         "url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word",
                         "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3178,
+                        "word_count": 3183,
                         "reading_minutes": 13
                     },
                     {
@@ -320,11 +320,11 @@
                         "chap_title": "Beyond Words \u2022 Luna & Leo \u2014 Creative Origins & Shared Universe",
                         "date": "1999-09-07",
                         "location": "Virginia Beach, Virginia (Lisa Court & Northwood High School Cafeteria)",
-                        "excerpt": "In the earliest drafts of Luna & Leo, Leo Porter's childhood friend Olivia never returned to his life\u2014prompting a 'What If?' exploration that quickly took on a soul, geography, and sixty-year arc all its own. Discover how Alex Miller, Megan Carter, and Chlo\u00e9 Mason grew into an independent novel while remaining real-world classmates of Luna and Leo Porter inside the shared Virginia Beach halls of Northwood High School.",
+                        "excerpt": "In the earliest drafts of Luna & Leo, Leo Porter's childhood friend Olivia never returned to his life\u2014prompting a 'What If?' exploration that quickly took on a soul, geography, and sixty-year arc all its own. Discover how Alex Miller, Megan Carter, Sarah Jenkins, and Chlo\u00e9 Mason grew into an independent four-person chosen-family novel while remaining real-world classmates of Luna and Leo Porter inside the shared Virginia Beach halls of Northwood High School.",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/origin-from-luna-and-leo-to-beyond-words/",
                         "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 699,
+                        "word_count": 726,
                         "reading_minutes": 3
                     },
                     {
@@ -381,7 +381,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg",
                         "url": "/alex-chloe/seniors-rule-the-school/the-last-dance/the-decision-the-real-victory",
                         "arc_url": "/alex-chloe/seniors-rule-the-school/the-last-dance/the-decision-the-real-victory?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1447,
+                        "word_count": 1491,
                         "reading_minutes": 6
                     },
                     {
@@ -476,7 +476,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/the-first-alarm-bell/part-1-a-doubt-starts-to-form-a-debrief-at-lisa-court?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3221,
+                        "word_count": 3227,
                         "reading_minutes": 13
                     },
                     {
@@ -523,18 +523,18 @@
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
                         "file_path": "e008/c007/p001.md",
-                        "title": "Part 1: An Urgent Call Home & A Healing Nap and a New Plan",
+                        "title": "Part 1: Two Bags of Fluids, An Urgent Call Home & A Healing Nap",
                         "subtitle": "A New Plan \u2022 Separate Coast, Separate Lives",
                         "era_title": "Separate Coast, Separate Lives",
                         "chap_title": "A New Plan",
                         "date": "2003-11-26",
-                        "location": "Chlo\u00e9's Apartment, Lynnwood, Washington",
-                        "excerpt": "Her apartment, though simple, felt like a sanctuary. The moment they were inside, with the door securely locked, Chlo\u00e9\u2019s priority was clear. Alex was visibly trembling, the residue of Vera\u2019s control clinging to\u2026",
+                        "location": "Alderwood Urgent Care & Chlo\u00e9's Apartment, Lynnwood, Washington",
+                        "excerpt": "Two blocks short of her apartment complex on 196th Street Southwest, when Alex leaned forward half an inch to unbuckle his passenger seat belt at a red light and his eyelids fluttered gray with a sudden dizzy\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_speakerphone.jpg",
-                        "url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
-                        "arc_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2770,
-                        "reading_minutes": 12
+                        "url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
+                        "arc_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 3300,
+                        "reading_minutes": 14
                     },
                     {
                         "stop_num": 26,
@@ -552,7 +552,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3327,
+                        "word_count": 3334,
                         "reading_minutes": 14
                     },
                     {
@@ -571,8 +571,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
                         "arc_url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2241,
-                        "reading_minutes": 9
+                        "word_count": 2443,
+                        "reading_minutes": 10
                     },
                     {
                         "stop_num": 28,
@@ -590,7 +590,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3900,
+                        "word_count": 3907,
                         "reading_minutes": 16
                     },
                     {
@@ -609,7 +609,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1720,
+                        "word_count": 1721,
                         "reading_minutes": 7
                     }
                 ]
@@ -620,17 +620,17 @@
                 "series_title": "Beyond Words",
                 "backstage_playlist_slug": "alex-chloe-two-beanies-and-a-toque-cross-border-saga",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-two-beanies-and-a-toque-cross-border-saga/",
-                "title": "Two Beanies and a Toque: Rue Canusa, Stanstead & Sixty Years of Rivalry",
-                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Lake Memphremagog",
-                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, rising eye-to-eye for their lakeside vows and first dance at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and honoring sixty years of 'two beanies and a toque' on the shores of Lake Memphremagog.",
+                "title": "Two Beanies and Two Toques: Rue Canusa, Stanstead & Sixty Years of Rivalry",
+                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers vs. Voyageurs vs. Cascades & Lake Memphremagog",
+                "description": "Experience every cross-border milestone uniting New England, British Columbia, and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, Canada's unforgettable 2010 Vancouver Golden Goal and the two-on-two overtime bet at Montr\u00e9al-Trudeau Preclearance, rising eye-to-eye for their lakeside vows and first dance at Le Manoir Massawippi, Boston's 2011 victory parade while Coquitlam-born Sarah champions her Vancouver Cascades over both Boston and Montr\u00e9al, and honoring sixty years of 'two beanies and two toques' on the shores of Lake Memphremagog.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                 "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
                 "part_count": 21,
                 "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 53995,
-                "reading_minutes": 216,
-                "reading_hours": 3.6,
+                "word_count": 53115,
+                "reading_minutes": 213,
+                "reading_hours": 3.5,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -648,7 +648,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
                         "arc_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3693,
+                        "word_count": 3703,
                         "reading_minutes": 15
                     },
                     {
@@ -705,7 +705,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-2-le-r-veillon-on-lisa-court-a-rivalry-is-born?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3529,
+                        "word_count": 3542,
                         "reading_minutes": 15
                     },
                     {
@@ -720,12 +720,12 @@
                         "chap_title": "The Northern Road",
                         "date": "2006-07-22",
                         "location": "Virginia Beach, Virginia to Stanstead, Qu\u00e9bec",
-                        "excerpt": "The late July morning on Lisa Court was a study in organized chaos. The brand-new, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled\u2026",
+                        "excerpt": "The late July morning on Lisa Court was a study in organized chaos. The accessible silver Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3309,
-                        "reading_minutes": 14
+                        "word_count": 3636,
+                        "reading_minutes": 15
                     },
                     {
                         "stop_num": 6,
@@ -739,12 +739,12 @@
                         "chap_title": "The Northern Road",
                         "date": "2006-07-23",
                         "location": "Stanstead, Qu\u00e9bec, Derby Line, Vermont & Montr\u00e9al, Qu\u00e9bec",
-                        "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them. \"So,\" Chlo\u00e9 said, checking the time. \"Still four and a half hours to kill before we can check in. What's\u2026",
+                        "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the four of them. \"So,\" Chlo\u00e9 said, checking the time. \"Still four and a half hours to kill before we can check in. What's\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3412,
-                        "reading_minutes": 14
+                        "word_count": 3618,
+                        "reading_minutes": 15
                     },
                     {
                         "stop_num": 7,
@@ -758,12 +758,12 @@
                         "chap_title": "The Northern Road",
                         "date": "2006-07-26",
                         "location": "Stanstead, Qu\u00e9bec & Burlington, Vermont",
-                        "excerpt": "The morning after their second trip to Montr\u00e9al, a profound quiet settled in their Stanstead hotel room. The previous two days of city noise, bustling crowds, and the intense social energy of the deli had been\u2026",
+                        "excerpt": "The morning after their second trip to Montr\u00e9al, a profound quiet settled in their adjoining Stanstead hotel rooms. The previous two days of city noise, bustling crowds, and the intense social energy of the deli\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3427,
-                        "reading_minutes": 14
+                        "word_count": 3695,
+                        "reading_minutes": 15
                     },
                     {
                         "stop_num": 8,
@@ -777,12 +777,12 @@
                         "chap_title": "A House Divided",
                         "date": "2010-02-26",
                         "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
-                        "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026",
+                        "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. Four years after moving west together to Lynnwood, all four members of their household had flown east for a winter\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_montreal_taverne_des_voyageurs_overtime_handshake.jpg",
                         "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
                         "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1279,
-                        "reading_minutes": 6
+                        "word_count": 1599,
+                        "reading_minutes": 7
                     },
                     {
                         "stop_num": 9,
@@ -796,11 +796,11 @@
                         "chap_title": "A House Divided",
                         "date": "2010-02-28",
                         "location": "La Taverne des Voyageurs, Montr\u00e9al & Stanstead, Qu\u00e9bec",
-                        "excerpt": "The game went to sudden-death overtime. The tension inside La Taverne des Voyageurs was now a religious fervor. Two minutes in, a Canadian forward streaked down the side, took a pass, and fired the sudden-death\u2026",
+                        "excerpt": "The game went to sudden-death overtime. The tension inside La Taverne des Voyageurs was now a religious fervor. Seven minutes in on Vancouver ice, a Canadian forward streaked down the wing, called for a sharp\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
                         "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1903,
+                        "word_count": 1987,
                         "reading_minutes": 8
                     },
                     {
@@ -819,8 +819,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament",
                         "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1769,
-                        "reading_minutes": 8
+                        "word_count": 1686,
+                        "reading_minutes": 7
                     },
                     {
                         "stop_num": 11,
@@ -834,12 +834,12 @@
                         "chap_title": "The Northern Annex",
                         "date": "2010-06-19",
                         "location": "Peace Arch, Vancouver & Summit Peak, British Columbia",
-                        "excerpt": "The early Saturday morning air was cool and misty as the three of them loaded their weekend bags into their Holt Wayfarer. This trip felt different. Their last journey to Canada had been a high-stakes, emotional\u2026",
+                        "excerpt": "The early Saturday morning air was cool and misty as the four of them loaded their weekend bags into their Holt Wayfarer outside their Lynnwood apartment. This trip felt different. Their winter journey to Qu\u00e9bec\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg",
                         "url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city",
                         "arc_url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1112,
-                        "reading_minutes": 5
+                        "word_count": 1378,
+                        "reading_minutes": 6
                     },
                     {
                         "stop_num": 12,
@@ -853,12 +853,12 @@
                         "chap_title": "The Homecoming",
                         "date": "2010-10-05",
                         "location": "Lynnwood, Washington to Virginia Beach, Virginia & Stanstead, Qu\u00e9bec",
-                        "excerpt": "The journey to their own wedding began on a grey, drizzly Seattle morning. The Lynnwood apartment was quiet, their bags packed and waiting by the door. The three of them\u2014Alex, Chlo\u00e9, and Megan\u2014took one last look\u2026",
+                        "excerpt": "The journey to their own wedding began on a grey, drizzly Puget Sound morning. Their three-bedroom Lynnwood apartment was quiet, garment bags and suitcases stacked neatly by the door. The four of them\u2014Alex\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north",
                         "arc_url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 2288,
-                        "reading_minutes": 10
+                        "word_count": 2220,
+                        "reading_minutes": 9
                     },
                     {
                         "stop_num": 13,
@@ -876,7 +876,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg",
                         "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances",
                         "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 4543,
+                        "word_count": 4652,
                         "reading_minutes": 19
                     },
                     {
@@ -891,12 +891,12 @@
                         "chap_title": "Le Grand Jour (The Big Day)",
                         "date": "2010-10-08",
                         "location": "Le Manoir Massawippi & Stanstead, Qu\u00e9bec",
-                        "excerpt": "Fifteen minutes later, the door to the small, quiet safe room opened. Alex emerged, Chlo\u00e9 on one side and Megan on the other, their presence a silent, unwavering fortress of support. He was calm, the last of the\u2026",
+                        "excerpt": "Fifteen minutes later, the door to the quiet parlor opened. Alex emerged with Chlo\u00e9 on one side, Megan on the other, and Maid of Honor Sarah walking half a step beside them, an unbreakable four-person phalanx of\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg",
                         "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e",
                         "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3443,
-                        "reading_minutes": 14
+                        "word_count": 3198,
+                        "reading_minutes": 13
                     },
                     {
                         "stop_num": 15,
@@ -910,12 +910,12 @@
                         "chap_title": "A Day in the Townships",
                         "date": "2010-10-09",
                         "location": "Stanstead, Lake Memphremagog & Montr\u00e9al (YUL), Qu\u00e9bec",
-                        "excerpt": "The morning after their wedding was a picture of quiet, blissful domesticity. The three of them woke up slowly, tangled together in the massive, comfortable king-sized bed at the Leclerc house, the morning sun\u2026",
+                        "excerpt": "The morning after their wedding was a picture of quiet, blissful domesticity. Sunlight streamed across the upstairs landing of the Leclerc house, carrying the rich, comforting aroma of fresh coffee and baking\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure",
                         "arc_url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 2591,
-                        "reading_minutes": 11
+                        "word_count": 1944,
+                        "reading_minutes": 8
                     },
                     {
                         "stop_num": 16,
@@ -933,8 +933,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
                         "url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy",
                         "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 2520,
-                        "reading_minutes": 11
+                        "word_count": 2766,
+                        "reading_minutes": 12
                     },
                     {
                         "stop_num": 17,
@@ -942,17 +942,17 @@
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
                         "backstage_slug": "books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide",
-                        "title": "Two Beanies and a Toque: Rue Canusa, NEXUS Preclearance & Sixty Years of Cross-Border Family Lore",
-                        "subtitle": "From the Black Boundary Line Across the Library Floor and Banned Koko-Kapsels to the 2010 Overtime Golden Goal, Boston's 2011 Black-and-Gold Payback Parade, and Lake Memphremagog",
+                        "title": "Two Beanies and Two Toques: Rue Canusa, NEXUS Preclearance & Sixty Years of Cross-Border Family Lore",
+                        "subtitle": "From the Black Boundary Line Across the Library Floor and Banned Koko-Kapsels to the 2010 Vancouver Games Two-on-Two Overtime Bet, Sarah's Vancouver Cascades Pride, Boston's 2011 Payback Parade, and Lake Memphremagog",
                         "era_title": "Behind the Scenes",
                         "chap_title": "Beyond Words \u2014 Cultural & Regional Field Guide",
                         "date": "2011-06-17",
-                        "location": "Stanstead, Qu\u00e9bec \u2022 Derby Line, Vermont \u2022 Montr\u00e9al (YUL) \u2022 Boston, Massachusetts \u2022 Newport, Rhode Island",
-                        "excerpt": "Why do two knit 'beanies' and one Montr\u00e9al Voyageurs 'toque' sit beside three urns overlooking Lake Memphremagog at the end of Beyond Words? Explore the sixty-year cross-border tapestry uniting Rhode Island, Vermont, and the Eastern Townships of Qu\u00e9bec\u2014from Rue Canusa's split-nation library to the legendary 2010 and 2011 championship hockey bets.",
+                        "location": "Stanstead, Qu\u00e9bec \u2022 Coquitlam & Vancouver, British Columbia \u2022 Montr\u00e9al (YUL) \u2022 Quincy & Boston, Massachusetts \u2022 Newport, Rhode Island",
+                        "excerpt": "Why do two American 'beanies' and two Canadian 'toques' rest beside four urns overlooking Lake Memphremagog at the end of Beyond Words? Explore the sixty-year cross-border tapestry uniting Rhode Island, Quincy, Stanstead, and Coquitlam\u2014from Rue Canusa's split-nation library to the legendary 2010 and 2011 hockey bets.",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2011_boston_brawlers_parade_beanie_payback.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide/",
                         "arc_url": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 615,
+                        "word_count": 682,
                         "reading_minutes": 3
                     },
                     {
@@ -967,12 +967,12 @@
                         "chap_title": "A Winter Homecoming",
                         "date": "2022-12-10",
                         "location": "Lynnwood, Washington & Stanstead / Sherbrooke, Qu\u00e9bec",
-                        "excerpt": "The weeks after submitting the grant application were a unique form of torture. The intense, focused work had been replaced by an agonizing, nerve-shredding quiet. The burnout from the preceding months was\u2026",
+                        "excerpt": "The weeks after submitting the Cascade Family Trust grant were a quiet form of suspense. With the sprint finished, months of accumulated fatigue caught up with all four housemates at once. One December evening\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood",
                         "arc_url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3320,
-                        "reading_minutes": 14
+                        "word_count": 1840,
+                        "reading_minutes": 8
                     },
                     {
                         "stop_num": 19,
@@ -986,11 +986,11 @@
                         "chap_title": "A Future in the Townships",
                         "date": "2030-08-20",
                         "location": "Leclerc Residence, Stanstead, Qu\u00e9bec",
-                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Qu\u00e9bec, staying with Chlo\u00e9's cousins, Mathieu\u2026",
+                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, Megan, and Sarah, now in their mid- to late forties, taking a rare and much-needed vacation together. They were back in the Eastern Townships of Qu\u00e9bec, staying with\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
                         "url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
                         "arc_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 695,
+                        "word_count": 714,
                         "reading_minutes": 3
                     },
                     {
@@ -1009,7 +1009,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-2-the-eastern-sanctuary-home-on-lake-memphremagog",
                         "arc_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-2-the-eastern-sanctuary-home-on-lake-memphremagog?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1026,
+                        "word_count": 1084,
                         "reading_minutes": 5
                     },
                     {
@@ -1018,18 +1018,18 @@
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
                         "file_path": "e019/c001/p001.md",
-                        "title": "Part 1: A Conscious Goodbye & The Last Guardian",
+                        "title": "Part 1: A Conscious Goodbye & The Two Guardians",
                         "subtitle": "Forever Yours \u2022 The Final Chapter",
                         "era_title": "The Final Chapter",
                         "chap_title": "Forever Yours",
                         "date": "2057-01-24",
                         "location": "Magog, Eastern Townships, Qu\u00e9bec",
-                        "excerpt": "The winter of 2057 settled over the Eastern Townships of Qu\u00e9bec like a soft, white blanket. In their quiet, accessible home in the small town of Magog, overlooking the frozen expanse of Lake Memphremagog, Alex\u2026",
+                        "excerpt": "The winter of 2057 settled over the Eastern Townships of Qu\u00e9bec like a soft, white blanket. In their quiet, accessible four-bedroom home in Magog overlooking the frozen expanse of Lake Memphremagog, Alex Miller\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
-                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
-                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 2472,
-                        "reading_minutes": 10
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 2059,
+                        "reading_minutes": 9
                     },
                     {
                         "stop_num": 22,
@@ -1037,17 +1037,17 @@
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
                         "file_path": "e019/c001/p002.md",
-                        "title": "Part 2: A Service for Three",
+                        "title": "Part 2: A Service for Four",
                         "subtitle": "Forever Yours \u2022 The Final Chapter",
                         "era_title": "The Final Chapter",
                         "chap_title": "Forever Yours",
                         "date": "2057-02-03",
                         "location": "Lake Memphremagog, Eastern Townships, Qu\u00e9bec",
-                        "excerpt": "The large, sunlit multipurpose room of Le Centre de D\u00e9couverte et de Soin des Cantons-de-l\u2019Est was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a\u2026",
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_three_two_beanies_and_a_toque.jpg",
-                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three",
-                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 622,
+                        "excerpt": "The large, sunlit multipurpose hall of Le Centre de D\u00e9couverte et de Soin des Cantons-de-l\u2019Est was filled to capacity. Through the tall timber-framed windows, the snow-covered shores of Lake Memphremagog\u2026",
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_four_two_beanies_and_two_toques.jpg",
+                        "url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-four",
+                        "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-four?arc=two-beanies-and-a-toque-cross-border-saga",
+                        "word_count": 685,
                         "reading_minutes": 3
                     }
                 ]
@@ -1060,15 +1060,15 @@
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
                 "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
                 "subtitle": "1998\u20132032 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Answering Pinnacle",
-                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9 and Megan, and choosing at the 2028 Story Crossroads how Echo Bridge answers the insurer that once denied his voice.",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Maid of Honor Sarah beside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
                 "part_count": 20,
                 "backstage_count": 1,
                 "stop_count": 21,
-                "word_count": 42182,
-                "reading_minutes": 169,
-                "reading_hours": 2.8,
+                "word_count": 36332,
+                "reading_minutes": 146,
+                "reading_hours": 2.4,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -1086,7 +1086,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_chesapeake_mall_titanium_chair_training_montage.jpg",
                         "url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign",
                         "arc_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 2976,
+                        "word_count": 2987,
                         "reading_minutes": 12
                     },
                     {
@@ -1143,7 +1143,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point",
                         "arc_url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3695,
+                        "word_count": 3711,
                         "reading_minutes": 15
                     },
                     {
@@ -1162,7 +1162,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3900,
+                        "word_count": 3907,
                         "reading_minutes": 16
                     },
                     {
@@ -1181,7 +1181,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1720,
+                        "word_count": 1721,
                         "reading_minutes": 7
                     },
                     {
@@ -1200,7 +1200,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3337,
+                        "word_count": 3343,
                         "reading_minutes": 14
                     },
                     {
@@ -1215,12 +1215,12 @@
                         "chap_title": "The Road West",
                         "date": "2006-08-21",
                         "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
-                        "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026",
+                        "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The accessible silver Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the great\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
                         "arc_url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3398,
-                        "reading_minutes": 14
+                        "word_count": 2240,
+                        "reading_minutes": 9
                     },
                     {
                         "stop_num": 9,
@@ -1234,11 +1234,11 @@
                         "chap_title": "The First Ecosystem",
                         "date": "2006-11-04",
                         "location": "Cedar Park Apartment, Lynnwood, Washington",
-                        "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026",
+                        "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future sanctuary for rescued animals and neurodivergent, disabled visitors alike\u2014had settled into a quiet, constant hum in the background of their lives\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
                         "arc_url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 990,
+                        "word_count": 821,
                         "reading_minutes": 4
                     },
                     {
@@ -1253,12 +1253,12 @@
                         "chap_title": "The Evergreen Project",
                         "date": "2007-04-14",
                         "location": "Evergreen Animal Shelter & Lynnwood, Washington",
-                        "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026",
+                        "excerpt": "The serene, self-contained world of their planted aquarium was a daily source of quiet joy, yet by spring 2007 it also sparked a deeper hunger across their four-desk den. After weeks of research, Chlo\u00e9 found the\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
                         "arc_url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 2759,
-                        "reading_minutes": 12
+                        "word_count": 1483,
+                        "reading_minutes": 6
                     },
                     {
                         "stop_num": 11,
@@ -1276,8 +1276,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg",
                         "url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born",
                         "arc_url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3847,
-                        "reading_minutes": 16
+                        "word_count": 4078,
+                        "reading_minutes": 17
                     },
                     {
                         "stop_num": 12,
@@ -1291,11 +1291,11 @@
                         "chap_title": "Operation: Stanstead Wedding",
                         "date": "2010-09-15",
                         "location": "Cedar Park Apartment, Lynnwood, Washington",
-                        "excerpt": "The three of them sat in their shared office, a quiet, profound sense of accomplishment in the air. The \"Echo Bridge Axon\" project now had a name, a brand, and a functional, elegant system. Alex turned his\u2026",
+                        "excerpt": "The four of them sat in their shared office, a quiet, profound sense of accomplishment in the air. The Echo Bridge Axon project now had a name, a brand, and a functional, elegant system. Alex turned his screen\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return",
                         "arc_url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1518,
+                        "word_count": 1504,
                         "reading_minutes": 7
                     },
                     {
@@ -1314,8 +1314,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant",
                         "arc_url": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1045,
-                        "reading_minutes": 5
+                        "word_count": 826,
+                        "reading_minutes": 4
                     },
                     {
                         "stop_num": 14,
@@ -1333,8 +1333,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality",
                         "arc_url": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1098,
-                        "reading_minutes": 5
+                        "word_count": 644,
+                        "reading_minutes": 3
                     },
                     {
                         "stop_num": 15,
@@ -1352,8 +1352,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype",
                         "arc_url": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 936,
-                        "reading_minutes": 4
+                        "word_count": 614,
+                        "reading_minutes": 3
                     },
                     {
                         "stop_num": 16,
@@ -1367,12 +1367,12 @@
                         "chap_title": "From the Ground Up",
                         "date": "2024-10-15",
                         "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
-                        "excerpt": "The year following the groundbreaking was a study in controlled chaos and relentless forward motion. The ten-acre plot in Lynnwood transformed from a quiet, wooded lot into a bustling construction zone, and the\u2026",
+                        "excerpt": "The year following groundbreaking was a study in controlled chaos and relentless forward motion. Their ten-acre parcel in Lynnwood transformed from quiet Douglas fir woods into an active campus, and all four\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg",
                         "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3546,
-                        "reading_minutes": 15
+                        "word_count": 1623,
+                        "reading_minutes": 7
                     },
                     {
                         "stop_num": 17,
@@ -1386,11 +1386,11 @@
                         "chap_title": "From the Ground Up",
                         "date": "2028-07-18",
                         "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
-                        "excerpt": "A few months after Alex\u2019s new \"Quantum Design Studio Pro\" arrived, the three of them were in their shared office at the LDCC, a space now buzzing with the energy of a real, functioning enterprise. The initial\u2026",
+                        "excerpt": "A few months after Alex\u2019s new Quantum Design Studio Pro arrived, all four co-founders were working inside their sunlit shared office at the LDCC, a space humming with the steady rhythm of two flourishing\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 608,
+                        "word_count": 542,
                         "reading_minutes": 3
                     },
                     {
@@ -1405,11 +1405,11 @@
                         "chap_title": "From the Ground Up",
                         "date": "2028-07-19",
                         "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
-                        "excerpt": "The next morning, the atmosphere in their shared office was not one of anger, but of a cold, quiet resolve. Alex had cooled off. The three of them gathered around Megan's desk, a single, unified leadership team\u2026",
+                        "excerpt": "The next morning, the atmosphere inside their timber-framed office held zero heat\u2014only cold, unified resolve. Alex, Chlo\u00e9, Megan, and Sarah gathered around Megan's workstation as a four-founder leadership team\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg",
                         "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 463,
+                        "word_count": 476,
                         "reading_minutes": 2
                     },
                     {
@@ -1428,7 +1428,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-evolution-of-alex-millers-voice-and-echo-bridge-axon/",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 819,
+                        "word_count": 848,
                         "reading_minutes": 4
                     },
                     {
@@ -1443,12 +1443,12 @@
                         "chap_title": "Bridges of Understanding",
                         "date": "2029-07-14",
                         "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
-                        "excerpt": "The early morning sun cast long shadows across the polished floors of the still-empty Lynnwood Discovery and Care Center. In their shared back office, the three founders were reviewing the day\u2019s online ticket\u2026",
+                        "excerpt": "The early morning sun cast long shadows across the polished floors of the still-empty Lynnwood Discovery and Care Center. In their shared back office, the four co-founders were reviewing Saturday's online ticket\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work",
                         "arc_url": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 2697,
-                        "reading_minutes": 11
+                        "word_count": 2115,
+                        "reading_minutes": 9
                     },
                     {
                         "stop_num": 21,
@@ -1462,11 +1462,11 @@
                         "chap_title": "A Future in the Townships",
                         "date": "2030-08-20",
                         "location": "Leclerc Residence, Stanstead, Qu\u00e9bec",
-                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Qu\u00e9bec, staying with Chlo\u00e9's cousins, Mathieu\u2026",
+                        "excerpt": "The late summer of 2030 found Alex, Chlo\u00e9, Megan, and Sarah, now in their mid- to late forties, taking a rare and much-needed vacation together. They were back in the Eastern Townships of Qu\u00e9bec, staying with\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
                         "url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
                         "arc_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 695,
+                        "word_count": 714,
                         "reading_minutes": 3
                     }
                 ]
@@ -1477,7 +1477,7 @@
             {
                 "slug": "orchard-light",
                 "title": "Orchard Light",
-                "relationship": "Continue Alex, Chlo\u00e9 & Megan's Journey in The Orchard District"
+                "relationship": "Continue Alex, Chlo\u00e9, Megan & Sarah's Journey in The Orchard District"
             }
         ],
         "crossroads": [
@@ -1501,7 +1501,7 @@
                             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                         },
                         "part_count": 4,
-                        "word_count": 5060,
+                        "word_count": 5151,
                         "reading_minutes": 21,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                     },
@@ -1516,8 +1516,8 @@
                             "senior-college-fork-2002": "both-enroll-at-vdu-together"
                         },
                         "part_count": 4,
-                        "word_count": 5088,
-                        "reading_minutes": 21,
+                        "word_count": 5679,
+                        "reading_minutes": 23,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                     },
                     {
@@ -1531,8 +1531,8 @@
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
                         "part_count": 4,
-                        "word_count": 5373,
-                        "reading_minutes": 22,
+                        "word_count": 5906,
+                        "reading_minutes": 24,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
                     {
@@ -1546,8 +1546,8 @@
                             "senior-college-fork-2002": "two-coast-plan-mainline"
                         },
                         "part_count": 7,
-                        "word_count": 14202,
-                        "reading_minutes": 57,
+                        "word_count": 14272,
+                        "reading_minutes": 58,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_northwood_wet_hallway_dismissal_threshold.jpg"
                     }
                 ]
@@ -1575,7 +1575,7 @@
                             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                         },
                         "part_count": 6,
-                        "word_count": 7814,
+                        "word_count": 7991,
                         "reading_minutes": 32,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                     },
@@ -1622,7 +1622,7 @@
                             "portsmouth-overnight-2003": "megan-intercepts-vera"
                         },
                         "part_count": 5,
-                        "word_count": 6299,
+                        "word_count": 6477,
                         "reading_minutes": 26,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                     },
@@ -1639,7 +1639,7 @@
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
                         "part_count": 6,
-                        "word_count": 20105,
+                        "word_count": 20115,
                         "reading_minutes": 81,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                     }
@@ -1672,8 +1672,8 @@
                             "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                         },
                         "part_count": 1,
-                        "word_count": 2359,
-                        "reading_minutes": 10,
+                        "word_count": 2511,
+                        "reading_minutes": 11,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg"
                     },
                     {
@@ -1690,8 +1690,8 @@
                             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                         },
                         "part_count": 8,
-                        "word_count": 17630,
-                        "reading_minutes": 71,
+                        "word_count": 18208,
+                        "reading_minutes": 73,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_pathfinder_western_plains_window_twilight.jpg"
                     }
                 ]
@@ -1725,7 +1725,7 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                         },
                         "part_count": 5,
-                        "word_count": 6012,
+                        "word_count": 6213,
                         "reading_minutes": 25,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                     },
@@ -1744,8 +1744,8 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                         },
                         "part_count": 5,
-                        "word_count": 3652,
-                        "reading_minutes": 15,
+                        "word_count": 3859,
+                        "reading_minutes": 16,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                     },
                     {
@@ -1763,7 +1763,7 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
                         },
                         "part_count": 1,
-                        "word_count": 619,
+                        "word_count": 626,
                         "reading_minutes": 3,
                         "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                     }
@@ -1772,7 +1772,7 @@
             {
                 "id": "thanksgiving-lynnwood-2003",
                 "trigger_part": "e008/c007/p001.md",
-                "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
+                "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
                 "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
                 "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
                 "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
@@ -1789,8 +1789,8 @@
                             "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                         },
                         "part_count": 3,
-                        "word_count": 4584,
-                        "reading_minutes": 19,
+                        "word_count": 5032,
+                        "reading_minutes": 21,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                     },
                     {
@@ -1803,51 +1803,10 @@
                         "required_choices": {
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
-                        "part_count": 33,
-                        "word_count": 79052,
-                        "reading_minutes": 317,
+                        "part_count": 58,
+                        "word_count": 124530,
+                        "reading_minutes": 499,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
-                    }
-                ]
-            },
-            {
-                "id": "golden-goal-bet-2010",
-                "trigger_part": "e012/c001/p001.md",
-                "trigger_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
-                "kicker": "Story Crossroads \u2022 Sunday, February 28, 2010, 5:15 PM EST \u2014 La Taverne des Voyageurs, Montr\u00e9al",
-                "title": "Sudden-Death Overtime With the Whole Tavern Watching: Who Scores the Golden Goal?",
-                "prompt": "With the championship tied 2\u20132 after a frantic final-minute American goal, Chlo\u00e9, Alex, and Megan have just shaken on a public contract in front of a hundred roaring Montr\u00e9alais: whoever loses overtime wears the winner's colors head-to-toe for the rest of the trip\u2014through Stanstead, the Canadian bank, and U.S. Customs Preclearance at Montr\u00e9al-Trudeau Airport.",
-                "required_choices": [],
-                "options": [
-                    {
-                        "id": "canada-golden-goal-mainline",
-                        "crossroads_id": "golden-goal-bet-2010",
-                        "label": "Canada Nets the Overtime Winner \u2014 Dress the Two Bostonians in Maple Leaves",
-                        "subtitle": "Send La Taverne des Voyageurs into pandemonium as Team Canada roofs the golden goal\u2014marching Alex and Megan through Stanstead and U.S. Preclearance in bright red-and-white Canadian fleece and 'enemy beanies.'",
-                        "entry_part": "e012/c001/p002.md",
-                        "entry_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
-                        "required_choices": {
-                            "golden-goal-bet-2010": "canada-golden-goal-mainline"
-                        },
-                        "part_count": 25,
-                        "word_count": 53930,
-                        "reading_minutes": 216,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
-                    },
-                    {
-                        "id": "usa-overtime-upset-2010",
-                        "crossroads_id": "golden-goal-bet-2010",
-                        "label": "Team USA Pulls the Sudden-Death Upset \u2014 Dress Chlo\u00e9 in Stars and Stripes",
-                        "subtitle": "Stun downtown Montr\u00e9al into pin-drop silence with an American overtime winner\u2014holding proud Qu\u00e9b\u00e9coise Chlo\u00e9 to Uncle David's code of honor in an oversized USA jersey and patriotic fleece all the way through Stanstead and YUL Preclearance.",
-                        "entry_part": "paths/usa-overtime-upset-2010/e012/c001/p002.md",
-                        "entry_url": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-2-sudden-death-silence-in-montr-al-stars-and-stripes",
-                        "required_choices": {
-                            "golden-goal-bet-2010": "usa-overtime-upset-2010"
-                        },
-                        "part_count": 2,
-                        "word_count": 2866,
-                        "reading_minutes": 12,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_usa_overtime_upset_chloe_stars_and_stripes.jpg"
                     }
                 ]
             },
@@ -1857,7 +1816,7 @@
                 "trigger_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
                 "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
                 "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
-                "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the three founders wield their hard-won leverage?",
+                "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
                 "required_choices": [],
                 "options": [
                     {
@@ -1871,7 +1830,7 @@
                             "pinnacle-licensing-2028": "pinnacle-reform-mandate"
                         },
                         "part_count": 2,
-                        "word_count": 2882,
+                        "word_count": 2884,
                         "reading_minutes": 12,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg"
                     },
@@ -1886,8 +1845,8 @@
                             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
                         },
                         "part_count": 3,
-                        "word_count": 3855,
-                        "reading_minutes": 16,
+                        "word_count": 3305,
+                        "reading_minutes": 14,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg"
                     }
                 ]
@@ -1898,7 +1857,7 @@
                 "trigger_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
                 "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
                 "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
-                "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9 and Megan by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the three musketeers shape their sanctuary?",
+                "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
                 "required_choices": [],
                 "options": [
                     {
@@ -1912,9 +1871,9 @@
                             "townships-retirement-2030": "memphremagog-homestead-mainline"
                         },
                         "part_count": 3,
-                        "word_count": 4120,
-                        "reading_minutes": 17,
-                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_three_two_beanies_and_a_toque.jpg"
+                        "word_count": 3828,
+                        "reading_minutes": 16,
+                        "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_four_two_beanies_and_two_toques.jpg"
                     },
                     {
                         "id": "cascadia-townships-bridge",
@@ -1927,7 +1886,7 @@
                             "townships-retirement-2030": "cascadia-townships-bridge"
                         },
                         "part_count": 1,
-                        "word_count": 1657,
+                        "word_count": 1746,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
                     }
@@ -2428,7 +2387,7 @@
                         "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                     },
                     "part_count": 4,
-                    "word_count": 5060,
+                    "word_count": 5151,
                     "reading_minutes": 21,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                 },
@@ -2443,8 +2402,8 @@
                         "senior-college-fork-2002": "both-enroll-at-vdu-together"
                     },
                     "part_count": 4,
-                    "word_count": 5088,
-                    "reading_minutes": 21,
+                    "word_count": 5679,
+                    "reading_minutes": 23,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                 },
                 {
@@ -2458,8 +2417,8 @@
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 4,
-                    "word_count": 5373,
-                    "reading_minutes": 22,
+                    "word_count": 5906,
+                    "reading_minutes": 24,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
                 {
@@ -2473,8 +2432,8 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     },
                     "part_count": 7,
-                    "word_count": 14202,
-                    "reading_minutes": 57,
+                    "word_count": 14272,
+                    "reading_minutes": 58,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_northwood_wet_hallway_dismissal_threshold.jpg"
                 }
             ]
@@ -2641,7 +2600,7 @@
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
                     "part_count": 6,
-                    "word_count": 7814,
+                    "word_count": 7991,
                     "reading_minutes": 32,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
@@ -2702,7 +2661,7 @@
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
                     "part_count": 5,
-                    "word_count": 6299,
+                    "word_count": 6477,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
@@ -2719,7 +2678,7 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
                     "part_count": 6,
-                    "word_count": 20105,
+                    "word_count": 20115,
                     "reading_minutes": 81,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
@@ -2860,8 +2819,8 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                     },
                     "part_count": 1,
-                    "word_count": 2359,
-                    "reading_minutes": 10,
+                    "word_count": 2511,
+                    "reading_minutes": 11,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg"
                 },
                 {
@@ -2878,8 +2837,8 @@
                         "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                     },
                     "part_count": 8,
-                    "word_count": 17630,
-                    "reading_minutes": 71,
+                    "word_count": 18208,
+                    "reading_minutes": 73,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_pathfinder_western_plains_window_twilight.jpg"
                 }
             ]
@@ -3005,7 +2964,7 @@
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/help-is-on-the-way/part-1-the-desperate-call-race-to-kent",
-        "nextUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan"
+        "nextUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap"
     },
     "/alex-chloe/separate-coast-separate-lives/a-new-plan": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3013,9 +2972,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|7|6"
     },
-    "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan": {
+    "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: An Urgent Call Home & A Healing Nap and a New Plan",
+        "title": "Part 1: Two Bags of Fluids, An Urgent Call Home & A Healing Nap",
         "theme": "raggiesoft-books",
         "filePath": "e008/c007/p001.md",
         "defaultChoices": {
@@ -3029,7 +2988,7 @@
         "crossroads": {
             "id": "thanksgiving-lynnwood-2003",
             "trigger_part": "e008/c007/p001.md",
-            "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
+            "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
             "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
             "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
@@ -3046,8 +3005,8 @@
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     },
                     "part_count": 3,
-                    "word_count": 4584,
-                    "reading_minutes": 19,
+                    "word_count": 5032,
+                    "reading_minutes": 21,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                 },
                 {
@@ -3060,9 +3019,9 @@
                     "required_choices": {
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
-                    "part_count": 33,
-                    "word_count": 79052,
-                    "reading_minutes": 317,
+                    "part_count": 58,
+                    "word_count": 124530,
+                    "reading_minutes": 499,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
             ]
@@ -3085,7 +3044,7 @@
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
         "nextUrl": "/alex-chloe/separate-coast-separate-lives/reestablishing-alex-s-agency/part-1-a-quiet-conversation-the-weight-of-certainty"
     },
     "/alex-chloe/separate-coast-separate-lives/reestablishing-alex-s-agency": {
@@ -3828,66 +3787,19 @@
             "return-virginia-2004-mainline": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream"
         },
         "prevUrl": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
-        "noNext": true,
-        "crossroads": {
-            "id": "golden-goal-bet-2010",
-            "trigger_part": "e012/c001/p001.md",
-            "trigger_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
-            "kicker": "Story Crossroads \u2022 Sunday, February 28, 2010, 5:15 PM EST \u2014 La Taverne des Voyageurs, Montr\u00e9al",
-            "title": "Sudden-Death Overtime With the Whole Tavern Watching: Who Scores the Golden Goal?",
-            "prompt": "With the championship tied 2\u20132 after a frantic final-minute American goal, Chlo\u00e9, Alex, and Megan have just shaken on a public contract in front of a hundred roaring Montr\u00e9alais: whoever loses overtime wears the winner's colors head-to-toe for the rest of the trip\u2014through Stanstead, the Canadian bank, and U.S. Customs Preclearance at Montr\u00e9al-Trudeau Airport.",
-            "required_choices": [],
-            "options": [
-                {
-                    "id": "canada-golden-goal-mainline",
-                    "crossroads_id": "golden-goal-bet-2010",
-                    "label": "Canada Nets the Overtime Winner \u2014 Dress the Two Bostonians in Maple Leaves",
-                    "subtitle": "Send La Taverne des Voyageurs into pandemonium as Team Canada roofs the golden goal\u2014marching Alex and Megan through Stanstead and U.S. Preclearance in bright red-and-white Canadian fleece and 'enemy beanies.'",
-                    "entry_part": "e012/c001/p002.md",
-                    "entry_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
-                    "required_choices": {
-                        "golden-goal-bet-2010": "canada-golden-goal-mainline"
-                    },
-                    "part_count": 25,
-                    "word_count": 53930,
-                    "reading_minutes": 216,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
-                },
-                {
-                    "id": "usa-overtime-upset-2010",
-                    "crossroads_id": "golden-goal-bet-2010",
-                    "label": "Team USA Pulls the Sudden-Death Upset \u2014 Dress Chlo\u00e9 in Stars and Stripes",
-                    "subtitle": "Stun downtown Montr\u00e9al into pin-drop silence with an American overtime winner\u2014holding proud Qu\u00e9b\u00e9coise Chlo\u00e9 to Uncle David's code of honor in an oversized USA jersey and patriotic fleece all the way through Stanstead and YUL Preclearance.",
-                    "entry_part": "paths/usa-overtime-upset-2010/e012/c001/p002.md",
-                    "entry_url": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-2-sudden-death-silence-in-montr-al-stars-and-stripes",
-                    "required_choices": {
-                        "golden-goal-bet-2010": "usa-overtime-upset-2010"
-                    },
-                    "part_count": 2,
-                    "word_count": 2866,
-                    "reading_minutes": 12,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_usa_overtime_upset_chloe_stars_and_stripes.jpg"
-                }
-            ]
-        }
+        "nextUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory"
     },
     "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Sudden-Death Glory & The Spoils of Victory",
         "theme": "raggiesoft-books",
         "filePath": "e012/c001/p002.md",
-        "pathId": "canada-golden-goal-mainline",
-        "crossroadsId": "golden-goal-bet-2010",
-        "requiredChoices": {
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
-        },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
         "nextUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament"
@@ -3897,18 +3809,12 @@
         "title": "Part 3: The Uniform of Defeat & The Preclearance Predicament",
         "theme": "raggiesoft-books",
         "filePath": "e012/c001/p003.md",
-        "pathId": "canada-golden-goal-mainline",
-        "crossroadsId": "golden-goal-bet-2010",
-        "requiredChoices": {
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
-        },
         "defaultChoices": {
             "senior-college-fork-2002": "two-coast-plan-mainline",
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
         "nextUrl": "/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation"
@@ -3929,14 +3835,9 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
-        "rejoinPrevBySegment": {
-            "usa-overtime-upset-2010": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-3-la-qu-b-coise-en-bleu-blanc-rouge-the-preclearance-wink",
-            "canada-golden-goal-mainline": "/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament"
-        },
-        "prevUrl": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-3-la-qu-b-coise-en-bleu-blanc-rouge-the-preclearance-wink",
+        "prevUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament",
         "nextUrl": "/alex-chloe/no-boundaries/a-vision-takes-shape/the-blueprint-of-home-a-border-of-our-own"
     },
     "/alex-chloe/no-boundaries": {
@@ -3961,8 +3862,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation",
         "nextUrl": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city"
@@ -3983,8 +3883,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/no-boundaries/a-vision-takes-shape/the-blueprint-of-home-a-border-of-our-own",
         "nextUrl": "/alex-chloe/our-real-beginning/the-vow-revisited/the-proposition-the-family-announcement"
@@ -4011,8 +3910,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city",
         "nextUrl": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born"
@@ -4033,8 +3931,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/the-vow-revisited/the-proposition-the-family-announcement",
         "nextUrl": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return"
@@ -4049,8 +3946,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born",
         "nextUrl": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north"
@@ -4071,8 +3967,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-2-the-art-director-the-point-of-no-return",
         "nextUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances"
@@ -4093,8 +3988,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north",
         "nextUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e"
@@ -4109,8 +4003,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances",
         "nextUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth"
@@ -4125,8 +4018,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e",
         "nextUrl": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure"
@@ -4147,8 +4039,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
         "nextUrl": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy"
@@ -4175,8 +4066,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure",
         "nextUrl": "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem"
@@ -4203,8 +4093,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/black-gold-beanies/the-revenge-of-the-brawlers/the-boston-showdown-breakfast-with-the-enemy",
         "nextUrl": "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-2-the-long-road-home-a-full-house"
@@ -4219,8 +4108,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-1-the-world-shuts-down-the-cross-country-problem",
         "nextUrl": "/alex-chloe/when-the-world-stopped/the-longest-two-weeks/the-first-sign-the-fever-breaks"
@@ -4241,8 +4129,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/when-the-world-stopped/the-great-unraveling/part-2-the-long-road-home-a-full-house",
         "nextUrl": "/alex-chloe/when-the-world-stopped/a-world-reopened/the-new-normal-the-first-venture-out"
@@ -4263,8 +4150,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/when-the-world-stopped/the-longest-two-weeks/the-first-sign-the-fever-breaks",
         "nextUrl": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant"
@@ -4291,8 +4177,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/when-the-world-stopped/a-world-reopened/the-new-normal-the-first-venture-out",
         "nextUrl": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood"
@@ -4313,8 +4198,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/the-great-focus/the-leap-of-faith-the-grant",
         "nextUrl": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality"
@@ -4335,8 +4219,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood",
         "nextUrl": "/alex-chloe/a-dream-built/echoes-and-reunions/the-20-year-reunion-the-flight-home"
@@ -4357,8 +4240,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/breaking-ground/the-call-and-the-land-from-blueprint-to-reality",
         "nextUrl": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype"
@@ -4379,8 +4261,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/echoes-and-reunions/the-20-year-reunion-the-flight-home",
         "nextUrl": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon"
@@ -4401,8 +4282,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/the-new-workshop/a-cross-platform-future-the-first-prototype",
         "nextUrl": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle"
@@ -4417,8 +4297,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon",
         "noNext": true,
@@ -4428,7 +4307,7 @@
             "trigger_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
             "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
-            "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the three founders wield their hard-won leverage?",
+            "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
             "required_choices": [],
             "options": [
                 {
@@ -4442,7 +4321,7 @@
                         "pinnacle-licensing-2028": "pinnacle-reform-mandate"
                     },
                     "part_count": 2,
-                    "word_count": 2882,
+                    "word_count": 2884,
                     "reading_minutes": 12,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_open_covenant_press_signing.jpg"
                 },
@@ -4457,8 +4336,8 @@
                         "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
                     },
                     "part_count": 3,
-                    "word_count": 3855,
-                    "reading_minutes": 16,
+                    "word_count": 3305,
+                    "reading_minutes": 14,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg"
                 }
             ]
@@ -4480,7 +4359,6 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
@@ -4503,7 +4381,6 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "rejoinPrevBySegment": {
@@ -4536,7 +4413,6 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work",
@@ -4547,7 +4423,7 @@
             "trigger_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
             "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
             "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
-            "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9 and Megan by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the three musketeers shape their sanctuary?",
+            "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
             "required_choices": [],
             "options": [
                 {
@@ -4561,9 +4437,9 @@
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
                     "part_count": 3,
-                    "word_count": 4120,
-                    "reading_minutes": 17,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_three_two_beanies_and_a_toque.jpg"
+                    "word_count": 3828,
+                    "reading_minutes": 16,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_memphremagog_service_for_four_two_beanies_and_two_toques.jpg"
                 },
                 {
                     "id": "cascadia-townships-bridge",
@@ -4576,7 +4452,7 @@
                         "townships-retirement-2030": "cascadia-townships-bridge"
                     },
                     "part_count": 1,
-                    "word_count": 1657,
+                    "word_count": 1746,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
                 }
@@ -4599,11 +4475,10 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
-        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
+        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians"
     },
     "/alex-chloe/the-final-chapter": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4617,9 +4492,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|18|0"
     },
-    "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian": {
+    "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: A Conscious Goodbye & The Last Guardian",
+        "title": "Part 1: A Conscious Goodbye & The Two Guardians",
         "theme": "raggiesoft-books",
         "filePath": "e019/c001/p001.md",
         "defaultChoices": {
@@ -4628,7 +4503,6 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "rejoinPrevBySegment": {
@@ -4636,11 +4510,11 @@
             "memphremagog-homestead-mainline": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-2-the-eastern-sanctuary-home-on-lake-memphremagog"
         },
         "prevUrl": "/alex-chloe/paths/cascadia-townships-bridge/two-coasts-one-sanctuary/the-cascadia-cantons-bridge/part-2-snow-geese-between-puget-sound-and-lake-memphremagog",
-        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three"
+        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-four"
     },
-    "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-three": {
+    "/alex-chloe/the-final-chapter/forever-yours/part-2-a-service-for-four": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: A Service for Three",
+        "title": "Part 2: A Service for Four",
         "theme": "raggiesoft-books",
         "filePath": "e019/c001/p002.md",
         "defaultChoices": {
@@ -4649,10 +4523,9 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
-        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian",
+        "prevUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians",
         "nextUrl": "/orchard-light",
         "nextText": "Continue in Orchard Light"
     },
@@ -5255,7 +5128,7 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                     },
                     "part_count": 5,
-                    "word_count": 6012,
+                    "word_count": 6213,
                     "reading_minutes": 25,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
@@ -5274,8 +5147,8 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                     },
                     "part_count": 5,
-                    "word_count": 3652,
-                    "reading_minutes": 15,
+                    "word_count": 3859,
+                    "reading_minutes": 16,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
                 {
@@ -5293,7 +5166,7 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
                     },
                     "part_count": 1,
-                    "word_count": 619,
+                    "word_count": 626,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                 }
@@ -5615,7 +5488,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
-        "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-an-urgent-call-home-a-healing-nap-and-a-new-plan",
+        "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
         "nextUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west"
     },
     "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia": {
@@ -5688,62 +5561,6 @@
         "prevUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west",
         "nextUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet"
     },
-    "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Winter Ice & Stars and Stripes",
-        "theme": "raggiesoft-books",
-        "filePath": "__ERA_TOC__|usa-overtime-upset-2010|0",
-        "pathId": "usa-overtime-upset-2010",
-        "crossroadsId": "golden-goal-bet-2010"
-    },
-    "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Miracle in Montr\u00e9al",
-        "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|usa-overtime-upset-2010|0|0",
-        "pathId": "usa-overtime-upset-2010",
-        "crossroadsId": "golden-goal-bet-2010"
-    },
-    "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-2-sudden-death-silence-in-montr-al-stars-and-stripes": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Sudden-Death Silence in Montr\u00e9al & Stars and Stripes",
-        "theme": "raggiesoft-books",
-        "filePath": "paths/usa-overtime-upset-2010/e012/c001/p002.md",
-        "pathId": "usa-overtime-upset-2010",
-        "crossroadsId": "golden-goal-bet-2010",
-        "requiredChoices": {
-            "golden-goal-bet-2010": "usa-overtime-upset-2010"
-        },
-        "defaultChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
-        },
-        "prevUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
-        "nextUrl": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-3-la-qu-b-coise-en-bleu-blanc-rouge-the-preclearance-wink"
-    },
-    "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-3-la-qu-b-coise-en-bleu-blanc-rouge-the-preclearance-wink": {
-        "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: La Qu\u00e9b\u00e9coise en Bleu-Blanc-Rouge & The Preclearance Wink",
-        "theme": "raggiesoft-books",
-        "filePath": "paths/usa-overtime-upset-2010/e012/c001/p003.md",
-        "pathId": "usa-overtime-upset-2010",
-        "crossroadsId": "golden-goal-bet-2010",
-        "requiredChoices": {
-            "golden-goal-bet-2010": "usa-overtime-upset-2010"
-        },
-        "defaultChoices": {
-            "senior-college-fork-2002": "two-coast-plan-mainline",
-            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
-            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
-            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
-        },
-        "prevUrl": "/alex-chloe/paths/usa-overtime-upset-2010/winter-ice-stars-and-stripes/miracle-in-montr-al/part-2-sudden-death-silence-in-montr-al-stars-and-stripes",
-        "nextUrl": "/alex-chloe/winter-ice-gold/the-weight-of-care-revisited/the-accident-the-hospital-revelation"
-    },
     "/alex-chloe/paths/pinnacle-reform-mandate/echo-bridge-the-accountability-covenant": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Echo Bridge \u2014 The Accountability Covenant",
@@ -5775,8 +5592,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
         "nextUrl": "/alex-chloe/paths/pinnacle-reform-mandate/echo-bridge-the-accountability-covenant/calling-pinnacle-s-bluff/part-4-sunshine-as-disinfectant-the-lynnwood-charter-signing"
@@ -5796,8 +5612,7 @@
             "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
-            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline"
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/paths/pinnacle-reform-mandate/echo-bridge-the-accountability-covenant/calling-pinnacle-s-bluff/part-3-the-at-cost-accessibility-covenant",
         "nextUrl": "/alex-chloe/a-dream-built/bridges-of-understanding/an-unexpected-encounter-the-directors-work"
@@ -5834,11 +5649,10 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
-            "golden-goal-bet-2010": "canada-golden-goal-mainline",
             "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
         },
         "prevUrl": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
-        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-last-guardian"
+        "nextUrl": "/alex-chloe/the-final-chapter/forever-yours/part-1-a-conscious-goodbye-the-two-guardians"
     },
     "/alex-chloe/story-map": {
         "view": "pages/raggiesoft-books/books/viewer",

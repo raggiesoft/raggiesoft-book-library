@@ -15,24 +15,24 @@
             "epub": "4.1 MB",
             "pdf": "1.7 MB",
             "text_epub": "20 KB",
-            "text_pdf": "49 KB",
-            "package_7z": "12 KB",
-            "epub_bytes": 4303024,
-            "pdf_bytes": 1761421,
-            "text_epub_bytes": 20034,
-            "text_pdf_bytes": 50272,
-            "package_7z_bytes": 12202
+            "text_pdf": "51 KB",
+            "package_7z": "13 KB",
+            "epub_bytes": 4303759,
+            "pdf_bytes": 1763186,
+            "text_epub_bytes": 20773,
+            "text_pdf_bytes": 52479,
+            "package_7z_bytes": 12868
         },
         "illustration_count": 16,
         "word_stats": {
-            "story_word_count": 2950,
-            "lore_word_count": 245,
-            "combined_word_count": 3195,
-            "story_page_count": 11,
+            "story_word_count": 3176,
+            "lore_word_count": 253,
+            "combined_word_count": 3429,
+            "story_page_count": 12,
             "combined_page_count": 12,
             "reading_hours": 0.2,
-            "reading_minutes": 12,
-            "novel_equivalent": 0.03,
+            "reading_minutes": 13,
+            "novel_equivalent": 0.04,
             "scale_category": "Short Fiction & Novelette",
             "scale_badge": "Short Fiction",
             "benchmark_note": "Short story / novelette companion (< 17,500 words)",
@@ -48,7 +48,7 @@
             {
                 "slug": "alex-chloe",
                 "title": "Beyond Words",
-                "relationship": "Where Alex Miller, Chlo\u00e9 Mason & Megan Carter Lived in Life"
+                "relationship": "Where Alex Miller, Chlo\u00e9 Mason, Megan Carter & Sarah Jenkins Lived in Life"
             }
         ],
         "crossroads": [
@@ -58,21 +58,21 @@
                 "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
                 "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
                 "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
-                "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
+                "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
                 "required_choices": [],
                 "options": [
                     {
                         "id": "united-states-edition-beanie",
                         "crossroads_id": "border-shelf-edition-2057",
                         "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
-                        "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
+                        "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Quincy-born Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
                         "entry_part": "paths/united-states-edition-beanie/e001/c001/p002.md",
                         "entry_url": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
                         "required_choices": {
                             "border-shelf-edition-2057": "united-states-edition-beanie"
                         },
                         "part_count": 1,
-                        "word_count": 524,
+                        "word_count": 539,
                         "reading_minutes": 3,
                         "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_us_beanie.jpg"
                     },
@@ -80,15 +80,15 @@
                         "id": "canadian-edition-toque",
                         "crossroads_id": "border-shelf-edition-2057",
                         "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
-                        "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe\u2014and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.",
+                        "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe alongside Coquitlam-born Sarah\u2014and north of the 45th Parallel, the narrator sets the record straight for the two toques.",
                         "entry_part": "e001/c001/p002.md",
                         "entry_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition",
                         "required_choices": {
                             "border-shelf-edition-2057": "canadian-edition-toque"
                         },
                         "part_count": 2,
-                        "word_count": 1248,
-                        "reading_minutes": 5,
+                        "word_count": 1351,
+                        "reading_minutes": 6,
                         "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_canadian_toque.jpg"
                     }
                 ]
@@ -140,21 +140,21 @@
             "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
             "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
             "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
-            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line gets the word as Alex, Chlo\u00e9, and Megan step onto the District Departures Promenade?",
+            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
             "required_choices": [],
             "options": [
                 {
                     "id": "united-states-edition-beanie",
                     "crossroads_id": "border-shelf-edition-2057",
                     "label": "Open the United States Edition (South of the Line \u2014 'Beanie')",
-                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
+                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his own head, Quincy-born Megan stands in Bostonian solidarity, and 'beanie' holds the porch on Blossom Crescent.",
                     "entry_part": "paths/united-states-edition-beanie/e001/c001/p002.md",
                     "entry_url": "/orchard-light/paths/united-states-edition-beanie/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-united-states-edition",
                     "required_choices": {
                         "border-shelf-edition-2057": "united-states-edition-beanie"
                     },
                     "part_count": 1,
-                    "word_count": 524,
+                    "word_count": 539,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_us_beanie.jpg"
                 },
@@ -162,15 +162,15 @@
                     "id": "canadian-edition-toque",
                     "crossroads_id": "border-shelf-edition-2057",
                     "label": "Open the Canadian Edition (North of the Line \u2014 'Toque')",
-                    "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe\u2014and even after Alex and Megan outvote her two-to-one, the narrator sets the record straight north of the 45th Parallel.",
+                    "subtitle": "Read the Canadian edition where Chlo\u00e9 reclaims her striped hat on tiptoe alongside Coquitlam-born Sarah\u2014and north of the 45th Parallel, the narrator sets the record straight for the two toques.",
                     "entry_part": "e001/c001/p002.md",
                     "entry_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-2-the-final-word-canadian-edition",
                     "required_choices": {
                         "border-shelf-edition-2057": "canadian-edition-toque"
                     },
                     "part_count": 2,
-                    "word_count": 1248,
-                    "reading_minutes": 5,
+                    "word_count": 1351,
+                    "reading_minutes": 6,
                     "image": "/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_canadian_toque.jpg"
                 }
             ]

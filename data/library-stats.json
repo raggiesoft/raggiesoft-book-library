@@ -1,23 +1,23 @@
 {
-    "generated_at": "2026-12-18T22:50:51+00:00",
+    "generated_at": "2026-12-19T00:17:52+00:00",
     "volume_count": 38,
     "active_story_volume_count": 35,
     "total_eras": 223,
-    "total_chapters": 1036,
-    "total_parts": 1802,
-    "total_illustrations": 850,
-    "total_story_words": 3889147,
-    "total_book_lore_words": 492434,
+    "total_chapters": 1035,
+    "total_parts": 1800,
+    "total_illustrations": 884,
+    "total_story_words": 3881853,
+    "total_book_lore_words": 492659,
     "total_shared_universe_lore_words": 180999,
-    "total_curated_lore_words": 673433,
+    "total_curated_lore_words": 673658,
     "total_lyrics_words": 143212,
-    "total_combined_words": 4562580,
-    "total_combined_with_lyrics_words": 4705792,
-    "total_story_pages": 14142,
-    "total_combined_pages": 16591,
-    "total_reading_hours": 259.3,
-    "total_novel_equivalents": 43.2,
-    "total_combined_novel_equivalents": 50.7,
+    "total_combined_words": 4555511,
+    "total_combined_with_lyrics_words": 4698723,
+    "total_story_pages": 14116,
+    "total_combined_pages": 16565,
+    "total_reading_hours": 258.8,
+    "total_novel_equivalents": 43.1,
+    "total_combined_novel_equivalents": 50.6,
     "shared_lore_breakdown": [
         {
             "label": "Universal Lore Archive (CPI, Transit, Cities & Institutions)",
@@ -60,7 +60,7 @@
                 "pdf_bytes": 87431837,
                 "text_epub_bytes": 1182325,
                 "text_pdf_bytes": 3293171,
-                "package_7z_bytes": 824017
+                "package_7z_bytes": 824096
             },
             "word_stats": {
                 "story_word_count": 501348,
@@ -91,12 +91,12 @@
                 "pdf": "54.7 MB",
                 "text_epub": "982 KB",
                 "text_pdf": "4.9 MB",
-                "package_7z": "709 KB",
+                "package_7z": "710 KB",
                 "epub_bytes": 69222060,
                 "pdf_bytes": 57382270,
                 "text_epub_bytes": 1005466,
                 "text_pdf_bytes": 5143930,
-                "package_7z_bytes": 726501
+                "package_7z_bytes": 726556
             },
             "word_stats": {
                 "story_word_count": 413346,
@@ -118,42 +118,6 @@
             }
         },
         {
-            "slug": "alex-chloe",
-            "title": "Beyond Words",
-            "image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
-            "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond between Alex, his cousin Megan, and Chloé.",
-            "ebook_sizes": {
-                "epub": "40.9 MB",
-                "pdf": "51 MB",
-                "text_epub": "900 KB",
-                "text_pdf": "2.2 MB",
-                "package_7z": "599 KB",
-                "epub_bytes": 42863811,
-                "pdf_bytes": 53430624,
-                "text_epub_bytes": 921489,
-                "text_pdf_bytes": 2338433,
-                "package_7z_bytes": 613454
-            },
-            "word_stats": {
-                "story_word_count": 335084,
-                "lore_word_count": 8200,
-                "combined_word_count": 343284,
-                "story_page_count": 1218,
-                "combined_page_count": 1248,
-                "reading_hours": 22.3,
-                "reading_minutes": 1340,
-                "novel_equivalent": 3.7,
-                "scale_category": "Multi-Volume Epic Omnibus",
-                "scale_badge": "Multi-Volume Omnibus",
-                "benchmark_note": "3.7× a standard 90,000-word contemporary novel (~4-volume print series)",
-                "era_count": 19,
-                "chapter_count": 100,
-                "part_count": 167,
-                "illustration_count": 102,
-                "story_arc_count": 3
-            }
-        },
-        {
             "slug": "luna-leo",
             "title": "Luna & Leo",
             "image": "/raggiesoft-books/images/covers/2x3/luna-leo.jpg",
@@ -163,12 +127,12 @@
                 "pdf": "47.6 MB",
                 "text_epub": "779 KB",
                 "text_pdf": "2.2 MB",
-                "package_7z": "560 KB",
+                "package_7z": "561 KB",
                 "epub_bytes": 46397699,
                 "pdf_bytes": 49906871,
                 "text_epub_bytes": 797872,
                 "text_pdf_bytes": 2349786,
-                "package_7z_bytes": 573921
+                "package_7z_bytes": 574041
             },
             "word_stats": {
                 "story_word_count": 334835,
@@ -190,21 +154,57 @@
             }
         },
         {
+            "slug": "alex-chloe",
+            "title": "Beyond Words",
+            "image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
+            "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond of Alex, Chloé, Megan, and Sarah.",
+            "ebook_sizes": {
+                "epub": "46 MB",
+                "pdf": "53.2 MB",
+                "text_epub": "904 KB",
+                "text_pdf": "2.2 MB",
+                "package_7z": "596 KB",
+                "epub_bytes": 48190995,
+                "pdf_bytes": 55743680,
+                "text_epub_bytes": 925448,
+                "text_pdf_bytes": 2348514,
+                "package_7z_bytes": 610196
+            },
+            "word_stats": {
+                "story_word_count": 326740,
+                "lore_word_count": 8417,
+                "combined_word_count": 335157,
+                "story_page_count": 1188,
+                "combined_page_count": 1219,
+                "reading_hours": 21.8,
+                "reading_minutes": 1307,
+                "novel_equivalent": 3.6,
+                "scale_category": "Multi-Volume Epic Omnibus",
+                "scale_badge": "Multi-Volume Omnibus",
+                "benchmark_note": "3.6× a standard 90,000-word contemporary novel (~4-volume print series)",
+                "era_count": 19,
+                "chapter_count": 99,
+                "part_count": 165,
+                "illustration_count": 101,
+                "story_arc_count": 3
+            }
+        },
+        {
             "slug": "katie",
             "title": "Katie & Nathaniel",
             "image": "/raggiesoft-books/images/covers/2x3/katie.jpg",
             "short_description": "Autistic twins Katie and Nate Prairie ride public buses from Virginia Beach sanctuaries to the U.S. Senate together.",
             "ebook_sizes": {
-                "epub": "62.2 MB",
-                "pdf": "60.8 MB",
+                "epub": "61.2 MB",
+                "pdf": "59.1 MB",
                 "text_epub": "732 KB",
                 "text_pdf": "1.9 MB",
                 "package_7z": "553 KB",
-                "epub_bytes": 65216737,
-                "pdf_bytes": 63773151,
-                "text_epub_bytes": 749579,
-                "text_pdf_bytes": 2037660,
-                "package_7z_bytes": 566041
+                "epub_bytes": 64192614,
+                "pdf_bytes": 61991228,
+                "text_epub_bytes": 749593,
+                "text_pdf_bytes": 2037661,
+                "package_7z_bytes": 566389
             },
             "word_stats": {
                 "story_word_count": 304197,
@@ -240,7 +240,7 @@
                 "pdf_bytes": 1746485,
                 "text_epub_bytes": 603690,
                 "text_pdf_bytes": 1746485,
-                "package_7z_bytes": 422624
+                "package_7z_bytes": 422669
             },
             "word_stats": {
                 "story_word_count": 258944,
@@ -276,7 +276,7 @@
                 "pdf_bytes": 1444031,
                 "text_epub_bytes": 507291,
                 "text_pdf_bytes": 1444031,
-                "package_7z_bytes": 370560
+                "package_7z_bytes": 370692
             },
             "word_stats": {
                 "story_word_count": 214373,
@@ -312,7 +312,7 @@
                 "pdf_bytes": 22569553,
                 "text_epub_bytes": 532183,
                 "text_pdf_bytes": 1417850,
-                "package_7z_bytes": 377107
+                "package_7z_bytes": 377252
             },
             "word_stats": {
                 "story_word_count": 200805,
@@ -348,7 +348,7 @@
                 "pdf_bytes": 5056900,
                 "text_epub_bytes": 407482,
                 "text_pdf_bytes": 1261855,
-                "package_7z_bytes": 304964
+                "package_7z_bytes": 305002
             },
             "word_stats": {
                 "story_word_count": 169221,
@@ -384,7 +384,7 @@
                 "pdf_bytes": 23443745,
                 "text_epub_bytes": 535941,
                 "text_pdf_bytes": 1272944,
-                "package_7z_bytes": 288938
+                "package_7z_bytes": 289011
             },
             "word_stats": {
                 "story_word_count": 154789,
@@ -420,7 +420,7 @@
                 "pdf_bytes": 857574,
                 "text_epub_bytes": 301927,
                 "text_pdf_bytes": 857574,
-                "package_7z_bytes": 229112
+                "package_7z_bytes": 229114
             },
             "word_stats": {
                 "story_word_count": 132594,
@@ -456,7 +456,7 @@
                 "pdf_bytes": 29850735,
                 "text_epub_bytes": 255601,
                 "text_pdf_bytes": 699308,
-                "package_7z_bytes": 203639
+                "package_7z_bytes": 203730
             },
             "word_stats": {
                 "story_word_count": 97309,
@@ -492,7 +492,7 @@
                 "pdf_bytes": 663654,
                 "text_epub_bytes": 237662,
                 "text_pdf_bytes": 663654,
-                "package_7z_bytes": 172183
+                "package_7z_bytes": 172428
             },
             "word_stats": {
                 "story_word_count": 94123,
@@ -528,7 +528,7 @@
                 "pdf_bytes": 3364960,
                 "text_epub_bytes": 189423,
                 "text_pdf_bytes": 3364958,
-                "package_7z_bytes": 144854
+                "package_7z_bytes": 144857
             },
             "word_stats": {
                 "story_word_count": 81433,
@@ -555,25 +555,25 @@
             "image": "/raggiesoft-books/images/covers/2x3/stardust-engine.jpg",
             "short_description": "The forty-year rock-opera chronicle of The Stardust Engine (1978–2018), told through guitarist Ryan O'Connell's eyes.",
             "ebook_sizes": {
-                "epub": "17.7 MB",
-                "pdf": "19 MB",
+                "epub": "18.5 MB",
+                "pdf": "19.4 MB",
                 "text_epub": "204 KB",
                 "text_pdf": "585 KB",
-                "package_7z": "158 KB",
-                "epub_bytes": 18508849,
-                "pdf_bytes": 19959209,
-                "text_epub_bytes": 208735,
-                "text_pdf_bytes": 599449,
-                "package_7z_bytes": 161375
+                "package_7z": "160 KB",
+                "epub_bytes": 19437716,
+                "pdf_bytes": 20361560,
+                "text_epub_bytes": 208734,
+                "text_pdf_bytes": 599446,
+                "package_7z_bytes": 163483
             },
             "word_stats": {
-                "story_word_count": 74370,
+                "story_word_count": 74689,
                 "lore_word_count": 26223,
-                "combined_word_count": 100593,
-                "story_page_count": 270,
-                "combined_page_count": 366,
+                "combined_word_count": 100912,
+                "story_page_count": 272,
+                "combined_page_count": 367,
                 "reading_hours": 5,
-                "reading_minutes": 297,
+                "reading_minutes": 299,
                 "novel_equivalent": 0.8,
                 "scale_category": "Full-Length Contemporary Novel",
                 "scale_badge": "Full-Length Novel",
@@ -581,7 +581,7 @@
                 "era_count": 7,
                 "chapter_count": 17,
                 "part_count": 29,
-                "illustration_count": 30,
+                "illustration_count": 41,
                 "story_arc_count": 2
             }
         },
@@ -600,7 +600,7 @@
                 "pdf_bytes": 480994,
                 "text_epub_bytes": 168755,
                 "text_pdf_bytes": 480994,
-                "package_7z_bytes": 125754
+                "package_7z_bytes": 125779
             },
             "word_stats": {
                 "story_word_count": 68046,
@@ -636,7 +636,7 @@
                 "pdf_bytes": 395013,
                 "text_epub_bytes": 140538,
                 "text_pdf_bytes": 395013,
-                "package_7z_bytes": 111954
+                "package_7z_bytes": 112013
             },
             "word_stats": {
                 "story_word_count": 57383,
@@ -672,7 +672,7 @@
                 "pdf_bytes": 6568563,
                 "text_epub_bytes": 151807,
                 "text_pdf_bytes": 420423,
-                "package_7z_bytes": 123939
+                "package_7z_bytes": 124007
             },
             "word_stats": {
                 "story_word_count": 48098,
@@ -703,12 +703,12 @@
                 "pdf": "3.3 MB",
                 "text_epub": "120 KB",
                 "text_pdf": "338 KB",
-                "package_7z": "99 KB",
+                "package_7z": "100 KB",
                 "epub_bytes": 7046002,
                 "pdf_bytes": 3418694,
                 "text_epub_bytes": 123336,
                 "text_pdf_bytes": 345917,
-                "package_7z_bytes": 101875
+                "package_7z_bytes": 101911
             },
             "word_stats": {
                 "story_word_count": 47298,
@@ -730,6 +730,42 @@
             }
         },
         {
+            "slug": "ad-astra",
+            "title": "Escape Velocity: Ad Astra",
+            "image": "/raggiesoft-books/images/covers/2x3/ad-astra.jpg",
+            "short_description": "The Stardust Engine's cosmic expedition aboard the U.S.S. Ad Astra to the purple-ocean sanctuary moon Caelum-IV.",
+            "ebook_sizes": {
+                "epub": "9.8 MB",
+                "pdf": "12.7 MB",
+                "text_epub": "103 KB",
+                "text_pdf": "306 KB",
+                "package_7z": "84 KB",
+                "epub_bytes": 10291718,
+                "pdf_bytes": 13325526,
+                "text_epub_bytes": 105238,
+                "text_pdf_bytes": 313434,
+                "package_7z_bytes": 85894
+            },
+            "word_stats": {
+                "story_word_count": 35401,
+                "lore_word_count": 3488,
+                "combined_word_count": 38889,
+                "story_page_count": 129,
+                "combined_page_count": 141,
+                "reading_hours": 2.4,
+                "reading_minutes": 142,
+                "novel_equivalent": 0.4,
+                "scale_category": "Novella",
+                "scale_badge": "Novella",
+                "benchmark_note": "Standard contemporary novella length (17,500–40,000 words)",
+                "era_count": 5,
+                "chapter_count": 18,
+                "part_count": 19,
+                "illustration_count": 42,
+                "story_arc_count": 0
+            }
+        },
+        {
             "slug": "quantum-directive-1-jessica",
             "title": "The Quantum Directive: Jessica's Cut",
             "image": "/raggiesoft-books/images/covers/2x3/quantum-directive-1-jessica.jpg",
@@ -744,7 +780,7 @@
                 "pdf_bytes": 256359,
                 "text_epub_bytes": 87031,
                 "text_pdf_bytes": 256359,
-                "package_7z_bytes": 70763
+                "package_7z_bytes": 70788
             },
             "word_stats": {
                 "story_word_count": 34948,
@@ -766,42 +802,6 @@
             }
         },
         {
-            "slug": "ad-astra",
-            "title": "Escape Velocity: Ad Astra",
-            "image": "/raggiesoft-books/images/covers/2x3/ad-astra.jpg",
-            "short_description": "The Stardust Engine's cosmic expedition aboard the U.S.S. Ad Astra to the purple-ocean sanctuary moon Caelum-IV.",
-            "ebook_sizes": {
-                "epub": "3.8 MB",
-                "pdf": "2.1 MB",
-                "text_epub": "103 KB",
-                "text_pdf": "306 KB",
-                "package_7z": "80 KB",
-                "epub_bytes": 3971419,
-                "pdf_bytes": 2210220,
-                "text_epub_bytes": 105239,
-                "text_pdf_bytes": 313434,
-                "package_7z_bytes": 82022
-            },
-            "word_stats": {
-                "story_word_count": 34896,
-                "lore_word_count": 3488,
-                "combined_word_count": 38384,
-                "story_page_count": 127,
-                "combined_page_count": 140,
-                "reading_hours": 2.3,
-                "reading_minutes": 140,
-                "novel_equivalent": 0.4,
-                "scale_category": "Novella",
-                "scale_badge": "Novella",
-                "benchmark_note": "Standard contemporary novella length (17,500–40,000 words)",
-                "era_count": 5,
-                "chapter_count": 18,
-                "part_count": 19,
-                "illustration_count": 18,
-                "story_arc_count": 0
-            }
-        },
-        {
             "slug": "bob-emily",
             "title": "The Heart-Hum",
             "image": "/raggiesoft-books/images/covers/2x3/bob-emily.jpg",
@@ -816,7 +816,7 @@
                 "pdf_bytes": 234787,
                 "text_epub_bytes": 85521,
                 "text_pdf_bytes": 234787,
-                "package_7z_bytes": 63750
+                "package_7z_bytes": 63755
             },
             "word_stats": {
                 "story_word_count": 33772,
@@ -852,7 +852,7 @@
                 "pdf_bytes": 240591,
                 "text_epub_bytes": 83735,
                 "text_pdf_bytes": 240591,
-                "package_7z_bytes": 68224
+                "package_7z_bytes": 68225
             },
             "word_stats": {
                 "story_word_count": 32378,
@@ -888,7 +888,7 @@
                 "pdf_bytes": 5735068,
                 "text_epub_bytes": 114594,
                 "text_pdf_bytes": 258599,
-                "package_7z_bytes": 74440
+                "package_7z_bytes": 74436
             },
             "word_stats": {
                 "story_word_count": 30862,
@@ -924,7 +924,7 @@
                 "pdf_bytes": 5510845,
                 "text_epub_bytes": 79016,
                 "text_pdf_bytes": 5510845,
-                "package_7z_bytes": 61372
+                "package_7z_bytes": 61377
             },
             "word_stats": {
                 "story_word_count": 30410,
@@ -955,12 +955,12 @@
                 "pdf": "201 KB",
                 "text_epub": "72 KB",
                 "text_pdf": "201 KB",
-                "package_7z": "57 KB",
+                "package_7z": "56 KB",
                 "epub_bytes": 74050,
                 "pdf_bytes": 206087,
                 "text_epub_bytes": 74044,
                 "text_pdf_bytes": 206087,
-                "package_7z_bytes": 57860
+                "package_7z_bytes": 57855
             },
             "word_stats": {
                 "story_word_count": 28762,
@@ -996,7 +996,7 @@
                 "pdf_bytes": 203530,
                 "text_epub_bytes": 71031,
                 "text_pdf_bytes": 203530,
-                "package_7z_bytes": 54049
+                "package_7z_bytes": 54041
             },
             "word_stats": {
                 "story_word_count": 27138,
@@ -1032,7 +1032,7 @@
                 "pdf_bytes": 41824,
                 "text_epub_bytes": 14621,
                 "text_pdf_bytes": 41824,
-                "package_7z_bytes": 46348
+                "package_7z_bytes": 46349
             },
             "word_stats": {
                 "story_word_count": 18401,
@@ -1068,7 +1068,7 @@
                 "pdf_bytes": 121729,
                 "text_epub_bytes": 41112,
                 "text_pdf_bytes": 121729,
-                "package_7z_bytes": 32556
+                "package_7z_bytes": 32554
             },
             "word_stats": {
                 "story_word_count": 15245,
@@ -1104,7 +1104,7 @@
                 "pdf_bytes": 73850,
                 "text_epub_bytes": 20271,
                 "text_pdf_bytes": 73850,
-                "package_7z_bytes": 15313
+                "package_7z_bytes": 15312
             },
             "word_stats": {
                 "story_word_count": 5538,
@@ -1140,7 +1140,7 @@
                 "pdf_bytes": 785826,
                 "text_epub_bytes": 15393,
                 "text_pdf_bytes": 47154,
-                "package_7z_bytes": 13933
+                "package_7z_bytes": 13934
             },
             "word_stats": {
                 "story_word_count": 3489,
@@ -1165,28 +1165,28 @@
             "slug": "orchard-light",
             "title": "Orchard Light",
             "image": "/raggiesoft-books/images/covers/2x3/orchard-light.jpg",
-            "short_description": "Arriving at Grand Concourse Zero, Alex, Chloé, and Megan reunite at twenty-five and step into forever.",
+            "short_description": "Arriving at Grand Concourse Zero, Alex, Chloé, Megan, and Sarah reunite at twenty-five and twenty-eight to step into forever.",
             "ebook_sizes": {
                 "epub": "4.1 MB",
                 "pdf": "1.7 MB",
                 "text_epub": "20 KB",
                 "text_pdf": "49 KB",
-                "package_7z": "12 KB",
+                "package_7z": "13 KB",
                 "epub_bytes": 4303024,
                 "pdf_bytes": 1761421,
                 "text_epub_bytes": 20034,
                 "text_pdf_bytes": 50272,
-                "package_7z_bytes": 12202
+                "package_7z_bytes": 12868
             },
             "word_stats": {
-                "story_word_count": 2950,
-                "lore_word_count": 245,
-                "combined_word_count": 3195,
-                "story_page_count": 11,
+                "story_word_count": 3176,
+                "lore_word_count": 253,
+                "combined_word_count": 3429,
+                "story_page_count": 12,
                 "combined_page_count": 12,
                 "reading_hours": 0.2,
-                "reading_minutes": 12,
-                "novel_equivalent": 0.03,
+                "reading_minutes": 13,
+                "novel_equivalent": 0.04,
                 "scale_category": "Short Fiction & Novelette",
                 "scale_badge": "Short Fiction",
                 "benchmark_note": "Short story / novelette companion (< 17,500 words)",
@@ -1284,7 +1284,7 @@
                 "pdf_bytes": 340948,
                 "text_epub_bytes": 8011,
                 "text_pdf_bytes": 19167,
-                "package_7z_bytes": 4424
+                "package_7z_bytes": 4425
             },
             "word_stats": {
                 "story_word_count": 681,
@@ -1315,12 +1315,12 @@
                 "pdf": "3.2 KB",
                 "text_epub": "5.3 KB",
                 "text_pdf": "3.2 KB",
-                "package_7z": "981 B",
+                "package_7z": "982 B",
                 "epub_bytes": 5409,
                 "pdf_bytes": 3262,
                 "text_epub_bytes": 5410,
                 "text_pdf_bytes": 3262,
-                "package_7z_bytes": 981
+                "package_7z_bytes": 982
             },
             "word_stats": {
                 "story_word_count": 0,
