@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "44.9 MB",
-            "pdf": "52.3 MB",
-            "text_epub": "897 KB",
+            "epub": "37.9 MB",
+            "pdf": "43.7 MB",
+            "text_epub": "899 KB",
             "text_pdf": "2.2 MB",
-            "package_7z": "599 KB",
-            "epub_bytes": 47116734,
-            "pdf_bytes": 54869457,
-            "text_epub_bytes": 918391,
-            "text_pdf_bytes": 2324513,
-            "package_7z_bytes": 613044
+            "package_7z": "600 KB",
+            "epub_bytes": 39729393,
+            "pdf_bytes": 45787980,
+            "text_epub_bytes": 920646,
+            "text_pdf_bytes": 2328896,
+            "package_7z_bytes": 614488
         },
-        "illustration_count": 101,
+        "illustration_count": 102,
         "word_stats": {
-            "story_word_count": 328671,
-            "lore_word_count": 8417,
-            "combined_word_count": 337088,
-            "story_page_count": 1195,
-            "combined_page_count": 1226,
+            "story_word_count": 328135,
+            "lore_word_count": 8476,
+            "combined_word_count": 336611,
+            "story_page_count": 1193,
+            "combined_page_count": 1224,
             "reading_hours": 21.9,
-            "reading_minutes": 1315,
-            "novel_equivalent": 3.7,
+            "reading_minutes": 1313,
+            "novel_equivalent": 3.6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.7\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
+            "benchmark_note": "3.6\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
             "chapter_count": 99,
             "part_count": 165,
-            "illustration_count": 101,
+            "illustration_count": 102,
             "story_arc_count": 3
         },
         "story_arcs": [
@@ -57,8 +57,8 @@
                 "part_count": 28,
                 "backstage_count": 1,
                 "stop_count": 29,
-                "word_count": 70971,
-                "reading_minutes": 284,
+                "word_count": 70135,
+                "reading_minutes": 281,
                 "reading_hours": 4.7,
                 "stops": [
                     {
@@ -324,7 +324,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/origin-from-luna-and-leo-to-beyond-words/",
                         "arc_url": "/alex-chloe/fresh-meat/welcome-to-high-school/part-6-cafeteria-justice-multilingual-edition-a-canadian-word?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 726,
+                        "word_count": 739,
                         "reading_minutes": 3
                     },
                     {
@@ -552,7 +552,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg",
                         "url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret",
                         "arc_url": "/alex-chloe/separate-coast-separate-lives/winter-break-decisions/part-3-a-quiet-i-do-a-shared-secret?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3334,
+                        "word_count": 3377,
                         "reading_minutes": 14
                     },
                     {
@@ -561,18 +561,18 @@
                         "series_slug": "alex-chloe",
                         "series_title": "Beyond Words",
                         "file_path": "e009/c007/p001.md",
-                        "title": "The Keys & A New (Old) Trusted Friend",
+                        "title": "The Keys & Four Under One Roof",
                         "subtitle": "A New Home \u2022 A Fresh Start",
                         "era_title": "A Fresh Start",
                         "chap_title": "A New Home",
                         "date": "2004-04-02",
                         "location": "Buckner Boulevard Apartment, Virginia Beach, Virginia",
-                        "excerpt": "The first week of April arrived on a wave of warm, sunny Virginia weather, a perfect parallel to the bright hope that filled their small household. The day had finally come. Their apartment was ready. After\u2026",
+                        "excerpt": "The first week of April arrived on a wave of warm, sunny Virginia weather, matching the bright anticipation humming through all four young adults. Move-in weekend had finally arrived. After their last Friday\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
-                        "url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
-                        "arc_url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 2443,
-                        "reading_minutes": 10
+                        "url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-four-under-one-roof",
+                        "arc_url": "/alex-chloe/a-fresh-start/a-new-home/the-keys-four-under-one-roof?arc=alex-megan-chloe-foundations-and-sanctuary",
+                        "word_count": 1799,
+                        "reading_minutes": 8
                     },
                     {
                         "stop_num": 28,
@@ -586,11 +586,11 @@
                         "chap_title": "The Long Wait",
                         "date": "2004-06-08",
                         "location": "Buckner Boulevard Apartment & CCHR Library, Virginia Beach, Virginia",
-                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect\u2026",
+                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, Megan, and Sarah, it was their first summer as a truly independent four-person household, and their ground-floor\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 3907,
+                        "word_count": 3899,
                         "reading_minutes": 16
                     },
                     {
@@ -609,8 +609,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=alex-megan-chloe-foundations-and-sanctuary",
-                        "word_count": 1721,
-                        "reading_minutes": 7
+                        "word_count": 1481,
+                        "reading_minutes": 6
                     }
                 ]
             },
@@ -628,9 +628,9 @@
                 "part_count": 21,
                 "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 53129,
-                "reading_minutes": 213,
-                "reading_hours": 3.5,
+                "word_count": 53256,
+                "reading_minutes": 214,
+                "reading_hours": 3.6,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -743,8 +743,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3618,
-                        "reading_minutes": 15
+                        "word_count": 3463,
+                        "reading_minutes": 14
                     },
                     {
                         "stop_num": 7,
@@ -800,7 +800,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
                         "arc_url": "/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1987,
+                        "word_count": 1988,
                         "reading_minutes": 8
                     },
                     {
@@ -838,7 +838,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_vancouver_summit_peak_overlook.jpg",
                         "url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city",
                         "arc_url": "/alex-chloe/no-boundaries/the-northern-annex/the-peace-arch-crossing-the-peak-of-the-city?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1378,
+                        "word_count": 1387,
                         "reading_minutes": 6
                     },
                     {
@@ -857,7 +857,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north",
                         "arc_url": "/alex-chloe/our-real-beginning/the-homecoming/the-journey-east-the-journey-north?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 2220,
+                        "word_count": 2229,
                         "reading_minutes": 9
                     },
                     {
@@ -876,8 +876,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg",
                         "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances",
                         "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-1-les-pr-paratifs-special-dances?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 4652,
-                        "reading_minutes": 19
+                        "word_count": 4797,
+                        "reading_minutes": 20
                     },
                     {
                         "stop_num": 14,
@@ -891,12 +891,12 @@
                         "chap_title": "Le Grand Jour (The Big Day)",
                         "date": "2010-10-08",
                         "location": "Le Manoir Massawippi & Stanstead, Qu\u00e9bec",
-                        "excerpt": "Fifteen minutes later, the door to the quiet parlor opened. Alex emerged with Chlo\u00e9 on one side, Megan on the other, and Maid of Honor Sarah walking half a step beside them, an unbreakable four-person phalanx of\u2026",
+                        "excerpt": "Fifteen minutes later, the door to the quiet parlor opened. Alex emerged with Chlo\u00e9 on one side, Best Woman Megan on the other, and Groomswoman Sarah walking half a step beside them, an unbreakable four-person\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg",
                         "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e",
                         "arc_url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-2-l-unit-ins-parable-la-fin-de-la-soir-e?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 3198,
-                        "reading_minutes": 13
+                        "word_count": 3311,
+                        "reading_minutes": 14
                     },
                     {
                         "stop_num": 15,
@@ -914,7 +914,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure",
                         "arc_url": "/alex-chloe/our-real-beginning/a-day-in-the-townships/the-morning-after-the-departure?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1944,
+                        "word_count": 1945,
                         "reading_minutes": 8
                     },
                     {
@@ -971,7 +971,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                         "url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood",
                         "arc_url": "/alex-chloe/a-dream-built/a-winter-homecoming/a-much-needed-breather-return-to-lynnwood?arc=two-beanies-and-a-toque-cross-border-saga",
-                        "word_count": 1840,
+                        "word_count": 1844,
                         "reading_minutes": 8
                     },
                     {
@@ -1060,15 +1060,15 @@
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
                 "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
                 "subtitle": "1998\u20132032 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Answering Pinnacle",
-                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Maid of Honor Sarah beside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Groomswoman Sarah walking right alongside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
                 "part_count": 20,
                 "backstage_count": 1,
                 "stop_count": 21,
-                "word_count": 36332,
-                "reading_minutes": 146,
-                "reading_hours": 2.4,
+                "word_count": 34915,
+                "reading_minutes": 140,
+                "reading_hours": 2.3,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -1139,12 +1139,12 @@
                         "chap_title": "The Breaking Point",
                         "date": "2004-02-23",
                         "location": "Lisa Court & CCHR Virginia Beach Campus, Virginia",
-                        "excerpt": "The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, a familiar sound heralding an entirely new kind of day. Chlo\u00e9 stirred beside him in their new queen-sized bed, a sleepy murmur escaping her\u2026",
+                        "excerpt": "The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, heralding another bright weekday of their spring rhythm. Chlo\u00e9 stirred beside him in their queen-sized bed, a sleepy murmur escaping her\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point",
                         "arc_url": "/alex-chloe/a-fresh-start/the-breaking-point/the-morning-commute-the-breaking-point?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3711,
-                        "reading_minutes": 15
+                        "word_count": 2893,
+                        "reading_minutes": 12
                     },
                     {
                         "stop_num": 5,
@@ -1158,11 +1158,11 @@
                         "chap_title": "The Long Wait",
                         "date": "2004-06-08",
                         "location": "Buckner Boulevard Apartment & CCHR Library, Virginia Beach, Virginia",
-                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect\u2026",
+                        "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chlo\u00e9, Megan, and Sarah, it was their first summer as a truly independent four-person household, and their ground-floor\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3907,
+                        "word_count": 3899,
                         "reading_minutes": 16
                     },
                     {
@@ -1181,8 +1181,8 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval",
                         "arc_url": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1721,
-                        "reading_minutes": 7
+                        "word_count": 1481,
+                        "reading_minutes": 6
                     },
                     {
                         "stop_num": 7,
@@ -1196,12 +1196,12 @@
                         "chap_title": "Standing Tall",
                         "date": "2005-10-28",
                         "location": "Buckner Boulevard Apartment & CCHR Campus, Virginia Beach, Virginia",
-                        "excerpt": "The air in Alex and Chlo\u00e9's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new\u2026",
+                        "excerpt": "The air inside their three-bedroom Buckner Boulevard apartment across the street from CCHR was thick with electric anticipation. Nearly a year and a half after the four housemates had turned their dining table\u2026",
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                         "url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
                         "arc_url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 3343,
-                        "reading_minutes": 14
+                        "word_count": 2915,
+                        "reading_minutes": 12
                     },
                     {
                         "stop_num": 8,
@@ -1276,7 +1276,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg",
                         "url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born",
                         "arc_url": "/alex-chloe/our-real-beginning/operation-stanstead-wedding/part-1-boots-on-the-ground-a-brand-is-born?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 4078,
+                        "word_count": 4134,
                         "reading_minutes": 17
                     },
                     {
@@ -1371,7 +1371,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg",
                         "url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-1-a-montage-of-progress-a-new-horizon?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 1623,
+                        "word_count": 1625,
                         "reading_minutes": 7
                     },
                     {
@@ -1428,7 +1428,7 @@
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
                         "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-evolution-of-alex-millers-voice-and-echo-bridge-axon/",
                         "arc_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter?arc=standing-tall-and-echo-bridge-axon",
-                        "word_count": 848,
+                        "word_count": 867,
                         "reading_minutes": 4
                     },
                     {
@@ -1501,7 +1501,7 @@
                             "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                         },
                         "part_count": 4,
-                        "word_count": 5878,
+                        "word_count": 5903,
                         "reading_minutes": 24,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                     },
@@ -1516,7 +1516,7 @@
                             "senior-college-fork-2002": "both-enroll-at-vdu-together"
                         },
                         "part_count": 4,
-                        "word_count": 6174,
+                        "word_count": 6142,
                         "reading_minutes": 25,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                     },
@@ -1531,7 +1531,7 @@
                             "senior-college-fork-2002": "virginia-dominion-trio"
                         },
                         "part_count": 4,
-                        "word_count": 6350,
+                        "word_count": 6342,
                         "reading_minutes": 26,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                     },
@@ -1575,7 +1575,7 @@
                             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                         },
                         "part_count": 6,
-                        "word_count": 8056,
+                        "word_count": 8155,
                         "reading_minutes": 33,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                     },
@@ -1622,7 +1622,7 @@
                             "portsmouth-overnight-2003": "megan-intercepts-vera"
                         },
                         "part_count": 5,
-                        "word_count": 6539,
+                        "word_count": 6625,
                         "reading_minutes": 27,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                     },
@@ -1639,7 +1639,7 @@
                             "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                         },
                         "part_count": 6,
-                        "word_count": 20115,
+                        "word_count": 20199,
                         "reading_minutes": 81,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                     }
@@ -1651,7 +1651,7 @@
                 "trigger_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
                 "kicker": "Story Crossroads \u2022 Saturday, October 25, 2003, 8:20 PM \u2014 Dominion Village Apartment (VDU), Norfolk",
                 "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
-                "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+                "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest, with daily visiting hours from 10:00 AM to 11:59 PM and mandatory resident escort from the front lobby desk around to the first-floor residential entrance. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before 11:59 PM sign-out and return at 10:00 AM Sunday with bagels as a trusted CCHR second opinion.",
                 "required_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -1661,8 +1661,8 @@
                     {
                         "id": "invite-sarah-vdu-second-opinion",
                         "crossroads_id": "vdu-second-opinion-sarah-2003",
-                        "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
-                        "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels\u2014bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                        "label": "Call Sarah for a Trusted Second Opinion (10:00 AM\u201311:59 PM Escorted Visit)",
+                        "subtitle": "Sign Megan's lifelong best friend in at the Dominion Village lobby desk with cold chocolate milk before VDU's 11:59 PM visitor cutoff and back at 10:00 AM Sunday with bagels\u2014bringing Vera's Friday accusation, Megan and Sarah's joint winter apartment plan, and an unspoken three-way blessing out into plain English.",
                         "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
                         "entry_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
                         "required_choices": {
@@ -1672,8 +1672,8 @@
                             "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                         },
                         "part_count": 1,
-                        "word_count": 2511,
-                        "reading_minutes": 11,
+                        "word_count": 2877,
+                        "reading_minutes": 12,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg"
                     },
                     {
@@ -1690,7 +1690,7 @@
                             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                         },
                         "part_count": 8,
-                        "word_count": 18208,
+                        "word_count": 18212,
                         "reading_minutes": 73,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_pathfinder_western_plains_window_twilight.jpg"
                     }
@@ -1700,9 +1700,9 @@
                 "id": "vdu-sunday-lifeline-decision-2003",
                 "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
                 "trigger_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
-                "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:15 AM \u2014 Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
-                "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
-                "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
+                "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:35 AM \u2014 Dominion Village Dining Table (VDU), Norfolk (3-Way Crossroads)",
+                "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan & Sarah's Apartment Plan and Safe-Harbor Offer?",
+                "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan and Sarah's plan to stand beside him at CCHR tomorrow and welcome him into the ground-floor off-campus apartment they are leasing together after Megan's December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
                 "required_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -1725,7 +1725,7 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                         },
                         "part_count": 5,
-                        "word_count": 6275,
+                        "word_count": 6339,
                         "reading_minutes": 26,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                     },
@@ -1744,8 +1744,8 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                         },
                         "part_count": 5,
-                        "word_count": 3921,
-                        "reading_minutes": 16,
+                        "word_count": 4071,
+                        "reading_minutes": 17,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                     },
                     {
@@ -1763,7 +1763,7 @@
                             "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
                         },
                         "part_count": 1,
-                        "word_count": 626,
+                        "word_count": 647,
                         "reading_minutes": 3,
                         "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                     }
@@ -1789,8 +1789,8 @@
                             "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                         },
                         "part_count": 3,
-                        "word_count": 5032,
-                        "reading_minutes": 21,
+                        "word_count": 5508,
+                        "reading_minutes": 23,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                     },
                     {
@@ -1804,8 +1804,8 @@
                             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                         },
                         "part_count": 58,
-                        "word_count": 124526,
-                        "reading_minutes": 499,
+                        "word_count": 122654,
+                        "reading_minutes": 491,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                     }
                 ]
@@ -1886,7 +1886,7 @@
                             "townships-retirement-2030": "cascadia-townships-bridge"
                         },
                         "part_count": 1,
-                        "word_count": 1746,
+                        "word_count": 1747,
                         "reading_minutes": 7,
                         "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
                     }
@@ -2387,7 +2387,7 @@
                         "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                     },
                     "part_count": 4,
-                    "word_count": 5878,
+                    "word_count": 5903,
                     "reading_minutes": 24,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
                 },
@@ -2402,7 +2402,7 @@
                         "senior-college-fork-2002": "both-enroll-at-vdu-together"
                     },
                     "part_count": 4,
-                    "word_count": 6174,
+                    "word_count": 6142,
                     "reading_minutes": 25,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
                 },
@@ -2417,7 +2417,7 @@
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 4,
-                    "word_count": 6350,
+                    "word_count": 6342,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
@@ -2600,7 +2600,7 @@
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
                     "part_count": 6,
-                    "word_count": 8056,
+                    "word_count": 8155,
                     "reading_minutes": 33,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
@@ -2661,7 +2661,7 @@
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
                     "part_count": 5,
-                    "word_count": 6539,
+                    "word_count": 6625,
                     "reading_minutes": 27,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
@@ -2678,7 +2678,7 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
                     "part_count": 6,
-                    "word_count": 20115,
+                    "word_count": 20199,
                     "reading_minutes": 81,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
@@ -2798,7 +2798,7 @@
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
             "kicker": "Story Crossroads \u2022 Saturday, October 25, 2003, 8:20 PM \u2014 Dominion Village Apartment (VDU), Norfolk",
             "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
-            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest, with daily visiting hours from 10:00 AM to 11:59 PM and mandatory resident escort from the front lobby desk around to the first-floor residential entrance. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before 11:59 PM sign-out and return at 10:00 AM Sunday with bagels as a trusted CCHR second opinion.",
             "required_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -2808,8 +2808,8 @@
                 {
                     "id": "invite-sarah-vdu-second-opinion",
                     "crossroads_id": "vdu-second-opinion-sarah-2003",
-                    "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
-                    "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels\u2014bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                    "label": "Call Sarah for a Trusted Second Opinion (10:00 AM\u201311:59 PM Escorted Visit)",
+                    "subtitle": "Sign Megan's lifelong best friend in at the Dominion Village lobby desk with cold chocolate milk before VDU's 11:59 PM visitor cutoff and back at 10:00 AM Sunday with bagels\u2014bringing Vera's Friday accusation, Megan and Sarah's joint winter apartment plan, and an unspoken three-way blessing out into plain English.",
                     "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
                     "entry_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
                     "required_choices": {
@@ -2819,8 +2819,8 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                     },
                     "part_count": 1,
-                    "word_count": 2511,
-                    "reading_minutes": 11,
+                    "word_count": 2877,
+                    "reading_minutes": 12,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_dominion_village_curfew_pass_sarah_milk.jpg"
                 },
                 {
@@ -2837,7 +2837,7 @@
                         "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                     },
                     "part_count": 8,
-                    "word_count": 18208,
+                    "word_count": 18212,
                     "reading_minutes": 73,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_pathfinder_western_plains_window_twilight.jpg"
                 }
@@ -3005,8 +3005,8 @@
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     },
                     "part_count": 3,
-                    "word_count": 5032,
-                    "reading_minutes": 21,
+                    "word_count": 5508,
+                    "reading_minutes": 23,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2004_seatac_arrival_megan_joins_lynnwood.jpg"
                 },
                 {
@@ -3020,8 +3020,8 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 58,
-                    "word_count": 124526,
-                    "reading_minutes": 499,
+                    "word_count": 122654,
+                    "reading_minutes": 491,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
             ]
@@ -3399,7 +3399,7 @@
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-apartment-hunt/part-1-the-excitement-and-the-learning-curve-the-discovery",
-        "nextUrl": "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-three-musketeers"
+        "nextUrl": "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-four-musketeers"
     },
     "/alex-chloe/a-fresh-start/spring-break": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3407,9 +3407,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|8|5"
     },
-    "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-three-musketeers": {
+    "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-four-musketeers": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "A Quiet Day Trip & The Three Musketeers",
+        "title": "A Quiet Day Trip & The Four Musketeers",
         "theme": "raggiesoft-books",
         "filePath": "e009/c006/p001.md",
         "pathId": "return-virginia-2004-mainline",
@@ -3425,7 +3425,7 @@
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
         "prevUrl": "/alex-chloe/a-fresh-start/the-apartment-hunt/part-2-project-freedom-shopping-for-a-van",
-        "nextUrl": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend"
+        "nextUrl": "/alex-chloe/a-fresh-start/a-new-home/the-keys-four-under-one-roof"
     },
     "/alex-chloe/a-fresh-start/a-new-home": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3433,9 +3433,9 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|8|6"
     },
-    "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend": {
+    "/alex-chloe/a-fresh-start/a-new-home/the-keys-four-under-one-roof": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Keys & A New (Old) Trusted Friend",
+        "title": "The Keys & Four Under One Roof",
         "theme": "raggiesoft-books",
         "filePath": "e009/c007/p001.md",
         "pathId": "return-virginia-2004-mainline",
@@ -3450,7 +3450,7 @@
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
-        "prevUrl": "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-three-musketeers",
+        "prevUrl": "/alex-chloe/a-fresh-start/spring-break/a-quiet-day-trip-the-four-musketeers",
         "nextUrl": "/alex-chloe/a-fresh-start/the-long-wait/part-1-a-marathon-not-a-sprint-a-fragile-sanctuary"
     },
     "/alex-chloe/a-fresh-start/the-long-wait": {
@@ -3476,7 +3476,7 @@
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
             "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
         },
-        "prevUrl": "/alex-chloe/a-fresh-start/a-new-home/the-keys-a-new-old-trusted-friend",
+        "prevUrl": "/alex-chloe/a-fresh-start/a-new-home/the-keys-four-under-one-roof",
         "nextUrl": "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval"
     },
     "/alex-chloe/a-fresh-start/the-long-wait/part-2-the-aftermath-the-approval": {
@@ -3525,7 +3525,7 @@
         },
         "rejoinPrevBySegment": {
             "chloe-stays-at-cchr-together": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
-            "accept-sarah-cchr-anchor": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp",
+            "accept-sarah-cchr-anchor": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/kempsville-booth-four-desks-on-buckner-boulevard-rolling-up-the-ramp",
             "megan-intercepts-vera": "/alex-chloe/paths/megan-intercepts-vera/building-our-virginia-sanctuary/paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
             "vdu-escape-sarah-safe-harbor": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
             "vdu-escape-platonic-anchor": "/alex-chloe/paths/vdu-escape-platonic-anchor/buckner-boulevard-paper-armor/three-desks-paper-armor-the-silver-wayfarer/paper-armor-buckner-boulevard-the-ramp-unfolds",
@@ -4452,7 +4452,7 @@
                         "townships-retirement-2030": "cascadia-townships-bridge"
                     },
                     "part_count": 1,
-                    "word_count": 1746,
+                    "word_count": 1747,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2032_memphremagog_lakeside_dock_autumn_fellowship.jpg"
                 }
@@ -4921,7 +4921,7 @@
             "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
         },
         "prevUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon",
-        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp"
+        "nextUrl": "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/kempsville-booth-four-desks-on-buckner-boulevard-rolling-up-the-ramp"
     },
     "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4939,9 +4939,9 @@
         "pathId": "accept-sarah-cchr-anchor",
         "crossroadsId": "sarah-library-lifeline-2003"
     },
-    "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/three-at-the-kempsville-booth-paper-armor-rolling-up-the-ramp": {
+    "/alex-chloe/paths/accept-sarah-cchr-anchor/three-at-the-study-table-our-virginia-sanctuary/paper-armor-buckner-boulevard-the-silver-wayfarer/kempsville-booth-four-desks-on-buckner-boulevard-rolling-up-the-ramp": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Three at the Kempsville Booth, Paper Armor & Rolling Up the Ramp",
+        "title": "Kempsville Booth, Four Desks on Buckner Boulevard & Rolling Up the Ramp",
         "theme": "raggiesoft-books",
         "filePath": "paths/accept-sarah-cchr-anchor/e009/c008/p001.md",
         "pathId": "accept-sarah-cchr-anchor",
@@ -5103,9 +5103,9 @@
             "id": "vdu-sunday-lifeline-decision-2003",
             "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
             "trigger_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
-            "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:15 AM \u2014 Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
-            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
-            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
+            "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:35 AM \u2014 Dominion Village Dining Table (VDU), Norfolk (3-Way Crossroads)",
+            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan & Sarah's Apartment Plan and Safe-Harbor Offer?",
+            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan and Sarah's plan to stand beside him at CCHR tomorrow and welcome him into the ground-floor off-campus apartment they are leasing together after Megan's December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
             "required_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -5128,7 +5128,7 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                     },
                     "part_count": 5,
-                    "word_count": 6275,
+                    "word_count": 6339,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
@@ -5147,8 +5147,8 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                     },
                     "part_count": 5,
-                    "word_count": 3921,
-                    "reading_minutes": 16,
+                    "word_count": 4071,
+                    "reading_minutes": 17,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
                 {
@@ -5166,7 +5166,7 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
                     },
                     "part_count": 1,
-                    "word_count": 626,
+                    "word_count": 647,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
                 }
@@ -5489,17 +5489,17 @@
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
         "prevUrl": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
-        "nextUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west"
+        "nextUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/four-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-sarah-s-sea-tac-arrival-delivery-day-west"
     },
-    "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia": {
+    "/alex-chloe/paths/stay-west-lynnwood-2004/four-musketeers-in-cascadia": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Three Musketeers in Cascadia",
+        "title": "Four Musketeers in Cascadia",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|stay-west-lynnwood-2004|1",
         "pathId": "stay-west-lynnwood-2004",
         "crossroadsId": "thanksgiving-lynnwood-2003"
     },
-    "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early": {
+    "/alex-chloe/paths/stay-west-lynnwood-2004/four-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Nonstop to Sea-Tac & Standing Early",
         "theme": "raggiesoft-books",
@@ -5507,9 +5507,9 @@
         "pathId": "stay-west-lynnwood-2004",
         "crossroadsId": "thanksgiving-lynnwood-2003"
     },
-    "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west": {
+    "/alex-chloe/paths/stay-west-lynnwood-2004/four-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-sarah-s-sea-tac-arrival-delivery-day-west": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "TAPS Route 535, Megan's Sea-Tac Arrival & Delivery Day West",
+        "title": "TAPS Route 535, Megan & Sarah's Sea-Tac Arrival & Delivery Day West",
         "theme": "raggiesoft-books",
         "filePath": "paths/stay-west-lynnwood-2004/e010/c001/p001.md",
         "pathId": "stay-west-lynnwood-2004",
@@ -5558,7 +5558,7 @@
             "portsmouth-overnight-2003": "portsmouth-trap-mainline",
             "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
         },
-        "prevUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/three-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-s-sea-tac-arrival-delivery-day-west",
+        "prevUrl": "/alex-chloe/paths/stay-west-lynnwood-2004/four-musketeers-in-cascadia/nonstop-to-sea-tac-standing-early/taps-route-535-megan-sarah-s-sea-tac-arrival-delivery-day-west",
         "nextUrl": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet"
     },
     "/alex-chloe/paths/pinnacle-reform-mandate/echo-bridge-the-accountability-covenant": {
