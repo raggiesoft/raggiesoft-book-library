@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "31.5 MB",
-            "pdf": "37.8 MB",
-            "text_epub": "205 KB",
-            "text_pdf": "589 KB",
-            "package_7z": "161 KB",
-            "epub_bytes": 33070293,
-            "pdf_bytes": 39660191,
-            "text_epub_bytes": 209784,
-            "text_pdf_bytes": 603187,
-            "package_7z_bytes": 164697
+            "epub": "33 MB",
+            "pdf": "40.8 MB",
+            "text_epub": "206 KB",
+            "text_pdf": "591 KB",
+            "package_7z": "162 KB",
+            "epub_bytes": 34594828,
+            "pdf_bytes": 42731188,
+            "text_epub_bytes": 210448,
+            "text_pdf_bytes": 605047,
+            "package_7z_bytes": 165474
         },
-        "illustration_count": 48,
+        "illustration_count": 50,
         "word_stats": {
-            "story_word_count": 74820,
-            "lore_word_count": 27245,
-            "combined_word_count": 102065,
-            "story_page_count": 272,
-            "combined_page_count": 371,
+            "story_word_count": 75029,
+            "lore_word_count": 27573,
+            "combined_word_count": 102602,
+            "story_page_count": 273,
+            "combined_page_count": 373,
             "reading_hours": 5,
-            "reading_minutes": 299,
+            "reading_minutes": 300,
             "novel_equivalent": 0.8,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
             "benchmark_note": "0.8\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 7,
             "chapter_count": 17,
-            "part_count": 29,
-            "illustration_count": 48,
+            "part_count": 30,
+            "illustration_count": 50,
             "story_arc_count": 2
         },
         "story_arcs": [
@@ -57,8 +57,8 @@
                 "part_count": 11,
                 "backstage_count": 1,
                 "stop_count": 12,
-                "word_count": 29941,
-                "reading_minutes": 120,
+                "word_count": 29291,
+                "reading_minutes": 118,
                 "reading_hours": 2,
                 "stops": [
                     {
@@ -115,8 +115,8 @@
                         "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
                         "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
                         "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
-                        "word_count": 4351,
-                        "reading_minutes": 18
+                        "word_count": 4551,
+                        "reading_minutes": 19
                     },
                     {
                         "stop_num": 4,
@@ -124,18 +124,18 @@
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
                         "file_path": "e002/c001/p002.md",
-                        "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+                        "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
                         "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                         "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                         "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                         "date": "1989-10-14",
-                        "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+                        "location": "The Midwest Horizon Arena, Chicago, IL",
                         "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the\u2026",
-                        "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg",
-                        "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
-                        "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk?arc=apex-records-to-engine-room-independence",
-                        "word_count": 2530,
-                        "reading_minutes": 11
+                        "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
+                        "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+                        "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line?arc=apex-records-to-engine-room-independence",
+                        "word_count": 1680,
+                        "reading_minutes": 7
                     },
                     {
                         "stop_num": 5,
@@ -632,11 +632,17 @@
         "theme": "raggiesoft-books",
         "filePath": "e002/c001/p001.md"
     },
-    "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk": {
+    "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+        "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
         "theme": "raggiesoft-books",
         "filePath": "e002/c001/p002.md"
+    },
+    "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c001/p003.md"
     },
     "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990": {
         "view": "pages/raggiesoft-books/books/viewer",
