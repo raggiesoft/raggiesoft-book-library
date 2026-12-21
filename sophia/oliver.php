@@ -3571,6 +3571,22 @@ html[data-os="android"] .zoe-kernel-log-os-badge::before {
 .led-sign .led-line-single { font-size: 0.88em; line-height: 1.18; white-space: normal; overflow-wrap: anywhere; }
 .led-sign .led-line-top { font-size: 0.74em; line-height: 1.12; font-weight: 800; letter-spacing: 0.06em; white-space: normal; overflow-wrap: anywhere; }
 .led-sign .led-line-bottom { font-size: 0.7em; line-height: 1.12; font-weight: 700; letter-spacing: 0.05em; color: #ffc233; white-space: normal; overflow-wrap: anywhere; }
+.led-sign.led-sign--flip-dot, em.led-sign.led-sign--flip-dot { background-color: #111612; background-image: radial-gradient(rgba(214, 238, 56, 0.09) 0.9px, transparent 0.9px); background-size: 3px 3px; color: #d6ee38; border-color: #6c7f1c; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.88); }
+.led-sign.led-sign--flip-dot .led-route { border-inline-end-color: rgba(214, 238, 56, 0.34); }
+.led-sign.led-sign--flip-dot .led-line-bottom { color: #c5e02e; }
+.led-sign.led-sign--white, em.led-sign.led-sign--white { background: #090c12; color: #f8fafc; border-color: #475569; text-shadow: 0 0 5px rgba(248, 250, 252, 0.22); }
+.led-sign.led-sign--white .led-route { border-inline-end-color: rgba(248, 250, 252, 0.32); }
+.led-sign.led-sign--white .led-line-bottom { color: #cbd5e1; }
+.led-sign.led-sign--rollsign, em.led-sign.led-sign--rollsign { background: #141311; color: #f5f0dc; border-color: #57534e; font-family: "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, sans-serif; letter-spacing: 0.045em; box-shadow: inset 0 0 8px rgba(245, 240, 220, 0.1), inset 0 1px 3px rgba(0, 0, 0, 0.78), 0 1px 2px rgba(0, 0, 0, 0.18); text-shadow: none; }
+.led-sign.led-sign--rollsign .led-route { border-inline-end-color: rgba(245, 240, 220, 0.32); }
+.led-sign.led-sign--rollsign .led-line-bottom { color: #e4dcc2; }
+.led-sign-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.32em; vertical-align: middle; max-inline-size: 100%; }
+.led-sign-group.is-cycling { display: inline-grid; vertical-align: middle; align-items: stretch; cursor: pointer; }
+.led-sign-group.is-cycling > .led-sign { grid-area: 1 / 1; inline-size: 100%; opacity: 0; pointer-events: none; }
+.led-sign-group.is-cycling > .led-sign.is-active { opacity: 1; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce), print { .led-sign-group, .led-sign-group.is-cycling { display: inline-flex !important; flex-wrap: wrap; align-items: center; gap: 0.32em; cursor: default; } .led-sign-group.is-cycling > .led-sign { inline-size: auto; opacity: 1 !important; pointer-events: auto !important; } }
+html[data-rs-motion="reduce"] .led-sign-group, html[data-rs-motion="reduce"] .led-sign-group.is-cycling, html[data-rs-unroll-signs="true"] .led-sign-group, html[data-rs-unroll-signs="true"] .led-sign-group.is-cycling { display: inline-flex !important; flex-wrap: wrap; align-items: center; gap: 0.32em; cursor: default; }
+html[data-rs-motion="reduce"] .led-sign-group.is-cycling > .led-sign, html[data-rs-unroll-signs="true"] .led-sign-group.is-cycling > .led-sign { inline-size: auto; opacity: 1 !important; pointer-events: auto !important; }
 
 /* ==========================================================================
  * OLIVER READER: IN-SCENE MINI TABLE OF CONTENTS & `## Heading` SUB-HEADERS

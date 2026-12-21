@@ -939,12 +939,12 @@ class StardustParsedown extends Parsedown {
     }
 
     /**
-     * Parses and renders an in-universe Transit Amber LED Destination Sign (`<led>...</led>`).
+     * Parses and renders an in-universe Transit Destination Sign (`<led>...</led>`).
      *
-     * Supported Authoring Forms:
+     * Supported Authoring Forms (100% Backward-Compatible — All Attributes Optional):
      * 1. Single-Line Header:
      *      `<led>112 NNTC</led>`
-     *      `<led>MAROON EXPRESS</led>`
+     *      `<led type="flip-dot">MAROON EXPRESS</led>`
      * 2. Two-Line Stacked Matrix (No Route Column):
      *      `<led>OUT OF SERVICE | GARAGE</led>`
      *      `<led>RADFORD CONNECTOR RELIEF<br>TO CPI via PRICES FORK</led>`
@@ -952,15 +952,24 @@ class StardustParsedown extends Parsedown {
      *      `<led>913 | VA BEACH | SHORE & PLEAS HSE</led>`
      *      `<led route="913">VA BEACH | SHORE & PLEAS HSE</led>`
      *      `<led route="913" line1="VA BEACH" line2="SHORE & PLEAS HSE"></led>`
-     *      `<led route="112">NNTC</led>`
+     * 4. Optional `type="..."` Historical & Modern Sign Technologies:
+     *      - `amber` (default — 1999–2014 glowing `#ffb300` amber LED matrix)
+     *      - `flip-dot` (1980s–1998 matte-charcoal housing with chartreuse `#d6ee38` electromechanical flip-dots)
+     *      - `white` (2014+ high-contrast crisp white `#f8fafc` LED matrix)
+     *      - `rollsign` (pre-1985 backlit Mylar/linen curtain sign with clean block Gothic/Helvetica lettering)
+     * 5. Optional Multi-Screen Alternating Frames (`||` Double-Pipe Page Separator):
+     *      `<led type="flip-dot">4 | CPI CBURG | VIA FALLING BRANCH || 4 | THE LAW SCHOOL | SIMMONS RD</led>`
+     *      `<led type="flip-dot" route="4">CPI CBURG | VIA FALLING BRANCH || THE LAW SCHOOL | SIMMONS RD</led>`
+     *    Unrolls automatically side-by-side under `prefers-reduced-motion: reduce`, print, or when the reader
+     *    enables "Show All Transit Sign Screens Side by Side" in Settings!
      *
      * Accessibility & Find-in-Page Fidelity:
      *   Uses inline `<span>` elements (preserving Parsedown inline paragraph context,
      *   browser Find-in-Page, and copy-paste) paired with `.visually-hidden` separators
-     *   so screen readers announce `"LED Sign: Route 913 — VA BEACH / SHORE & PLEAS HSE"`.
+     *   so screen readers announce `"Destination Sign: Route 4 — CPI CBURG / VIA FALLING BRANCH; alternating with: ..."`.
      */
     protected function renderLedSignSpan(string $attrString, string $rawInner): string {
-        // 1. Parse optional HTML-like attributes (`route="913"`, `line1="..."`, `line2="..."`)
+        // 1. Parse optional HTML-like attributes (`type="flip-dot"`, `route="4"`, `line1="..."`, `line2="..."`)
         $attrs = [];
         if ($attrString !== '' && preg_match_all('/([a-zA-Z0-9_-]+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')/u', $attrString, $attrMatches, PREG_SET_ORDER)) {
             foreach ($attrMatches as $m) {
@@ -970,91 +979,137 @@ class StardustParsedown extends Parsedown {
             }
         }
 
-        $route = $attrs['route'] ?? '';
-        $lines = [];
+        // 2. Normalize optional `type="..."` sign palette (`amber` default for backward compatibility)
+        $rawType = strtolower(trim($attrs['type'] ?? ''));
+        $typeClass = '';
+        if (in_array($rawType, ['flip-dot', 'flipdot', 'flip_dot'], true)) {
+            $typeClass = ' led-sign--flip-dot';
+        } elseif (in_array($rawType, ['white', 'white-led', 'white_led'], true)) {
+            $typeClass = ' led-sign--white';
+        } elseif (in_array($rawType, ['rollsign', 'roll-sign', 'roll_sign', 'curtain'], true)) {
+            $typeClass = ' led-sign--rollsign';
+        }
 
-        // Check if explicit `line1` / `line2` attributes were passed on `<led ...>`
-        if (isset($attrs['line1']) || isset($attrs['line2'])) {
+        $defaultRoute = $attrs['route'] ?? '';
+        $screens = [];
+
+        // 3. Parse either explicit `line1` / `line2` attributes OR one or more `||`-separated screens
+        $hasMultiPipe = strpos($rawInner, '||') !== false;
+        if (!$hasMultiPipe && (isset($attrs['line1']) || isset($attrs['line2']))) {
+            $attrLines = [];
             if (($attrs['line1'] ?? '') !== '') {
-                $lines[] = $attrs['line1'];
+                $attrLines[] = $attrs['line1'];
             }
             if (($attrs['line2'] ?? '') !== '') {
-                $lines[] = $attrs['line2'];
+                $attrLines[] = $attrs['line2'];
+            }
+            if ($defaultRoute !== '' || !empty($attrLines)) {
+                $screens[] = ['route' => $defaultRoute, 'lines' => $attrLines];
+            }
+        } else {
+            $rawFrames = explode('||', $rawInner);
+            foreach ($rawFrames as $rawFrame) {
+                $normalized = preg_replace('/<br\s*\/?>|\R/iu', '|', $rawFrame);
+                $decoded = html_entity_decode((string)$normalized, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                $parts = array_values(array_filter(array_map('trim', explode('|', $decoded)), static function ($seg) {
+                    return $seg !== '';
+                }));
+
+                $frameRoute = $defaultRoute;
+                $frameLines = [];
+                if ($frameRoute === '' && count($parts) >= 3) {
+                    // 3-part shorthand: `ROUTE | TOP LINE | BOTTOM LINE`
+                    $frameRoute = array_shift($parts);
+                    $frameLines = [
+                        $parts[0],
+                        implode(' ', array_slice($parts, 1)),
+                    ];
+                } elseif (count($parts) >= 2) {
+                    // 2-part shorthand: `TOP LINE | BOTTOM LINE`
+                    $frameLines = [
+                        $parts[0],
+                        implode(' ', array_slice($parts, 1)),
+                    ];
+                } elseif (count($parts) === 1) {
+                    // Single-line header: `112 NNTC`
+                    $frameLines = [$parts[0]];
+                }
+
+                if ($frameRoute !== '' || !empty($frameLines)) {
+                    $screens[] = ['route' => $frameRoute, 'lines' => $frameLines];
+                }
+            }
+
+            if (empty($screens) && $defaultRoute !== '') {
+                $screens[] = ['route' => $defaultRoute, 'lines' => []];
             }
         }
 
-        // Otherwise, split the inner text on `|`, `<br>`, or line breaks
-        if (empty($lines)) {
-            // Normalize explicit `<br>` tags or literal newlines into pipe `|` segments
-            $normalized = preg_replace('/<br\s*\/?>|\R/iu', '|', $rawInner);
-            $decoded = html_entity_decode((string)$normalized, ENT_QUOTES | ENT_HTML5, 'UTF-8');
-            $parts = array_values(array_filter(array_map('trim', explode('|', $decoded)), static function ($seg) {
-                return $seg !== '';
-            }));
-
-            if ($route === '' && count($parts) >= 3) {
-                // 3-part shorthand: `ROUTE | TOP LINE | BOTTOM LINE` (e.g. `913 | VA BEACH | SHORE & PLEAS HSE`)
-                // `array_shift` removes and returns the first element (`913`), just like `parts.shift()` in JS.
-                $route = array_shift($parts);
-                $lines = [
-                    $parts[0],
-                    implode(' ', array_slice($parts, 1)),
-                ];
-            } elseif (count($parts) >= 2) {
-                // 2-part shorthand: `TOP LINE | BOTTOM LINE`
-                $lines = [
-                    $parts[0],
-                    implode(' ', array_slice($parts, 1)),
-                ];
-            } elseif (count($parts) === 1) {
-                // Single-line header: `112 NNTC`
-                $lines = [$parts[0]];
-            }
+        if (empty($screens)) {
+            return '';
         }
 
-        // Tiny anonymous helper function (`const esc = (val) => ...` in JS) to safely HTML-escape text
+        // Tiny anonymous helper function to safely HTML-escape text
         $esc = static function (string $val): string {
             return htmlspecialchars($val, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         };
 
-        if ($route === '' && empty($lines)) {
-            return '';
-        }
+        // Helper closure rendering one individual `.led-sign` frame
+        $renderOneFrame = static function (array $screen, string $extraClasses, string $extraAttrs, string $srLead) use ($esc, $typeClass): string {
+            $route = $screen['route'];
+            $lines = $screen['lines'];
 
-        // Case 1: Single-line LED header (no separate full-height route column)
-        if ($route === '' && count($lines) === 1) {
-            return '<span class="visually-hidden">LED Sign: </span>'
-                . '<span class="led-sign"><span class="led-line-single">' . $esc($lines[0]) . '</span></span>';
-        }
+            if ($route === '' && count($lines) === 1) {
+                return '<span class="visually-hidden">' . $srLead . '</span>'
+                    . '<span class="led-sign' . $typeClass . $extraClasses . '"' . $extraAttrs . '>'
+                    . '<span class="led-line-single">' . $esc($lines[0]) . '</span>'
+                    . '</span>';
+            }
 
-        // Case 2: Two-line stacked LED header without a left route column
-        if ($route === '') {
-            return '<span class="visually-hidden">LED Sign: </span>'
-                . '<span class="led-sign led-sign--stacked">'
-                . '<span class="led-lines">'
-                . '<span class="led-line-top">' . $esc($lines[0]) . '</span>'
-                . '<span class="visually-hidden"> / </span>'
-                . '<span class="led-line-bottom">' . $esc($lines[1]) . '</span>'
-                . '</span>'
+            if ($route === '') {
+                return '<span class="visually-hidden">' . $srLead . '</span>'
+                    . '<span class="led-sign led-sign--stacked' . $typeClass . $extraClasses . '"' . $extraAttrs . '>'
+                    . '<span class="led-lines">'
+                    . '<span class="led-line-top">' . $esc($lines[0]) . '</span>'
+                    . '<span class="visually-hidden"> / </span>'
+                    . '<span class="led-line-bottom">' . $esc($lines[1]) . '</span>'
+                    . '</span>'
+                    . '</span>';
+            }
+
+            $linesHtml = '';
+            if (count($lines) >= 2) {
+                $linesHtml = '<span class="led-lines">'
+                    . '<span class="led-line-top">' . $esc($lines[0]) . '</span>'
+                    . '<span class="visually-hidden"> / </span>'
+                    . '<span class="led-line-bottom">' . $esc($lines[1]) . '</span>'
+                    . '</span>';
+            } elseif (count($lines) === 1) {
+                $linesHtml = '<span class="led-lines"><span class="led-line-single">' . $esc($lines[0]) . '</span></span>';
+            }
+
+            return '<span class="visually-hidden">' . $srLead . 'Route </span>'
+                . '<span class="led-sign led-sign--split' . $typeClass . $extraClasses . '"' . $extraAttrs . '>'
+                . '<span class="led-route">' . $esc($route) . '</span>'
+                . ($linesHtml !== '' ? '<span class="visually-hidden"> — </span>' . $linesHtml : '')
                 . '</span>';
+        };
+
+        // Single-screen sign: keep flat DOM structure 100% backward-compatible
+        if (count($screens) === 1) {
+            return $renderOneFrame($screens[0], '', '', 'Destination Sign: ');
         }
 
-        // Case 3: Full-height route number on the left + 1 or 2 destination lines on the right
-        $linesHtml = '';
-        if (count($lines) >= 2) {
-            $linesHtml = '<span class="led-lines">'
-                . '<span class="led-line-top">' . $esc($lines[0]) . '</span>'
-                . '<span class="visually-hidden"> / </span>'
-                . '<span class="led-line-bottom">' . $esc($lines[1]) . '</span>'
-                . '</span>';
-        } elseif (count($lines) === 1) {
-            $linesHtml = '<span class="led-lines"><span class="led-line-single">' . $esc($lines[0]) . '</span></span>';
+        // Multi-screen sign (`||`): wrap frames inside `.led-sign-group` so CSS unrolls them
+        // automatically under `prefers-reduced-motion: reduce` or the Settings unroll preference!
+        $groupInner = '';
+        foreach ($screens as $idx => $screen) {
+            $activeClass = ($idx === 0) ? ' is-active' : '';
+            $dataAttr = ' data-led-screen="' . (int)$idx . '"';
+            $srPrefix = ($idx === 0) ? 'Destination Sign: ' : '; alternating with: ';
+            $groupInner .= $renderOneFrame($screen, $activeClass, $dataAttr, $srPrefix);
         }
 
-        return '<span class="visually-hidden">LED Sign: Route </span>'
-            . '<span class="led-sign led-sign--split">'
-            . '<span class="led-route">' . $esc($route) . '</span>'
-            . ($linesHtml !== '' ? '<span class="visually-hidden"> — </span>' . $linesHtml : '')
-            . '</span>';
+        return '<span class="led-sign-group" data-led-group="true">' . $groupInner . '</span>';
     }
 }

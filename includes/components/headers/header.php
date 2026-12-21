@@ -397,8 +397,8 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <link rel="stylesheet" href="<?= $assetsUrl ?>/raggiesoft-books/library/css/theme-<?= htmlspecialchars($resolvedThemeCss) ?>.min.css?v=20261114b">
     <!-- 4. Cross-site RaggieSoft Network Top Bar & Unified Settings Engine (`raggiesoft-network.js` + `raggiesoft-settings.js`) -->
     <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-network.css?v=20261214a">
-    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261214a">
-    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261214a" defer></script>
+    <link rel="stylesheet" href="<?= $assetsUrl ?>/common/css/raggiesoft-settings.css?v=20261220a">
+    <script src="<?= $assetsUrl ?>/common/js/raggiesoft-settings.js?v=20261220a" defer></script>
     <script src="<?= $assetsUrl ?>/common/js/raggiesoft-network.js?v=20261214c" defer></script>
     <style>
         /* Native PWA Immersion Guard: Hide cross-site network bar in installed PWA display modes
@@ -662,12 +662,14 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             const themes = ['theme-auto', 'theme-light', 'theme-sepia', 'theme-dark', 'theme-dark-sepia', 'theme-sepia-system'];
             let activeTheme = 'auto';
             let eveningWindDown = false;
+            let unrollDestinationSigns = false;
             let readingFlow = 'paged';
             let pageSpread = 'auto';
             if (stored) {
                 const settings = JSON.parse(stored);
                 activeTheme = settings.theme || 'auto';
                 eveningWindDown = Boolean(settings.eveningWindDown);
+                unrollDestinationSigns = Boolean(settings.unrollDestinationSigns);
                 if (settings.readingFlow === 'scroll' || settings.readingFlow === 'paged') {
                     readingFlow = settings.readingFlow;
                 }
@@ -685,6 +687,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             }
             document.documentElement.setAttribute('data-reading-flow', readingFlow);
             document.documentElement.setAttribute('data-page-spread', pageSpread);
+            document.documentElement.setAttribute('data-rs-unroll-signs', unrollDestinationSigns ? 'true' : 'false');
             if (localStorage.getItem('rs-sidebar-collapsed') === '1') {
                 document.documentElement.setAttribute('data-sidebar-collapsed', 'true');
             }
