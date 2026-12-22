@@ -12,33 +12,33 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "77 KB",
+            "epub": "93 KB",
             "pdf": "5.3 MB",
-            "text_epub": "77 KB",
+            "text_epub": "93 KB",
             "text_pdf": "5.3 MB",
-            "package_7z": "60 KB",
-            "epub_bytes": 79014,
-            "pdf_bytes": 5510845,
-            "text_epub_bytes": 79016,
-            "text_pdf_bytes": 5510845,
-            "package_7z_bytes": 61371
+            "package_7z": "72 KB",
+            "epub_bytes": 95420,
+            "pdf_bytes": 5554283,
+            "text_epub_bytes": 95421,
+            "text_pdf_bytes": 5554275,
+            "package_7z_bytes": 73982
         },
         "illustration_count": 0,
         "word_stats": {
-            "story_word_count": 30410,
+            "story_word_count": 36248,
             "lore_word_count": 138,
-            "combined_word_count": 30548,
-            "story_page_count": 111,
-            "combined_page_count": 111,
-            "reading_hours": 2,
-            "reading_minutes": 122,
-            "novel_equivalent": 0.3,
+            "combined_word_count": 36386,
+            "story_page_count": 132,
+            "combined_page_count": 132,
+            "reading_hours": 2.4,
+            "reading_minutes": 145,
+            "novel_equivalent": 0.4,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-            "era_count": 3,
-            "chapter_count": 11,
-            "part_count": 15,
+            "era_count": 4,
+            "chapter_count": 12,
+            "part_count": 16,
             "illustration_count": 0,
             "story_arc_count": 0
         },
@@ -236,5 +236,23 @@
         "title": "Book 3: The Turning Point",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|2"
+    },
+    "/quantum-directive-2-kelly/the-floorboards": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Floorboards",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|3"
+    },
+    "/quantum-directive-2-kelly/the-floorboards/two-point-white-font": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Two-Point White Font",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|0"
+    },
+    "/quantum-directive-2-kelly/the-floorboards/two-point-white-font/read-aloud-the-openscribe-ghost": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Read Aloud & The OpenScribe Ghost",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c001/p001.md"
     }
 }

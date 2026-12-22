@@ -2457,21 +2457,29 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                 }
             }
         ?>
-        <?php if (!empty($backstageSlugs)): ?>
+        <?php if (!empty($backstageSlugs)):
+            // Build novel-scoped Backstage collection URL (`/books/<seriesSlug>`) and
+            // round-trip `?return=` parameter so Backstage offers a 1-click "Return to Your Chapter" pill!
+            $bsBookCollectionUrl = !empty($seriesSlug)
+                ? ('https://backstage.raggiesoft.com/books/' . rawurlencode($seriesSlug))
+                : 'https://backstage.raggiesoft.com';
+            $bsReturnChapterUrl = 'https://books.raggiesoft.com' . ($requestUri ?: '/');
+            $bsReturnParam = '?return=' . rawurlencode($bsReturnChapterUrl);
+        ?>
         <section id="rs-backstage-callout" class="rs-backstage-callout" aria-labelledby="rs-backstage-callout-heading" style="margin-top: 2.75rem; padding: 1.5rem 1.75rem; border: 1px solid var(--rs-border); border-left: 5px solid var(--rs-primary); border-radius: 12px; background: var(--rs-surface); box-shadow: 0 4px 18px rgba(0,0,0,0.06);">
             <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.65rem;">
                 <span style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--rs-primary);">
                     <i class="ph ph-film-slate" aria-hidden="true"></i> RaggieSoft Backstage &bull; Bonus Features &amp; Correspondence
                 </span>
-                <a href="https://backstage.raggiesoft.com" target="_blank" rel="noopener noreferrer" data-backstage-direct="true" style="font-size: 0.82rem; font-weight: 700; color: var(--rs-primary); text-decoration: underline; text-underline-offset: 3px;">
-                    Explore Backstage Hub &nearr;
+                <a href="<?php echo htmlspecialchars($bsBookCollectionUrl); ?>" target="_blank" rel="noopener noreferrer" data-backstage-direct="true" style="font-size: 0.82rem; font-weight: 700; color: var(--rs-primary); text-decoration: underline; text-underline-offset: 3px;">
+                    All Bonus Features for This Book &nearr;
                 </a>
             </div>
             <h3 id="rs-backstage-callout-heading" style="margin: 0 0 0.45rem; font-size: 1.2rem;">
                 Behind-the-Scenes Records &amp; Background Correspondence for This Scene
             </h3>
             <p style="margin: 0 0 1.15rem; font-size: 0.95rem; opacity: 0.88;">
-                Read the accompanying in-universe administrative correspondence or behind-the-scenes dossier right here in a quick-view dialog, or bounce over to <strong>RaggieSoft Backstage</strong>.
+                Read the accompanying in-universe administrative correspondence or behind-the-scenes dossier right here in a quick-view dialog, or open it in <strong>RaggieSoft Backstage</strong>.
             </p>
             <div style="display: flex; flex-direction: column; gap: 0.85rem;">
                 <?php foreach ($backstageSlugs as $bsSlug):
@@ -2483,7 +2491,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     $bsTime = $bsMeta['time'] ?? '';
                     $bsSender = $bsMeta['sender'] ?? '';
                     $bsSummary = $bsMeta['summary'] ?? '';
-                    $bsFullUrl = 'https://backstage.raggiesoft.com/' . $cleanSlug;
+                    $bsFullUrl = 'https://backstage.raggiesoft.com/' . $cleanSlug . $bsReturnParam;
                 ?>
                 <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--rs-border); border-radius: 10px; background: var(--rs-bg);">
                     <div style="flex: 1; min-width: 240px;">
