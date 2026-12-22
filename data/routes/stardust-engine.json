@@ -14,31 +14,31 @@
         "ebook_sizes": {
             "epub": "65 MB",
             "pdf": "99.3 MB",
-            "text_epub": "230 KB",
-            "text_pdf": "664 KB",
-            "package_7z": "185 KB",
-            "epub_bytes": 68129622,
-            "pdf_bytes": 104145608,
-            "text_epub_bytes": 235938,
-            "text_pdf_bytes": 679568,
-            "package_7z_bytes": 189307
+            "text_epub": "235 KB",
+            "text_pdf": "676 KB",
+            "package_7z": "188 KB",
+            "epub_bytes": 68134546,
+            "pdf_bytes": 104159571,
+            "text_epub_bytes": 240852,
+            "text_pdf_bytes": 692627,
+            "package_7z_bytes": 192979
         },
         "illustration_count": 96,
         "word_stats": {
-            "story_word_count": 85600,
-            "lore_word_count": 36654,
-            "combined_word_count": 122254,
-            "story_page_count": 311,
-            "combined_page_count": 445,
-            "reading_hours": 5.7,
-            "reading_minutes": 342,
+            "story_word_count": 87332,
+            "lore_word_count": 39021,
+            "combined_word_count": 126353,
+            "story_page_count": 318,
+            "combined_page_count": 459,
+            "reading_hours": 5.8,
+            "reading_minutes": 349,
             "novel_equivalent": 1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
             "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 7,
             "chapter_count": 17,
-            "part_count": 32,
+            "part_count": 33,
             "illustration_count": 96,
             "story_arc_count": 2
         },
@@ -54,12 +54,12 @@
                 "description": "Follow the O'Connell siblings and Wright twins from their 1986 breakout through the black-ice crash at Mile Marker 98, seizing Exhibit A in Los Angeles, founding Engine Room Records, and building Ad Astra on their own terms.",
                 "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
                 "start_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989?arc=apex-records-to-engine-room-independence",
-                "part_count": 14,
+                "part_count": 15,
                 "backstage_count": 1,
-                "stop_count": 15,
-                "word_count": 40692,
-                "reading_minutes": 163,
-                "reading_hours": 2.7,
+                "stop_count": 16,
+                "word_count": 42424,
+                "reading_minutes": 170,
+                "reading_hours": 2.8,
                 "stops": [
                     {
                         "stop_num": 1,
@@ -86,21 +86,40 @@
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
                         "file_path": "e001/c004/p001.md",
-                        "title": "Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts",
-                        "subtitle": "Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts (1989) \u2022 Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
+                        "title": "Part 1: 'Count Your Blessings,' Cydele's 'Worship' & Six Weeks to Build Neon Hearts From Scratch",
+                        "subtitle": "Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989) \u2022 Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
                         "era_title": "Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
-                        "chap_title": "Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts (1989)",
+                        "chap_title": "Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989)",
+                        "date": "1989-03-02",
+                        "location": "Apex Studio A, Sunset Boulevard, Los Angeles, CA",
+                        "excerpt": "Warm sepia light flickered out of the nineteen-inch color television bolted above the Studio A tape vault, bathing Arthur Pembrook's silk tie in golden front-porch nostalgia while five college kids from\u2026",
+                        "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
+                        "url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-1-count-your-blessings-cydele-s-worship-six-weeks-to-build-neon-hearts-from-scratch",
+                        "arc_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-1-count-your-blessings-cydele-s-worship-six-weeks-to-build-neon-hearts-from-scratch?arc=apex-records-to-engine-room-independence",
+                        "word_count": 1698,
+                        "reading_minutes": 7
+                    },
+                    {
+                        "stop_num": 3,
+                        "kind": "part",
+                        "series_slug": "stardust-engine",
+                        "series_title": "The Stardust Engine",
+                        "file_path": "e001/c004/p002.md",
+                        "title": "Part 2: Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts",
+                        "subtitle": "Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989) \u2022 Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
+                        "era_title": "Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
+                        "chap_title": "Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989)",
                         "date": "1989-07-18",
                         "location": "Majestic Lot Soundstage 4, Burbank, CA",
                         "excerpt": "Cold garden-hose water dripped off the galvanized sprinkler pipe bolted twenty feet above Soundstage 4, splattering onto painted black plywood that had been shellacked to look like a midnight city sidewalk. Ryan\u2026",
                         "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
-                        "url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts",
-                        "arc_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts?arc=apex-records-to-engine-room-independence",
-                        "word_count": 1469,
-                        "reading_minutes": 6
+                        "url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-2-neon-hearts-the-glasses-concession-three-glowing-neon-hearts",
+                        "arc_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-2-neon-hearts-the-glasses-concession-three-glowing-neon-hearts?arc=apex-records-to-engine-room-independence",
+                        "word_count": 1503,
+                        "reading_minutes": 7
                     },
                     {
-                        "stop_num": 3,
+                        "stop_num": 4,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -119,7 +138,7 @@
                         "reading_minutes": 16
                     },
                     {
-                        "stop_num": 4,
+                        "stop_num": 5,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -138,7 +157,7 @@
                         "reading_minutes": 29
                     },
                     {
-                        "stop_num": 5,
+                        "stop_num": 6,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -157,7 +176,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 6,
+                        "stop_num": 7,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -176,7 +195,7 @@
                         "reading_minutes": 12
                     },
                     {
-                        "stop_num": 7,
+                        "stop_num": 8,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -195,7 +214,7 @@
                         "reading_minutes": 5
                     },
                     {
-                        "stop_num": 8,
+                        "stop_num": 9,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -214,7 +233,7 @@
                         "reading_minutes": 16
                     },
                     {
-                        "stop_num": 9,
+                        "stop_num": 10,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -233,7 +252,7 @@
                         "reading_minutes": 9
                     },
                     {
-                        "stop_num": 10,
+                        "stop_num": 11,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -252,7 +271,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 11,
+                        "stop_num": 12,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -271,7 +290,7 @@
                         "reading_minutes": 9
                     },
                     {
-                        "stop_num": 12,
+                        "stop_num": 13,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -290,7 +309,7 @@
                         "reading_minutes": 6
                     },
                     {
-                        "stop_num": 13,
+                        "stop_num": 14,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -309,7 +328,7 @@
                         "reading_minutes": 10
                     },
                     {
-                        "stop_num": 14,
+                        "stop_num": 15,
                         "kind": "part",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -328,7 +347,7 @@
                         "reading_minutes": 20
                     },
                     {
-                        "stop_num": 15,
+                        "stop_num": 16,
                         "kind": "backstage",
                         "series_slug": "stardust-engine",
                         "series_title": "The Stardust Engine",
@@ -659,17 +678,23 @@
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md"
     },
-    "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts-1989": {
+    "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts (1989)",
+        "title": "Chapter 4: 'The Promise,' The Six-Week Neon Hearts Rush & The Glasses Concession (1989)",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|3"
     },
-    "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts-1989/neon-hearts-the-glasses-concession-three-glowing-neon-hearts": {
+    "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-1-count-your-blessings-cydele-s-worship-six-weeks-to-build-neon-hearts-from-scratch": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts",
+        "title": "Part 1: 'Count Your Blessings,' Cydele's 'Worship' & Six Weeks to Build Neon Hearts From Scratch",
         "theme": "raggiesoft-books",
         "filePath": "e001/c004/p001.md"
+    },
+    "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-2-neon-hearts-the-glasses-concession-three-glowing-neon-hearts": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Neon Hearts, The Glasses Concession & Three Glowing Neon Hearts",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c004/p002.md"
     },
     "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990": {
         "view": "pages/raggiesoft-books/books/viewer",
