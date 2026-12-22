@@ -416,6 +416,7 @@ $headerAssetsUrl = !empty($cdnBaseUrl) ? rtrim($cdnBaseUrl, '/') : 'https://asse
         app-name="RaggieSoft Book Reader"
         family="consumer"
         brand-href="/"
+        brand-logo="/icons/icon-192.png?v=4"
         brand-icon="book-open"
         allow-focus="true"
     >

@@ -779,7 +779,7 @@ foreach ($feedCandidates as $feedPath) {
             <article class="ova-door-card">
                 <div>
                     <span class="ova-door-kicker">
-                        <i class="ph-fill ph-book-open-text" aria-hidden="true"></i> Ocean View Archives &bull; 2:3 Editions
+                        <i class="ph-fill ph-book-open-text" aria-hidden="true"></i> Ocean View Archives &bull; Complete Library
                     </span>
                     <h2 class="ova-door-title">Standalone Novels &amp; Personal Shelves</h2>
                     <p class="ova-door-desc">
@@ -826,7 +826,7 @@ foreach ($feedCandidates as $feedPath) {
             <div class="ova-shelf-header">
                 <div>
                     <h2 id="ova-featured-books-heading" class="ova-shelf-title">Featured Novels</h2>
-                    <p class="ova-shelf-sub">Authentic 2:3 book editions across contemporary fiction, Story Crossroads, and spaceflight</p>
+                    <p class="ova-shelf-sub">Featured novels across contemporary fiction, Story Crossroads, and spaceflight</p>
                 </div>
                 <a href="/library" class="ova-shelf-more">
                     Browse All <?= $volumeCount ?> Volumes &rarr;
@@ -869,7 +869,7 @@ foreach ($feedCandidates as $feedPath) {
             <div class="ova-shelf-header">
                 <div>
                     <h2 id="ova-arcs-and-art-heading" class="ova-shelf-title">Story Arc Playlists &amp; Scene Illustrations</h2>
-                    <p class="ova-shelf-sub">16:9 widescreen reading playlists and illustrated chapter galleries across the library</p>
+                    <p class="ova-shelf-sub">Curated reading playlists and illustrated chapter galleries across the library</p>
                 </div>
                 <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                     <a href="/arcs" class="ova-shelf-more">All <?= $storyArcCount > 0 ? $storyArcCount . ' ' : '' ?>Story Arcs &rarr;</a>
@@ -917,7 +917,7 @@ foreach ($feedCandidates as $feedPath) {
                              decoding="async">
                     </div>
                     <div class="ova-wide-body">
-                        <span class="ova-wide-kicker">Visual Art Gallery &bull; 16:9 Plates</span>
+                        <span class="ova-wide-kicker">Visual Art Gallery &bull; Scene Artwork</span>
                         <h3 class="ova-wide-title">Library-Wide Table of Illustrations</h3>
                         <p class="ova-wide-meta">Browse and inspect all <?= number_format($homeTotalIllustrations) ?> illustrated chapter plates</p>
                     </div>
@@ -946,7 +946,7 @@ foreach ($feedCandidates as $feedPath) {
                              style="width: 60px; height: 60px; border-radius: 14px; object-fit: cover; flex-shrink: 0; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);">
                         <div>
                             <span style="display: block; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rs-primary); margin-bottom: 0.15rem;">
-                                Engine Room Records &bull; 1:1 Albums &amp; Story Cinema™
+                                Engine Room Records &bull; Albums &amp; Story Cinema™
                             </span>
                             <h3 style="font-size: 1.14rem; font-weight: 800; color: var(--rs-heading); margin: 0 0 0.28rem 0;">
                                 The Listening Room
