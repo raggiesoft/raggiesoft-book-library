@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-22T11:58:42+00:00",
+    "generated_at": "2026-12-23T20:07:11+00:00",
     "arc_count": 19,
     "book_count": 9,
     "arcs": [
@@ -6758,11 +6758,11 @@
             "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
             "start_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989?arc=apex-records-to-engine-room-independence",
             "part_count": 15,
-            "backstage_count": 1,
-            "stop_count": 16,
-            "word_count": 43495,
-            "reading_minutes": 174,
-            "reading_hours": 2.9,
+            "backstage_count": 3,
+            "stop_count": 18,
+            "word_count": 50536,
+            "reading_minutes": 203,
+            "reading_hours": 3.4,
             "stops": [
                 {
                     "stop_num": 1,
@@ -6932,8 +6932,8 @@
                     "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p001/dec-14-90-cassidy-overnight-anchor.jpg",
                     "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990",
                     "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990?arc=apex-records-to-engine-room-independence",
-                    "word_count": 3883,
-                    "reading_minutes": 16
+                    "word_count": 7667,
+                    "reading_minutes": 31
                 },
                 {
                     "stop_num": 10,
@@ -6951,11 +6951,30 @@
                     "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
                     "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed",
                     "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed?arc=apex-records-to-engine-room-independence",
-                    "word_count": 2157,
+                    "word_count": 2209,
                     "reading_minutes": 9
                 },
                 {
                     "stop_num": 11,
+                    "kind": "backstage",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "backstage_slug": "music/crash-of-1990-david-gideon-virginia-counsel-and-policy-limits",
+                    "title": "The Crash of '90 Legal Firewall: Why California Attorney David Gideon Couldn't Handle Ryan's I-81 Case, Vetting Virginia Trial Counsel & The Policy-Limits Heartbreak",
+                    "subtitle": "Calling 'Our Guy' From Area Code (703), Supreme Court of Virginia Rule 1A:4, Pure Contributory Negligence, and Why Elite Counsel Couldn't Squeeze Blood From a Turnip Under Va. Code § 46.2-472",
+                    "era_title": "Behind the Scenes",
+                    "chap_title": "Engine Room Records & Music",
+                    "date": "1990-12-15",
+                    "location": "Newbern (Pulaski County), Roanoke & Blacksburg, Virginia • Century City, California",
+                    "excerpt": "Why the O'Connell and Wright family naturally called their terrifying Century City entertainment lawyer David Gideon first after the December 10, 1990 Interstate 81 crash in Newbern, Virginia—and how California Bar licensing, Virginia Rule 1A:4, pure contributory negligence, peer-to-peer Roanoke trial-counsel vetting, and 1990 statutory $25,000/$50,000 insurance limits shaped the band's survival.",
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p001/star-city-general-og.jpg",
+                    "url": "https://backstage.raggiesoft.com/music/crash-of-1990-david-gideon-virginia-counsel-and-policy-limits/",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed?arc=apex-records-to-engine-room-independence",
+                    "word_count": 1798,
+                    "reading_minutes": 8
+                },
+                {
+                    "stop_num": 12,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -6974,7 +6993,7 @@
                     "reading_minutes": 12
                 },
                 {
-                    "stop_num": 12,
+                    "stop_num": 13,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -6993,7 +7012,26 @@
                     "reading_minutes": 11
                 },
                 {
-                    "stop_num": 13,
+                    "stop_num": 14,
+                    "kind": "backstage",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "backstage_slug": "music/friction-1992-shuttle-reentry-cydele-rumors-and-shot-12",
+                    "title": "Behind Friction (1992): Why the Band Thought Julian Vance's Title Meant Orbital Shuttle Re-Entry, Unheard Cydele 'Sanctuary' Rumors & The Lost Chicago Warning",
+                    "subtitle": "Two Completely Different Meanings of 'Friction,' Why Shot 12 Blindsided Five Spaceflight Kids, and How Apex's Buried 1989 Midwest Radio Blacklist Threat Set Up Julian Vance's Blind Spot",
+                    "era_title": "Behind the Scenes",
+                    "chap_title": "Engine Room Records & Music",
+                    "date": "1992-09-18",
+                    "location": "Beverly Hills, Downtown Los Angeles & Century City, California",
+                    "excerpt": "How newly assigned 1992 Apex executive Julian Vance coined the title 'Friction' while chasing Sunset Boulevard rumors of Cydele's 'Sanctuary'—leading an unsuspecting Stardust Engine to think the label was finally letting them explore orbital shuttle re-entry until Shot 12 collided with Vance's total ignorance that Ryan and Cassidy were siblings and that 15 Midwest radio directors had already witnessed Ryan's unauthorized 1989 Chicago intro.",
+                    "image": "/engine-room-records/artists/the-stardust-engine/1992-friction/album-art.jpg",
+                    "url": "https://backstage.raggiesoft.com/music/friction-1992-shuttle-reentry-cydele-rumors-and-shot-12/",
+                    "arc_url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-2-the-subpoena-the-felony-trial-the-wilderness-1992-1995/the-subpoena-the-felony-trial-the-wilderness-1992-1995?arc=apex-records-to-engine-room-independence",
+                    "word_count": 1407,
+                    "reading_minutes": 6
+                },
+                {
+                    "stop_num": 15,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -7012,7 +7050,7 @@
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 14,
+                    "stop_num": 16,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -7031,7 +7069,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 15,
+                    "stop_num": 17,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -7050,7 +7088,7 @@
                     "reading_minutes": 20
                 },
                 {
-                    "stop_num": 16,
+                    "stop_num": 18,
                     "kind": "backstage",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",

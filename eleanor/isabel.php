@@ -872,23 +872,69 @@ if ($hasValidBookSeries && $seriesSlug !== '' && !empty($seriesCrossroadsList) &
         }
     }
 
-    // 7B. Apply explicit URL query (`?path=<optId>` or `?path=reset` [& optional `?cx=<cxId>`])
+    // 7B. Apply explicit URL query (`?path=<optId>`, `?path=default`, `?path=reset`, or `?choices=<cx:opt,...>`)
     //     OR auto-hydrate ancestor `requiredChoices` when landing directly on a deep branch URL!
-    $reqPathParam = isset($_GET['path']) ? trim((string)$_GET['path']) : '';
-    $reqCxParam   = isset($_GET['cx']) ? trim((string)$_GET['cx']) : '';
-    $cookieDirty  = false;
+    $reqPathParam    = isset($_GET['path']) ? trim((string)$_GET['path']) : '';
+    $reqCxParam      = isset($_GET['cx']) ? trim((string)$_GET['cx']) : '';
+    $reqJumpParam    = !empty($_GET['jump']);
+    $reqChoicesParam = isset($_GET['choices']) ? trim((string)$_GET['choices']) : '';
+    $defaultPathSpec = is_array($toc_manifest['default_path'] ?? null) ? $toc_manifest['default_path'] : null;
+    $defaultChoicesMap = is_array($defaultPathSpec['choices'] ?? null) ? $defaultPathSpec['choices'] : [];
+    $cookieDirty     = false;
 
-    if ($reqPathParam === 'reset') {
+    if ($reqChoicesParam !== '') {
+        // Cross-device shareable Story Map link (`?choices=cx1:opt1,cx2:opt2` or URL-encoded JSON object):
+        // Lets a reader moving from one computer to a phone or tablet load their full route in one tap!
+        $parsedShareMap = [];
+        if (str_starts_with($reqChoicesParam, '{')) {
+            $decJson = json_decode($reqChoicesParam, true);
+            if (is_array($decJson)) {
+                $parsedShareMap = $decJson;
+            }
+        } else {
+            foreach (explode(',', $reqChoicesParam) as $pairToken) {
+                $pairParts = explode(':', trim($pairToken), 2);
+                if (count($pairParts) === 2) {
+                    $parsedShareMap[trim($pairParts[0])] = trim($pairParts[1]);
+                }
+            }
+        }
+        $validatedShare = [];
+        foreach ($parsedShareMap as $sk => $sv) {
+            if (is_string($sk) && is_string($sv) && isset($crossroadsById[$sk]) && isset($seriesPathsMap[$sv])) {
+                $validatedShare[$sk] = $sv;
+            }
+        }
+        if (!empty($validatedShare)) {
+            $activeCrossroadsChoices = $validatedShare;
+            $cookieDirty = true;
+        }
+    } elseif ($reqPathParam === 'reset') {
         if ($reqCxParam !== '' && isset($activeCrossroadsChoices[$reqCxParam])) {
             unset($activeCrossroadsChoices[$reqCxParam]);
         } else {
             $activeCrossroadsChoices = [];
         }
         $cookieDirty = true;
+    } elseif ($reqPathParam === 'default' && !empty($defaultChoicesMap)) {
+        // 1-click "Select Original Storyline" preset for originally linear novels with bolted-on Crossroads!
+        $activeCrossroadsChoices = [];
+        foreach ($defaultChoicesMap as $dk => $dv) {
+            if (isset($crossroadsById[(string)$dk]) && isset($seriesPathsMap[(string)$dv])) {
+                $activeCrossroadsChoices[(string)$dk] = (string)$dv;
+            }
+        }
+        $cookieDirty = true;
     } elseif ($reqPathParam !== '' && isset($seriesPathsMap[$reqPathParam])) {
         $targetSeg = $seriesPathsMap[$reqPathParam];
-        if (!empty($targetSeg['required_choices']) && is_array($targetSeg['required_choices'])) {
-            foreach ($targetSeg['required_choices'] as $rk => $rv) {
+        // When `$reqJumpParam` (`?jump=1`) is set from a collapsed Sub-Branch Drawer on `/story-map`,
+        // use `fallback_choices` so any partial-rejoin upstream turns needed to unlock that sub-branch
+        // activate cleanly; otherwise use strict `required_choices` so earlier diamond choices stay intact.
+        $ancSourceKey = ($reqJumpParam && !empty($targetSeg['fallback_choices']) && is_array($targetSeg['fallback_choices']))
+            ? 'fallback_choices'
+            : 'required_choices';
+        if (!empty($targetSeg[$ancSourceKey]) && is_array($targetSeg[$ancSourceKey])) {
+            foreach ($targetSeg[$ancSourceKey] as $rk => $rv) {
                 $activeCrossroadsChoices[(string)$rk] = (string)$rv;
             }
         }

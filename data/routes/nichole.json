@@ -16,12 +16,12 @@
             "pdf": "21.5 MB",
             "text_epub": "520 KB",
             "text_pdf": "1.4 MB",
-            "package_7z": "368 KB",
+            "package_7z": "369 KB",
             "epub_bytes": 16208108,
             "pdf_bytes": 22569553,
             "text_epub_bytes": 532182,
             "text_pdf_bytes": 1417850,
-            "package_7z_bytes": 377256
+            "package_7z_bytes": 377547
         },
         "illustration_count": 44,
         "word_stats": {
@@ -54,12 +54,14 @@
         "crossroads": [
             {
                 "id": "shenandoah-farm-sanctuary-2003",
+                "signpost_num": 1,
                 "trigger_part": "e006/c002/p004.md",
                 "trigger_url": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
                 "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
                 "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
                 "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
                 "required_choices": [],
+                "fallback_choices": [],
                 "options": [
                     {
                         "id": "shenandoah-farm-and-svu",
@@ -71,6 +73,10 @@
                         "required_choices": {
                             "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 2275,
                         "reading_minutes": 10,
@@ -86,6 +92,10 @@
                         "required_choices": {
                             "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                        },
+                        "is_default_path": true,
                         "part_count": 4,
                         "word_count": 8918,
                         "reading_minutes": 36,
@@ -95,12 +105,16 @@
             },
             {
                 "id": "vdu-tidewater-homefront-2003",
+                "signpost_num": 2,
                 "trigger_part": "e006/c003/p003.md",
                 "trigger_url": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
                 "kicker": "Story Crossroads \u2022 Monday Afternoon, June 30, 2003 \u2014 Merging Onto Hampton Boulevard, Norfolk, Virginia",
                 "title": "Twenty-Five Minutes From Delaney Street: Claim VDU as Local Monarch Commuters, or Roll North to Vermont at Dawn?",
                 "prompt": "Transferred out of her rigid wheelchair onto the cool van bench with her head resting on Patrick's chest, Nichole knows Virginia Dominion University just handed them three-hundred-seat lecture-hall anonymity, a campus motherboard counter, and Megan's zero-fluff respect twenty-five minutes from their adapted Delaney Street bedroom. Do they deploy Grandma Helen's Bridge Fund right here in Tidewater and call off the thirteen-hour Vermont trek, or still gas up for Putney at 6:00 AM?",
                 "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                },
+                "fallback_choices": {
                     "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
                 },
                 "options": [
@@ -115,6 +129,11 @@
                             "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                             "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 1455,
                         "reading_minutes": 6,
@@ -131,6 +150,11 @@
                             "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                             "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                        },
+                        "is_default_path": true,
                         "part_count": 7,
                         "word_count": 16706,
                         "reading_minutes": 67,
@@ -140,12 +164,17 @@
             },
             {
                 "id": "route-18-diner-aunt-carol-2003",
+                "signpost_num": 3,
                 "trigger_part": "e006/c006/p002.md",
                 "trigger_url": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
                 "kicker": "Story Crossroads \u2022 Saturday Afternoon, July 5, 2003 \u2014 Route 18 Chrome Diner, New Brunswick, New Jersey",
                 "title": "Aunt Carol's Garden Condo Flyer: Become New Jersey Scarlet Roommates, or Decline & Call Uncle Mark in Rhode Island?",
                 "prompt": "Across a stack of diner pancakes after touring forty-thousand-student Raritan State University, Aunt Carol taps a real-estate flyer for Raritan Station Commons\u2014offering to sell her steep Highland Park Victorian and buy a mortgage-free ground-floor brick condo with a slate roll-in shower three level blocks from the six-minute campus lift-bus loop. Do Patrick and Nichole take Carol at her word and move in together as three New Jersey roommates, or decline out of reluctance to let her sell her house?",
                 "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                },
+                "fallback_choices": {
                     "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                     "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
                 },
@@ -162,6 +191,12 @@
                             "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                             "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 1529,
                         "reading_minutes": 7,
@@ -179,6 +214,12 @@
                             "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                             "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                        },
+                        "is_default_path": true,
                         "part_count": 15,
                         "word_count": 40672,
                         "reading_minutes": 163,
@@ -188,12 +229,18 @@
             },
             {
                 "id": "portsmouth-fortress-vs-foundry-2004",
+                "signpost_num": 4,
                 "trigger_part": "e007/c002/p002.md",
                 "trigger_url": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
                 "kicker": "Story Crossroads \u2022 Thursday Afternoon, March 18, 2004 \u2014 Kitchen Table at The Fortress, Portsmouth, Rhode Island",
                 "title": "Two Rhode Island Strongholds: Stay in Uncle Mark's Portsmouth Fortress, or Prepay Nine Months at The Foundry Lofts?",
                 "prompt": "With all three acceptance envelopes on the table\u2014BSU Engineering, BSU Technical Communication, and Patrick's Accelerated LPN Track\u2014Tom opens Grandma Helen's $23,497.61 Bridge Fund passbook. Do Patrick and Nichole keep West Main Road as their permanent year-round headquarters alongside fifty-five-year-old Uncle Mark\u2014combining the Newport Flyer ferry, storm-day Red Quad parking, and Mark's gleaming hydrotherapy jetted tub while keeping $19,000 in reserve\u2014or drop $22,500 cash to lease Unit 404 underground in downtown Braxton?",
                 "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                    "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                },
+                "fallback_choices": {
                     "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                     "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                     "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
@@ -212,6 +259,13 @@
                             "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                             "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 1331,
                         "reading_minutes": 6,
@@ -230,6 +284,13 @@
                             "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                             "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+                        },
+                        "is_default_path": true,
                         "part_count": 23,
                         "word_count": 51752,
                         "reading_minutes": 208,
@@ -239,12 +300,23 @@
             },
             {
                 "id": "magnapad-voice-revolution-2010",
+                "signpost_num": 5,
                 "trigger_part": "e011/c001/p001.md",
                 "trigger_url": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
                 "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
                 "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
                 "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
-                "required_choices": [],
+                "required_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                    "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                },
+                "fallback_choices": {
+                    "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                    "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                    "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                    "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+                },
                 "options": [
                     {
                         "id": "launch-cornerstone-voice-app",
@@ -254,8 +326,19 @@
                         "entry_part": "paths/launch-cornerstone-voice-app/e011/c002/p001.md",
                         "entry_url": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0",
                         "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                             "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+                            "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+                        },
+                        "is_default_path": false,
                         "part_count": 2,
                         "word_count": 1141,
                         "reading_minutes": 5,
@@ -269,8 +352,19 @@
                         "entry_part": "e012/c001/p001.md",
                         "entry_url": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
                         "required_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                             "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
                         },
+                        "fallback_choices": {
+                            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+                            "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+                        },
+                        "is_default_path": true,
                         "part_count": 3,
                         "word_count": 4036,
                         "reading_minutes": 17,
@@ -279,6 +373,17 @@
                 ]
             }
         ],
+        "default_path": {
+            "label": "Original Storyline",
+            "description": "Follow the complete story route as Nichole was originally written before Story Crossroads branches were added.",
+            "choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+                "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+            }
+        },
         "story_crossroads_logo": "/raggiesoft-books/images/logos/story-crossroads-logo-2way-512.png",
         "story_crossroads_seal": "/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg"
     },
@@ -651,12 +756,14 @@
         "noNext": true,
         "crossroads": {
             "id": "shenandoah-farm-sanctuary-2003",
+            "signpost_num": 1,
             "trigger_part": "e006/c002/p004.md",
             "trigger_url": "/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
             "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
             "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
             "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
             "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "shenandoah-farm-and-svu",
@@ -668,6 +775,10 @@
                     "required_choices": {
                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 2275,
                     "reading_minutes": 10,
@@ -683,6 +794,10 @@
                     "required_choices": {
                         "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 4,
                     "word_count": 8918,
                     "reading_minutes": 36,
@@ -750,12 +865,16 @@
         "noNext": true,
         "crossroads": {
             "id": "vdu-tidewater-homefront-2003",
+            "signpost_num": 2,
             "trigger_part": "e006/c003/p003.md",
             "trigger_url": "/nichole/college-tours/virginia-dominion-university/part-3-the-retreat",
             "kicker": "Story Crossroads \u2022 Monday Afternoon, June 30, 2003 \u2014 Merging Onto Hampton Boulevard, Norfolk, Virginia",
             "title": "Twenty-Five Minutes From Delaney Street: Claim VDU as Local Monarch Commuters, or Roll North to Vermont at Dawn?",
             "prompt": "Transferred out of her rigid wheelchair onto the cool van bench with her head resting on Patrick's chest, Nichole knows Virginia Dominion University just handed them three-hundred-seat lecture-hall anonymity, a campus motherboard counter, and Megan's zero-fluff respect twenty-five minutes from their adapted Delaney Street bedroom. Do they deploy Grandma Helen's Bridge Fund right here in Tidewater and call off the thirteen-hour Vermont trek, or still gas up for Putney at 6:00 AM?",
             "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
+            },
+            "fallback_choices": {
                 "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline"
             },
             "options": [
@@ -770,6 +889,11 @@
                         "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                         "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 1455,
                     "reading_minutes": 6,
@@ -786,6 +910,11 @@
                         "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                         "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 7,
                     "word_count": 16706,
                     "reading_minutes": 67,
@@ -911,12 +1040,17 @@
         "noNext": true,
         "crossroads": {
             "id": "route-18-diner-aunt-carol-2003",
+            "signpost_num": 3,
             "trigger_part": "e006/c006/p002.md",
             "trigger_url": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
             "kicker": "Story Crossroads \u2022 Saturday Afternoon, July 5, 2003 \u2014 Route 18 Chrome Diner, New Brunswick, New Jersey",
             "title": "Aunt Carol's Garden Condo Flyer: Become New Jersey Scarlet Roommates, or Decline & Call Uncle Mark in Rhode Island?",
             "prompt": "Across a stack of diner pancakes after touring forty-thousand-student Raritan State University, Aunt Carol taps a real-estate flyer for Raritan Station Commons\u2014offering to sell her steep Highland Park Victorian and buy a mortgage-free ground-floor brick condo with a slate roll-in shower three level blocks from the six-minute campus lift-bus loop. Do Patrick and Nichole take Carol at her word and move in together as three New Jersey roommates, or decline out of reluctance to let her sell her house?",
             "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
+            },
+            "fallback_choices": {
                 "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                 "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline"
             },
@@ -933,6 +1067,12 @@
                         "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                         "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 1529,
                     "reading_minutes": 7,
@@ -950,6 +1090,12 @@
                         "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                         "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 15,
                     "word_count": 40672,
                     "reading_minutes": 163,
@@ -1220,12 +1366,18 @@
         "noNext": true,
         "crossroads": {
             "id": "portsmouth-fortress-vs-foundry-2004",
+            "signpost_num": 4,
             "trigger_part": "e007/c002/p002.md",
             "trigger_url": "/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
             "kicker": "Story Crossroads \u2022 Thursday Afternoon, March 18, 2004 \u2014 Kitchen Table at The Fortress, Portsmouth, Rhode Island",
             "title": "Two Rhode Island Strongholds: Stay in Uncle Mark's Portsmouth Fortress, or Prepay Nine Months at The Foundry Lofts?",
             "prompt": "With all three acceptance envelopes on the table\u2014BSU Engineering, BSU Technical Communication, and Patrick's Accelerated LPN Track\u2014Tom opens Grandma Helen's $23,497.61 Bridge Fund passbook. Do Patrick and Nichole keep West Main Road as their permanent year-round headquarters alongside fifty-five-year-old Uncle Mark\u2014combining the Newport Flyer ferry, storm-day Red Quad parking, and Mark's gleaming hydrotherapy jetted tub while keeping $19,000 in reserve\u2014or drop $22,500 cash to lease Unit 404 underground in downtown Braxton?",
             "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+            },
+            "fallback_choices": {
                 "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
                 "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
                 "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
@@ -1244,6 +1396,13 @@
                         "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                         "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "keep-portsmouth-fortress-with-uncle-mark"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 1331,
                     "reading_minutes": 6,
@@ -1262,6 +1421,13 @@
                         "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                         "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 23,
                     "word_count": 51752,
                     "reading_minutes": 208,
@@ -1853,12 +2019,23 @@
         "noNext": true,
         "crossroads": {
             "id": "magnapad-voice-revolution-2010",
+            "signpost_num": 5,
             "trigger_part": "e011/c001/p001.md",
             "trigger_url": "/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
             "kicker": "Story Crossroads \u2022 Saturday Morning, April 3, 2010 \u2014 Bennett Dynamics Studio, Rhode Island",
             "title": "Unboxing the MagnaPad: Publish 'Cornerstone Voice' Worldwide, or Keep Bennett Dynamics a Quiet Boutique?",
             "prompt": "Watching MagnaByte unveil its featherweight nine-point-seven-inch glass tablet, Patrick realizes he can code a custom multi-touch voice board modeled on the zero-miss corner geometry of the scratched black kitchen cutting board he built for Nichole in 1995. Once the prototype works like magic on Nichole's tray, do they publish Cornerstone Voice for $29.99 so non-speaking kids denied $8,000 insurance hardware can speak worldwide, or keep it strictly private inside their quiet two-person manual consultancy?",
-            "required_choices": [],
+            "required_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline"
+            },
+            "fallback_choices": {
+                "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline"
+            },
             "options": [
                 {
                     "id": "launch-cornerstone-voice-app",
@@ -1868,8 +2045,19 @@
                     "entry_part": "paths/launch-cornerstone-voice-app/e011/c002/p001.md",
                     "entry_url": "/nichole/paths/launch-cornerstone-voice-app/cornerstone-voice-from-cutting-board-to-world-standard/the-cutting-board-geometry-ten-thousand-voices/part-1-the-cutting-board-geometry-version-1-0",
                     "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                         "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+                        "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
+                    },
+                    "is_default_path": false,
                     "part_count": 2,
                     "word_count": 1141,
                     "reading_minutes": 5,
@@ -1883,8 +2071,19 @@
                     "entry_part": "e012/c001/p001.md",
                     "entry_url": "/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
                     "required_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
                         "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
                     },
+                    "fallback_choices": {
+                        "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+                        "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+                        "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+                        "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+                        "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 3,
                     "word_count": 4036,
                     "reading_minutes": 17,
@@ -2360,6 +2559,9 @@
         "pathId": "launch-cornerstone-voice-app",
         "crossroadsId": "magnapad-voice-revolution-2010",
         "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
             "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
         },
         "defaultChoices": {
@@ -2379,6 +2581,9 @@
         "pathId": "launch-cornerstone-voice-app",
         "crossroadsId": "magnapad-voice-revolution-2010",
         "requiredChoices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
             "magnapad-voice-revolution-2010": "launch-cornerstone-voice-app"
         },
         "defaultChoices": {

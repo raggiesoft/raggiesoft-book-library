@@ -16,12 +16,12 @@
             "pdf": "22.4 MB",
             "text_epub": "523 KB",
             "text_pdf": "1.2 MB",
-            "package_7z": "282 KB",
+            "package_7z": "283 KB",
             "epub_bytes": 25124949,
             "pdf_bytes": 23443745,
             "text_epub_bytes": 535942,
             "text_pdf_bytes": 1272944,
-            "package_7z_bytes": 289021
+            "package_7z_bytes": 289950
         },
         "illustration_count": 84,
         "word_stats": {
@@ -47,12 +47,14 @@
         "crossroads": [
             {
                 "id": "emerald-creek-food-court-1999",
+                "signpost_num": 1,
                 "trigger_part": "e002/c001/p002.md",
                 "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
                 "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
                 "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
                 "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014simply thinking of holding his sister Gwen's hand when walking on crutches or rolling in wheelchairs\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
                 "required_choices": [],
+                "fallback_choices": [],
                 "options": [
                     {
                         "id": "food-court-hint-panic",
@@ -64,6 +66,10 @@
                         "required_choices": {
                             "emerald-creek-food-court-1999": "food-court-hint-panic"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "food-court-hint-panic"
+                        },
+                        "is_default_path": false,
                         "part_count": 6,
                         "word_count": 7444,
                         "reading_minutes": 30,
@@ -79,6 +85,10 @@
                         "required_choices": {
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
+                        },
+                        "is_default_path": false,
                         "part_count": 2,
                         "word_count": 4484,
                         "reading_minutes": 18,
@@ -88,12 +98,16 @@
             },
             {
                 "id": "pinecrest-clinic-papers-1999",
+                "signpost_num": 2,
                 "trigger_part": "e002/c001/p004.md",
                 "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
                 "kicker": "Story Crossroads \u2022 Saturday, October 30, 1999, 9:35 PM \u2014 Pinecrest Court Back Bedroom",
                 "title": "Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay?",
                 "prompt": "One week after meeting at Blue Tech\u2014having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall\u2014Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                 },
                 "options": [
@@ -108,6 +122,11 @@
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+                        },
+                        "is_default_path": false,
                         "part_count": 6,
                         "word_count": 6654,
                         "reading_minutes": 27,
@@ -124,6 +143,11 @@
                             "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 1377,
                         "reading_minutes": 6,
@@ -133,12 +157,17 @@
             },
             {
                 "id": "sunday-morning-after-1999",
+                "signpost_num": 3,
                 "trigger_part": "e002/c001/p005.md",
                 "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
                 "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
                 "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
                 "prompt": "After Grandpa Walter and Gwen drive out near Robert Hall Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
                 },
@@ -155,6 +184,12 @@
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                             "sunday-morning-after-1999": "morning-after-second-thoughts"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "morning-after-second-thoughts"
+                        },
+                        "is_default_path": false,
                         "part_count": 6,
                         "word_count": 6559,
                         "reading_minutes": 27,
@@ -172,6 +207,12 @@
                             "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                             "sunday-morning-after-1999": "keep-dating-toward-november"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 828,
                         "reading_minutes": 4,
@@ -181,12 +222,18 @@
             },
             {
                 "id": "pinecrest-trailer-downgrade-1999",
+                "signpost_num": 4,
                 "trigger_part": "e002/c001/p006.md",
                 "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
                 "kicker": "Story Crossroads \u2022 Thursday, November 18, 1999, 6:50 PM \u2014 Pinecrest Court Dinette",
                 "title": "Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign?",
                 "prompt": "Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home\u2014with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech\u2014to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november"
@@ -205,6 +252,13 @@
                             "sunday-morning-after-1999": "keep-dating-toward-november",
                             "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+                        },
+                        "is_default_path": false,
                         "part_count": 6,
                         "word_count": 6575,
                         "reading_minutes": 27,
@@ -223,6 +277,13 @@
                             "sunday-morning-after-1999": "keep-dating-toward-november",
                             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
+                        },
+                        "is_default_path": false,
                         "part_count": 5,
                         "word_count": 11050,
                         "reading_minutes": 45,
@@ -232,12 +293,19 @@
             },
             {
                 "id": "norfolk-pathfinder-terminal-2001",
+                "signpost_num": 5,
                 "trigger_part": "e002/c001/p011.md",
                 "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:50 AM \u2014 1961 Norfolk Pathfinder Terminal",
                 "title": "Inside the Monticello Locker Alcove: Does Nolan Reject Tammy Now or Wait While She Buys Tickets?",
                 "prompt": "Wheeled six feet behind the thick concrete column into the recessed steel coin-locker alcove leading to the 1961 Monticello Avenue terminal's separate Men's and Women's restrooms\u2014shielded from concourse security by the lockers, Tammy's back, and her open baby-blue cardigan wings\u2014twenty-three-year-old Nolan Lennox faces Tammy's ultimate trump card: a silent two-second flash beneath her braless shelf-bra camisole and a soft Week-One promise of zero yelling in Seattle plus a payphone call to Blue Tech in Richmond. Every option opens a complete, coequal story route.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -258,6 +326,14 @@
                             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
                             "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
+                        },
+                        "is_default_path": false,
                         "part_count": 12,
                         "word_count": 23233,
                         "reading_minutes": 93,
@@ -277,6 +353,14 @@
                             "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
                             "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 741,
                         "reading_minutes": 3,
@@ -286,12 +370,20 @@
             },
             {
                 "id": "norfolk-bay-four-boarding-2001",
+                "signpost_num": 6,
                 "trigger_part": "paths/norfolk-ticket-counter/e002/c001/p001.md",
                 "trigger_url": "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window/chapter-1a-two-ticket-folders-and-four-steep-steps-at-gate-four/two-ninety-nine-dollar-folders-and-no-lift-at-gate-four",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:56 AM \u2014 Gate Four, Norfolk Pathfinder Terminal",
                 "title": "Time to Put the Wheelchair Under the Bus: Does Nolan Board at Gate Four or Refuse From His Chair?",
                 "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver opens the underbelly luggage bay: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning it is time right now to fold Nolan's wheelchair underneath the bus while he climbs four steep aluminum steps. Still sitting in his manual wheelchair beside the open bay, Nolan hears Tammy's next words and decides whether to board.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -314,6 +406,15 @@
                             "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
                             "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 2223,
                         "reading_minutes": 9,
@@ -334,6 +435,15 @@
                             "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
                             "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 1071,
                         "reading_minutes": 5,
@@ -343,12 +453,21 @@
             },
             {
                 "id": "hampton-transit-center-2001",
+                "signpost_num": 7,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p001.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-1-sweet-voice-at-gate-four-and-across-the-tunnel-to-hampton",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 10:25 AM \u2014 Hampton Transit Center (2 W. Pembroke Ave)",
                 "title": "Across the Bridge-Tunnel in Hampton: Catch CVTA Route 61 Home or Stay Aboard?",
                 "prompt": "Twenty-five minutes out of Norfolk, rigid bus vinyl is already aching beneath Nolan's tailbone\u2014and right across the sawtooth brick island at Hampton Transit Center idles a familiar high-floor CVTA Route 61 bus heading straight back across the Hampton Roads Bridge-Tunnel into Norfolk on the thirty-day pass in Nolan's wallet, twenty yards from working payphones.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -373,6 +492,16 @@
                             "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
                             "hampton-transit-center-2001": "hampton-cvta-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "hampton-cvta-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 852,
                         "reading_minutes": 4,
@@ -394,6 +523,16 @@
                             "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
                             "hampton-transit-center-2001": "continue-past-hampton"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 526,
                         "reading_minutes": 3,
@@ -403,12 +542,22 @@
             },
             {
                 "id": "newport-news-ft-eustis-2001",
+                "signpost_num": 8,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p002.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-2-boarded-drive-thru-lanes-on-route-60-at-newport-news",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 10:58 AM \u2014 Ft. Eustis / Newport News Stop (US-60)",
                 "title": "Outside the Converted Route 60 Burger Stand: Catch CVTA South or Wait for Tammy?",
                 "prompt": "Parked on Warwick Boulevard (US-60) outside Pathfinder's cramped Ft. Eustis / Newport News agency stop\u2014a converted former Quick-N-Hot double-drive-thru burger stand\u2014Tammy steps inside alone to buy a soda. Forty feet away stand a southbound CVTA Route 116 stop sign and an open corner payphone.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -435,6 +584,17 @@
                             "hampton-transit-center-2001": "continue-past-hampton",
                             "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 750,
                         "reading_minutes": 3,
@@ -457,6 +617,17 @@
                             "hampton-transit-center-2001": "continue-past-hampton",
                             "newport-news-ft-eustis-2001": "continue-past-newport-news"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 443,
                         "reading_minutes": 2,
@@ -466,12 +637,23 @@
             },
             {
                 "id": "williamsburg-station-2001",
+                "signpost_num": 9,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p003.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-3-colonial-brick-and-the-last-transit-link-at-williamsburg",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 11:35 AM \u2014 Williamsburg Transportation Center",
                 "title": "Last Public-Transit Link Before New Kent: Board CTTA to Lee Hall or Ride to Richmond?",
                 "prompt": "Across the colonial red-brick bus loop on North Boundary Street idles a Colonial Triangle Transit Authority Grey Line bus heading down Pocahontas Trail (US-60) to Lee Hall, where riders connect directly onto CVTA Route 116. West of Williamsburg lie forty-five miles of pine forest with zero transit routes.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -500,6 +682,18 @@
                             "newport-news-ft-eustis-2001": "continue-past-newport-news",
                             "williamsburg-station-2001": "williamsburg-ctta-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "williamsburg-ctta-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 683,
                         "reading_minutes": 3,
@@ -523,6 +717,18 @@
                             "newport-news-ft-eustis-2001": "continue-past-newport-news",
                             "williamsburg-station-2001": "continue-past-williamsburg"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 609,
                         "reading_minutes": 3,
@@ -532,12 +738,24 @@
             },
             {
                 "id": "richmond-terminal-2001",
+                "signpost_num": 10,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p004.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-4-when-the-sweet-mask-died-in-richmond",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 12:50 PM \u2014 Richmond Pathfinder Terminal",
                 "title": "Tammy Blocks the Richmond Payphones: Flag the Supervisor or Board Gate Two?",
                 "prompt": "One hundred miles from Chesapeake\u2014beyond all CVTA transit lines\u2014Tammy drops her sweet Week-One mask completely, steps across Nolan's crutches ten feet from the wall payphones, and threatens to board Gate Two in four minutes with his wheelchair locked underneath. Fifteen feet away stands a uniformed Richmond terminal supervisor.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -568,6 +786,19 @@
                             "williamsburg-station-2001": "continue-past-williamsburg",
                             "richmond-terminal-2001": "richmond-call-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "richmond-call-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 715,
                         "reading_minutes": 3,
@@ -592,6 +823,19 @@
                             "williamsburg-station-2001": "continue-past-williamsburg",
                             "richmond-terminal-2001": "continue-past-richmond"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 489,
                         "reading_minutes": 2,
@@ -601,12 +845,25 @@
             },
             {
                 "id": "roanoke-blue-ridge-2001",
+                "signpost_num": 11,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p005.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-5-purple-dusk-in-roanoke-and-the-last-timetable-home-before-shift",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 6:30 PM \u2014 Downtown Roanoke Depot",
                 "title": "Blue Ridge Dusk in Roanoke: Last Stop to Make Tomorrow's Shift or Roll Into the Night?",
                 "prompt": "Two hundred and fifty-five miles from home at crew change in Roanoke, Nolan reads the eastbound departure board: Roanoke is the farthest city on the map where calling Grandpa Walter tonight puts him on the 7:00 AM Wednesday express back to Norfolk in time to clock into his 4:00 PM Blue Tech shift without missing a single day.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -639,6 +896,20 @@
                             "richmond-terminal-2001": "continue-past-richmond",
                             "roanoke-blue-ridge-2001": "roanoke-call-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "roanoke-call-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 675,
                         "reading_minutes": 3,
@@ -664,6 +935,20 @@
                             "richmond-terminal-2001": "continue-past-richmond",
                             "roanoke-blue-ridge-2001": "continue-past-roanoke"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 532,
                         "reading_minutes": 3,
@@ -673,12 +958,26 @@
             },
             {
                 "id": "bristol-state-line-2001",
+                "signpost_num": 12,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p006.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-6-marion-s-midnight-crowd-and-twenty-yards-from-losing-virginia",
                 "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 11:45 PM \u2014 Bristol, Virginia State Line",
                 "title": "Twenty Yards From Tennessee: Stay Inside Virginia or Cross the Border?",
                 "prompt": "Packed solid after Marion's Federal Trade Corps crowd, the coach pauses ten minutes at the brick Bristol depot\u2014twenty yards short of the Tennessee line\u2014while Tammy sleeps under her headphones. Turning around here misses Wednesday's shift, yet calling Store #421 at daybreak logs one excused absence and saves Nolan's Blue Tech job.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -713,6 +1012,21 @@
                             "roanoke-blue-ridge-2001": "continue-past-roanoke",
                             "bristol-state-line-2001": "bristol-state-line-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "bristol-state-line-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 586,
                         "reading_minutes": 3,
@@ -739,6 +1053,21 @@
                             "roanoke-blue-ridge-2001": "continue-past-roanoke",
                             "bristol-state-line-2001": "continue-past-bristol"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 1143,
                         "reading_minutes": 5,
@@ -748,12 +1077,27 @@
             },
             {
                 "id": "nashville-terminal-2001",
+                "signpost_num": 13,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p007.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-7-rain-on-cumberland-glass-and-eastbound-bay-three-in-nashville",
                 "kicker": "Story Crossroads \u2022 Wednesday, August 22, 2001, 10:02 AM CDT \u2014 Nashville Pathfinder Terminal",
                 "title": "Rainy Nashville & Bay Three to Norfolk: Speak Up to Security or Climb Back On?",
                 "prompt": "After Tammy clamps onto Nolan's sleeve five paces from the Nashville payphones, an eastbound RICHMOND | NORFOLK cruiser idles right across the wet apron in Bay Three\u2014five full hours before Nolan's 4:00 PM EDT Wednesday shift\u2014while a uniformed Nashville security guard stands twenty feet away.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -790,6 +1134,22 @@
                             "bristol-state-line-2001": "continue-past-bristol",
                             "nashville-terminal-2001": "nashville-payphone-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "nashville-payphone-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 591,
                         "reading_minutes": 3,
@@ -817,6 +1177,22 @@
                             "bristol-state-line-2001": "continue-past-bristol",
                             "nashville-terminal-2001": "continue-past-nashville"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 995,
                         "reading_minutes": 4,
@@ -826,12 +1202,28 @@
             },
             {
                 "id": "st-louis-airport-2001",
+                "signpost_num": 14,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p008.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-8-four-o-clock-silence-and-falling-steel-at-st-louis-airport",
                 "kicker": "Story Crossroads \u2022 Wednesday, August 22, 2001, 5:15 PM CDT \u2014 St. Louis Municipal Airport",
                 "title": "Falling Wheelchair Steel by Terminal One: Step Off at the Airport or Keep Rolling?",
                 "prompt": "Hard braking on the St. Louis Municipal Airport loop sends both three-pound steel wheelchair legrests crashing off the shallow overhead rack onto Tammy's head. Parked two hundred yards from Terminal One, the shaken driver offers to pull Nolan's wheelchair and bags out of the bay right now.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -870,6 +1262,23 @@
                             "nashville-terminal-2001": "continue-past-nashville",
                             "st-louis-airport-2001": "st-louis-airport-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "st-louis-airport-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 606,
                         "reading_minutes": 3,
@@ -898,6 +1307,23 @@
                             "nashville-terminal-2001": "continue-past-nashville",
                             "st-louis-airport-2001": "continue-past-st-louis"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 616,
                         "reading_minutes": 3,
@@ -907,12 +1333,29 @@
             },
             {
                 "id": "colby-kansas-plaza-2001",
+                "signpost_num": 15,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p009.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-9-bitter-prairie-wind-at-two-forty-in-colby-kansas",
                 "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 2:40 AM CDT \u2014 Colby, Kansas Travel Plaza",
                 "title": "Prairie Wind at Two-Forty AM: Step Inside to the State Trooper or Re-Board?",
                 "prompt": "Out on the windswept Kansas plains after two missed shifts, Tammy stares east toward Virginia in silent regret before her pride snaps shut. Twenty feet behind Nolan inside the warm twenty-four-hour diner sits a uniformed Kansas Highway Patrol trooper beside a working wall payphone\u2014sixteen hours before corporate's Friday-night three-strike cutoff.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -953,6 +1396,24 @@
                             "st-louis-airport-2001": "continue-past-st-louis",
                             "colby-kansas-plaza-2001": "colby-prairie-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "colby-prairie-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 626,
                         "reading_minutes": 3,
@@ -982,6 +1443,24 @@
                             "st-louis-airport-2001": "continue-past-st-louis",
                             "colby-kansas-plaza-2001": "continue-past-colby"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 471,
                         "reading_minutes": 2,
@@ -991,12 +1470,30 @@
             },
             {
                 "id": "denver-terminal-2001",
+                "signpost_num": 16,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p010.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-10-mile-high-air-in-denver-and-calling-laramie-at-gate-eight",
                 "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 11:30 AM MDT (1:30 PM EDT) \u2014 Denver Terminal",
                 "title": "Mile-High Gate Eight: Last Chance Before Strike Three or Board for Laramie?",
                 "prompt": "As the Gate Eight relief driver calls scheduled stops for Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City, Nolan's watch reads 1:30 PM EDT\u2014one hour before his Friday shift starts and six and a half hours before corporate's automated 8:00 PM three-strike termination wipes out his Blue Tech career.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis",
+                    "colby-kansas-plaza-2001": "continue-past-colby"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -1039,6 +1536,25 @@
                             "colby-kansas-plaza-2001": "continue-past-colby",
                             "denver-terminal-2001": "denver-mile-high-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "denver-mile-high-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 577,
                         "reading_minutes": 3,
@@ -1069,6 +1585,25 @@
                             "colby-kansas-plaza-2001": "continue-past-colby",
                             "denver-terminal-2001": "continue-past-denver"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 586,
                         "reading_minutes": 3,
@@ -1078,12 +1613,31 @@
             },
             {
                 "id": "salt-lake-midnight-2001",
+                "signpost_num": 17,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p011.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-11-rough-two-lane-287-through-laramie-and-broken-skin-in-salt-lake",
                 "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 11:50 PM MDT \u2014 Salt Lake City Terminal",
                 "title": "Midnight Broken Skin in Salt Lake: Stop Eight Hours Before Pasco or Board Gate Nine?",
                 "prompt": "Four hours after corporate's Friday-night three-strike computer terminated his Blue Tech badge back in Virginia, Nolan discovers inside the Salt Lake restroom that his left sitting-bone skin has broken open into a burning stage-two pressure sore. Tammy rolls her eyes and tugs his wrist toward Gate Nine fifteen feet from the night ticket booth.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis",
+                    "colby-kansas-plaza-2001": "continue-past-colby",
+                    "denver-terminal-2001": "continue-past-denver"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -1128,6 +1682,26 @@
                             "denver-terminal-2001": "continue-past-denver",
                             "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 1851,
                         "reading_minutes": 8,
@@ -1159,6 +1733,26 @@
                             "denver-terminal-2001": "continue-past-denver",
                             "salt-lake-midnight-2001": "continue-past-salt-lake"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 617,
                         "reading_minutes": 3,
@@ -1168,12 +1762,32 @@
             },
             {
                 "id": "chesapeake-thursday-phone-check-2001",
+                "signpost_num": 18,
                 "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p012.md",
                 "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-12-thursday-morning-on-eden-way-north-and-four-quiet-days-too-long",
                 "kicker": "Story Crossroads \u2022 Thursday, August 23, 2001, 9:12 AM \u2014 Grandpa Walter's Kitchen, Chesapeake",
                 "title": "Four Quiet Days Since Sunday: Does Gwen Call Store #421 Now or Hold Back?",
                 "prompt": "Forty hours before Nolan's overnight coach reaches eastern Washington, seventeen-year-old Gwen stands beside Grandpa Walter's kitchen wall phone staring at Nolan's Week A schedule on the refrigerator. Nolan hasn't called since Sunday supper. Does Gwen dial Blue Tech right now to check whether Nolan worked last night, or hang up assuming Tammy is just picking another stubborn May-style silent-treatment fight?",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis",
+                    "colby-kansas-plaza-2001": "continue-past-colby",
+                    "denver-terminal-2001": "continue-past-denver",
+                    "salt-lake-midnight-2001": "continue-past-salt-lake"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -1220,6 +1834,27 @@
                             "salt-lake-midnight-2001": "continue-past-salt-lake",
                             "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
+                        },
+                        "is_default_path": false,
                         "part_count": 5,
                         "word_count": 6419,
                         "reading_minutes": 26,
@@ -1252,6 +1887,27 @@
                             "salt-lake-midnight-2001": "continue-past-salt-lake",
                             "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 628,
                         "reading_minutes": 3,
@@ -1261,12 +1917,33 @@
             },
             {
                 "id": "pasco-family-restroom-door-2001",
+                "signpost_num": 19,
                 "trigger_part": "paths/pasco-unwarned-meal-stop/e002/c001/p001.md",
                 "trigger_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
                 "kicker": "Story Crossroads \u2022 Saturday, August 25, 2001, 7:44 AM PDT \u2014 Pasco Intermodal Terminal Rear Corridor",
                 "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
                 "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them\u2014and Gwen and Mallory still three time zones behind\u2014Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
                 "required_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                    "hampton-transit-center-2001": "continue-past-hampton",
+                    "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                    "williamsburg-station-2001": "continue-past-williamsburg",
+                    "richmond-terminal-2001": "continue-past-richmond",
+                    "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                    "bristol-state-line-2001": "continue-past-bristol",
+                    "nashville-terminal-2001": "continue-past-nashville",
+                    "st-louis-airport-2001": "continue-past-st-louis",
+                    "colby-kansas-plaza-2001": "continue-past-colby",
+                    "denver-terminal-2001": "continue-past-denver",
+                    "salt-lake-midnight-2001": "continue-past-salt-lake",
+                    "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                },
+                "fallback_choices": {
                     "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                     "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                     "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -1315,6 +1992,28 @@
                             "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
                             "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                            "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                        },
+                        "is_default_path": false,
                         "part_count": 5,
                         "word_count": 4163,
                         "reading_minutes": 17,
@@ -1348,6 +2047,28 @@
                             "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
                             "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                            "hampton-transit-center-2001": "continue-past-hampton",
+                            "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                            "williamsburg-station-2001": "continue-past-williamsburg",
+                            "richmond-terminal-2001": "continue-past-richmond",
+                            "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                            "bristol-state-line-2001": "continue-past-bristol",
+                            "nashville-terminal-2001": "continue-past-nashville",
+                            "st-louis-airport-2001": "continue-past-st-louis",
+                            "colby-kansas-plaza-2001": "continue-past-colby",
+                            "denver-terminal-2001": "continue-past-denver",
+                            "salt-lake-midnight-2001": "continue-past-salt-lake",
+                            "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                            "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
+                        },
+                        "is_default_path": false,
                         "part_count": 13,
                         "word_count": 19212,
                         "reading_minutes": 77,
@@ -1357,12 +2078,21 @@
             },
             {
                 "id": "borderland-three-roads",
+                "signpost_num": 20,
                 "trigger_part": "e003/c002/p001.md",
                 "trigger_url": "/waystation/book-three-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone/where-the-flagstones-divide",
                 "kicker": "Story Crossroads \u2022 Second Afternoon of the Twin Moons, The Sunken Milestone",
                 "title": "Three Gentle Roads Toward the Waystation: How Do Nolan, Gwen, and Mallory Travel?",
                 "prompt": "With both wheelchairs and Mallory's sneakers left behind in Studio 205 on Earth, barefoot twenty-four-year-old Nolan Lennox, his six-foot-one nineteen-year-old sister Gwen, and his twenty-four-year-old girlfriend Mallory Walsh have learned why Vaeloria's sleeping Three-Ring Bronze Astrolabe answered their Friday-night wish: only an astronomer's eye, a truth-reader's diagnostic mind, and a guardian's unhurried heart turning together can heal The Great Drift. Here at the Sunken Milestone, peddler Bramwell Kettle shows all three of them three gentle 1980s-fantasy routes winding inward. Every option opens a complete, coequal story route.",
                 "required_choices": [],
+                "fallback_choices": {
+                    "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                    "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                    "sunday-morning-after-1999": "keep-dating-toward-november",
+                    "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                    "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                    "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
+                },
                 "options": [
                     {
                         "id": "lantern-barge-canal",
@@ -1374,6 +2104,16 @@
                         "required_choices": {
                             "borderland-three-roads": "lantern-barge-canal"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                            "borderland-three-roads": "lantern-barge-canal"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 3485,
                         "reading_minutes": 14,
@@ -1389,6 +2129,16 @@
                         "required_choices": {
                             "borderland-three-roads": "whisperwood-moss-road"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                            "borderland-three-roads": "whisperwood-moss-road"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 3283,
                         "reading_minutes": 14,
@@ -1404,6 +2154,16 @@
                         "required_choices": {
                             "borderland-three-roads": "brass-counterweight-way"
                         },
+                        "fallback_choices": {
+                            "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                            "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                            "sunday-morning-after-1999": "keep-dating-toward-november",
+                            "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                            "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                            "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                            "borderland-three-roads": "brass-counterweight-way"
+                        },
+                        "is_default_path": false,
                         "part_count": 3,
                         "word_count": 3353,
                         "reading_minutes": 14,
@@ -1612,12 +2372,14 @@
         "noNext": true,
         "crossroads": {
             "id": "emerald-creek-food-court-1999",
+            "signpost_num": 1,
             "trigger_part": "e002/c001/p002.md",
             "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-2-aisle-four-cutback-transfers-and-ready-for-everything",
             "kicker": "Story Crossroads \u2022 Saturday, October 23, 1999, 12:58 PM \u2014 Emerald Creek Mall Food Court",
             "title": "\"Ready for Everything\" Over Mall Fries: Feel the Day-One Rush or Take It Literally?",
             "prompt": "Right after twenty-one-year-old Nolan Lennox literally answers \"Plenty of times\u2014for years now\" when Tammy asks if he has ever held a girl's hand before\u2014simply thinking of holding his sister Gwen's hand when walking on crutches or rolling in wheelchairs\u2014Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan feel the sudden Day-One rush and politely say no, or assume she means wheelchair lifts?",
             "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "food-court-hint-panic",
@@ -1629,6 +2391,10 @@
                     "required_choices": {
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "food-court-hint-panic"
+                    },
+                    "is_default_path": false,
                     "part_count": 6,
                     "word_count": 7444,
                     "reading_minutes": 30,
@@ -1644,6 +2410,10 @@
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
+                    },
+                    "is_default_path": false,
                     "part_count": 2,
                     "word_count": 4484,
                     "reading_minutes": 18,
@@ -1679,12 +2449,16 @@
         "noNext": true,
         "crossroads": {
             "id": "pinecrest-clinic-papers-1999",
+            "signpost_num": 2,
             "trigger_part": "e002/c001/p004.md",
             "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-4-booth-fries-blank-sunday-timetables-and-clinic-paperwork-under-the-lamp",
             "kicker": "Story Crossroads \u2022 Saturday, October 30, 1999, 9:35 PM \u2014 Pinecrest Court Back Bedroom",
             "title": "Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay?",
             "prompt": "One week after meeting at Blue Tech\u2014having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall\u2014Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline"
             },
             "options": [
@@ -1699,6 +2473,11 @@
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+                    },
+                    "is_default_path": false,
                     "part_count": 6,
                     "word_count": 6654,
                     "reading_minutes": 27,
@@ -1715,6 +2494,11 @@
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 1377,
                     "reading_minutes": 6,
@@ -1738,12 +2522,17 @@
         "noNext": true,
         "crossroads": {
             "id": "sunday-morning-after-1999",
+            "signpost_num": 3,
             "trigger_part": "e002/c001/p005.md",
             "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-5-connecting-day-one-grandpa-s-sunday-pickup-and-straight-a-homework",
             "kicker": "Story Crossroads \u2022 Sunday, October 31, 1999, 4:00 PM \u2014 Grandpa Walter's Kitchen, Chesapeake",
             "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
             "prompt": "After Grandpa Walter and Gwen drive out near Robert Hall Sunday morning to pick Nolan up\u2014and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework\u2014Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline"
             },
@@ -1760,6 +2549,12 @@
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "morning-after-second-thoughts"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "morning-after-second-thoughts"
+                    },
+                    "is_default_path": false,
                     "part_count": 6,
                     "word_count": 6559,
                     "reading_minutes": 27,
@@ -1777,6 +2572,12 @@
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "keep-dating-toward-november"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 828,
                     "reading_minutes": 4,
@@ -1801,12 +2602,18 @@
         "noNext": true,
         "crossroads": {
             "id": "pinecrest-trailer-downgrade-1999",
+            "signpost_num": 4,
             "trigger_part": "e002/c001/p006.md",
             "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-6-yellow-legal-pads-blank-sunday-columns-and-house-versus-trailer",
             "kicker": "Story Crossroads \u2022 Thursday, November 18, 1999, 6:50 PM \u2014 Pinecrest Court Dinette",
             "title": "Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign?",
             "prompt": "Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home\u2014with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech\u2014to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november"
@@ -1825,6 +2632,13 @@
                         "sunday-morning-after-1999": "keep-dating-toward-november",
                         "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+                    },
+                    "is_default_path": false,
                     "part_count": 6,
                     "word_count": 6575,
                     "reading_minutes": 27,
@@ -1843,6 +2657,13 @@
                         "sunday-morning-after-1999": "keep-dating-toward-november",
                         "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 11050,
                     "reading_minutes": 45,
@@ -1932,12 +2753,19 @@
         "noNext": true,
         "crossroads": {
             "id": "norfolk-pathfinder-terminal-2001",
+            "signpost_num": 5,
             "trigger_part": "e002/c001/p011.md",
             "trigger_url": "/waystation/book-two-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-11-route-13-forty-eight-hours-notice-and-the-locker-alcove-on-monticello",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:50 AM \u2014 1961 Norfolk Pathfinder Terminal",
             "title": "Inside the Monticello Locker Alcove: Does Nolan Reject Tammy Now or Wait While She Buys Tickets?",
             "prompt": "Wheeled six feet behind the thick concrete column into the recessed steel coin-locker alcove leading to the 1961 Monticello Avenue terminal's separate Men's and Women's restrooms\u2014shielded from concourse security by the lockers, Tammy's back, and her open baby-blue cardigan wings\u2014twenty-three-year-old Nolan Lennox faces Tammy's ultimate trump card: a silent two-second flash beneath her braless shelf-bra camisole and a soft Week-One promise of zero yelling in Seattle plus a payphone call to Blue Tech in Richmond. Every option opens a complete, coequal story route.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -1958,6 +2786,14 @@
                         "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
                         "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
+                    },
+                    "is_default_path": false,
                     "part_count": 12,
                     "word_count": 23233,
                     "reading_minutes": 93,
@@ -1977,6 +2813,14 @@
                         "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
                         "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 741,
                     "reading_minutes": 3,
@@ -2254,12 +3098,21 @@
         "noNext": true,
         "crossroads": {
             "id": "borderland-three-roads",
+            "signpost_num": 20,
             "trigger_part": "e003/c002/p001.md",
             "trigger_url": "/waystation/book-three-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone/where-the-flagstones-divide",
             "kicker": "Story Crossroads \u2022 Second Afternoon of the Twin Moons, The Sunken Milestone",
             "title": "Three Gentle Roads Toward the Waystation: How Do Nolan, Gwen, and Mallory Travel?",
             "prompt": "With both wheelchairs and Mallory's sneakers left behind in Studio 205 on Earth, barefoot twenty-four-year-old Nolan Lennox, his six-foot-one nineteen-year-old sister Gwen, and his twenty-four-year-old girlfriend Mallory Walsh have learned why Vaeloria's sleeping Three-Ring Bronze Astrolabe answered their Friday-night wish: only an astronomer's eye, a truth-reader's diagnostic mind, and a guardian's unhurried heart turning together can heal The Great Drift. Here at the Sunken Milestone, peddler Bramwell Kettle shows all three of them three gentle 1980s-fantasy routes winding inward. Every option opens a complete, coequal story route.",
             "required_choices": [],
+            "fallback_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
+            },
             "options": [
                 {
                     "id": "lantern-barge-canal",
@@ -2271,6 +3124,16 @@
                     "required_choices": {
                         "borderland-three-roads": "lantern-barge-canal"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                        "borderland-three-roads": "lantern-barge-canal"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 3485,
                     "reading_minutes": 14,
@@ -2286,6 +3149,16 @@
                     "required_choices": {
                         "borderland-three-roads": "whisperwood-moss-road"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                        "borderland-three-roads": "whisperwood-moss-road"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 3283,
                     "reading_minutes": 14,
@@ -2301,6 +3174,16 @@
                     "required_choices": {
                         "borderland-three-roads": "brass-counterweight-way"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding",
+                        "borderland-three-roads": "brass-counterweight-way"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 3353,
                     "reading_minutes": 14,
@@ -2910,12 +3793,20 @@
         "noNext": true,
         "crossroads": {
             "id": "norfolk-bay-four-boarding-2001",
+            "signpost_num": 6,
             "trigger_part": "paths/norfolk-ticket-counter/e002/c001/p001.md",
             "trigger_url": "/waystation/paths/norfolk-ticket-counter/norfolk-terminal-route-ninety-nine-dollars-at-the-ticket-window/chapter-1a-two-ticket-folders-and-four-steep-steps-at-gate-four/two-ninety-nine-dollar-folders-and-no-lift-at-gate-four",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 9:56 AM \u2014 Gate Four, Norfolk Pathfinder Terminal",
             "title": "Time to Put the Wheelchair Under the Bus: Does Nolan Board at Gate Four or Refuse From His Chair?",
             "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver opens the underbelly luggage bay: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning it is time right now to fold Nolan's wheelchair underneath the bus while he climbs four steep aluminum steps. Still sitting in his manual wheelchair beside the open bay, Nolan hears Tammy's next words and decides whether to board.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -2938,6 +3829,15 @@
                         "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
                         "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 2223,
                     "reading_minutes": 9,
@@ -2958,6 +3858,15 @@
                         "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
                         "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 1071,
                     "reading_minutes": 5,
@@ -3035,12 +3944,21 @@
         "noNext": true,
         "crossroads": {
             "id": "hampton-transit-center-2001",
+            "signpost_num": 7,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p001.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-1-sweet-voice-at-gate-four-and-across-the-tunnel-to-hampton",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 10:25 AM \u2014 Hampton Transit Center (2 W. Pembroke Ave)",
             "title": "Across the Bridge-Tunnel in Hampton: Catch CVTA Route 61 Home or Stay Aboard?",
             "prompt": "Twenty-five minutes out of Norfolk, rigid bus vinyl is already aching beneath Nolan's tailbone\u2014and right across the sawtooth brick island at Hampton Transit Center idles a familiar high-floor CVTA Route 61 bus heading straight back across the Hampton Roads Bridge-Tunnel into Norfolk on the thirty-day pass in Nolan's wallet, twenty yards from working payphones.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3065,6 +3983,16 @@
                         "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
                         "hampton-transit-center-2001": "hampton-cvta-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "hampton-cvta-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 852,
                     "reading_minutes": 4,
@@ -3086,6 +4014,16 @@
                         "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
                         "hampton-transit-center-2001": "continue-past-hampton"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 526,
                     "reading_minutes": 3,
@@ -3114,12 +4052,22 @@
         "noNext": true,
         "crossroads": {
             "id": "newport-news-ft-eustis-2001",
+            "signpost_num": 8,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p002.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-2-boarded-drive-thru-lanes-on-route-60-at-newport-news",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 10:58 AM \u2014 Ft. Eustis / Newport News Stop (US-60)",
             "title": "Outside the Converted Route 60 Burger Stand: Catch CVTA South or Wait for Tammy?",
             "prompt": "Parked on Warwick Boulevard (US-60) outside Pathfinder's cramped Ft. Eustis / Newport News agency stop\u2014a converted former Quick-N-Hot double-drive-thru burger stand\u2014Tammy steps inside alone to buy a soda. Forty feet away stand a southbound CVTA Route 116 stop sign and an open corner payphone.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3146,6 +4094,17 @@
                         "hampton-transit-center-2001": "continue-past-hampton",
                         "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 750,
                     "reading_minutes": 3,
@@ -3168,6 +4127,17 @@
                         "hampton-transit-center-2001": "continue-past-hampton",
                         "newport-news-ft-eustis-2001": "continue-past-newport-news"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 443,
                     "reading_minutes": 2,
@@ -3197,12 +4167,23 @@
         "noNext": true,
         "crossroads": {
             "id": "williamsburg-station-2001",
+            "signpost_num": 9,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p003.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-3-colonial-brick-and-the-last-transit-link-at-williamsburg",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 11:35 AM \u2014 Williamsburg Transportation Center",
             "title": "Last Public-Transit Link Before New Kent: Board CTTA to Lee Hall or Ride to Richmond?",
             "prompt": "Across the colonial red-brick bus loop on North Boundary Street idles a Colonial Triangle Transit Authority Grey Line bus heading down Pocahontas Trail (US-60) to Lee Hall, where riders connect directly onto CVTA Route 116. West of Williamsburg lie forty-five miles of pine forest with zero transit routes.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3231,6 +4212,18 @@
                         "newport-news-ft-eustis-2001": "continue-past-newport-news",
                         "williamsburg-station-2001": "williamsburg-ctta-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "williamsburg-ctta-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 683,
                     "reading_minutes": 3,
@@ -3254,6 +4247,18 @@
                         "newport-news-ft-eustis-2001": "continue-past-newport-news",
                         "williamsburg-station-2001": "continue-past-williamsburg"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 609,
                     "reading_minutes": 3,
@@ -3284,12 +4289,24 @@
         "noNext": true,
         "crossroads": {
             "id": "richmond-terminal-2001",
+            "signpost_num": 10,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p004.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-4-when-the-sweet-mask-died-in-richmond",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 12:50 PM \u2014 Richmond Pathfinder Terminal",
             "title": "Tammy Blocks the Richmond Payphones: Flag the Supervisor or Board Gate Two?",
             "prompt": "One hundred miles from Chesapeake\u2014beyond all CVTA transit lines\u2014Tammy drops her sweet Week-One mask completely, steps across Nolan's crutches ten feet from the wall payphones, and threatens to board Gate Two in four minutes with his wheelchair locked underneath. Fifteen feet away stands a uniformed Richmond terminal supervisor.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3320,6 +4337,19 @@
                         "williamsburg-station-2001": "continue-past-williamsburg",
                         "richmond-terminal-2001": "richmond-call-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "richmond-call-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 715,
                     "reading_minutes": 3,
@@ -3344,6 +4374,19 @@
                         "williamsburg-station-2001": "continue-past-williamsburg",
                         "richmond-terminal-2001": "continue-past-richmond"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 489,
                     "reading_minutes": 2,
@@ -3375,12 +4418,25 @@
         "noNext": true,
         "crossroads": {
             "id": "roanoke-blue-ridge-2001",
+            "signpost_num": 11,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p005.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-5-purple-dusk-in-roanoke-and-the-last-timetable-home-before-shift",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 6:30 PM \u2014 Downtown Roanoke Depot",
             "title": "Blue Ridge Dusk in Roanoke: Last Stop to Make Tomorrow's Shift or Roll Into the Night?",
             "prompt": "Two hundred and fifty-five miles from home at crew change in Roanoke, Nolan reads the eastbound departure board: Roanoke is the farthest city on the map where calling Grandpa Walter tonight puts him on the 7:00 AM Wednesday express back to Norfolk in time to clock into his 4:00 PM Blue Tech shift without missing a single day.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3413,6 +4469,20 @@
                         "richmond-terminal-2001": "continue-past-richmond",
                         "roanoke-blue-ridge-2001": "roanoke-call-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "roanoke-call-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 675,
                     "reading_minutes": 3,
@@ -3438,6 +4508,20 @@
                         "richmond-terminal-2001": "continue-past-richmond",
                         "roanoke-blue-ridge-2001": "continue-past-roanoke"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 532,
                     "reading_minutes": 3,
@@ -3470,12 +4554,26 @@
         "noNext": true,
         "crossroads": {
             "id": "bristol-state-line-2001",
+            "signpost_num": 12,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p006.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-6-marion-s-midnight-crowd-and-twenty-yards-from-losing-virginia",
             "kicker": "Story Crossroads \u2022 Tuesday, August 21, 2001, 11:45 PM \u2014 Bristol, Virginia State Line",
             "title": "Twenty Yards From Tennessee: Stay Inside Virginia or Cross the Border?",
             "prompt": "Packed solid after Marion's Federal Trade Corps crowd, the coach pauses ten minutes at the brick Bristol depot\u2014twenty yards short of the Tennessee line\u2014while Tammy sleeps under her headphones. Turning around here misses Wednesday's shift, yet calling Store #421 at daybreak logs one excused absence and saves Nolan's Blue Tech job.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3510,6 +4608,21 @@
                         "roanoke-blue-ridge-2001": "continue-past-roanoke",
                         "bristol-state-line-2001": "bristol-state-line-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "bristol-state-line-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 586,
                     "reading_minutes": 3,
@@ -3536,6 +4649,21 @@
                         "roanoke-blue-ridge-2001": "continue-past-roanoke",
                         "bristol-state-line-2001": "continue-past-bristol"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 1143,
                     "reading_minutes": 5,
@@ -3569,12 +4697,27 @@
         "noNext": true,
         "crossroads": {
             "id": "nashville-terminal-2001",
+            "signpost_num": 13,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p007.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-7-rain-on-cumberland-glass-and-eastbound-bay-three-in-nashville",
             "kicker": "Story Crossroads \u2022 Wednesday, August 22, 2001, 10:02 AM CDT \u2014 Nashville Pathfinder Terminal",
             "title": "Rainy Nashville & Bay Three to Norfolk: Speak Up to Security or Climb Back On?",
             "prompt": "After Tammy clamps onto Nolan's sleeve five paces from the Nashville payphones, an eastbound RICHMOND | NORFOLK cruiser idles right across the wet apron in Bay Three\u2014five full hours before Nolan's 4:00 PM EDT Wednesday shift\u2014while a uniformed Nashville security guard stands twenty feet away.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3611,6 +4754,22 @@
                         "bristol-state-line-2001": "continue-past-bristol",
                         "nashville-terminal-2001": "nashville-payphone-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "nashville-payphone-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 591,
                     "reading_minutes": 3,
@@ -3638,6 +4797,22 @@
                         "bristol-state-line-2001": "continue-past-bristol",
                         "nashville-terminal-2001": "continue-past-nashville"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 995,
                     "reading_minutes": 4,
@@ -3672,12 +4847,28 @@
         "noNext": true,
         "crossroads": {
             "id": "st-louis-airport-2001",
+            "signpost_num": 14,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p008.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-8-four-o-clock-silence-and-falling-steel-at-st-louis-airport",
             "kicker": "Story Crossroads \u2022 Wednesday, August 22, 2001, 5:15 PM CDT \u2014 St. Louis Municipal Airport",
             "title": "Falling Wheelchair Steel by Terminal One: Step Off at the Airport or Keep Rolling?",
             "prompt": "Hard braking on the St. Louis Municipal Airport loop sends both three-pound steel wheelchair legrests crashing off the shallow overhead rack onto Tammy's head. Parked two hundred yards from Terminal One, the shaken driver offers to pull Nolan's wheelchair and bags out of the bay right now.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3716,6 +4907,23 @@
                         "nashville-terminal-2001": "continue-past-nashville",
                         "st-louis-airport-2001": "st-louis-airport-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "st-louis-airport-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 606,
                     "reading_minutes": 3,
@@ -3744,6 +4952,23 @@
                         "nashville-terminal-2001": "continue-past-nashville",
                         "st-louis-airport-2001": "continue-past-st-louis"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 616,
                     "reading_minutes": 3,
@@ -3779,12 +5004,29 @@
         "noNext": true,
         "crossroads": {
             "id": "colby-kansas-plaza-2001",
+            "signpost_num": 15,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p009.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-9-bitter-prairie-wind-at-two-forty-in-colby-kansas",
             "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 2:40 AM CDT \u2014 Colby, Kansas Travel Plaza",
             "title": "Prairie Wind at Two-Forty AM: Step Inside to the State Trooper or Re-Board?",
             "prompt": "Out on the windswept Kansas plains after two missed shifts, Tammy stares east toward Virginia in silent regret before her pride snaps shut. Twenty feet behind Nolan inside the warm twenty-four-hour diner sits a uniformed Kansas Highway Patrol trooper beside a working wall payphone\u2014sixteen hours before corporate's Friday-night three-strike cutoff.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3825,6 +5067,24 @@
                         "st-louis-airport-2001": "continue-past-st-louis",
                         "colby-kansas-plaza-2001": "colby-prairie-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "colby-prairie-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 626,
                     "reading_minutes": 3,
@@ -3854,6 +5114,24 @@
                         "st-louis-airport-2001": "continue-past-st-louis",
                         "colby-kansas-plaza-2001": "continue-past-colby"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 471,
                     "reading_minutes": 2,
@@ -3890,12 +5168,30 @@
         "noNext": true,
         "crossroads": {
             "id": "denver-terminal-2001",
+            "signpost_num": 16,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p010.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-10-mile-high-air-in-denver-and-calling-laramie-at-gate-eight",
             "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 11:30 AM MDT (1:30 PM EDT) \u2014 Denver Terminal",
             "title": "Mile-High Gate Eight: Last Chance Before Strike Three or Board for Laramie?",
             "prompt": "As the Gate Eight relief driver calls scheduled stops for Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City, Nolan's watch reads 1:30 PM EDT\u2014one hour before his Friday shift starts and six and a half hours before corporate's automated 8:00 PM three-strike termination wipes out his Blue Tech career.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -3938,6 +5234,25 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "denver-mile-high-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "denver-mile-high-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 577,
                     "reading_minutes": 3,
@@ -3968,6 +5283,25 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "continue-past-denver"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 586,
                     "reading_minutes": 3,
@@ -4005,12 +5339,31 @@
         "noNext": true,
         "crossroads": {
             "id": "salt-lake-midnight-2001",
+            "signpost_num": 17,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p011.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-11-rough-two-lane-287-through-laramie-and-broken-skin-in-salt-lake",
             "kicker": "Story Crossroads \u2022 Friday, August 24, 2001, 11:50 PM MDT \u2014 Salt Lake City Terminal",
             "title": "Midnight Broken Skin in Salt Lake: Stop Eight Hours Before Pasco or Board Gate Nine?",
             "prompt": "Four hours after corporate's Friday-night three-strike computer terminated his Blue Tech badge back in Virginia, Nolan discovers inside the Salt Lake restroom that his left sitting-bone skin has broken open into a burning stage-two pressure sore. Tammy rolls her eyes and tugs his wrist toward Gate Nine fifteen feet from the night ticket booth.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -4055,6 +5408,26 @@
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 1851,
                     "reading_minutes": 8,
@@ -4086,6 +5459,26 @@
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "continue-past-salt-lake"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 617,
                     "reading_minutes": 3,
@@ -4124,12 +5517,32 @@
         "noNext": true,
         "crossroads": {
             "id": "chesapeake-thursday-phone-check-2001",
+            "signpost_num": 18,
             "trigger_part": "paths/seattle-pathfinder-exodus/e002/c001/p012.md",
             "trigger_url": "/waystation/paths/seattle-pathfinder-exodus/pathfinder-westbound-corridor-across-nine-states-toward-washington/chapter-1a-westbound-on-pathfinder-across-virginia-heartland-and-rockies/part-12-thursday-morning-on-eden-way-north-and-four-quiet-days-too-long",
             "kicker": "Story Crossroads \u2022 Thursday, August 23, 2001, 9:12 AM \u2014 Grandpa Walter's Kitchen, Chesapeake",
             "title": "Four Quiet Days Since Sunday: Does Gwen Call Store #421 Now or Hold Back?",
             "prompt": "Forty hours before Nolan's overnight coach reaches eastern Washington, seventeen-year-old Gwen stands beside Grandpa Walter's kitchen wall phone staring at Nolan's Week A schedule on the refrigerator. Nolan hasn't called since Sunday supper. Does Gwen dial Blue Tech right now to check whether Nolan worked last night, or hang up assuming Tammy is just picking another stubborn May-style silent-treatment fight?",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -4176,6 +5589,27 @@
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 6419,
                     "reading_minutes": 26,
@@ -4208,6 +5642,27 @@
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
                         "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 628,
                     "reading_minutes": 3,
@@ -4927,12 +6382,33 @@
         "noNext": true,
         "crossroads": {
             "id": "pasco-family-restroom-door-2001",
+            "signpost_num": 19,
             "trigger_part": "paths/pasco-unwarned-meal-stop/e002/c001/p001.md",
             "trigger_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
             "kicker": "Story Crossroads \u2022 Saturday, August 25, 2001, 7:44 AM PDT \u2014 Pasco Intermodal Terminal Rear Corridor",
             "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
             "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them\u2014and Gwen and Mallory still three time zones behind\u2014Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
             "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+            },
+            "fallback_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "keep-dating-toward-november",
@@ -4981,6 +6457,28 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
                         "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 4163,
                     "reading_minutes": 17,
@@ -5014,6 +6512,28 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
                         "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                     },
+                    "fallback_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
+                    },
+                    "is_default_path": false,
                     "part_count": 13,
                     "word_count": 19212,
                     "reading_minutes": 77,

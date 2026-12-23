@@ -21,7 +21,7 @@
             "pdf_bytes": 1763186,
             "text_epub_bytes": 20773,
             "text_pdf_bytes": 52479,
-            "package_7z_bytes": 12866
+            "package_7z_bytes": 12930
         },
         "illustration_count": 16,
         "word_stats": {
@@ -54,12 +54,14 @@
         "crossroads": [
             {
                 "id": "border-shelf-edition-2057",
+                "signpost_num": 1,
                 "trigger_part": "e001/c001/p001.md",
                 "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
                 "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
                 "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
                 "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
                 "required_choices": [],
+                "fallback_choices": [],
                 "options": [
                     {
                         "id": "united-states-edition-beanie",
@@ -71,6 +73,10 @@
                         "required_choices": {
                             "border-shelf-edition-2057": "united-states-edition-beanie"
                         },
+                        "fallback_choices": {
+                            "border-shelf-edition-2057": "united-states-edition-beanie"
+                        },
+                        "is_default_path": false,
                         "part_count": 1,
                         "word_count": 539,
                         "reading_minutes": 3,
@@ -86,6 +92,10 @@
                         "required_choices": {
                             "border-shelf-edition-2057": "canadian-edition-toque"
                         },
+                        "fallback_choices": {
+                            "border-shelf-edition-2057": "canadian-edition-toque"
+                        },
+                        "is_default_path": false,
                         "part_count": 2,
                         "word_count": 1351,
                         "reading_minutes": 6,
@@ -136,12 +146,14 @@
         "noNext": true,
         "crossroads": {
             "id": "border-shelf-edition-2057",
+            "signpost_num": 1,
             "trigger_part": "e001/c001/p001.md",
             "trigger_url": "/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
             "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
             "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
             "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
             "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "united-states-edition-beanie",
@@ -153,6 +165,10 @@
                     "required_choices": {
                         "border-shelf-edition-2057": "united-states-edition-beanie"
                     },
+                    "fallback_choices": {
+                        "border-shelf-edition-2057": "united-states-edition-beanie"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 539,
                     "reading_minutes": 3,
@@ -168,6 +184,10 @@
                     "required_choices": {
                         "border-shelf-edition-2057": "canadian-edition-toque"
                     },
+                    "fallback_choices": {
+                        "border-shelf-edition-2057": "canadian-edition-toque"
+                    },
+                    "is_default_path": false,
                     "part_count": 2,
                     "word_count": 1351,
                     "reading_minutes": 6,

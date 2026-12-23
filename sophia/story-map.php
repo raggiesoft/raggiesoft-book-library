@@ -4,55 +4,76 @@
  * READ-ALONG TEACHING GUIDE: sophia/story-map.php
  * =============================================================================
  * WHAT PAGE THIS FILE RENDERS:
- *     This sub-view renders the automatic **Full Story Map** for any interactive
+ *     This sub-view renders the interactive **Full Story Map** for any
  *     **RaggieSoft Story Crossroads** novel at:
  *       `https://books.raggiesoft.com/<series>/story-map`
  *     (also reachable via the friendly `/<series>/sitemap` redirect).
  *
- * WHY THIS VIEW EXISTS:
- *     The standard Table of Contents (`sophia/toc.php`) shows one clean linear
- *     reading trail following the choices a reader has made so far—keeping
- *     unchosen branches tucked out of sight during a first read. Once a Story
- *     Crossroads novel grows to a dozen or more branching Signposts, however,
- *     curious readers want a bird's-eye **Story Map** that reveals the *entire*
- *     branching tree of Signposts, Story Routes, exclusive scenes, and shared
- *     convergence chapters on one page!
+ * WHY THIS VIEW IS ARCHITECTED AROUND AN "ACTIVE RAIL + SUB-BRANCH DRAWERS":
+ *     A branching novel can contain twenty or more nested forks (for example,
+ *     Nolan's 1999 relationship forks and 2001 cross-country bus stops in
+ *     *The Uncharted Waystation*, or Tidewater vs. Two-Coast forks in *Beyond Words*).
+ *     Showing every nested sub-branch wide open on the main page at once created
+ *     a confusing visual bug: if a reader did NOT pick Tammy's story branch at
+ *     Signpost #1, eighteen downstream Tammy forks still sat open down the page
+ *     looking as if they belonged to Nolan's current timeline!
  *
- * HOW IT WORKS AUTOMATICALLY FOR ANY STORY CROSSROADS BOOK:
- *     1. Whenever `paige.php` compiles a novel that has a `crossroads.json` file,
- *        it automatically emits a `"__STORY_MAP__"` route at `/<series>/story-map`
- *        alongside the compiled `segments`, `crossroads`, and `paths` dictionaries
- *        inside `toc.json`. Zero per-book hardcoding is required!
- *     2. `sophia/story-map.php` inspects `toc.json` dynamically:
- *          - Identifies **Shared Convergence Sections** (chapters marked by Paige
- *            with `#rejoin-<segId>` where earlier branches meet back up) so shared
- *            chapters appear **once** in chronological order rather than repeating
- *            underneath every single branch.
- *          - Detects **Corridor Continuations** (where one option steps off the
- *            trail and the other option continues straight down a multi-stop
- *            journey) so twelve sequential stops flow cleanly down a single
- *            vertical rail without squeezing mobile screens horizontally.
- *          - Stamps every route button and scene link with `data-story-path`,
- *            `data-story-crossroads`, `data-story-book`, and ancestor
- *            `data-story-required-choices` so clicking ANY branch anywhere in the
- *            tree immediately activates that exact route and opens the chapter!
+ *     At the same time, returning readers—especially readers switching from one
+ *     computer to a phone or tablet where saved device choices do not automatically
+ *     follow them—need a fast way to:
+ *       1. Configure multiple past choices right on the map (`Select Route` in
+ *          place without getting kicked out of the Story Map after click #1!),
+ *       2. Jump directly into any deep sub-branch or chapter (`Read From Here`
+ *          or typing in the Quick-Jump Filter), and
+ *       3. Follow the `Original Storyline` (`default_path`) on novels that began
+ *          as linear stories before Story Crossroads branches were added.
+ *
+ * HOW THE GRAPH REACHABILITY ENGINE WORKS (ZERO PER-BOOK HARDCODING):
+ *     1. **Fixed Signpost Numbers (`Signpost #1` .. `Signpost #N`)**:
+ *        Every Signpost keeps its fixed catalog number from `toc.json` so
+ *        returning readers can use Signpost numbers as stable landmarks.
+ *     2. **Coherent Active Timeline Rail**:
+ *        Walking from `__root__` using `$effectiveMapChoices` (the reader's saved
+ *        choices, or `default_path` on a fresh device when defined), ONLY
+ *        Signposts and Shared Convergence sections reachable along the active
+ *        trail render open on the main vertical rail.
+ *     3. **Collapsed Full-Width Sub-Branch Drawers With Explicit Skip Notes**:
+ *        Whenever an unselected option owns downstream sub-branches (computed via
+ *        DAG set subtraction `Reachable(otherOpt) \ ReachableOnActiveRail`),
+ *        those skipped Signposts tuck cleanly into a collapsed full-width drawer
+ *        at the bottom of the diverging Signpost card, labeled clearly:
+ *          `Signposts #2–#19 live inside Option 2 ("...")`
+ *        Opening the drawer reveals those sub-branches at full card width, and
+ *        clicking `Select Route` or `Read From Here` inside a drawer automatically
+ *        applies all required parent choices (`?jump=1` / `fallback_choices`)!
  * =============================================================================
  */
 
 // Import shared manifests, active Story Crossroads choices, CDN origin, and URL maps from `eleanor/isabel.php` & `sophia/sidebar.php`.
 global $toc_manifest, $activeCrossroadsChoices, $activeSegmentIdSet, $cdnBaseUrl, $seriesSlug, $fileToUrl;
 
-// Step 1: Extract core series metadata and Story Crossroads graph arrays with safe fallbacks.
-$mapSeriesTitle   = (string)($toc_manifest['series_title'] ?? ucwords(str_replace('-', ' ', (string)$seriesSlug)));
-$mapCrossroadsArr = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : [];
-$mapSegmentsMap   = is_array($toc_manifest['segments'] ?? null) ? $toc_manifest['segments'] : [];
-$mapPathsMap      = is_array($toc_manifest['paths'] ?? null) ? $toc_manifest['paths'] : [];
-$mapRootSegId     = (string)($toc_manifest['root_segment_id'] ?? '__root__');
-$mapIllusTotal    = (int)($toc_manifest['illustration_count'] ?? 0);
-$mapActiveChoices = is_array($activeCrossroadsChoices ?? null) ? $activeCrossroadsChoices : [];
-$mapActiveSegs    = is_array($activeSegmentIdSet ?? null) ? $activeSegmentIdSet : ['__root__' => true];
+// Step 1: Extract core series metadata, Story Crossroads graph arrays, and optional `default_path`.
+$mapSeriesTitle    = (string)($toc_manifest['series_title'] ?? ucwords(str_replace('-', ' ', (string)$seriesSlug)));
+$mapCrossroadsArr  = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : [];
+$mapSegmentsMap    = is_array($toc_manifest['segments'] ?? null) ? $toc_manifest['segments'] : [];
+$mapPathsMap       = is_array($toc_manifest['paths'] ?? null) ? $toc_manifest['paths'] : [];
+$mapRootSegId      = (string)($toc_manifest['root_segment_id'] ?? '__root__');
+$mapIllusTotal     = (int)($toc_manifest['illustration_count'] ?? 0);
+$savedUserChoices  = is_array($activeCrossroadsChoices ?? null) ? $activeCrossroadsChoices : [];
+$mapDefaultPathObj = is_array($toc_manifest['default_path'] ?? null) ? $toc_manifest['default_path'] : null;
+$defaultPathLabel  = trim((string)($mapDefaultPathObj['label'] ?? 'Original Storyline'));
+$defaultPathDesc   = trim((string)($mapDefaultPathObj['description'] ?? ''));
+$defaultChoicesMap = [];
+if (is_array($mapDefaultPathObj['choices'] ?? null)) {
+    foreach ($mapDefaultPathObj['choices'] as $dk => $dv) {
+        if (is_string($dk) && is_string($dv) && $dk !== '' && $dv !== '') {
+            $defaultChoicesMap[$dk] = $dv;
+        }
+    }
+}
+$hasDefaultPath = !empty($defaultChoicesMap);
 
-// If someone visits `/story-map` on a book with zero Crossroads, point them cleanly to `/toc`.
+// If someone visits `/story-map` on a linear book with zero Crossroads, guide them cleanly to `/toc`.
 if (empty($mapCrossroadsArr) || empty($mapSegmentsMap)) {
     ?>
     <div class="book-page" style="max-width: 960px; margin: 0 auto;">
@@ -63,16 +84,39 @@ if (empty($mapCrossroadsArr) || empty($mapSegmentsMap)) {
     return;
 }
 
-// Step 2: Index Crossroads definitions by `id` (`O(1)` hash-table lookup) and assign 1-based Signpost numbers.
-$mapCrossroadsById = [];
+// Step 2: Determine `$effectiveMapChoices` for the Story Map view.
+// On a fresh device with zero saved choices, originally-linear novels (`$hasDefaultPath === true`)
+// display their `Original Storyline` (`$defaultChoicesMap`) along the Active Rail IN MEMORY without
+// pre-writing browser cookies—so first-time readers starting from Chapter 1 still pause to choose at each Signpost!
+$hasSavedChoices = !empty($savedUserChoices);
+$isPreviewingDefaultOnFreshDevice = (!$hasSavedChoices && $hasDefaultPath);
+$effectiveMapChoices = $hasSavedChoices
+    ? $savedUserChoices
+    : ($hasDefaultPath ? $defaultChoicesMap : []);
+
+// Step 3: Index Crossroads definitions by `id` (`O(1)` lookup) and preserve fixed 1-based Signpost numbers.
+$mapCrossroadsById  = [];
 $mapSignpostNumById = [];
-$signpostRunningCounter = 0;
+$runningOrdinal     = 0;
 foreach ($mapCrossroadsArr as $cxItem) {
     $cid = (string)($cxItem['id'] ?? '');
     if ($cid !== '') {
-        $signpostRunningCounter++;
-        $mapCrossroadsById[$cid] = $cxItem;
-        $mapSignpostNumById[$cid] = $signpostRunningCounter;
+        $runningOrdinal++;
+        $fixedNum = (int)($cxItem['signpost_num'] ?? $runningOrdinal);
+        $mapCrossroadsById[$cid]  = $cxItem;
+        $mapSignpostNumById[$cid] = $fixedNum;
+    }
+}
+
+// Check whether `$effectiveMapChoices` currently aligns with `$defaultChoicesMap`.
+$isCurrentlyOnDefaultPath = false;
+if ($hasDefaultPath) {
+    $isCurrentlyOnDefaultPath = true;
+    foreach ($defaultChoicesMap as $dk => $dv) {
+        if (($effectiveMapChoices[$dk] ?? '') !== $dv) {
+            $isCurrentlyOnDefaultPath = false;
+            break;
+        }
     }
 }
 
@@ -104,10 +148,7 @@ $resolvePartHref = static function (array $part) use ($fileToUrl): string {
     return str_replace('/raggiesoft-books/books', '', $rawUrl);
 };
 
-// Step 3: Discover all Shared Convergence Points (`#rejoin-<segId>`) across every segment.
-// Whenever two or more Story Routes merge back into a shared chapter (`rejoin_part`),
-// `paige.php` appends `#rejoin-<segId>` onto `era_url` of the rejoined Eras inside `$seg['eras']`.
-// Detecting those entry `file_path` keys lets us display each Shared Convergence Section ONCE!
+// Step 4: Discover all Shared Convergence Points (`#rejoin-<segId>`) across every segment.
 $convergenceNodes = [];
 foreach ($mapSegmentsMap as $segKey => $segVal) {
     $segEras = is_array($segVal['eras'] ?? null) ? $segVal['eras'] : [];
@@ -136,7 +177,7 @@ foreach ($mapSegmentsMap as $segKey => $segVal) {
     }
 }
 
-// Sort convergence nodes chronologically (`e001/c001/p011.md` -> `e002/c001/p001.md` -> `e002/c005/p001.md`).
+// Sort convergence nodes chronologically.
 uasort($convergenceNodes, static function (array $a, array $b): int {
     return $a['coords'] <=> $b['coords'];
 });
@@ -144,10 +185,8 @@ uasort($convergenceNodes, static function (array $a, array $b): int {
 /**
  * Helper Closure: `$extractExclusiveParts(array $eras, ?string $allowOwnEntryFp = null): array`
  * -----------------------------------------------------------------------------
- * Walks an array of Eras -> Chapters -> Parts and collects flat Part entries
- * UNTIL it hits any Shared Convergence entry `file_path` (other than `$allowOwnEntryFp`
- * when slicing a convergence section itself) or a `#rejoin-` era (when slicing a branch).
- * Returns `['parts' => [...], 'flows_into_rejoin' => ?string]`.
+ * Collects flat Part entries inside an Era/Chapter/Part slice UNTIL hitting
+ * another Shared Convergence entry point, preventing duplicate scene listings.
  */
 $uniquePartFilesSeen = [];
 $extractExclusiveParts = static function (array $eras, ?string $allowOwnEntryFp = null) use ($convergenceNodes, &$uniquePartFilesSeen): array {
@@ -166,7 +205,6 @@ $extractExclusiveParts = static function (array $eras, ?string $allowOwnEntryFp 
                 if ($fp === '') {
                     continue;
                 }
-                // Stop immediately if we hit a Shared Convergence entry point belonging to another node!
                 if ($allowOwnEntryFp === null && $isMarkedRejoinEra && isset($convergenceNodes[$fp])) {
                     $flowsIntoRejoin = $fp;
                     break 3;
@@ -194,10 +232,6 @@ $extractExclusiveParts = static function (array $eras, ?string $allowOwnEntryFp 
     ];
 };
 
-// Pre-slice every segment (`__root__` + every Crossroads option) so we know upfront:
-//   1. Exact exclusive scenes inside each option;
-//   2. Which Shared Convergence node (if any) each option flows into (`incoming_labels`);
-//   3. Total unique scene count across the entire branching book!
 $segmentSlices = [];
 $totalOptionRoutesCount = 0;
 foreach ($mapSegmentsMap as $segId => $segData) {
@@ -215,14 +249,10 @@ foreach ($mapSegmentsMap as $segId => $segData) {
     }
 }
 
-// Pre-slice each Shared Convergence node itself so earlier convergence sections stop cleanly
-// right where the next convergence section begins (preventing any chapter from printing twice!).
 foreach ($convergenceNodes as $entryFp => &$convNode) {
     $convSlice = $extractExclusiveParts($convNode['raw_eras'], $entryFp);
     $convNode['parts'] = $convSlice['parts'];
     $convNode['flows_into_rejoin'] = $convSlice['flows_into_rejoin'];
-    // Note: if `$convSlice['flows_into_rejoin']` stopped BEFORE `$convNode['next_crossroads_id']`'s trigger,
-    // clear `next_crossroads_id` on this earlier slice so the later convergence slice renders that Crossroads in exact order!
     if ($convSlice['flows_into_rejoin'] !== null && !empty($convNode['next_crossroads_id'])) {
         $trigPartWanted = (string)($mapCrossroadsById[$convNode['next_crossroads_id']]['trigger_part'] ?? '');
         $partFpList = array_column($convSlice['parts'], 'file_path');
@@ -236,11 +266,277 @@ unset($convNode);
 $totalUniqueScenesCount = count($uniquePartFilesSeen);
 $totalSignpostsCount    = count($mapCrossroadsById);
 
+// =============================================================================
+// STEP 5: DAG REACHABILITY & ACTIVE-RAIL / SUB-BRANCH DRAWER PARTITIONER
+// =============================================================================
+// Memoized closure `$getReachableSignposts(string $segId): array` returns
+// `[cxId => fixedSignpostNum]` for every Crossroads reachable starting at `$segId`
+// under ANY combination of downstream choices.
+$reachMemo = [];
+$reachVisiting = [];
+$getReachableSignposts = null;
+$getReachableSignposts = static function (string $segId) use (
+    &$getReachableSignposts,
+    &$reachMemo,
+    &$reachVisiting,
+    $mapSegmentsMap,
+    $mapPathsMap,
+    $mapCrossroadsById,
+    $mapSignpostNumById
+): array {
+    if (isset($reachMemo[$segId])) {
+        return $reachMemo[$segId];
+    }
+    if (!empty($reachVisiting[$segId])) {
+        return [];
+    }
+    $reachVisiting[$segId] = true;
+    $found = [];
+    $segObj = $mapSegmentsMap[$segId] ?? ($mapPathsMap[$segId] ?? null);
+    if (is_array($segObj)) {
+        $nextCx = trim((string)($segObj['next_crossroads_id'] ?? ''));
+        if ($nextCx !== '' && isset($mapCrossroadsById[$nextCx])) {
+            $found[$nextCx] = (int)($mapSignpostNumById[$nextCx] ?? 999);
+            foreach (($mapCrossroadsById[$nextCx]['options'] ?? []) as $opt) {
+                $oid = (string)($opt['id'] ?? '');
+                if ($oid !== '') {
+                    foreach ($getReachableSignposts($oid) as $childCx => $childNum) {
+                        $found[$childCx] = $childNum;
+                    }
+                }
+            }
+        }
+    }
+    unset($reachVisiting[$segId]);
+    asort($found);
+    $reachMemo[$segId] = $found;
+    return $found;
+};
+
+/**
+ * Helper Closure: `$formatSignpostRangeLabel(array $nums, bool $withVerb = true): string`
+ * -----------------------------------------------------------------------------
+ * Formats `[2, 3, ..., 19]` into `"Signposts #2–#19 live"` (or `[5]` into
+ * `"Signpost #5 lives"`) so readers immediately see where skipped Signpost
+ * numbers are located!
+ */
+$formatSignpostRangeLabel = static function (array $nums, bool $withVerb = true): string {
+    $clean = array_values(array_unique(array_map('intval', $nums)));
+    sort($clean);
+    if (empty($clean)) {
+        return '';
+    }
+    if (count($clean) === 1) {
+        return 'Signpost #' . $clean[0] . ($withVerb ? ' lives' : '');
+    }
+    $minN = $clean[0];
+    $maxN = $clean[count($clean) - 1];
+    $isContiguous = ($clean === range($minN, $maxN));
+    if ($isContiguous) {
+        return 'Signposts #' . $minN . '–#' . $maxN . ($withVerb ? ' live' : '');
+    }
+    return 'Signposts #' . implode(', #', $clean) . ($withVerb ? ' live' : '');
+};
+
+// Walk the Active Timeline Rail from `$mapRootSegId` using `$effectiveMapChoices`:
+//   - Records `$activeRailCrossroads[$cxId] = true` for every Signpost on the Active Rail.
+//   - Records `$activeRailConvergences[$entryFp] = true` ONLY for Shared Convergence sections
+//     reachable along the Active Rail (hiding partial sub-branch convergences like Rhode Island
+//     in `nichole` when Shenandoah Farm is selected, or Admiral Center in `waystation` when
+//     Full Seattle Exodus is selected!).
+//   - Records `$tuckedDrawersByCx[$cxId]` grouping skipped sub-branch Signposts under the exact
+//     unselected Option (`Option 1`, `Option 2`, ...) where they live!
+$activeRailCrossroads   = [];
+$activeRailConvergences = [];
+$tuckedDrawersByCx      = [];
+$walkVisitedCx          = [];
+
+$followConvergenceChain = null;
+$visitActiveCrossroads  = null;
+
+$followConvergenceChain = static function (?string $startRjFp) use (
+    &$followConvergenceChain,
+    &$visitActiveCrossroads,
+    &$activeRailConvergences,
+    $convergenceNodes
+): void {
+    $curFp = $startRjFp;
+    $seenFp = [];
+    while ($curFp !== null && $curFp !== '' && isset($convergenceNodes[$curFp]) && empty($seenFp[$curFp])) {
+        $seenFp[$curFp] = true;
+        $activeRailConvergences[$curFp] = true;
+        $cNode = $convergenceNodes[$curFp];
+        if (!empty($cNode['next_crossroads_id'])) {
+            $visitActiveCrossroads((string)$cNode['next_crossroads_id']);
+        }
+        $curFp = $cNode['flows_into_rejoin'] ?? null;
+    }
+};
+
+$visitActiveCrossroads = static function (string $cxId) use (
+    &$visitActiveCrossroads,
+    &$followConvergenceChain,
+    &$activeRailCrossroads,
+    &$tuckedDrawersByCx,
+    &$walkVisitedCx,
+    $mapCrossroadsById,
+    $mapSignpostNumById,
+    $mapSegmentsMap,
+    $mapPathsMap,
+    $segmentSlices,
+    $effectiveMapChoices,
+    $getReachableSignposts
+): void {
+    if ($cxId === '' || !isset($mapCrossroadsById[$cxId]) || !empty($walkVisitedCx[$cxId])) {
+        return;
+    }
+    $walkVisitedCx[$cxId] = true;
+    $activeRailCrossroads[$cxId] = true;
+
+    $cxDef = $mapCrossroadsById[$cxId];
+    $opts  = is_array($cxDef['options'] ?? null) ? $cxDef['options'] : [];
+    $chosenId = (string)($effectiveMapChoices[$cxId] ?? '');
+    $matchedChosenOpt = null;
+    foreach ($opts as $oChk) {
+        if ((string)($oChk['id'] ?? '') === $chosenId && $chosenId !== '') {
+            $matchedChosenOpt = $oChk;
+            break;
+        }
+    }
+
+    if ($matchedChosenOpt !== null) {
+        // Case A: Reader (or Default Path) has chosen `$chosenId` at this Signpost.
+        // Future Signposts reachable from `$chosenId` belong downstream; any Signpost reachable ONLY
+        // from an unchosen sibling option gets tucked into `$tuckedDrawersByCx[$cxId]`!
+        $futureFromChosen = $getReachableSignposts($chosenId);
+        $claimedInThisDrawer = [];
+
+        foreach ($opts as $optIdx => $optItem) {
+            $oid = (string)($optItem['id'] ?? '');
+            if ($oid === '' || $oid === $chosenId) {
+                continue;
+            }
+            $reachOther = $getReachableSignposts($oid);
+            $exclusiveMap = [];
+            foreach ($reachOther as $rCxId => $rNum) {
+                if (!isset($futureFromChosen[$rCxId]) && !isset($claimedInThisDrawer[$rCxId])) {
+                    $exclusiveMap[$rCxId] = $rNum;
+                    $claimedInThisDrawer[$rCxId] = true;
+                }
+            }
+            if (!empty($exclusiveMap)) {
+                asort($exclusiveMap);
+                $tuckedDrawersByCx[$cxId][] = [
+                    'option_num'    => $optIdx + 1,
+                    'option_id'     => $oid,
+                    'option_label'  => (string)($optItem['label'] ?? $oid),
+                    'signposts_map' => $exclusiveMap,
+                ];
+            }
+        }
+
+        // Advance down `$chosenId`!
+        $chosenSlice = $segmentSlices[$chosenId] ?? ['parts' => [], 'flows_into_rejoin' => null];
+        if ($chosenSlice['flows_into_rejoin'] !== null) {
+            $followConvergenceChain((string)$chosenSlice['flows_into_rejoin']);
+        } else {
+            $nextCx = trim((string)($mapSegmentsMap[$chosenId]['next_crossroads_id'] ?? ($mapPathsMap[$chosenId]['next_crossroads_id'] ?? '')));
+            if ($nextCx !== '') {
+                $visitActiveCrossroads($nextCx);
+            }
+        }
+    } else {
+        // Case B: No option chosen yet at `$cxId` (fresh device on a purpose-built Crossroads novel).
+        // Universal downstream Signposts = intersection across ALL options of `$cxId`.
+        // Option-specific sub-branches = `Reachable(opt) \ UniversalIntersection`.
+        $universalMap = null;
+        foreach ($opts as $optItem) {
+            $oid = (string)($optItem['id'] ?? '');
+            if ($oid === '') {
+                continue;
+            }
+            $rMap = $getReachableSignposts($oid);
+            if ($universalMap === null) {
+                $universalMap = $rMap;
+            } else {
+                $universalMap = array_intersect_key($universalMap, $rMap);
+            }
+        }
+        if ($universalMap === null) {
+            $universalMap = [];
+        }
+
+        $claimedInThisDrawer = [];
+        foreach ($opts as $optIdx => $optItem) {
+            $oid = (string)($optItem['id'] ?? '');
+            if ($oid === '') {
+                continue;
+            }
+            $rMap = $getReachableSignposts($oid);
+            $exclusiveMap = [];
+            foreach ($rMap as $rCxId => $rNum) {
+                if (!isset($universalMap[$rCxId]) && !isset($claimedInThisDrawer[$rCxId])) {
+                    $exclusiveMap[$rCxId] = $rNum;
+                    $claimedInThisDrawer[$rCxId] = true;
+                }
+            }
+            if (!empty($exclusiveMap)) {
+                asort($exclusiveMap);
+                $tuckedDrawersByCx[$cxId][] = [
+                    'option_num'    => $optIdx + 1,
+                    'option_id'     => $oid,
+                    'option_label'  => (string)($optItem['label'] ?? $oid),
+                    'signposts_map' => $exclusiveMap,
+                ];
+            }
+        }
+
+        // Follow any direct convergence targets from immediate leaf options (such as Option 1 in `waystation`
+        // or all 3 options in `cedar-run`), plus ensure universal post-convergence Signposts stay on the Active Rail.
+        foreach ($opts as $optItem) {
+            $oid = (string)($optItem['id'] ?? '');
+            $oSlice = $segmentSlices[$oid] ?? ['parts' => [], 'flows_into_rejoin' => null];
+            if ($oSlice['flows_into_rejoin'] !== null) {
+                $followConvergenceChain((string)$oSlice['flows_into_rejoin']);
+            }
+        }
+        asort($universalMap);
+        foreach ($universalMap as $uCxId => $uNum) {
+            $visitActiveCrossroads((string)$uCxId);
+        }
+    }
+};
+
+$rootSlice = $segmentSlices[$mapRootSegId] ?? ['parts' => [], 'flows_into_rejoin' => null];
+$rootFirstCxId = trim((string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?? ($mapCrossroadsArr[0]['id'] ?? '')));
+if ($rootSlice['flows_into_rejoin'] !== null) {
+    $followConvergenceChain((string)$rootSlice['flows_into_rejoin']);
+} elseif ($rootFirstCxId !== '') {
+    $visitActiveCrossroads($rootFirstCxId);
+}
+
+// Count total tucked sub-branch drawers on the current view so we only show the
+// "Show Hidden Sub-Branches" toggle button when at least one drawer exists!
+$totalTuckedDrawerCount = 0;
+foreach ($tuckedDrawersByCx as $dList) {
+    $totalTuckedDrawerCount += count($dList);
+}
+
+// Build compact `cx1:opt1,cx2:opt2` shareable route token for "Copy My Route Link".
+$sharePairs = [];
+foreach ($effectiveMapChoices as $sk => $sv) {
+    if (isset($mapCrossroadsById[(string)$sk]) && isset($mapPathsMap[(string)$sv])) {
+        $sharePairs[] = $sk . ':' . $sv;
+    }
+}
+$shareChoicesQuery = !empty($sharePairs) ? ('?choices=' . rawurlencode(implode(',', $sharePairs))) : '';
+$shareRoutePath    = '/' . $seriesSlug . '/story-map' . $shareChoicesQuery;
+
 /**
  * Helper Closure: `$renderMapPartsList(array $parts, array $linkChoiceAttrs = []): void`
  * -----------------------------------------------------------------------------
  * Renders a compact, accessible list of scene links with word count, reading
- * minutes, date/location subtitle, and an `Illustrated` badge when artwork exists.
+ * minutes, and an `Illustrated` badge when artwork exists.
  */
 $renderMapPartsList = static function (array $parts, array $linkChoiceAttrs = []) use ($resolvePartHref): void {
     if (empty($parts)) {
@@ -259,6 +555,7 @@ $renderMapPartsList = static function (array $parts, array $linkChoiceAttrs = []
     if (!empty($linkChoiceAttrs['req_json'])) {
         $dataAttrHtml .= ' data-story-required-choices="' . htmlspecialchars((string)$linkChoiceAttrs['req_json'], ENT_QUOTES, 'UTF-8') . '"';
     }
+    $isJumpSub = !empty($linkChoiceAttrs['is_subbranch_jump']);
     ?>
     <ul role="list" class="rs-story-map-parts">
         <?php foreach ($parts as $pItem):
@@ -268,13 +565,14 @@ $renderMapPartsList = static function (array $parts, array $linkChoiceAttrs = []
             $pHasImg = !empty($pItem['image']) || !empty($pItem['images']);
             $pWords  = (int)($pItem['word_count'] ?? 0);
             $pMins   = (int)($pItem['reading_minutes'] ?? ($pWords > 0 ? max(1, (int)ceil($pWords / 250)) : 0));
-            // Append `?cx=...&path=...` query string when linking into a branch so zero-JS / new-tab clicks also set the route!
             $finalHref = $pHref;
             if (!empty($linkChoiceAttrs['path_id']) && !empty($linkChoiceAttrs['cx_id']) && strpos($finalHref, '?') === false) {
-                $finalHref .= '?cx=' . rawurlencode((string)$linkChoiceAttrs['cx_id']) . '&path=' . rawurlencode((string)$linkChoiceAttrs['path_id']);
+                $finalHref .= '?cx=' . rawurlencode((string)$linkChoiceAttrs['cx_id'])
+                    . '&path=' . rawurlencode((string)$linkChoiceAttrs['path_id'])
+                    . ($isJumpSub ? '&jump=1' : '');
             }
         ?>
-            <li class="rs-story-map-part-item">
+            <li class="rs-story-map-part-item" data-map-filter-item>
                 <a href="<?php echo htmlspecialchars($finalHref); ?>"<?php echo $dataAttrHtml; ?> class="rs-story-map-part-link">
                     <span class="rs-story-map-part-main">
                         <i class="ph ph-file-text" aria-hidden="true"></i>
@@ -304,98 +602,117 @@ $renderMapPartsList = static function (array $parts, array $linkChoiceAttrs = []
 /**
  * Helper Closure: `$renderRejoinBadge(?string $rejoinFp): void`
  * -----------------------------------------------------------------------------
- * Renders a clickable anchor badge showing exactly which Shared Storyline
- * convergence section a branch flows back into.
+ * Renders a clickable anchor badge when the target convergence section is on
+ * the current Active Rail (or a plain badge when inside an inactive drawer).
  */
-$renderRejoinBadge = static function (?string $rejoinFp) use ($convergenceNodes): void {
+$renderRejoinBadge = static function (?string $rejoinFp) use ($convergenceNodes, $activeRailConvergences): void {
     if ($rejoinFp === null || !isset($convergenceNodes[$rejoinFp])) {
         return;
     }
     $targetNode = $convergenceNodes[$rejoinFp];
-    $anchorHref = '#' . $targetNode['anchor_id'];
     $labelTitle = $targetNode['first_part_title'];
     if ($targetNode['first_era_title'] !== '') {
         $labelTitle = $targetNode['first_era_title'] . ' — ' . $labelTitle;
     }
-    ?>
-    <div class="rs-story-map-rejoin-pill-wrap">
-        <a href="<?php echo htmlspecialchars($anchorHref); ?>" data-no-spa="true" class="rs-story-map-rejoin-pill">
-            <i class="ph ph-arrows-merge" aria-hidden="true"></i>
-            <span>Rejoins Shared Storyline: <strong><?php echo htmlspecialchars($labelTitle); ?></strong> &darr;</span>
-        </a>
-    </div>
-    <?php
+    if (!empty($activeRailConvergences[$rejoinFp])):
+        $anchorHref = '#' . $targetNode['anchor_id'];
+        ?>
+        <div class="rs-story-map-rejoin-pill-wrap">
+            <a href="<?php echo htmlspecialchars($anchorHref); ?>" data-no-spa="true" class="rs-story-map-rejoin-pill">
+                <i class="ph ph-arrows-merge" aria-hidden="true"></i>
+                <span>Rejoins Shared Storyline: <strong><?php echo htmlspecialchars($labelTitle); ?></strong> &darr;</span>
+            </a>
+        </div>
+        <?php
+    else:
+        ?>
+        <div class="rs-story-map-rejoin-pill-wrap">
+            <span class="rs-story-map-rejoin-pill">
+                <i class="ph ph-arrows-merge" aria-hidden="true"></i>
+                <span>Merges Into: <strong><?php echo htmlspecialchars($labelTitle); ?></strong></span>
+            </span>
+        </div>
+        <?php
+    endif;
 };
 
 /**
- * Recursive Crossroads Subtree Renderer (`$renderCrossroadsSubtree`)
+ * Helper Closure: `$renderSingleSignpostCard(string $cxId, bool $isInsideSubDrawer = false, string $parentOptionContext = '')`
  * -----------------------------------------------------------------------------
- * Renders a Story Crossroads Signpost and all of its options:
- *   - **Corridor Mode**: When 1+ options rejoin/end AND exactly 1 option continues
- *     directly to another Crossroads without hitting a convergence section first,
- *     the side-branch escape(s) render inside the Signpost card while the
- *     continuing corridor option flows straight down the vertical rail at the
- *     SAME indentation level (preventing horizontal staircase squeezing on phones!).
- *   - **Parallel Split Mode**: When options are coequal parallel branches (such as
- *     2-way rescue choices or 3-way roads), renders a responsive multi-card grid.
+ * Renders one Signpost card (`Signpost #N`) with:
+ *   - Fixed Signpost `#N` badge + optional `Sub-Branch of ...` pill when inside a collapsed drawer
+ *   - Two clear buttons per Option:
+ *       1. `Select Route` (updates the Story Map in place without leaving `/story-map`!)
+ *       2. `Read From Here` (activates the route and opens that chapter immediately!)
+ *   - `Original Storyline` badge on options belonging to `default_path`
+ *   - Strict `"Your Current Choice"` highlight ONLY when `$isInsideSubDrawer === false`!
+ *   - Collapsed full-width Sub-Branch Drawers at the bottom of the card noting exactly which
+ *     skipped Signpost numbers live inside which unselected Option!
  */
-$visitedCrossroadsIds = [];
-$renderCrossroadsSubtree = null;
-$renderCrossroadsSubtree = static function (string $cxId, int $depth = 0) use (
-    &$renderCrossroadsSubtree,
-    &$visitedCrossroadsIds,
+$renderedActiveCxSet = [];
+$renderSingleSignpostCard = null;
+$renderSingleSignpostCard = static function (
+    string $cxId,
+    bool $isInsideSubDrawer = false,
+    string $parentOptionContext = ''
+) use (
+    &$renderSingleSignpostCard,
     $mapCrossroadsById,
     $mapSignpostNumById,
     $mapPathsMap,
     $mapSegmentsMap,
     $segmentSlices,
-    $mapActiveChoices,
-    $mapActiveSegs,
+    $effectiveMapChoices,
+    $isPreviewingDefaultOnFreshDevice,
+    $defaultChoicesMap,
+    $defaultPathLabel,
+    $tuckedDrawersByCx,
     $cdnBaseUrl,
     $seriesSlug,
     $totalSignpostsCount,
+    $formatSignpostRangeLabel,
     $renderMapPartsList,
     $renderRejoinBadge
 ): void {
-    if ($cxId === '' || !isset($mapCrossroadsById[$cxId]) || isset($visitedCrossroadsIds[$cxId])) {
+    if ($cxId === '' || !isset($mapCrossroadsById[$cxId])) {
         return;
     }
-    $visitedCrossroadsIds[$cxId] = true;
-
     $cxObj       = $mapCrossroadsById[$cxId];
-    $signpostNum = $mapSignpostNumById[$cxId] ?? 1;
+    $signpostNum = (int)($mapSignpostNumById[$cxId] ?? 1);
     $cxOptions   = is_array($cxObj['options'] ?? null) ? $cxObj['options'] : [];
-    $cxDirs      = (count($cxOptions) >= 3) ? 3 : 2;
-    $cxLogoUrl   = rtrim((string)$cdnBaseUrl, '/') . "/raggiesoft-books/images/logos/story-crossroads-logo-{$cxDirs}way-512.png";
-    $chosenOptId = (string)($mapActiveChoices[$cxId] ?? '');
+    $cxDirs      = (count($cxOptions) >= 4) ? 4 : ((count($cxOptions) === 3) ? 3 : 2);
+    // Use 3-way visual emblem for 3+ options when 4-way PNG is SVG-only, or matching 2/3-way PNG.
+    $emblemDirs  = ($cxDirs >= 3) ? 3 : 2;
+    $cxLogoUrl   = rtrim((string)$cdnBaseUrl, '/') . "/raggiesoft-books/images/logos/story-crossroads-logo-{$emblemDirs}way-512.png";
+    $chosenOptId = !$isInsideSubDrawer ? (string)($effectiveMapChoices[$cxId] ?? '') : '';
 
-    // Partition options into terminating/rejoining branches vs downstream-Crossroads continuations.
-    $continuingOpts = [];
-    $terminalOrRejoinOpts = [];
-    foreach ($cxOptions as $optItem) {
-        $oid = (string)($optItem['id'] ?? '');
-        if ($oid === '') {
-            continue;
-        }
-        $sliceInfo = $segmentSlices[$oid] ?? ['parts' => [], 'flows_into_rejoin' => null];
-        $nextCx = (string)($mapPathsMap[$oid]['next_crossroads_id'] ?? ($mapSegmentsMap[$oid]['next_crossroads_id'] ?? ''));
-        if ($nextCx !== '' && $sliceInfo['flows_into_rejoin'] === null && isset($mapCrossroadsById[$nextCx])) {
-            $continuingOpts[] = $optItem;
-        } else {
-            $terminalOrRejoinOpts[] = $optItem;
+    // Map `option_id => tucked drawer metadata` so unselected option cards can show a helpful badge
+    // ("Signposts #2–#19 live on this route") right inside the option card as well!
+    $tuckedByOptId = [];
+    if (!$isInsideSubDrawer && !empty($tuckedDrawersByCx[$cxId])) {
+        foreach ($tuckedDrawersByCx[$cxId] as $tdInfo) {
+            $tuckedByOptId[$tdInfo['option_id']] = $tdInfo;
         }
     }
 
-    $isCorridorSplit = (count($continuingOpts) === 1 && count($terminalOrRejoinOpts) >= 1);
-    $corridorNextOpt = $isCorridorSplit ? $continuingOpts[0] : null;
+    $gridColsClass = count($cxOptions) >= 3 ? 'is-three-col' : 'is-two-col';
     ?>
-    <section id="rs-map-signpost-<?php echo htmlspecialchars($cxId); ?>" class="rs-map-signpost-card">
+    <section id="rs-map-signpost-<?php echo htmlspecialchars($cxId); ?>"
+             class="rs-map-signpost-card<?php echo $isInsideSubDrawer ? ' is-subbranch-card' : ''; ?>"
+             data-map-signpost-card
+             data-signpost-num="<?php echo $signpostNum; ?>">
         <div class="rs-map-signpost-header">
             <div class="rs-map-signpost-top">
                 <img src="<?php echo htmlspecialchars($cxLogoUrl); ?>" alt="" aria-hidden="true" width="44" height="44" loading="lazy" class="rs-map-signpost-emblem">
                 <div style="min-width: 0; flex: 1;">
                     <div class="rs-map-signpost-kicker-row">
-                        <span class="rs-map-signpost-num">Signpost #<?php echo (int)$signpostNum; ?></span>
+                        <span class="rs-map-signpost-num">Signpost #<?php echo $signpostNum; ?></span>
+                        <?php if ($isInsideSubDrawer && $parentOptionContext !== ''): ?>
+                            <span class="rs-map-subbranch-origin-pill">
+                                <i class="ph ph-git-branch" aria-hidden="true"></i>
+                                <span>Sub-Branch of <?php echo htmlspecialchars($parentOptionContext); ?></span>
+                            </span>
+                        <?php endif; ?>
                         <span class="rs-map-signpost-kicker"><?php echo htmlspecialchars((string)($cxObj['kicker'] ?? 'Story Crossroads')); ?></span>
                     </div>
                     <h2 class="rs-map-signpost-title"><?php echo htmlspecialchars((string)($cxObj['title'] ?? 'Choose How the Story Continues')); ?></h2>
@@ -414,41 +731,62 @@ $renderCrossroadsSubtree = static function (string $cxId, int $depth = 0) use (
             <?php endif; ?>
         </div>
 
-        <div class="rs-map-options-grid <?php echo count($cxOptions) >= 3 ? 'is-three-col' : 'is-two-col'; ?>">
+        <div class="rs-map-options-grid <?php echo $gridColsClass; ?>">
             <?php foreach ($cxOptions as $optIdx => $cxOpt):
-                $optId    = (string)($cxOpt['id'] ?? '');
-                $optLabel = (string)($cxOpt['label'] ?? '');
-                $optSub   = (string)($cxOpt['subtitle'] ?? '');
-                $isChosen = ($chosenOptId !== '' && $chosenOptId === $optId) || ($chosenOptId === '' && $optIdx === 0 && !empty($mapActiveSegs[$optId]));
-                $optSlice = $segmentSlices[$optId] ?? ['parts' => [], 'flows_into_rejoin' => null];
-                $optParts = $optSlice['parts'];
-                $optRjFp  = $optSlice['flows_into_rejoin'];
-                $optNextCx = (string)($mapPathsMap[$optId]['next_crossroads_id'] ?? ($mapSegmentsMap[$optId]['next_crossroads_id'] ?? ''));
+                $optId         = (string)($cxOpt['id'] ?? '');
+                $optLabel      = (string)($cxOpt['label'] ?? '');
+                $optSub        = (string)($cxOpt['subtitle'] ?? '');
+                $isChosen      = (!$isInsideSubDrawer && $chosenOptId !== '' && $chosenOptId === $optId);
+                $isDefaultOpt  = !empty($cxOpt['is_default_path']) || (($defaultChoicesMap[$cxId] ?? '') === $optId);
+                $optSlice      = $segmentSlices[$optId] ?? ['parts' => [], 'flows_into_rejoin' => null];
+                $optParts      = $optSlice['parts'];
+                $optRjFp       = $optSlice['flows_into_rejoin'];
 
-                // Build complete ancestor + current choice map so 1-click navigation from the Story Map works at ANY depth!
+                // When clicking inside an inactive Sub-Branch Drawer, use `fallback_choices` (`?jump=1`) so
+                // every required upstream choice activates cleanly; on the Active Rail, use `required_choices`
+                // so earlier diamond choices remain untouched!
+                $ancSourceField = $isInsideSubDrawer ? 'fallback_choices' : 'required_choices';
+                $rawAncMap = $mapPathsMap[$optId][$ancSourceField]
+                    ?? ($mapSegmentsMap[$optId][$ancSourceField]
+                    ?? ($mapPathsMap[$optId]['required_choices']
+                    ?? ($mapSegmentsMap[$optId]['required_choices'] ?? [])));
                 $fullChoicesMap = [];
-                $rawReqChoices = $mapPathsMap[$optId]['required_choices'] ?? ($mapSegmentsMap[$optId]['required_choices'] ?? []);
-                if (is_array($rawReqChoices)) {
-                    foreach ($rawReqChoices as $rk => $rv) {
+                if (is_array($rawAncMap) || is_object($rawAncMap)) {
+                    foreach ((array)$rawAncMap as $rk => $rv) {
                         $fullChoicesMap[(string)$rk] = (string)$rv;
                     }
                 }
                 $fullChoicesMap[$cxId] = $optId;
                 $reqJsonStr = (string)json_encode($fullChoicesMap, JSON_UNESCAPED_SLASHES);
 
+                $jumpSuffix = $isInsideSubDrawer ? '&jump=1' : '';
+                // Action 1: In-Place Story Map selection (`Select Route` -> stays on `/<series>/story-map`)!
+                $selectOnMapHref = '/' . $seriesSlug . '/story-map?cx=' . rawurlencode($cxId) . '&path=' . rawurlencode($optId) . $jumpSuffix;
+                // Action 2: Jump directly into chapter prose (`Read From Here`)!
                 $entryHref = (string)($cxOpt['entry_url'] ?? ('/' . $seriesSlug . '/toc'));
-                $activateHref = $entryHref . (strpos($entryHref, '?') === false ? '?' : '&') . 'cx=' . rawurlencode($cxId) . '&path=' . rawurlencode($optId);
-                $isThisCorridorContinuation = ($isCorridorSplit && $corridorNextOpt !== null && ($corridorNextOpt['id'] ?? '') === $optId);
-                $openDetailsByDefault = $isChosen || $totalSignpostsCount <= 5;
+                $readFromHereHref = $entryHref . (strpos($entryHref, '?') === false ? '?' : '&') . 'cx=' . rawurlencode($cxId) . '&path=' . rawurlencode($optId) . $jumpSuffix;
+
+                $tuckedHere = $tuckedByOptId[$optId] ?? null;
+                $tuckedNumsHere = $tuckedHere ? array_values($tuckedHere['signposts_map']) : [];
+                $openDetailsByDefault = $isChosen || (!$isInsideSubDrawer && $totalSignpostsCount <= 4);
+                $chosenBadgeLabel = ($isChosen && $isPreviewingDefaultOnFreshDevice)
+                    ? ($defaultPathLabel . ' (Active Default)')
+                    : 'Your Current Choice';
             ?>
-                <article class="rs-map-option-card<?php echo $isChosen ? ' is-chosen' : ''; ?>">
+                <article class="rs-map-option-card<?php echo $isChosen ? ' is-chosen' : ''; ?>" data-map-option-card>
                     <div class="rs-map-option-top">
                         <div class="rs-map-option-badges">
                             <span class="rs-map-opt-num">Option <?php echo (int)($optIdx + 1); ?></span>
                             <?php if ($isChosen): ?>
                                 <span class="rs-map-chosen-pill">
                                     <i class="ph-fill ph-check-circle" aria-hidden="true"></i>
-                                    <span>Your Current Choice</span>
+                                    <span><?php echo htmlspecialchars($chosenBadgeLabel); ?></span>
+                                </span>
+                            <?php endif; ?>
+                            <?php if ($isDefaultOpt && !($isChosen && $isPreviewingDefaultOnFreshDevice)): ?>
+                                <span class="rs-map-default-pill" title="Part of the story route as originally written before Story Crossroads branches were added">
+                                    <i class="ph ph-bookmark-simple" aria-hidden="true"></i>
+                                    <span><?php echo htmlspecialchars($defaultPathLabel); ?></span>
                                 </span>
                             <?php endif; ?>
                         </div>
@@ -458,111 +796,163 @@ $renderCrossroadsSubtree = static function (string $cxId, int $depth = 0) use (
                         <?php endif; ?>
                     </div>
 
+                    <?php if (!empty($tuckedNumsHere)): ?>
+                        <div class="rs-map-subbranch-hint">
+                            <i class="ph ph-git-fork" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars($formatSignpostRangeLabel($tuckedNumsHere, true)); ?> on this route (tucked in drawer below)</span>
+                        </div>
+                    <?php endif; ?>
+
                     <div class="rs-map-option-actions">
-                        <a href="<?php echo htmlspecialchars($activateHref); ?>"
+                        <?php if (!$isChosen || $isPreviewingDefaultOnFreshDevice): ?>
+                            <a href="<?php echo htmlspecialchars($selectOnMapHref); ?>"
+                               data-story-path="<?php echo htmlspecialchars($optId); ?>"
+                               data-story-crossroads="<?php echo htmlspecialchars($cxId); ?>"
+                               data-story-book="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+                               data-story-required-choices="<?php echo htmlspecialchars($reqJsonStr, ENT_QUOTES, 'UTF-8'); ?>"
+                               class="rs-btn rs-btn-primary rs-map-read-btn">
+                                <i class="ph ph-check-circle" aria-hidden="true"></i>
+                                <span><?php echo ($isChosen && $isPreviewingDefaultOnFreshDevice) ? 'Lock In This Route' : 'Select Route on Map'; ?></span>
+                            </a>
+                        <?php else: ?>
+                            <span class="rs-map-selected-state-btn" aria-current="true">
+                                <i class="ph-fill ph-check-circle" aria-hidden="true"></i>
+                                <span>Route Selected</span>
+                            </span>
+                        <?php endif; ?>
+
+                        <a href="<?php echo htmlspecialchars($readFromHereHref); ?>"
                            data-story-path="<?php echo htmlspecialchars($optId); ?>"
                            data-story-crossroads="<?php echo htmlspecialchars($cxId); ?>"
                            data-story-book="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
                            data-story-required-choices="<?php echo htmlspecialchars($reqJsonStr, ENT_QUOTES, 'UTF-8'); ?>"
-                           class="rs-btn <?php echo $isChosen ? 'rs-btn-primary' : ''; ?> rs-map-read-btn">
-                            <i class="ph <?php echo $isChosen ? 'ph-book-open' : 'ph-signpost'; ?>" aria-hidden="true"></i>
-                            <span><?php echo $isChosen ? 'Continue This Route' : 'Switch & Read Route'; ?></span>
+                           class="rs-btn <?php echo ($isChosen && !$isPreviewingDefaultOnFreshDevice) ? 'rs-btn-primary' : ''; ?> rs-map-read-btn">
+                            <i class="ph ph-book-open" aria-hidden="true"></i>
+                            <span>Read From Here &rarr;</span>
                         </a>
                     </div>
 
-                    <?php if ($isThisCorridorContinuation): ?>
-                        <div class="rs-map-corridor-note">
-                            <i class="ph ph-arrow-Elbow-Right-Down ph-arrow-down" aria-hidden="true"></i>
-                            <span>Continues directly down the Story Map below<?php echo !empty($optParts) ? ' (' . count($optParts) . ' ' . (count($optParts) === 1 ? 'scene' : 'scenes') . ' to Signpost #' . (int)($mapSignpostNumById[$optNextCx] ?? ($signpostNum + 1)) . ')' : ''; ?> &darr;</span>
-                        </div>
-                    <?php else: ?>
-                        <?php if (!empty($optParts)): ?>
-                            <details class="rs-map-branch-details"<?php echo $openDetailsByDefault ? ' open' : ''; ?>>
-                                <summary class="rs-map-branch-summary">
-                                    <span>
-                                        <i class="ph ph-list-bullets" aria-hidden="true"></i>
-                                        <span><?php echo count($optParts); ?> Exclusive <?php echo count($optParts) === 1 ? 'Scene' : 'Scenes'; ?> on This Route</span>
-                                    </span>
-                                    <i class="ph ph-caret-down toc-caret" aria-hidden="true"></i>
-                                </summary>
-                                <div class="rs-map-branch-body">
-                                    <?php
-                                    $renderMapPartsList($optParts, [
-                                        'path_id'   => $optId,
-                                        'cx_id'     => $cxId,
-                                        'book_slug' => (string)$seriesSlug,
-                                        'req_json'  => $reqJsonStr,
-                                    ]);
-                                    ?>
-                                </div>
-                            </details>
-                        <?php endif; ?>
-
-                        <?php $renderRejoinBadge($optRjFp); ?>
-
-                        <?php if ($optNextCx !== '' && $optRjFp === null && !$isCorridorSplit): ?>
-                            <div class="rs-map-nested-subtree">
-                                <?php $renderCrossroadsSubtree($optNextCx, $depth + 1); ?>
+                    <?php if (!empty($optParts)): ?>
+                        <details class="rs-map-branch-details"<?php echo $openDetailsByDefault ? ' open' : ''; ?>>
+                            <summary class="rs-map-branch-summary">
+                                <span>
+                                    <i class="ph ph-list-bullets" aria-hidden="true"></i>
+                                    <span><?php echo count($optParts); ?> <?php echo $isChosen ? 'Connecting / Exclusive' : 'Exclusive'; ?> <?php echo count($optParts) === 1 ? 'Scene' : 'Scenes'; ?> on This Route</span>
+                                </span>
+                                <i class="ph ph-caret-down toc-caret" aria-hidden="true"></i>
+                            </summary>
+                            <div class="rs-map-branch-body">
+                                <?php
+                                $renderMapPartsList($optParts, [
+                                    'path_id'           => $optId,
+                                    'cx_id'             => $cxId,
+                                    'book_slug'         => (string)$seriesSlug,
+                                    'req_json'          => $reqJsonStr,
+                                    'is_subbranch_jump' => $isInsideSubDrawer,
+                                ]);
+                                ?>
                             </div>
-                        <?php endif; ?>
+                        </details>
                     <?php endif; ?>
+
+                    <?php $renderRejoinBadge($optRjFp); ?>
                 </article>
             <?php endforeach; ?>
         </div>
-    </section>
 
-    <?php
-    // If this Crossroads had a Corridor Continuation option (`e.g. Stay on the Pathfinder`),
-    // render its connecting scene(s) and next Signpost directly down the flat vertical rail!
-    if ($isCorridorSplit && $corridorNextOpt !== null) {
-        $contId     = (string)($corridorNextOpt['id'] ?? '');
-        $contLabel  = (string)($corridorNextOpt['label'] ?? '');
-        $contSlice  = $segmentSlices[$contId] ?? ['parts' => [], 'flows_into_rejoin' => null];
-        $contParts  = $contSlice['parts'];
-        $contNextCx = (string)($mapPathsMap[$contId]['next_crossroads_id'] ?? ($mapSegmentsMap[$contId]['next_crossroads_id'] ?? ''));
-
-        $contFullChoices = [];
-        $rawContReq = $mapPathsMap[$contId]['required_choices'] ?? ($mapSegmentsMap[$contId]['required_choices'] ?? []);
-        if (is_array($rawContReq)) {
-            foreach ($rawContReq as $rk => $rv) {
-                $contFullChoices[(string)$rk] = (string)$rv;
-            }
-        }
-        $contFullChoices[$cxId] = $contId;
-        $contReqJson = (string)json_encode($contFullChoices, JSON_UNESCAPED_SLASHES);
-
-        if (!empty($contParts)): ?>
-            <div class="rs-map-corridor-segment">
-                <div class="rs-map-corridor-seg-label">
-                    <i class="ph ph-compass" aria-hidden="true"></i>
-                    <span>Continuing Along: <strong><?php echo htmlspecialchars($contLabel); ?></strong></span>
+        <?php
+        // Render collapsed Full-Width Sub-Branch Drawers for any unselected option(s) on this Signpost
+        // that own downstream Signposts, explicitly noting where those skipped Signpost numbers live!
+        if (!$isInsideSubDrawer && !empty($tuckedDrawersByCx[$cxId])):
+            foreach ($tuckedDrawersByCx[$cxId] as $drawerGroup):
+                $dOptNum   = (int)$drawerGroup['option_num'];
+                $dOptLabel = (string)$drawerGroup['option_label'];
+                $dMap      = $drawerGroup['signposts_map'];
+                $dNums     = array_values($dMap);
+                $rangeText = $formatSignpostRangeLabel($dNums, true);
+                $originCtx = 'Signpost #' . $signpostNum . ' • Option ' . $dOptNum;
+        ?>
+            <details class="rs-map-subbranch-drawer" data-map-subbranch-drawer>
+                <summary class="rs-map-subbranch-summary">
+                    <span class="rs-map-subbranch-summary-main">
+                        <i class="ph ph-git-fork" aria-hidden="true"></i>
+                        <span>
+                            <strong><?php echo htmlspecialchars($rangeText); ?> inside Option <?php echo $dOptNum; ?></strong>
+                            <span class="rs-map-subbranch-opt-quote">(<?php echo htmlspecialchars($dOptLabel); ?>)</span>
+                        </span>
+                    </span>
+                    <span class="rs-map-subbranch-summary-cta">
+                        <span>Browse &amp; Jump (<?php echo count($dMap); ?>)</span>
+                        <i class="ph ph-caret-down toc-caret" aria-hidden="true"></i>
+                    </span>
+                </summary>
+                <div class="rs-map-subbranch-body">
+                    <p class="rs-map-subbranch-intro">
+                        These downstream forks only appear during reading when <strong>Option <?php echo $dOptNum; ?></strong> is active above. Switching devices or exploring ahead? Pick <strong>Select Route on Map</strong> or <strong>Read From Here</strong> on any fork below to jump straight there with all earlier choices set automatically.
+                    </p>
+                    <div class="rs-map-subbranch-list">
+                        <?php foreach ($dMap as $subCxId => $subCxNum): ?>
+                            <?php $renderSingleSignpostCard((string)$subCxId, true, $originCtx); ?>
+                        <?php endforeach; ?>
+                    </div>
                 </div>
-                <?php
-                $renderMapPartsList($contParts, [
-                    'path_id'   => $contId,
-                    'cx_id'     => $cxId,
-                    'book_slug' => (string)$seriesSlug,
-                    'req_json'  => $contReqJson,
-                ]);
-                ?>
-            </div>
-        <?php endif;
+            </details>
+        <?php
+            endforeach;
+        endif;
+        ?>
+    </section>
+    <?php
+};
 
-        if ($contNextCx !== '') {
-            $renderCrossroadsSubtree($contNextCx, $depth);
+/**
+ * Helper Closure: `$renderActiveRailFromCrossroads(string $startCxId)`
+ * -----------------------------------------------------------------------------
+ * Walks along the Active Rail from `$startCxId`, rendering each active Signpost
+ * until the branch either hits a Shared Convergence section (rendered in exact
+ * chronological order below) or ends.
+ */
+$renderActiveRailFromCrossroads = null;
+$renderActiveRailFromCrossroads = static function (string $cxId) use (
+    &$renderActiveRailFromCrossroads,
+    &$renderedActiveCxSet,
+    $activeRailCrossroads,
+    $mapCrossroadsById,
+    $mapSegmentsMap,
+    $mapPathsMap,
+    $segmentSlices,
+    $effectiveMapChoices,
+    $renderSingleSignpostCard
+): void {
+    if (
+        $cxId === '' ||
+        empty($activeRailCrossroads[$cxId]) ||
+        !isset($mapCrossroadsById[$cxId]) ||
+        !empty($renderedActiveCxSet[$cxId])
+    ) {
+        return;
+    }
+    $renderedActiveCxSet[$cxId] = true;
+    $renderSingleSignpostCard($cxId, false, '');
+
+    $chosenId = (string)($effectiveMapChoices[$cxId] ?? '');
+    if ($chosenId !== '' && isset($mapSegmentsMap[$chosenId])) {
+        $chosenSlice = $segmentSlices[$chosenId] ?? ['parts' => [], 'flows_into_rejoin' => null];
+        if ($chosenSlice['flows_into_rejoin'] === null) {
+            $nextCx = trim((string)($mapSegmentsMap[$chosenId]['next_crossroads_id'] ?? ($mapPathsMap[$chosenId]['next_crossroads_id'] ?? '')));
+            if ($nextCx !== '' && !empty($activeRailCrossroads[$nextCx])) {
+                $renderActiveRailFromCrossroads($nextCx);
+            }
         }
     }
 };
-
-$rootSlice = $segmentSlices[$mapRootSegId] ?? ['parts' => [], 'flows_into_rejoin' => null];
-$rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?? ($mapCrossroadsArr[0]['id'] ?? ''));
 ?>
 
 <style>
 /* ============================================================================
  * FULL STORY MAP STYLES (`sophia/story-map.php`)
  * Uses Ocean View Reader CSS Custom Properties (`--rs-*`) so Light, Dark, and
- * Sepia reading modes maintain crisp high-contrast legibility on every screen.
+ * Sepia reading modes maintain >= 4.5:1 high-contrast legibility everywhere.
  * ============================================================================ */
 .rs-story-map-page {
     max-width: 980px;
@@ -572,7 +962,7 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 0.75rem;
-    margin-bottom: 1.35rem;
+    margin-bottom: 1.15rem;
 }
 .rs-story-map-stat-card {
     background: var(--rs-surface);
@@ -595,13 +985,55 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     font-weight: 600;
     color: var(--rs-text-muted);
 }
+.rs-story-map-powerbar {
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-radius: 12px;
+    padding: 0.95rem 1.1rem;
+    margin-bottom: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.rs-story-map-search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+.rs-story-map-search-wrap {
+    position: relative;
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+}
+.rs-story-map-search-wrap > i {
+    position: absolute;
+    left: 0.8rem;
+    color: var(--rs-text-muted);
+    pointer-events: none;
+    font-size: 1rem;
+}
+.rs-story-map-search-input {
+    width: 100%;
+    padding: 0.55rem 0.85rem 0.55rem 2.3rem;
+    border-radius: 8px;
+    border: 1px solid var(--rs-border);
+    background: var(--rs-bg);
+    color: var(--rs-text);
+    font-size: 0.9rem;
+    font-family: inherit;
+}
+.rs-story-map-search-input:focus {
+    outline: 2px solid var(--rs-primary);
+    outline-offset: 1px;
+}
 .rs-story-map-toolbar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
-    margin-bottom: 1.5rem;
+    gap: 0.65rem;
 }
 .rs-story-map-rail {
     position: relative;
@@ -643,6 +1075,13 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     padding: 1.25rem 1.35rem;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
+.rs-map-signpost-card.is-subbranch-card {
+    background: var(--rs-bg);
+    border: 1px solid var(--rs-border);
+    border-left: 4px solid rgba(227, 178, 124, 0.65);
+    box-shadow: none;
+    padding: 1.05rem 1.15rem;
+}
 .rs-map-signpost-header {
     margin-bottom: 1.1rem;
     padding-bottom: 0.9rem;
@@ -673,10 +1112,22 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    padding: 0.14rem 0.5rem;
+    padding: 0.14rem 0.55rem;
     border-radius: 999px;
     background: rgba(227, 178, 124, 0.18);
     color: var(--rs-primary);
+}
+.rs-map-subbranch-origin-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.13rem 0.55rem;
+    border-radius: 999px;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    color: var(--rs-text-muted);
 }
 .rs-map-signpost-kicker {
     font-size: 0.78rem;
@@ -685,16 +1136,16 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
 }
 .rs-map-signpost-title {
     margin: 0;
-    font-size: 1.25rem;
+    font-size: 1.22rem;
     line-height: 1.3;
     color: var(--rs-text);
 }
 .rs-map-signpost-prompt {
     margin: 0.6rem 0 0 0;
-    font-size: 0.94rem;
-    line-height: 1.58;
+    font-size: 0.93rem;
+    line-height: 1.56;
     color: var(--rs-text);
-    opacity: 0.9;
+    opacity: 0.92;
 }
 .rs-map-trigger-link {
     display: inline-flex;
@@ -716,6 +1167,11 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .rs-map-options-grid.is-three-col {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (min-width: 960px) {
+    .rs-map-options-grid.is-three-col {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
@@ -726,7 +1182,10 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     padding: 1rem 1.05rem;
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.72rem;
+}
+.rs-map-signpost-card.is-subbranch-card .rs-map-option-card {
+    background: var(--rs-surface);
 }
 .rs-map-option-card.is-chosen {
     border: 2px solid var(--rs-primary);
@@ -736,7 +1195,7 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45rem;
+    gap: 0.42rem;
     margin-bottom: 0.35rem;
 }
 .rs-map-opt-num {
@@ -757,26 +1216,68 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     background: rgba(227, 178, 124, 0.2);
     color: var(--rs-primary);
 }
+.rs-map-default-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.71rem;
+    font-weight: 700;
+    padding: 0.11rem 0.48rem;
+    border-radius: 999px;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    color: var(--rs-text-muted);
+}
 .rs-map-option-title {
     margin: 0 0 0.35rem 0;
-    font-size: 1.05rem;
+    font-size: 1.03rem;
     line-height: 1.32;
     color: var(--rs-text);
 }
 .rs-map-option-desc {
     margin: 0;
-    font-size: 0.88rem;
+    font-size: 0.87rem;
     line-height: 1.52;
     color: var(--rs-text-muted);
+}
+.rs-map-subbranch-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--rs-primary);
+    padding: 0.35rem 0.6rem;
+    border-radius: 8px;
+    background: rgba(227, 178, 124, 0.1);
+    border: 1px dashed rgba(227, 178, 124, 0.45);
+}
+.rs-map-option-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
 }
 .rs-map-read-btn {
     text-decoration: none;
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.84rem;
+    gap: 0.38rem;
+    font-size: 0.82rem;
     font-weight: 700;
-    padding: 0.45rem 0.85rem;
+    padding: 0.44rem 0.82rem;
+}
+.rs-map-selected-state-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 0.42rem 0.75rem;
+    border-radius: 8px;
+    background: rgba(227, 178, 124, 0.16);
+    border: 1px solid rgba(227, 178, 124, 0.5);
+    color: var(--rs-primary);
 }
 .rs-map-branch-details {
     border: 1px solid var(--rs-border);
@@ -805,6 +1306,70 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
 .rs-map-branch-body {
     padding: 0.5rem 0.75rem 0.65rem 0.75rem;
     border-top: 1px solid var(--rs-border);
+}
+.rs-map-subbranch-drawer {
+    margin-top: 1rem;
+    border: 1px dashed rgba(227, 178, 124, 0.6);
+    border-radius: 11px;
+    background: var(--rs-bg);
+    overflow: hidden;
+}
+.rs-map-subbranch-summary {
+    padding: 0.78rem 1rem;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    font-size: 0.87rem;
+    color: var(--rs-text);
+    background: rgba(227, 178, 124, 0.09);
+    user-select: none;
+}
+.rs-map-subbranch-summary-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+    flex: 1;
+}
+.rs-map-subbranch-summary-main > i {
+    color: var(--rs-primary);
+    font-size: 1.05rem;
+    flex-shrink: 0;
+}
+.rs-map-subbranch-opt-quote {
+    color: var(--rs-text-muted);
+    font-weight: 600;
+}
+.rs-map-subbranch-summary-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--rs-primary);
+    white-space: nowrap;
+}
+.rs-map-subbranch-body {
+    padding: 0.95rem 1rem 1.05rem 1rem;
+    border-top: 1px solid var(--rs-border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+.rs-map-subbranch-intro {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: var(--rs-text-muted);
+}
+.rs-map-subbranch-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
 }
 .rs-story-map-parts {
     list-style: none;
@@ -876,44 +1441,8 @@ $rootFirstCxId = (string)($mapSegmentsMap[$mapRootSegId]['next_crossroads_id'] ?
     color: var(--rs-text);
     text-decoration: none;
 }
-.rs-story-map-rejoin-pill:hover {
+a.rs-story-map-rejoin-pill:hover {
     background: rgba(227, 178, 124, 0.22);
-}
-.rs-map-corridor-note {
-    margin-top: auto;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--rs-text-muted);
-    padding: 0.35rem 0.6rem;
-    border-radius: 7px;
-    background: var(--rs-surface);
-    border: 1px dashed var(--rs-border);
-}
-.rs-map-corridor-segment {
-    margin-left: 0.85rem;
-    padding: 0.85rem 1.1rem;
-    border-left: 3px solid var(--rs-primary);
-    background: var(--rs-bg);
-    border-radius: 0 10px 10px 0;
-    border-top: 1px solid var(--rs-border);
-    border-right: 1px solid var(--rs-border);
-    border-bottom: 1px solid var(--rs-border);
-}
-.rs-map-corridor-seg-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
-    color: var(--rs-text-muted);
-    margin-bottom: 0.35rem;
-}
-.rs-map-nested-subtree {
-    margin-top: 0.5rem;
-    padding-left: clamp(0.6rem, 2vw, 1.15rem);
-    border-left: 2px solid var(--rs-border);
 }
 details > summary::-webkit-details-marker { display: none; }
 details[open] > summary .toc-caret { transform: rotate(180deg); }
@@ -926,7 +1455,7 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
         <div>
             <h1 style="margin: 0; color: var(--rs-primary);">Full Story Map</h1>
             <div style="font-size: 0.9rem; font-weight: 600; color: var(--rs-text-muted); margin-top: 0.25rem;">
-                Complete branching tree of every Signpost, Story Route, and scene in <?php echo htmlspecialchars($mapSeriesTitle); ?>
+                Interactive branching guide to <?php echo htmlspecialchars($mapSeriesTitle); ?> &bull; Select your route on the map or jump straight to any scene
             </div>
         </div>
         <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;">
@@ -944,9 +1473,9 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
     </div>
 
     <!-- SECTION 2: SEGMENTED VIEW SWITCHER (Mirrors `sophia/toc.php`) -->
-    <nav aria-label="Table of Contents View Mode" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.85rem 1.1rem; margin-bottom: 1.25rem; border-radius: 10px; background: var(--rs-surface); border: 1px solid var(--rs-border);">
-        <div style="font-size: 0.9rem; color: var(--rs-text-muted); line-height: 1.45;">
-            <strong style="color: var(--rs-text);">Complete Tree View:</strong> Click any route or scene below to switch directly onto that storyline.
+    <nav aria-label="Table of Contents View Mode" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.85rem 1.1rem; margin-bottom: 1.15rem; border-radius: 10px; background: var(--rs-surface); border: 1px solid var(--rs-border);">
+        <div style="font-size: 0.88rem; color: var(--rs-text-muted); line-height: 1.48;">
+            <strong style="color: var(--rs-text);">Switching devices or exploring ahead?</strong> Use <strong>Select Route on Map</strong> to dial in your choices right here—sub-branches unfold automatically when their parent branch is selected—or tap <strong>Read From Here</strong> to jump straight into any scene.
         </div>
         <div style="display: inline-flex; flex-wrap: wrap; gap: 0.45rem;">
             <a href="/<?php echo htmlspecialchars((string)$seriesSlug); ?>/toc" class="rs-path-pill" style="text-decoration: none;">
@@ -955,7 +1484,7 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
             </a>
             <a href="/<?php echo htmlspecialchars((string)$seriesSlug); ?>/story-map" aria-current="page" class="rs-path-pill is-active" style="text-decoration: none;">
                 <i class="ph ph-check-circle" aria-hidden="true"></i>
-                <span>Full Story Map (All Branches)</span>
+                <span>Full Story Map</span>
             </a>
         </div>
     </nav>
@@ -963,12 +1492,12 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
     <!-- SECTION 3: AT-A-GLANCE BRANCHING SCALE CARDS -->
     <div class="rs-story-map-stats-bar" aria-label="Story Crossroads Scale Summary">
         <div class="rs-story-map-stat-card">
-            <span class="rs-story-map-stat-num"><?php echo number_format($totalSignpostsCount); ?></span>
-            <span class="rs-story-map-stat-label">Story Crossroads <?php echo $totalSignpostsCount === 1 ? 'Signpost' : 'Signposts'; ?></span>
+            <span class="rs-story-map-stat-num"><?php echo number_format(count($activeRailCrossroads)); ?> / <?php echo number_format($totalSignpostsCount); ?></span>
+            <span class="rs-story-map-stat-label">Active / Total Signposts</span>
         </div>
         <div class="rs-story-map-stat-card">
             <span class="rs-story-map-stat-num"><?php echo number_format($totalOptionRoutesCount); ?></span>
-            <span class="rs-story-map-stat-label">Branching Story Options</span>
+            <span class="rs-story-map-stat-label">Selectable Story Options</span>
         </div>
         <div class="rs-story-map-stat-card">
             <span class="rs-story-map-stat-num"><?php echo number_format($totalUniqueScenesCount); ?></span>
@@ -982,29 +1511,103 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
         <?php endif; ?>
     </div>
 
-    <!-- SECTION 4: EXPAND ALL / COLLAPSE ALL CONTROLS -->
-    <div class="rs-story-map-toolbar">
-        <span style="font-size: 0.85rem; color: var(--rs-text-muted);">
-            <i class="ph-fill ph-check-circle" aria-hidden="true" style="color: var(--rs-primary);"></i>
-            Options marked <strong>Your Current Choice</strong> reflect your active reading trail.
-        </span>
-        <div style="display: inline-flex; flex-wrap: wrap; gap: 0.5rem;">
-            <button type="button" class="rs-btn" style="font-size: 0.82rem; font-weight: 600; padding: 0.4rem 0.8rem; display: inline-flex; align-items: center; gap: 0.35rem;" onclick="document.querySelectorAll('.rs-story-map-page details.rs-map-branch-details').forEach(function(d){ d.open = true; });">
-                <i class="ph ph-arrows-out-line-vertical" aria-hidden="true"></i>
-                <span>Expand All Branches</span>
-            </button>
-            <button type="button" class="rs-btn" style="font-size: 0.82rem; font-weight: 600; padding: 0.4rem 0.8rem; display: inline-flex; align-items: center; gap: 0.35rem;" onclick="document.querySelectorAll('.rs-story-map-page details.rs-map-branch-details').forEach(function(d){ d.open = false; });">
-                <i class="ph ph-arrows-in-line-vertical" aria-hidden="true"></i>
-                <span>Collapse Scene Lists</span>
-            </button>
+    <!-- SECTION 4: QUICK-JUMP FILTER, ORIGINAL STORYLINE PRESET, & SUB-BRANCH CONTROLS -->
+    <div class="rs-story-map-powerbar" role="region" aria-label="Story Map Quick-Jump and Route Controls">
+        <?php if ($hasDefaultPath):
+            $defaultChoicesJson = (string)json_encode($defaultChoicesMap, JSON_UNESCAPED_SLASHES);
+        ?>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--rs-border);">
+                <div style="font-size: 0.86rem; color: var(--rs-text-muted); line-height: 1.45; flex: 1 1 280px;">
+                    <strong style="color: var(--rs-text);">
+                        <i class="ph ph-bookmark-simple" aria-hidden="true" style="color: var(--rs-primary);"></i>
+                        <?php echo htmlspecialchars($defaultPathLabel); ?> Available:
+                    </strong>
+                    <?php echo htmlspecialchars($defaultPathDesc !== '' ? $defaultPathDesc : 'Follow the story route as it was originally written before Story Crossroads branches were added.'); ?>
+                </div>
+                <a href="/<?php echo htmlspecialchars((string)$seriesSlug); ?>/story-map?path=default"
+                   data-story-path="default"
+                   data-story-book="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+                   data-story-required-choices="<?php echo htmlspecialchars($defaultChoicesJson, ENT_QUOTES, 'UTF-8'); ?>"
+                   class="rs-btn <?php echo ($isCurrentlyOnDefaultPath && !$isPreviewingDefaultOnFreshDevice) ? '' : 'rs-btn-primary'; ?>"
+                   style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.83rem; font-weight: 700; padding: 0.45rem 0.9rem; white-space: nowrap;">
+                    <i class="ph <?php echo ($isCurrentlyOnDefaultPath && !$isPreviewingDefaultOnFreshDevice) ? 'ph-check-circle' : 'ph-compass'; ?>" aria-hidden="true"></i>
+                    <span><?php echo ($isCurrentlyOnDefaultPath && !$isPreviewingDefaultOnFreshDevice) ? ($defaultPathLabel . ' Selected') : ('Select ' . $defaultPathLabel); ?></span>
+                </a>
+            </div>
+        <?php endif; ?>
+
+        <div class="rs-story-map-search-row">
+            <div class="rs-story-map-search-wrap">
+                <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+                <input type="search"
+                       id="rs-story-map-filter-input"
+                       class="rs-story-map-search-input"
+                       placeholder="Quick-jump: filter by city, character, scene title, or Signpost #..."
+                       aria-label="Filter Story Map signposts, branches, and scenes"
+                       oninput="window.rsFilterStoryMap && window.rsFilterStoryMap(this.value)">
+            </div>
+            <span id="rs-story-map-filter-status" aria-live="polite" style="font-size: 0.82rem; font-weight: 700; color: var(--rs-primary);"></span>
+        </div>
+
+        <div class="rs-story-map-toolbar">
+            <span style="font-size: 0.83rem; color: var(--rs-text-muted);">
+                <i class="ph-fill ph-check-circle" aria-hidden="true" style="color: var(--rs-primary);"></i>
+                <?php if ($isPreviewingDefaultOnFreshDevice): ?>
+                    Showing <strong><?php echo htmlspecialchars($defaultPathLabel); ?></strong> by default; first-time readers starting at Chapter 1 still choose at each Signpost.
+                <?php else: ?>
+                    Only forks along your active trail appear on the main rail; skipped forks tuck inside their parent option.
+                <?php endif; ?>
+            </span>
+
+            <div style="display: inline-flex; flex-wrap: wrap; gap: 0.45rem;">
+                <?php if (!empty($sharePairs)): ?>
+                    <button type="button"
+                            class="rs-btn"
+                            data-share-path="<?php echo htmlspecialchars($shareRoutePath, ENT_QUOTES, 'UTF-8'); ?>"
+                            onclick="var btn=this,rel=btn.getAttribute('data-share-path')||'',full=window.location.origin+rel;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(full).then(function(){var sp=btn.querySelector('span');if(sp){var old=sp.textContent;sp.textContent='Route Link Copied!';setTimeout(function(){sp.textContent=old;},2200);}});}"
+                            style="font-size: 0.8rem; font-weight: 600; padding: 0.4rem 0.75rem; display: inline-flex; align-items: center; gap: 0.35rem;">
+                        <i class="ph ph-link" aria-hidden="true"></i>
+                        <span>Copy My Route Link</span>
+                    </button>
+                <?php endif; ?>
+
+                <?php if ($totalTuckedDrawerCount > 0): ?>
+                    <button type="button"
+                            class="rs-btn"
+                            onclick="var drs=document.querySelectorAll('.rs-story-map-page details.rs-map-subbranch-drawer');var anyClosed=false;drs.forEach(function(d){if(!d.open)anyClosed=true;});drs.forEach(function(d){d.open=anyClosed;});var sp=this.querySelector('span');if(sp)sp.textContent=anyClosed?'Hide Inactive Sub-Branches':'Show All Sub-Branches';"
+                            style="font-size: 0.8rem; font-weight: 600; padding: 0.4rem 0.75rem; display: inline-flex; align-items: center; gap: 0.35rem;">
+                        <i class="ph ph-git-fork" aria-hidden="true"></i>
+                        <span>Show All Sub-Branches</span>
+                    </button>
+                <?php endif; ?>
+
+                <button type="button"
+                        class="rs-btn"
+                        onclick="var ds=document.querySelectorAll('.rs-story-map-page details.rs-map-branch-details');var anyClosed=false;ds.forEach(function(d){if(!d.open)anyClosed=true;});ds.forEach(function(d){d.open=anyClosed;});var sp=this.querySelector('span');if(sp)sp.textContent=anyClosed?'Collapse Scene Lists':'Expand Scene Lists';"
+                        style="font-size: 0.8rem; font-weight: 600; padding: 0.4rem 0.75rem; display: inline-flex; align-items: center; gap: 0.35rem;">
+                    <i class="ph ph-list-bullets" aria-hidden="true"></i>
+                    <span>Expand Scene Lists</span>
+                </button>
+
+                <?php if ($hasSavedChoices): ?>
+                    <a href="/<?php echo htmlspecialchars((string)$seriesSlug); ?>/story-map?path=reset"
+                       data-story-path="reset"
+                       data-story-book="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+                       class="rs-btn"
+                       style="text-decoration: none; font-size: 0.8rem; font-weight: 600; padding: 0.4rem 0.75rem; display: inline-flex; align-items: center; gap: 0.35rem;">
+                        <i class="ph ph-arrows-counter-clockwise" aria-hidden="true"></i>
+                        <span>Reset Choices</span>
+                    </a>
+                <?php endif; ?>
+            </div>
         </div>
     </div>
 
-    <!-- SECTION 5: COMPLETE CHRONOLOGICAL TREE OF TRUNK, SIGNPOSTS, & CONVERGENCES -->
-    <div class="rs-story-map-rail">
+    <!-- SECTION 5: ACTIVE TIMELINE RAIL (OPENING TRUNK -> ACTIVE SIGNPOSTS -> VIABLE CONVERGENCES) -->
+    <div class="rs-story-map-rail" id="rs-story-map-rail">
         <!-- 5A. Shared Opening Storyline (`__root__`) -->
         <?php if (!empty($rootSlice['parts'])): ?>
-            <section class="rs-map-trunk-card" aria-labelledby="rs-map-opening-heading">
+            <section class="rs-map-trunk-card" aria-labelledby="rs-map-opening-heading" data-map-trunk-card>
                 <div class="rs-map-section-kicker">
                     <i class="ph-fill ph-compass" aria-hidden="true"></i>
                     <span>Opening Shared Storyline &bull; <?php echo count($rootSlice['parts']); ?> <?php echo count($rootSlice['parts']) === 1 ? 'Scene' : 'Scenes'; ?></span>
@@ -1017,17 +1620,20 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
             </section>
         <?php endif; ?>
 
-        <!-- 5B. Primary Branching Crossroads Tree Starting at Signpost #1 -->
+        <!-- 5B. Active Signpost Chain Starting at Signpost #1 -->
         <?php
         if ($rootFirstCxId !== '') {
-            $renderCrossroadsSubtree($rootFirstCxId, 0);
+            $renderActiveRailFromCrossroads($rootFirstCxId);
         }
         ?>
 
-        <!-- 5C. Shared Convergence Storyline Sections (Each rendered ONCE in chronological order!) -->
+        <!-- 5C. Viable Shared Convergence Storyline Sections & Their Downstream Active Signposts -->
         <?php
         $seenConvergenceEraTitles = [];
         foreach ($convergenceNodes as $convEntryFp => $convNode):
+            if (empty($activeRailConvergences[$convEntryFp])) {
+                continue;
+            }
             $convParts = $convNode['parts'] ?? [];
             $incomingCount = count($convNode['incoming_labels'] ?? []);
             $convNextCxId = (string)($convNode['next_crossroads_id'] ?? '');
@@ -1040,7 +1646,7 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
                 : $rawConvEraTitle;
             $seenConvergenceEraTitles[$rawConvEraTitle] = true;
         ?>
-            <section id="<?php echo htmlspecialchars($convNode['anchor_id']); ?>" class="rs-map-convergence-card">
+            <section id="<?php echo htmlspecialchars($convNode['anchor_id']); ?>" class="rs-map-convergence-card" data-map-trunk-card>
                 <div class="rs-map-section-kicker">
                     <i class="ph ph-arrows-merge" aria-hidden="true"></i>
                     <span>Shared Storyline Convergence<?php echo $incomingCount > 0 ? ' &bull; ' . $incomingCount . ' ' . ($incomingCount === 1 ? 'Route Rejoins' : 'Routes Rejoin') . ' Here' : ''; ?></span>
@@ -1077,12 +1683,120 @@ details[open] > summary .toc-caret { transform: rotate(180deg); }
             </section>
 
             <?php
-            // If this Shared Convergence Section leads into a downstream Crossroads (such as Book Two's
-            // 3-Way Sunken Milestone Crossroads), render that Crossroads right here in chronological order!
             if ($convNextCxId !== '') {
-                $renderCrossroadsSubtree($convNextCxId, 0);
+                $renderActiveRailFromCrossroads($convNextCxId);
             }
             ?>
         <?php endforeach; ?>
     </div>
 </div>
+
+<script>
+/*
+ * Client-Side Quick-Jump Filter for `/<series>/story-map` (`window.rsFilterStoryMap`):
+ *   Lets readers switching devices type any city, character, Signpost number ("#14" or "14"),
+ *   or scene title to auto-open matching collapsed Sub-Branch Drawers and scene lists in real time,
+ *   restoring collapsed state cleanly when the filter box is cleared.
+ */
+window.rsFilterStoryMap = function (rawQuery) {
+    var page = document.querySelector('.rs-story-map-page');
+    if (!page) return;
+    var q = String(rawQuery || '').trim().toLowerCase();
+    var statusEl = document.getElementById('rs-story-map-filter-status');
+
+    var drawers = page.querySelectorAll('details.rs-map-subbranch-drawer');
+    var sceneDetails = page.querySelectorAll('details.rs-map-branch-details');
+    var topSignposts = page.querySelectorAll('#rs-story-map-rail > section[data-map-signpost-card]');
+    var trunkCards = page.querySelectorAll('#rs-story-map-rail > section[data-map-trunk-card]');
+
+    if (!q) {
+        topSignposts.forEach(function (el) { el.style.display = ''; });
+        trunkCards.forEach(function (el) { el.style.display = ''; });
+        page.querySelectorAll('.is-subbranch-card').forEach(function (el) { el.style.display = ''; });
+        drawers.forEach(function (d) {
+            d.style.display = '';
+            if (d.hasAttribute('data-pre-filter-open')) {
+                d.open = d.getAttribute('data-pre-filter-open') === '1';
+                d.removeAttribute('data-pre-filter-open');
+            }
+        });
+        sceneDetails.forEach(function (d) {
+            if (d.hasAttribute('data-pre-filter-open')) {
+                d.open = d.getAttribute('data-pre-filter-open') === '1';
+                d.removeAttribute('data-pre-filter-open');
+            }
+        });
+        if (statusEl) statusEl.textContent = '';
+        return;
+    }
+
+    drawers.forEach(function (d) {
+        if (!d.hasAttribute('data-pre-filter-open')) {
+            d.setAttribute('data-pre-filter-open', d.open ? '1' : '0');
+        }
+    });
+    sceneDetails.forEach(function (d) {
+        if (!d.hasAttribute('data-pre-filter-open')) {
+            d.setAttribute('data-pre-filter-open', d.open ? '1' : '0');
+        }
+    });
+
+    var matchCount = 0;
+
+    trunkCards.forEach(function (card) {
+        var hit = (card.textContent || '').toLowerCase().indexOf(q) !== -1;
+        card.style.display = hit ? '' : 'none';
+        if (hit) {
+            matchCount++;
+            card.querySelectorAll('details.rs-map-branch-details').forEach(function (d) { d.open = true; });
+        }
+    });
+
+    topSignposts.forEach(function (spCard) {
+        var subDrawers = spCard.querySelectorAll('details.rs-map-subbranch-drawer');
+        var anySubHit = false;
+
+        subDrawers.forEach(function (dr) {
+            var subCards = dr.querySelectorAll('.is-subbranch-card');
+            var drawerHit = false;
+            subCards.forEach(function (sc) {
+                var scHit = (sc.textContent || '').toLowerCase().indexOf(q) !== -1;
+                sc.style.display = scHit ? '' : 'none';
+                if (scHit) {
+                    drawerHit = true;
+                    matchCount++;
+                    sc.querySelectorAll('details.rs-map-branch-details').forEach(function (d) { d.open = true; });
+                }
+            });
+            dr.style.display = drawerHit ? '' : 'none';
+            if (drawerHit) {
+                dr.open = true;
+                anySubHit = true;
+            }
+        });
+
+        /* Check the parent Signpost's own header & options (excluding nested sub-drawer text). */
+        var headerText = '';
+        var hdr = spCard.querySelector('.rs-map-signpost-header');
+        var grid = spCard.querySelector(':scope > .rs-map-options-grid');
+        if (hdr) headerText += hdr.textContent || '';
+        if (grid) headerText += ' ' + (grid.textContent || '');
+        var ownHit = headerText.toLowerCase().indexOf(q) !== -1;
+        if (ownHit) {
+            matchCount++;
+            if (grid) {
+                grid.querySelectorAll('details.rs-map-branch-details').forEach(function (d) {
+                    if ((d.textContent || '').toLowerCase().indexOf(q) !== -1) d.open = true;
+                });
+            }
+        }
+        spCard.style.display = (ownHit || anySubHit) ? '' : 'none';
+    });
+
+    if (statusEl) {
+        statusEl.textContent = matchCount === 0
+            ? 'No matching branches or scenes'
+            : (matchCount + (matchCount === 1 ? ' match' : ' matches'));
+    }
+};
+</script>
