@@ -618,10 +618,10 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
     <link rel="stylesheet" href="/shell/raggiesoft-ui-shell.css?v=20261221c">
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261220a">
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261223a">
     <script src="/scripts/pwa.js?v=20261207b"></script>
     <script src="/shell/raggiesoft-ui-shell.js?v=20261221c" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261220a" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261223a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">
@@ -665,6 +665,7 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
             let unrollDestinationSigns = false;
             let readingFlow = 'paged';
             let pageSpread = 'auto';
+            let readingWidth = 'default';
             if (stored) {
                 const settings = JSON.parse(stored);
                 activeTheme = settings.theme || 'auto';
@@ -676,6 +677,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
                 if (settings.pageSpread === 'single' || settings.pageSpread === 'auto') {
                     pageSpread = settings.pageSpread;
                 }
+                if (settings.width === 'wide' || settings.width === 'full' || settings.width === 'default') {
+                    readingWidth = settings.width;
+                }
 
                 const fontKey = normalizeFontKey(settings.fontFamily);
                 const resolvedFont = fontMap[fontKey] || fontMap['system'];
@@ -685,6 +689,9 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
                 const resolvedSize = (settings.fontSize && !isNaN(parseFloat(settings.fontSize))) ? parseFloat(settings.fontSize) : 1.15;
                 document.documentElement.style.setProperty('--rs-font-size', resolvedSize + 'rem');
             }
+            const resolvedMaxWidth = (readingWidth === 'wide') ? '1200px' : ((readingWidth === 'full') ? '100%' : '800px');
+            document.documentElement.style.setProperty('--rs-reading-max-width', resolvedMaxWidth);
+            document.documentElement.setAttribute('data-reading-width', readingWidth);
             document.documentElement.setAttribute('data-reading-flow', readingFlow);
             document.documentElement.setAttribute('data-page-spread', pageSpread);
             document.documentElement.setAttribute('data-rs-unroll-signs', unrollDestinationSigns ? 'true' : 'false');

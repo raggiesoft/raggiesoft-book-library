@@ -465,7 +465,7 @@ foreach ($tocVisibleEras as $vEra) {
 }
 $effectiveTocIllusBadge = $isCrossroadsToc ? $tocVisibleIllusCount : $tocTotalIllustrations;
 ?>
-<div class="book-page" style="max-width: 960px; margin: 0 auto;">
+<div class="book-page<?php echo $isCrossroadsToc ? ' rs-crossroads-toc-page' : ''; ?>" style="max-width: <?php echo $isCrossroadsToc ? '1220px' : '960px'; ?>; margin: 0 auto;">
     <!-- SECTION 1: TOC HEADER, START READING CTA, WORD/PAGE TELEMETRY, & SECONDARY LINKS -->
     <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--rs-border); padding-bottom: 1rem;">
         <div>

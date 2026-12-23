@@ -695,7 +695,10 @@ $renderSingleSignpostCard = static function (
         }
     }
 
-    $gridColsClass = count($cxOptions) >= 3 ? 'is-three-col' : 'is-two-col';
+    $optCount = count($cxOptions);
+    $gridColsClass = $optCount >= 4
+        ? 'is-four-col'
+        : ($optCount === 3 ? 'is-three-col' : 'is-two-col');
     ?>
     <section id="rs-map-signpost-<?php echo htmlspecialchars($cxId); ?>"
              class="rs-map-signpost-card<?php echo $isInsideSubDrawer ? ' is-subbranch-card' : ''; ?>"
@@ -955,7 +958,8 @@ $renderActiveRailFromCrossroads = static function (string $cxId) use (
  * Sepia reading modes maintain >= 4.5:1 high-contrast legibility everywhere.
  * ============================================================================ */
 .rs-story-map-page {
-    max-width: 980px;
+    max-width: 1360px;
+    width: 100%;
     margin: 0 auto;
 }
 .rs-story-map-stats-bar {
@@ -1069,10 +1073,11 @@ $renderActiveRailFromCrossroads = static function (string $cxId) use (
     color: var(--rs-text);
 }
 .rs-map-signpost-card {
+    container-type: inline-size;
     background: var(--rs-surface);
     border: 2px solid rgba(227, 178, 124, 0.45);
     border-radius: 14px;
-    padding: 1.25rem 1.35rem;
+    padding: 1.3rem 1.4rem;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 .rs-map-signpost-card.is-subbranch-card {
@@ -1160,17 +1165,19 @@ $renderActiveRailFromCrossroads = static function (string $cxId) use (
 .rs-map-options-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1rem;
+    gap: 1.1rem;
 }
-@media (min-width: 760px) {
-    .rs-map-options-grid.is-two-col {
+/* Container-aware breakpoints measure the actual Signpost card width (accounting for
+ * the 310px left sidebar AND nested Sub-Branch Drawer padding) rather than raw window width,
+ * and arrange 4-way Signposts in a balanced 2x2 grid so cards never squeeze or leave an orphan! */
+@container (min-width: 620px) {
+    .rs-map-options-grid.is-two-col,
+    .rs-map-options-grid.is-three-col,
+    .rs-map-options-grid.is-four-col {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .rs-map-options-grid.is-three-col {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
-@media (min-width: 960px) {
+@container (min-width: 980px) {
     .rs-map-options-grid.is-three-col {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
