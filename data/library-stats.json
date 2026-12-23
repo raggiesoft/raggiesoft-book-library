@@ -1,23 +1,23 @@
 {
-    "generated_at": "2026-12-23T20:49:58+00:00",
+    "generated_at": "2026-12-23T21:25:41+00:00",
     "volume_count": 38,
     "active_story_volume_count": 35,
     "total_eras": 224,
     "total_chapters": 1036,
-    "total_parts": 1805,
+    "total_parts": 1806,
     "total_illustrations": 940,
-    "total_story_words": 3908112,
-    "total_book_lore_words": 509413,
+    "total_story_words": 3911506,
+    "total_book_lore_words": 510963,
     "total_shared_universe_lore_words": 181648,
-    "total_curated_lore_words": 691061,
+    "total_curated_lore_words": 692611,
     "total_lyrics_words": 143212,
-    "total_combined_words": 4599173,
-    "total_combined_with_lyrics_words": 4742385,
-    "total_story_pages": 14211,
-    "total_combined_pages": 16724,
-    "total_reading_hours": 260.5,
-    "total_novel_equivalents": 43.4,
-    "total_combined_novel_equivalents": 51.1,
+    "total_combined_words": 4604117,
+    "total_combined_with_lyrics_words": 4747329,
+    "total_story_pages": 14224,
+    "total_combined_pages": 16742,
+    "total_reading_hours": 260.8,
+    "total_novel_equivalents": 43.5,
+    "total_combined_novel_equivalents": 51.2,
     "shared_lore_breakdown": [
         {
             "label": "Universal Lore Archive (CPI, Transit, Cities & Institutions)",
@@ -60,7 +60,7 @@
                 "pdf_bytes": 87431837,
                 "text_epub_bytes": 1182319,
                 "text_pdf_bytes": 3293171,
-                "package_7z_bytes": 824113
+                "package_7z_bytes": 824122
             },
             "word_stats": {
                 "story_word_count": 501348,
@@ -96,7 +96,7 @@
                 "pdf_bytes": 57383014,
                 "text_epub_bytes": 1005798,
                 "text_pdf_bytes": 5144669,
-                "package_7z_bytes": 726771
+                "package_7z_bytes": 726782
             },
             "word_stats": {
                 "story_word_count": 413482,
@@ -132,7 +132,7 @@
                 "pdf_bytes": 49906874,
                 "text_epub_bytes": 797875,
                 "text_pdf_bytes": 2349786,
-                "package_7z_bytes": 574041
+                "package_7z_bytes": 574064
             },
             "word_stats": {
                 "story_word_count": 334835,
@@ -168,7 +168,7 @@
                 "pdf_bytes": 45787980,
                 "text_epub_bytes": 920646,
                 "text_pdf_bytes": 2328896,
-                "package_7z_bytes": 615099
+                "package_7z_bytes": 615109
             },
             "word_stats": {
                 "story_word_count": 328135,
@@ -204,7 +204,7 @@
                 "pdf_bytes": 61991228,
                 "text_epub_bytes": 749589,
                 "text_pdf_bytes": 2037661,
-                "package_7z_bytes": 566396
+                "package_7z_bytes": 566394
             },
             "word_stats": {
                 "story_word_count": 304197,
@@ -240,7 +240,7 @@
                 "pdf_bytes": 1746485,
                 "text_epub_bytes": 603691,
                 "text_pdf_bytes": 1746485,
-                "package_7z_bytes": 422676
+                "package_7z_bytes": 422677
             },
             "word_stats": {
                 "story_word_count": 258944,
@@ -276,7 +276,7 @@
                 "pdf_bytes": 1444031,
                 "text_epub_bytes": 507292,
                 "text_pdf_bytes": 1444031,
-                "package_7z_bytes": 370696
+                "package_7z_bytes": 370692
             },
             "word_stats": {
                 "story_word_count": 214373,
@@ -312,7 +312,7 @@
                 "pdf_bytes": 22569553,
                 "text_epub_bytes": 532182,
                 "text_pdf_bytes": 1417850,
-                "package_7z_bytes": 377543
+                "package_7z_bytes": 377564
             },
             "word_stats": {
                 "story_word_count": 200805,
@@ -348,7 +348,7 @@
                 "pdf_bytes": 5056900,
                 "text_epub_bytes": 407482,
                 "text_pdf_bytes": 1261854,
-                "package_7z_bytes": 305001
+                "package_7z_bytes": 305012
             },
             "word_stats": {
                 "story_word_count": 169221,
@@ -384,7 +384,7 @@
                 "pdf_bytes": 23443745,
                 "text_epub_bytes": 535942,
                 "text_pdf_bytes": 1272944,
-                "package_7z_bytes": 289938
+                "package_7z_bytes": 289944
             },
             "word_stats": {
                 "story_word_count": 154789,
@@ -420,7 +420,7 @@
                 "pdf_bytes": 857574,
                 "text_epub_bytes": 301927,
                 "text_pdf_bytes": 857574,
-                "package_7z_bytes": 229109
+                "package_7z_bytes": 229110
             },
             "word_stats": {
                 "story_word_count": 132594,
@@ -456,7 +456,7 @@
                 "pdf_bytes": 29850735,
                 "text_epub_bytes": 255601,
                 "text_pdf_bytes": 699308,
-                "package_7z_bytes": 203736
+                "package_7z_bytes": 203731
             },
             "word_stats": {
                 "story_word_count": 97309,
@@ -478,6 +478,42 @@
             }
         },
         {
+            "slug": "stardust-engine",
+            "title": "The Stardust Engine",
+            "image": "/raggiesoft-books/images/covers/2x3/stardust-engine.jpg",
+            "short_description": "The forty-year rock-opera chronicle of The Stardust Engine (1978–2018), told through guitarist Ryan O'Connell's eyes.",
+            "ebook_sizes": {
+                "epub": "65 MB",
+                "pdf": "99.4 MB",
+                "text_epub": "250 KB",
+                "text_pdf": "716 KB",
+                "package_7z": "207 KB",
+                "epub_bytes": 68149228,
+                "pdf_bytes": 104200520,
+                "text_epub_bytes": 255562,
+                "text_pdf_bytes": 733453,
+                "package_7z_bytes": 212010
+            },
+            "word_stats": {
+                "story_word_count": 96974,
+                "lore_word_count": 44469,
+                "combined_word_count": 141443,
+                "story_page_count": 353,
+                "combined_page_count": 514,
+                "reading_hours": 6.5,
+                "reading_minutes": 388,
+                "novel_equivalent": 1.1,
+                "scale_category": "Full-Length Contemporary Novel",
+                "scale_badge": "Full-Length Novel",
+                "benchmark_note": "1.1× a standard 90,000-word contemporary novel (70k–110k trade benchmark)",
+                "era_count": 7,
+                "chapter_count": 17,
+                "part_count": 34,
+                "illustration_count": 96,
+                "story_arc_count": 2
+            }
+        },
+        {
             "slug": "ruby-mountain",
             "title": "Ruby Mountain",
             "image": "/raggiesoft-books/images/covers/2x3/ruby-mountain.jpg",
@@ -492,7 +528,7 @@
                 "pdf_bytes": 663654,
                 "text_epub_bytes": 237664,
                 "text_pdf_bytes": 663654,
-                "package_7z_bytes": 172422
+                "package_7z_bytes": 172424
             },
             "word_stats": {
                 "story_word_count": 94123,
@@ -514,42 +550,6 @@
             }
         },
         {
-            "slug": "stardust-engine",
-            "title": "The Stardust Engine",
-            "image": "/raggiesoft-books/images/covers/2x3/stardust-engine.jpg",
-            "short_description": "The forty-year rock-opera chronicle of The Stardust Engine (1978–2018), told through guitarist Ryan O'Connell's eyes.",
-            "ebook_sizes": {
-                "epub": "65 MB",
-                "pdf": "99.4 MB",
-                "text_epub": "248 KB",
-                "text_pdf": "714 KB",
-                "package_7z": "200 KB",
-                "epub_bytes": 68147919,
-                "pdf_bytes": 104196818,
-                "text_epub_bytes": 254301,
-                "text_pdf_bytes": 730636,
-                "package_7z_bytes": 205177
-            },
-            "word_stats": {
-                "story_word_count": 93580,
-                "lore_word_count": 42919,
-                "combined_word_count": 136499,
-                "story_page_count": 340,
-                "combined_page_count": 496,
-                "reading_hours": 6.2,
-                "reading_minutes": 374,
-                "novel_equivalent": 1,
-                "scale_category": "Full-Length Contemporary Novel",
-                "scale_badge": "Full-Length Novel",
-                "benchmark_note": "1.0× a standard 90,000-word contemporary novel (70k–110k trade benchmark)",
-                "era_count": 7,
-                "chapter_count": 17,
-                "part_count": 33,
-                "illustration_count": 96,
-                "story_arc_count": 2
-            }
-        },
-        {
             "slug": "jack-sarah",
             "title": "Jack & Sarah",
             "image": "/raggiesoft-books/images/covers/2x3/jack-sarah.jpg",
@@ -564,7 +564,7 @@
                 "pdf_bytes": 3364960,
                 "text_epub_bytes": 189423,
                 "text_pdf_bytes": 3364958,
-                "package_7z_bytes": 144847
+                "package_7z_bytes": 144851
             },
             "word_stats": {
                 "story_word_count": 81433,
@@ -636,7 +636,7 @@
                 "pdf_bytes": 395013,
                 "text_epub_bytes": 140537,
                 "text_pdf_bytes": 395013,
-                "package_7z_bytes": 112005
+                "package_7z_bytes": 112024
             },
             "word_stats": {
                 "story_word_count": 57383,
@@ -672,7 +672,7 @@
                 "pdf_bytes": 6568562,
                 "text_epub_bytes": 151784,
                 "text_pdf_bytes": 420417,
-                "package_7z_bytes": 124002
+                "package_7z_bytes": 124014
             },
             "word_stats": {
                 "story_word_count": 48098,
@@ -708,7 +708,7 @@
                 "pdf_bytes": 3418694,
                 "text_epub_bytes": 123332,
                 "text_pdf_bytes": 345917,
-                "package_7z_bytes": 101912
+                "package_7z_bytes": 101913
             },
             "word_stats": {
                 "story_word_count": 47298,
@@ -744,7 +744,7 @@
                 "pdf_bytes": 5554283,
                 "text_epub_bytes": 95421,
                 "text_pdf_bytes": 5554275,
-                "package_7z_bytes": 73985
+                "package_7z_bytes": 73986
             },
             "word_stats": {
                 "story_word_count": 36248,
@@ -780,7 +780,7 @@
                 "pdf_bytes": 36473573,
                 "text_epub_bytes": 106353,
                 "text_pdf_bytes": 318361,
-                "package_7z_bytes": 85853
+                "package_7z_bytes": 85852
             },
             "word_stats": {
                 "story_word_count": 35400,
@@ -816,7 +816,7 @@
                 "pdf_bytes": 256359,
                 "text_epub_bytes": 87032,
                 "text_pdf_bytes": 256359,
-                "package_7z_bytes": 70787
+                "package_7z_bytes": 70782
             },
             "word_stats": {
                 "story_word_count": 34948,
@@ -852,7 +852,7 @@
                 "pdf_bytes": 234787,
                 "text_epub_bytes": 85521,
                 "text_pdf_bytes": 234787,
-                "package_7z_bytes": 63750
+                "package_7z_bytes": 63755
             },
             "word_stats": {
                 "story_word_count": 33772,
@@ -888,7 +888,7 @@
                 "pdf_bytes": 240591,
                 "text_epub_bytes": 83735,
                 "text_pdf_bytes": 240591,
-                "package_7z_bytes": 68225
+                "package_7z_bytes": 68226
             },
             "word_stats": {
                 "story_word_count": 32378,
@@ -924,7 +924,7 @@
                 "pdf_bytes": 5735068,
                 "text_epub_bytes": 114594,
                 "text_pdf_bytes": 258599,
-                "package_7z_bytes": 74628
+                "package_7z_bytes": 74631
             },
             "word_stats": {
                 "story_word_count": 30862,
@@ -960,7 +960,7 @@
                 "pdf_bytes": 206087,
                 "text_epub_bytes": 74044,
                 "text_pdf_bytes": 206087,
-                "package_7z_bytes": 57864
+                "package_7z_bytes": 57863
             },
             "word_stats": {
                 "story_word_count": 28762,
@@ -996,7 +996,7 @@
                 "pdf_bytes": 203530,
                 "text_epub_bytes": 71031,
                 "text_pdf_bytes": 203530,
-                "package_7z_bytes": 54041
+                "package_7z_bytes": 54043
             },
             "word_stats": {
                 "story_word_count": 27138,
@@ -1032,7 +1032,7 @@
                 "pdf_bytes": 41824,
                 "text_epub_bytes": 14621,
                 "text_pdf_bytes": 41824,
-                "package_7z_bytes": 46352
+                "package_7z_bytes": 46355
             },
             "word_stats": {
                 "story_word_count": 18401,
@@ -1068,7 +1068,7 @@
                 "pdf_bytes": 121729,
                 "text_epub_bytes": 41112,
                 "text_pdf_bytes": 121729,
-                "package_7z_bytes": 32552
+                "package_7z_bytes": 32554
             },
             "word_stats": {
                 "story_word_count": 15245,
@@ -1104,7 +1104,7 @@
                 "pdf_bytes": 73850,
                 "text_epub_bytes": 20271,
                 "text_pdf_bytes": 73850,
-                "package_7z_bytes": 15312
+                "package_7z_bytes": 15310
             },
             "word_stats": {
                 "story_word_count": 5538,
@@ -1140,7 +1140,7 @@
                 "pdf_bytes": 785826,
                 "text_epub_bytes": 15393,
                 "text_pdf_bytes": 47154,
-                "package_7z_bytes": 13935
+                "package_7z_bytes": 13933
             },
             "word_stats": {
                 "story_word_count": 3489,
@@ -1212,7 +1212,7 @@
                 "pdf_bytes": 25934,
                 "text_epub_bytes": 9640,
                 "text_pdf_bytes": 25934,
-                "package_7z_bytes": 4956
+                "package_7z_bytes": 4955
             },
             "word_stats": {
                 "story_word_count": 1337,
