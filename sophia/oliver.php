@@ -1823,12 +1823,113 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     </div>
                 <?php endif; ?>
 
-                <!-- Chapter Companion Action Strip (In This Scene, Read Aloud, Notes & Highlights, Quote Postcard) -->
+                <?php
+                // =====================================================================
+                // PRE-RESOLVE CHAPTER TRANSIT TIMETABLES (`transit:` YAML & `[schedule:...]`)
+                // =====================================================================
+                // Resolves any plain-text CSV transit timetable attached to this chapter
+                // right before `.rs-chapter-companion-bar` so we can surface BOTH:
+                //   1. A 1-tap "Pocket Schedule" companion pill right at the top of Page 1, AND
+                //   2. A rich end-of-chapter Pocket Schedule Ticket Card + offline JSON bundle!
+                $oliverTransitItems = [];
+                $oliverTransitPayloads = [];
+                $rawOliverTransit = $frontmatter['transit'] ?? ($frontmatter['transit_schedules'] ?? []);
+                $rawOliverTransitList = is_array($rawOliverTransit)
+                    ? array_values(array_filter(array_map('trim', $rawOliverTransit)))
+                    : (trim((string)$rawOliverTransit) !== '' ? [trim((string)$rawOliverTransit)] : []);
+
+                // Also pre-bundle any inline `[schedule:<agency>/<route>]` payload referenced in prose
+                $inlineTransitRouteIds = [];
+                if (preg_match_all('/\[schedule:([a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+)([^\]]*)\]/u', (string)$mdContent, $oliverInlineTrMatches, PREG_SET_ORDER)) {
+                    foreach ($oliverInlineTrMatches as $oitm) {
+                        $inlineTransitRouteIds[] = strtolower(trim($oitm[1]));
+                    }
+                }
+
+                $loadOliverTransitPayload = static function (string $routeId) use ($toc_manifest, $routeData, $basePath, $cdnBaseUrl): ?array {
+                    if (isset($toc_manifest['transit_schedules'][$routeId]) && is_array($toc_manifest['transit_schedules'][$routeId])) {
+                        return $toc_manifest['transit_schedules'][$routeId];
+                    }
+                    if (isset($routeData['common']['transit_schedules'][$routeId]) && is_array($routeData['common']['transit_schedules'][$routeId])) {
+                        return $routeData['common']['transit_schedules'][$routeId];
+                    }
+                    $localCandidates = [
+                        $basePath . '/data/transit/' . $routeId . '.json',
+                        dirname($basePath, 3) . '/raggiesoft-assets/raggiesoft-books/json/transit/' . $routeId . '.json',
+                        dirname($basePath, 1) . '/raggiesoft-assets/raggiesoft-books/json/transit/' . $routeId . '.json',
+                    ];
+                    foreach ($localCandidates as $cand) {
+                        if (is_file($cand)) {
+                            $dec = json_decode((string)@file_get_contents($cand), true);
+                            if (is_array($dec) && !empty($dec['tables'])) {
+                                return $dec;
+                            }
+                        }
+                    }
+                    if (!empty($cdnBaseUrl)) {
+                        $rem = @file_get_contents($cdnBaseUrl . '/raggiesoft-books/json/transit/' . $routeId . '.json');
+                        if ($rem !== false) {
+                            $dec = json_decode($rem, true);
+                            if (is_array($dec) && !empty($dec['tables'])) {
+                                return $dec;
+                            }
+                        }
+                    }
+                    return null;
+                };
+
+                foreach ($rawOliverTransitList as $rawTrStr) {
+                    $trSegs = array_map('trim', explode('|', $rawTrStr));
+                    $trId = strtolower(trim($trSegs[0] ?? '', "/ \t\"'"));
+                    if ($trId === '' || strpos($trId, '/') === false) {
+                        continue;
+                    }
+                    $payload = $oliverTransitPayloads[$trId] ?? $loadOliverTransitPayload($trId);
+                    if ($payload === null) {
+                        continue;
+                    }
+                    $oliverTransitPayloads[$trId] = $payload;
+                    $oliverTransitItems[] = [
+                        'id'        => $trId,
+                        'direction' => strtolower($trSegs[1] ?? ''),
+                        'service'   => strtolower($trSegs[2] ?? ''),
+                        'trip'      => $trSegs[3] ?? '',
+                        'caption'   => $trSegs[4] ?? '',
+                    ];
+                }
+                foreach ($inlineTransitRouteIds as $inTrId) {
+                    if (!isset($oliverTransitPayloads[$inTrId])) {
+                        $inPayload = $loadOliverTransitPayload($inTrId);
+                        if ($inPayload !== null) {
+                            $oliverTransitPayloads[$inTrId] = $inPayload;
+                        }
+                    }
+                }
+                ?>
+
+                <!-- Chapter Companion Action Strip (In This Scene, Pocket Schedule, Read Aloud, Notes & Highlights, Quote Postcard) -->
                 <div class="rs-chapter-companion-bar" role="toolbar" aria-label="Chapter companion tools">
                     <button type="button" class="rs-companion-pill" data-rs-open-scene-cast="true" title="See spoiler-safe character and place refreshers up to this scene">
                         <i class="ph ph-users-three" aria-hidden="true"></i>
                         <span>In This Scene</span>
                     </button>
+                    <?php if (!empty($oliverTransitItems)):
+                        $firstTr = $oliverTransitItems[0];
+                        $firstTrMeta = $oliverTransitPayloads[$firstTr['id']] ?? [];
+                        $pillRouteLabel = trim(($firstTrMeta['agency_code'] ?? '') . ' Route ' . ($firstTrMeta['route_number'] ?? 'Schedule'));
+                    ?>
+                    <button type="button"
+                            class="rs-companion-pill"
+                            data-transit-schedule="<?php echo htmlspecialchars($firstTr['id'], ENT_QUOTES, 'UTF-8'); ?>"
+                            <?php if ($firstTr['direction'] !== ''): ?>data-transit-direction="<?php echo htmlspecialchars($firstTr['direction'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                            <?php if ($firstTr['service'] !== ''): ?>data-transit-service="<?php echo htmlspecialchars($firstTr['service'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                            <?php if ($firstTr['trip'] !== ''): ?>data-transit-trip="<?php echo htmlspecialchars($firstTr['trip'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                            <?php if ($firstTr['caption'] !== ''): ?>data-transit-caption="<?php echo htmlspecialchars($firstTr['caption'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                            title="Open the interactive Pocket Bus &amp; Rail Schedule for <?php echo htmlspecialchars($pillRouteLabel, ENT_QUOTES, 'UTF-8'); ?>">
+                        <i class="ph ph-bus" aria-hidden="true"></i>
+                        <span><?php echo htmlspecialchars($pillRouteLabel !== '' ? ($pillRouteLabel . ' Schedule') : 'Pocket Schedule', ENT_QUOTES, 'UTF-8'); ?></span>
+                    </button>
+                    <?php endif; ?>
                     <button type="button" class="rs-companion-pill" data-rs-toggle-read-aloud="true" title="Listen to this chapter read aloud with live highlighting and sleep timer">
                         <i class="ph ph-speaker-high" aria-hidden="true"></i>
                         <span>Read Aloud</span>
@@ -2402,6 +2503,104 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
             <!-- Parsedown Content -->
             <?php echo $htmlContent; ?>
         </article>
+
+        <?php
+        // =====================================================================
+        // SUBSYSTEM 9B: POCKET TRANSIT SCHEDULE TICKET CARD & TIMETABLE MODAL
+        // =====================================================================
+        // Renders a compact, column-safe (`break-inside: avoid`) Pocket Schedule
+        // Ticket Card whenever a chapter lists `transit:` in YAML frontmatter,
+        // embeds the compiled CSV schedule JSON directly into `#rs-transit-schedules-json`
+        // so offline reading requires zero network fetches, and mounts `<dialog id="rs-transit-dialog">`
+        // so full-width timetables open cleanly without disturbing 2-page Book Pages spreads!
+        if (!$specialPageType):
+        ?>
+        <?php if (!empty($oliverTransitItems)): ?>
+        <section id="rs-transit-callout" class="rs-transit-callout" aria-labelledby="rs-transit-callout-heading">
+            <div class="rs-transit-callout-kicker">
+                <i class="ph ph-bus" aria-hidden="true"></i>
+                <span>In-Universe Public Transit &bull; Pocket Timetable</span>
+            </div>
+            <h3 id="rs-transit-callout-heading" class="rs-transit-callout-title">
+                Bus &amp; Rail Schedule for This Chapter
+            </h3>
+            <div class="rs-transit-ticket-list">
+                <?php foreach ($oliverTransitItems as $trItem):
+                    $trMeta = $oliverTransitPayloads[$trItem['id']] ?? [];
+                    $trBadgeBg = $trMeta['badge_color'] ?? '#103b2e';
+                    $trBadgeFg = $trMeta['badge_text_color'] ?? '#ffffff';
+                    $trAgency  = $trMeta['agency_name'] ?? 'Public Transit';
+                    $trAgencyCode = $trMeta['agency_code'] ?? 'TRANSIT';
+                    $trRouteNum = $trMeta['route_number'] ?? '';
+                    $trRouteTitle = $trMeta['route_title'] ?? $trItem['id'];
+                    $trRailNote = $trMeta['rail_connection'] ?? '';
+                ?>
+                <div class="rs-transit-ticket-card">
+                    <div class="rs-transit-ticket-info">
+                        <div class="rs-transit-ticket-badges">
+                            <span class="rs-transit-route-pill" style="background: <?php echo htmlspecialchars($trBadgeBg, ENT_QUOTES, 'UTF-8'); ?>; color: <?php echo htmlspecialchars($trBadgeFg, ENT_QUOTES, 'UTF-8'); ?>;">
+                                <i class="ph ph-bus" aria-hidden="true"></i>
+                                <span><?php echo htmlspecialchars(trim($trAgencyCode . ' Route ' . $trRouteNum), ENT_QUOTES, 'UTF-8'); ?></span>
+                            </span>
+                            <span class="rs-transit-agency-label"><?php echo htmlspecialchars($trAgency, ENT_QUOTES, 'UTF-8'); ?></span>
+                        </div>
+                        <div class="rs-transit-route-heading"><?php echo htmlspecialchars($trRouteTitle, ENT_QUOTES, 'UTF-8'); ?></div>
+                        <?php if ($trItem['caption'] !== ''): ?>
+                        <div class="rs-transit-scene-caption">
+                            <i class="ph ph-clock" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars($trItem['caption'], ENT_QUOTES, 'UTF-8'); ?></span>
+                        </div>
+                        <?php elseif ($trRailNote !== ''): ?>
+                        <div class="rs-transit-scene-caption">
+                            <i class="ph ph-train" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars($trRailNote, ENT_QUOTES, 'UTF-8'); ?></span>
+                        </div>
+                        <?php endif; ?>
+                    </div>
+                    <div class="rs-transit-ticket-actions">
+                        <button type="button"
+                                class="rs-btn rs-btn-primary rs-transit-open-btn"
+                                data-transit-schedule="<?php echo htmlspecialchars($trItem['id'], ENT_QUOTES, 'UTF-8'); ?>"
+                                <?php if ($trItem['direction'] !== ''): ?>data-transit-direction="<?php echo htmlspecialchars($trItem['direction'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                                <?php if ($trItem['service'] !== ''): ?>data-transit-service="<?php echo htmlspecialchars($trItem['service'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                                <?php if ($trItem['trip'] !== ''): ?>data-transit-trip="<?php echo htmlspecialchars($trItem['trip'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>
+                                <?php if ($trItem['caption'] !== ''): ?>data-transit-caption="<?php echo htmlspecialchars($trItem['caption'], ENT_QUOTES, 'UTF-8'); ?>"<?php endif; ?>>
+                            <i class="ph ph-clock-countdown" aria-hidden="true"></i>
+                            <span>Open Pocket Schedule</span>
+                        </button>
+                    </div>
+                </div>
+                <?php endforeach; ?>
+            </div>
+        </section>
+        <?php endif; ?>
+
+        <?php if (!empty($oliverTransitPayloads)): ?>
+        <script type="application/json" id="rs-transit-schedules-json"><?php
+            echo json_encode($oliverTransitPayloads, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
+        ?></script>
+        <?php endif; ?>
+
+        <dialog id="rs-transit-dialog" class="rs-transit-dialog" closedby="any" aria-labelledby="rs-transit-dialog-title">
+            <div class="rs-transit-dialog-header">
+                <div class="rs-transit-dialog-title-wrap">
+                    <div id="rs-transit-dialog-kicker" class="rs-transit-dialog-kicker">
+                        <i class="ph ph-bus" aria-hidden="true"></i>
+                        <span>Pocket Transit Schedule</span>
+                    </div>
+                    <h3 id="rs-transit-dialog-title" class="rs-transit-dialog-title">Transit Schedule</h3>
+                </div>
+                <button type="button" id="rs-transit-dialog-close" class="rs-btn" aria-label="Close transit schedule" title="Close transit schedule">
+                    <i class="ph ph-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+            <div id="rs-transit-dialog-controls" class="rs-transit-dialog-controls"></div>
+            <div id="rs-transit-dialog-body" class="rs-transit-dialog-body" data-rs-dialog-scroll="true" tabindex="0" role="region" aria-labelledby="rs-transit-dialog-title"></div>
+            <div class="rs-transit-dialog-footer">
+                <span id="rs-transit-dialog-footnote">Fictional in-universe transit timetable &bull; Times in <strong>bold</strong> indicate PM departures.</span>
+            </div>
+        </dialog>
+        <?php endif; ?>
 
         <?php
         // =====================================================================

@@ -618,10 +618,10 @@ if (!empty($_GET['preview_os']) && in_array(strtolower((string)$_GET['preview_os
     <?php endif; ?>
     <!-- Global Reader Stylesheet, Switchable UI Shell & Persistent SPA Scripts (loaded once in `<head>` outside `#stardust-app`) -->
     <link rel="stylesheet" href="/shell/raggiesoft-ui-shell.css?v=20261221c">
-    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261223a">
+    <link rel="stylesheet" href="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/css/reader.css?v=20261224a">
     <script src="/scripts/pwa.js?v=20261207b"></script>
     <script src="/shell/raggiesoft-ui-shell.js?v=20261221c" defer></script>
-    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261223a" defer></script>
+    <script src="<?= htmlspecialchars($cdnBaseUrl ?? 'https://assets.raggiesoft.com') ?>/raggiesoft-books/js/reader.js?v=20261224a" defer></script>
 </head>
 
 <body class="theme-<?= htmlspecialchars($currentPageTheme ?? 'oceanview') ?><?= $forceDarkClass ?>">

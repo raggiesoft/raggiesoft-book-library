@@ -610,6 +610,50 @@ class StardustParsedown extends Parsedown {
             $text
         );
 
+        // 6b. Inline Pocket Transit Schedule Ticket Cards (`[schedule:<agency>/<route> ...]`):
+        //     Allows any novel chapter or lore document to drop a compact, column-safe
+        //     (`break-inside: avoid`) Pocket Schedule button right inside prose that opens
+        //     the full-width interactive `#rs-transit-dialog` modal without breaking 2-page
+        //     `Book Pages` multi-column spreads!
+        //     Example: `[schedule:mta/route-348 direction="inbound" service="weekdays" trip="6:35 AM@8 Forest Point" label="Route 348 Morning Schedule"]`
+        $text = preg_replace_callback(
+            '/\[schedule:([a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+)([^\]]*)\]/u',
+            function ($matches) {
+                $routeId = strtolower(trim($matches[1]));
+                $attrBlob = $matches[2] ?? '';
+                $extractAttr = static function (string $blob, string $name): string {
+                    if (preg_match('/\b' . preg_quote($name, '/') . '\s*=\s*(?:"([^"]*)"|\'([^\']*)\')/iu', $blob, $m)) {
+                        return trim($m[1] !== '' ? $m[1] : ($m[2] ?? ''));
+                    }
+                    return '';
+                };
+                $dir   = htmlspecialchars($extractAttr($attrBlob, 'direction'), ENT_QUOTES, 'UTF-8');
+                $svc   = htmlspecialchars($extractAttr($attrBlob, 'service'), ENT_QUOTES, 'UTF-8');
+                $trip  = htmlspecialchars($extractAttr($attrBlob, 'trip'), ENT_QUOTES, 'UTF-8');
+                $label = $extractAttr($attrBlob, 'label');
+                $parts = explode('/', $routeId, 2);
+                $agencyDisp = strtoupper($parts[0] ?? 'Transit');
+                $routeDisp  = ucwords(str_replace('-', ' ', $parts[1] ?? 'Schedule'));
+                $safeTitle  = htmlspecialchars($label !== '' ? $label : "{$agencyDisp} {$routeDisp} • Pocket Schedule", ENT_QUOTES, 'UTF-8');
+                $safeId     = htmlspecialchars($routeId, ENT_QUOTES, 'UTF-8');
+                return "\n\n"
+                    . '<div class="rs-transit-inline-ticket" style="break-inside: avoid; page-break-inside: avoid;">'
+                    . '<button type="button" class="rs-btn rs-btn-primary rs-transit-open-btn"'
+                    . ' data-transit-schedule="' . $safeId . '"'
+                    . ($dir !== '' ? ' data-transit-direction="' . $dir . '"' : '')
+                    . ($svc !== '' ? ' data-transit-service="' . $svc . '"' : '')
+                    . ($trip !== '' ? ' data-transit-trip="' . $trip . '"' : '')
+                    . ($label !== '' ? ' data-transit-caption="' . htmlspecialchars($label, ENT_QUOTES, 'UTF-8') . '"' : '')
+                    . '>'
+                    . '<i class="ph ph-bus" aria-hidden="true"></i>'
+                    . '<span>' . $safeTitle . '</span>'
+                    . '</button>'
+                    . '</div>'
+                    . "\n\n";
+            },
+            $text
+        );
+
         // =====================================================================
         // 7. ZOË WREN BROOKS COGNITIVE KERNEL LOG PARSER & SYNTAX HIGHLIGHTER
         // =====================================================================
