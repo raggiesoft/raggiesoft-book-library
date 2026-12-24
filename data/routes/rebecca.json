@@ -1,0 +1,84 @@
+{
+    "common": {
+        "site": "raggiesoft-books",
+        "theme": "oceanview",
+        "siteName": "Ocean View Archives",
+        "isSequential": true,
+        "showSidebar": true,
+        "sidebar": "raggiesoft-books/sidebar-book",
+        "headerMenu": "raggiesoft-books/header-books",
+        "footer": "raggiesoft-books/footer-books",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/oceanview-archives.svg",
+        "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
+        "navbarBrandLink": "/raggiesoft-books",
+        "ebook_sizes": {
+            "epub": "1.3 MB",
+            "pdf": "635 KB",
+            "text_epub": "14 KB",
+            "text_pdf": "40 KB",
+            "package_7z": "10 KB",
+            "epub_bytes": 1388897,
+            "pdf_bytes": 649912,
+            "text_epub_bytes": 14531,
+            "text_pdf_bytes": 40870,
+            "package_7z_bytes": 10219
+        },
+        "illustration_count": 4,
+        "word_stats": {
+            "story_word_count": 3244,
+            "lore_word_count": 169,
+            "combined_word_count": 3413,
+            "story_page_count": 12,
+            "combined_page_count": 12,
+            "reading_hours": 0.2,
+            "reading_minutes": 13,
+            "novel_equivalent": 0.04,
+            "scale_category": "Short Fiction & Novelette",
+            "scale_badge": "Short Fiction",
+            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+            "era_count": 1,
+            "chapter_count": 1,
+            "part_count": 1,
+            "illustration_count": 4,
+            "story_arc_count": 0
+        },
+        "story_arcs": [],
+        "library": "ocean-view-archives"
+    },
+    "/rebecca": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Rebecca to the Rescue",
+        "theme": "raggiesoft-books",
+        "filePath": "__SERIES_LANDING__"
+    },
+    "/rebecca/toc": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Contents - Rebecca to the Rescue",
+        "theme": "raggiesoft-books",
+        "filePath": "__TOC__"
+    },
+    "/rebecca/illustrations": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Illustrations - Rebecca to the Rescue",
+        "theme": "raggiesoft-books",
+        "filePath": "__ILLUSTRATIONS__"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 1: Sanctuary in the Clouds",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Two Thousand Eight Hundred Fifty Feet",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Rebecca to the Rescue",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md"
+    }
+}
