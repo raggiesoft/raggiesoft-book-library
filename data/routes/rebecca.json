@@ -17,11 +17,11 @@
             "text_epub": "57 KB",
             "text_pdf": "170 KB",
             "package_7z": "52 KB",
-            "epub_bytes": 8425807,
-            "pdf_bytes": 5993162,
-            "text_epub_bytes": 58696,
-            "text_pdf_bytes": 174005,
-            "package_7z_bytes": 52747
+            "epub_bytes": 8425258,
+            "pdf_bytes": 5992670,
+            "text_epub_bytes": 58708,
+            "text_pdf_bytes": 174051,
+            "package_7z_bytes": 52782
         },
         "illustration_count": 32,
         "word_stats": {
@@ -44,10 +44,10 @@
         },
         "story_arcs": [],
         "transit_schedules": {
-            "mta/route-348": {
-                "id": "mta/route-348",
-                "agency_code": "MTA",
-                "agency_name": "Meridian Transit Authority",
+            "emta/route-348": {
+                "id": "emta/route-348",
+                "agency_code": "EMTA",
+                "agency_name": "Eldridge\u2013Meridian Transit Authority",
                 "route_number": "348",
                 "route_variants": [
                     "348",
@@ -58,9 +58,9 @@
                 "badge_color": "#103b2e",
                 "badge_text_color": "#ffffff",
                 "accent_color": "#d97706",
-                "fare_note": "Standard MTA fare & contactless mPhone Wallet \u2022 Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.",
+                "fare_note": "Standard EMTA fare & contactless mPhone Wallet \u2022 Active Meridian Community College student IDs ride fare-free on all EMTA buses and Metro lines.",
                 "accessibility_note": "Operated with 40-foot Prairie Coachworks XD40LF low-floor coaches featuring front-mounted stainless 3-bike racks, kneeling curbside ramps, dual forward wheelchair securement bays, and automated audio-visual next-stop announcements.",
-                "rail_connection": "Connects at (T1) Mt. Eldridge Transit Center (Bay C) with the end-of-the-line MTA Orange Line Metro (~45 minutes to downtown Sterling Plaza).",
+                "rail_connection": "Connects at (T1) Mt. Eldridge Transit Center (Bay C) with the end-of-the-line EMTA Orange Line Metro (~45 minutes to downtown Sterling Plaza).",
                 "headsigns": [
                     {
                         "variant": "348",
