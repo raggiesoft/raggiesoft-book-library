@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "13.7 MB",
-            "pdf": "12.2 MB",
-            "text_epub": "93 KB",
-            "text_pdf": "268 KB",
-            "package_7z": "83 KB",
-            "epub_bytes": 14384544,
-            "pdf_bytes": 12813471,
-            "text_epub_bytes": 95623,
-            "text_pdf_bytes": 274766,
-            "package_7z_bytes": 84798
+            "epub": "15.5 MB",
+            "pdf": "15.3 MB",
+            "text_epub": "105 KB",
+            "text_pdf": "302 KB",
+            "package_7z": "92 KB",
+            "epub_bytes": 16287885,
+            "pdf_bytes": 16052464,
+            "text_epub_bytes": 107858,
+            "text_pdf_bytes": 308746,
+            "package_7z_bytes": 93740
         },
-        "illustration_count": 44,
+        "illustration_count": 47,
         "word_stats": {
-            "story_word_count": 34904,
-            "lore_word_count": 164,
-            "combined_word_count": 35068,
-            "story_page_count": 127,
-            "combined_page_count": 128,
-            "reading_hours": 2.3,
-            "reading_minutes": 140,
+            "story_word_count": 39340,
+            "lore_word_count": 192,
+            "combined_word_count": 39532,
+            "story_page_count": 143,
+            "combined_page_count": 144,
+            "reading_hours": 2.6,
+            "reading_minutes": 157,
             "novel_equivalent": 0.4,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
             "era_count": 1,
-            "chapter_count": 9,
-            "part_count": 17,
-            "illustration_count": 44,
+            "chapter_count": 10,
+            "part_count": 19,
+            "illustration_count": 47,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3538,5 +3538,23 @@
         "title": "Bank A to Floor Eight",
         "theme": "raggiesoft-books",
         "filePath": "e001/c009/p001.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 10: Scissor Arm and Direct Voice",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|9"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-1-a-desktop-in-the-clouds-and-two-queen-beds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: A Desktop in the Clouds and Two Queen Beds",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c010/p001.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-2-scissor-arm-and-direct-voice": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Scissor Arm and Direct Voice",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c010/p002.md"
     }
 }
