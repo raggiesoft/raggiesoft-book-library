@@ -1,0 +1,144 @@
+{
+    "common": {
+        "site": "raggiesoft-books",
+        "theme": "oceanview",
+        "siteName": "Ocean View Archives",
+        "isSequential": true,
+        "showSidebar": true,
+        "sidebar": "raggiesoft-books/sidebar-book",
+        "headerMenu": "raggiesoft-books/header-books",
+        "footer": "raggiesoft-books/footer-books",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/oceanview-archives.svg",
+        "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
+        "navbarBrandLink": "/raggiesoft-books",
+        "ebook_sizes": {
+            "epub": "1.6 MB",
+            "pdf": "816 KB",
+            "text_epub": "34 KB",
+            "text_pdf": "125 KB",
+            "package_7z": "28 KB",
+            "epub_bytes": 1704047,
+            "pdf_bytes": 835297,
+            "text_epub_bytes": 35034,
+            "text_pdf_bytes": 127993,
+            "package_7z_bytes": 28927
+        },
+        "illustration_count": 6,
+        "word_stats": {
+            "story_word_count": 10862,
+            "lore_word_count": 188,
+            "combined_word_count": 11050,
+            "story_page_count": 39,
+            "combined_page_count": 40,
+            "reading_hours": 0.7,
+            "reading_minutes": 43,
+            "novel_equivalent": 0.12,
+            "scale_category": "Short Fiction & Novelette",
+            "scale_badge": "Short Fiction",
+            "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+            "era_count": 1,
+            "chapter_count": 6,
+            "part_count": 6,
+            "illustration_count": 6,
+            "story_arc_count": 0
+        },
+        "story_arcs": [],
+        "library": "ocean-view-archives"
+    },
+    "/bare-rock": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Bare Rock",
+        "theme": "raggiesoft-books",
+        "filePath": "__SERIES_LANDING__"
+    },
+    "/bare-rock/toc": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Contents - Bare Rock",
+        "theme": "raggiesoft-books",
+        "filePath": "__TOC__"
+    },
+    "/bare-rock/illustrations": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Table of Illustrations - Bare Rock",
+        "theme": "raggiesoft-books",
+        "filePath": "__ILLUSTRATIONS__"
+    },
+    "/bare-rock/book-1-down-to-bare-rock": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Book 1: Down to Bare Rock",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Milepost One Hundred Eight",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight/milepost-one-hundred-eight": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Milepost One Hundred Eight",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c001/p001.md"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-2-notice-to-quit": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 2: Notice to Quit",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|1"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-2-notice-to-quit/notice-to-quit": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Notice to Quit",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p001.md"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 3: Certified Copies and Child Support",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|2"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support/certified-copies-and-child-support": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Certified Copies and Child Support",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c003/p001.md"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Tiger Fur in the Freight Shaft",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|3"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Tiger Fur in the Freight Shaft",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c004/p001.md"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Glazed Concrete and Nine Feet by Nine",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|4"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Glazed Concrete and Nine Feet by Nine",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c005/p001.md"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Real Strawberries Under Level B2",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|5"
+    },
+    "/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2/real-strawberries-under-level-b2": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Real Strawberries Under Level B2",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c006/p001.md"
+    }
+}
