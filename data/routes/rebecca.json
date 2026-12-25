@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "8 MB",
-            "pdf": "5.7 MB",
-            "text_epub": "58 KB",
-            "text_pdf": "171 KB",
-            "package_7z": "52 KB",
-            "epub_bytes": 8425507,
-            "pdf_bytes": 5993633,
-            "text_epub_bytes": 58967,
-            "text_pdf_bytes": 174727,
-            "package_7z_bytes": 53012
+            "epub": "9.5 MB",
+            "pdf": "6.4 MB",
+            "text_epub": "74 KB",
+            "text_pdf": "213 KB",
+            "package_7z": "66 KB",
+            "epub_bytes": 9953011,
+            "pdf_bytes": 6691561,
+            "text_epub_bytes": 75507,
+            "text_pdf_bytes": 218186,
+            "package_7z_bytes": 67222
         },
-        "illustration_count": 32,
+        "illustration_count": 37,
         "word_stats": {
-            "story_word_count": 19991,
+            "story_word_count": 26770,
             "lore_word_count": 164,
-            "combined_word_count": 20155,
-            "story_page_count": 73,
-            "combined_page_count": 73,
-            "reading_hours": 1.3,
-            "reading_minutes": 80,
-            "novel_equivalent": 0.2,
+            "combined_word_count": 26934,
+            "story_page_count": 97,
+            "combined_page_count": 98,
+            "reading_hours": 1.8,
+            "reading_minutes": 107,
+            "novel_equivalent": 0.3,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
             "era_count": 1,
-            "chapter_count": 8,
-            "part_count": 10,
-            "illustration_count": 32,
+            "chapter_count": 9,
+            "part_count": 13,
+            "illustration_count": 37,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3383,112 +3383,136 @@
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Raised Beds and Thunder",
+        "title": "Chapter 1: Raised Beds and Thunder",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Raised Beds and Thunder",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 1: Lab Partners",
+        "title": "Chapter 2: Lab Partners",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners/front-table-by-the-aisle": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/front-table-by-the-aisle": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Front Table by the Aisle",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: Affordable Apartments",
+        "title": "Chapter 3: Affordable Apartments",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|2"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-1-eighteen-and-moving-out": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-1-eighteen-and-moving-out": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Eighteen and Moving Out",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-2-behind-the-brass-key": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-2-behind-the-brass-key": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Behind the Brass Key",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 3: Star Recall",
+        "title": "Chapter 4: Plastic Daisies and Brass Keys",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|3"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-1-the-first-of-the-high-honors": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: The First of the High Honors",
+        "title": "Part 1: Zero Dollars and Checkerboard Tile",
         "theme": "raggiesoft-books",
         "filePath": "e001/c004/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-2-star-recall": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Star Recall",
+        "title": "Part 2: Plastic Daisies Under Fluorescent Cans",
         "theme": "raggiesoft-books",
         "filePath": "e001/c004/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 4: Two Thousand Eight Hundred Fifty Feet",
+        "title": "Part 3: The Door With the Hazard Stripes",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c004/p003.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 5: Star Recall",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|4"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Rebecca to the Rescue",
+        "title": "Part 1: The First of the High Honors",
         "theme": "raggiesoft-books",
         "filePath": "e001/c005/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-star-recall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Warm Springs and Joint Authority",
+        "title": "Part 2: Star Recall",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c005/p002.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|5"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority/warm-springs-and-joint-authority": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Warm Springs and Joint Authority",
+        "title": "Rebecca to the Rescue",
         "theme": "raggiesoft-books",
         "filePath": "e001/c006/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Subpoenaed Ledger and the Maiden Name",
+        "title": "Chapter 7: Warm Springs and Joint Authority",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|6"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/warm-springs-and-joint-authority": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "The Subpoenaed Ledger and the Maiden Name",
+        "title": "Warm Springs and Joint Authority",
         "theme": "raggiesoft-books",
         "filePath": "e001/c007/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Bank A to Floor Eight",
+        "title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|7"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight/bank-a-to-floor-eight": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Subpoenaed Ledger and the Maiden Name",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c008/p001.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 9: Bank A to Floor Eight",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|8"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight/bank-a-to-floor-eight": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Bank A to Floor Eight",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p001.md"
+        "filePath": "e001/c009/p001.md"
     }
 }
