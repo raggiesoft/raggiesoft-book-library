@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "17.3 MB",
-            "pdf": "17 MB",
-            "text_epub": "111 KB",
-            "text_pdf": "317 KB",
-            "package_7z": "97 KB",
-            "epub_bytes": 18097333,
-            "pdf_bytes": 17837032,
-            "text_epub_bytes": 113933,
-            "text_pdf_bytes": 324826,
-            "package_7z_bytes": 99060
+            "epub": "24.1 MB",
+            "pdf": "27.8 MB",
+            "text_epub": "132 KB",
+            "text_pdf": "375 KB",
+            "package_7z": "114 KB",
+            "epub_bytes": 25255659,
+            "pdf_bytes": 29186804,
+            "text_epub_bytes": 135632,
+            "text_pdf_bytes": 384098,
+            "package_7z_bytes": 117148
         },
-        "illustration_count": 49,
+        "illustration_count": 57,
         "word_stats": {
-            "story_word_count": 41834,
+            "story_word_count": 50397,
             "lore_word_count": 192,
-            "combined_word_count": 42026,
-            "story_page_count": 152,
-            "combined_page_count": 153,
-            "reading_hours": 2.8,
-            "reading_minutes": 167,
-            "novel_equivalent": 0.5,
+            "combined_word_count": 50589,
+            "story_page_count": 183,
+            "combined_page_count": 184,
+            "reading_hours": 3.4,
+            "reading_minutes": 202,
+            "novel_equivalent": 0.6,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
             "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 1,
             "chapter_count": 10,
-            "part_count": 21,
-            "illustration_count": 49,
+            "part_count": 29,
+            "illustration_count": 57,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3395,29 +3395,77 @@
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 2: Lab Partners",
+        "title": "Chapter 2: Lab Partners to Graduation",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-1-front-table-by-the-aisle": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-1-front-table-by-the-aisle": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Front Table by the Aisle",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-2-tomato-stakes-and-two-taps": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-2-four-counts-in-the-prep-alcove": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Tomato Stakes and Two Taps",
+        "title": "Part 2: Four Counts in the Prep Alcove",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-3-caps-on-the-backyard-terrace": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-3-route-310-to-eldridge-valley-mall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 3: Caps on the Backyard Terrace",
+        "title": "Part 3: Route 310 to Eldridge Valley Mall",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p003.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-4-rooting-lavender-in-the-school-greenhouse": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Rooting Lavender in the School Greenhouse",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p004.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-5-rainy-friday-in-the-sibling-office": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Rainy Friday in the Sibling Office",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p005.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-6-tomato-stakes-and-two-taps": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Tomato Stakes and Two Taps",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p006.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-7-six-steps-at-her-porch-zero-steps-on-the-sofa": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 7: Six Steps at Her Porch, Zero Steps on the Sofa",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p007.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-8-ditching-the-gym-bass-for-backyard-string-lights": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 8: Ditching the Gym Bass for Backyard String Lights",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p008.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-9-winter-vows-and-sparkling-cider": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 9: Winter Vows and Sparkling Cider",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p009.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-10-orange-line-downtown-and-sunset-by-the-lavender": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 10: Orange Line Downtown and Sunset by the Lavender",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p010.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-11-caps-on-the-backyard-terrace": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 11: Caps on the Backyard Terrace",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p011.md"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments": {
         "view": "pages/raggiesoft-books/books/viewer",
