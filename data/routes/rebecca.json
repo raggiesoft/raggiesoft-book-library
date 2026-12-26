@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "24.1 MB",
-            "pdf": "27.8 MB",
-            "text_epub": "132 KB",
-            "text_pdf": "375 KB",
-            "package_7z": "114 KB",
-            "epub_bytes": 25255659,
-            "pdf_bytes": 29186804,
-            "text_epub_bytes": 135632,
-            "text_pdf_bytes": 384098,
-            "package_7z_bytes": 117148
+            "epub": "27.5 MB",
+            "pdf": "34.3 MB",
+            "text_epub": "138 KB",
+            "text_pdf": "393 KB",
+            "package_7z": "120 KB",
+            "epub_bytes": 28819674,
+            "pdf_bytes": 35970098,
+            "text_epub_bytes": 141651,
+            "text_pdf_bytes": 401987,
+            "package_7z_bytes": 122665
         },
-        "illustration_count": 57,
+        "illustration_count": 62,
         "word_stats": {
-            "story_word_count": 50397,
+            "story_word_count": 53021,
             "lore_word_count": 192,
-            "combined_word_count": 50589,
-            "story_page_count": 183,
-            "combined_page_count": 184,
-            "reading_hours": 3.4,
-            "reading_minutes": 202,
+            "combined_word_count": 53213,
+            "story_page_count": 193,
+            "combined_page_count": 194,
+            "reading_hours": 3.5,
+            "reading_minutes": 212,
             "novel_equivalent": 0.6,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
             "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 1,
             "chapter_count": 10,
-            "part_count": 29,
-            "illustration_count": 57,
+            "part_count": 31,
+            "illustration_count": 62,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3449,23 +3449,35 @@
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p008.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-9-winter-vows-and-sparkling-cider": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-9-two-sofas-and-adult-supervision": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 9: Winter Vows and Sparkling Cider",
+        "title": "Part 9: Two Sofas and Adult Supervision",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p009.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-10-orange-line-downtown-and-sunset-by-the-lavender": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-10-winter-vows-and-sparkling-cider": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 10: Orange Line Downtown and Sunset by the Lavender",
+        "title": "Part 10: Winter Vows and Sparkling Cider",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p010.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-11-caps-on-the-backyard-terrace": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-11-hello-hugs-goodbye-hugs-and-married-boundaries": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 11: Caps on the Backyard Terrace",
+        "title": "Part 11: Hello Hugs, Goodbye Hugs, and Married Boundaries",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p011.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-12-orange-line-downtown-and-sunset-by-the-lavender": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 12: Orange Line Downtown and Sunset by the Lavender",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p012.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-13-caps-on-the-backyard-terrace": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 13: Caps on the Backyard Terrace",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p013.md"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments": {
         "view": "pages/raggiesoft-books/books/viewer",
