@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "15.6 MB",
-            "pdf": "15.1 MB",
-            "text_epub": "106 KB",
-            "text_pdf": "304 KB",
-            "package_7z": "92 KB",
-            "epub_bytes": 16378949,
-            "pdf_bytes": 15880385,
-            "text_epub_bytes": 108799,
-            "text_pdf_bytes": 311111,
-            "package_7z_bytes": 94488
+            "epub": "17.3 MB",
+            "pdf": "17 MB",
+            "text_epub": "111 KB",
+            "text_pdf": "317 KB",
+            "package_7z": "97 KB",
+            "epub_bytes": 18097333,
+            "pdf_bytes": 17837032,
+            "text_epub_bytes": 113933,
+            "text_pdf_bytes": 324826,
+            "package_7z_bytes": 99060
         },
-        "illustration_count": 47,
+        "illustration_count": 49,
         "word_stats": {
-            "story_word_count": 39683,
+            "story_word_count": 41834,
             "lore_word_count": 192,
-            "combined_word_count": 39875,
-            "story_page_count": 144,
-            "combined_page_count": 145,
-            "reading_hours": 2.6,
-            "reading_minutes": 159,
-            "novel_equivalent": 0.4,
-            "scale_category": "Novella",
-            "scale_badge": "Novella",
-            "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
+            "combined_word_count": 42026,
+            "story_page_count": 152,
+            "combined_page_count": 153,
+            "reading_hours": 2.8,
+            "reading_minutes": 167,
+            "novel_equivalent": 0.5,
+            "scale_category": "Compact Novel",
+            "scale_badge": "Compact Novel",
+            "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 1,
             "chapter_count": 10,
-            "part_count": 19,
-            "illustration_count": 47,
+            "part_count": 21,
+            "illustration_count": 49,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3401,11 +3401,23 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/front-table-by-the-aisle": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-1-front-table-by-the-aisle": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Front Table by the Aisle",
+        "title": "Part 1: Front Table by the Aisle",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-2-tomato-stakes-and-two-taps": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Tomato Stakes and Two Taps",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p002.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-3-caps-on-the-backyard-terrace": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Caps on the Backyard Terrace",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c002/p003.md"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments": {
         "view": "pages/raggiesoft-books/books/viewer",
