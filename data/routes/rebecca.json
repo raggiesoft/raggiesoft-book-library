@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "33.7 MB",
-            "pdf": "43.7 MB",
-            "text_epub": "150 KB",
-            "text_pdf": "426 KB",
-            "package_7z": "130 KB",
-            "epub_bytes": 35327139,
-            "pdf_bytes": 45837945,
-            "text_epub_bytes": 153707,
-            "text_pdf_bytes": 435784,
-            "package_7z_bytes": 133361
+            "epub": "39.1 MB",
+            "pdf": "52.7 MB",
+            "text_epub": "168 KB",
+            "text_pdf": "474 KB",
+            "package_7z": "145 KB",
+            "epub_bytes": 40990819,
+            "pdf_bytes": 55277348,
+            "text_epub_bytes": 172383,
+            "text_pdf_bytes": 484984,
+            "package_7z_bytes": 148081
         },
-        "illustration_count": 70,
+        "illustration_count": 75,
         "word_stats": {
-            "story_word_count": 58102,
-            "lore_word_count": 192,
-            "combined_word_count": 58294,
-            "story_page_count": 211,
-            "combined_page_count": 212,
-            "reading_hours": 3.9,
-            "reading_minutes": 232,
-            "novel_equivalent": 0.6,
+            "story_word_count": 65529,
+            "lore_word_count": 237,
+            "combined_word_count": 65766,
+            "story_page_count": 238,
+            "combined_page_count": 239,
+            "reading_hours": 4.4,
+            "reading_minutes": 262,
+            "novel_equivalent": 0.7,
             "scale_category": "Compact Novel",
             "scale_badge": "Compact Novel",
             "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
             "era_count": 1,
-            "chapter_count": 10,
-            "part_count": 32,
-            "illustration_count": 70,
+            "chapter_count": 11,
+            "part_count": 34,
+            "illustration_count": 75,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3634,5 +3634,23 @@
         "title": "Part 2: Scissor Arm and Direct Voice",
         "theme": "raggiesoft-books",
         "filePath": "e001/c010/p002.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 11: Cleft Rock Hall",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|10"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-1-what-the-table-was-for": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: What the Table Was For",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c011/p001.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-2-salish-sea-soil-in-cleft-rock-hall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Salish Sea Soil in Cleft Rock Hall",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c011/p002.md"
     }
 }
