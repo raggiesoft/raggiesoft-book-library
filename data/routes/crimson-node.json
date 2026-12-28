@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "32.8 MB",
-            "pdf": "28.5 MB",
-            "text_epub": "250 KB",
-            "text_pdf": "683 KB",
-            "package_7z": "199 KB",
-            "epub_bytes": 34419167,
-            "pdf_bytes": 29850735,
-            "text_epub_bytes": 255600,
-            "text_pdf_bytes": 699308,
-            "package_7z_bytes": 203740
+            "epub": "40.9 MB",
+            "pdf": "39.2 MB",
+            "text_epub": "267 KB",
+            "text_pdf": "735 KB",
+            "package_7z": "214 KB",
+            "epub_bytes": 42900519,
+            "pdf_bytes": 41095768,
+            "text_epub_bytes": 273906,
+            "text_pdf_bytes": 752580,
+            "package_7z_bytes": 219444
         },
-        "illustration_count": 58,
+        "illustration_count": 73,
         "word_stats": {
-            "story_word_count": 97309,
-            "lore_word_count": 37684,
-            "combined_word_count": 134993,
-            "story_page_count": 354,
-            "combined_page_count": 491,
-            "reading_hours": 6.5,
-            "reading_minutes": 389,
-            "novel_equivalent": 1.1,
+            "story_word_count": 104559,
+            "lore_word_count": 37732,
+            "combined_word_count": 142291,
+            "story_page_count": 380,
+            "combined_page_count": 517,
+            "reading_hours": 7,
+            "reading_minutes": 418,
+            "novel_equivalent": 1.2,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.2\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 4,
-            "chapter_count": 33,
-            "part_count": 37,
-            "illustration_count": 58,
+            "chapter_count": 34,
+            "part_count": 40,
+            "illustration_count": 73,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -506,5 +506,29 @@
         "title": "The Bridal Suite Anchor, The Swivel mPad & The One-Minute Synth Loop",
         "theme": "raggiesoft-books",
         "filePath": "e004/c007/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 8: Live at The Crucible & The Flight Path \u2013 May 2016",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|3|7"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016/part-1-closed-gates-single-pulse-lockstep-a-rahoo-in-forger-maroon": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Closed Gates, Single-Pulse Lockstep & A Rahoo in Forger Maroon",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c008/p001.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016/part-2-behind-the-ironstone-curtain-three-hundred-horns-the-flight-path": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Behind the Ironstone Curtain, Three Hundred Horns & The Flight Path",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c008/p002.md"
+    },
+    "/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016/part-3-rainbow-confetti-gordy-s-final-fader-the-walnut-shelf": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Rainbow Confetti, Gordy's Final Fader & The Walnut Shelf",
+        "theme": "raggiesoft-books",
+        "filePath": "e004/c008/p003.md"
     }
 }
