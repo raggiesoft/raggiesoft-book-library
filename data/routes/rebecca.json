@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "50.7 MB",
-            "pdf": "71.3 MB",
-            "text_epub": "207 KB",
-            "text_pdf": "579 KB",
-            "package_7z": "176 KB",
-            "epub_bytes": 53212191,
-            "pdf_bytes": 74755759,
-            "text_epub_bytes": 211521,
-            "text_pdf_bytes": 592650,
-            "package_7z_bytes": 180485
+            "epub": "54.3 MB",
+            "pdf": "75.9 MB",
+            "text_epub": "215 KB",
+            "text_pdf": "600 KB",
+            "package_7z": "183 KB",
+            "epub_bytes": 56896625,
+            "pdf_bytes": 79546074,
+            "text_epub_bytes": 219668,
+            "text_pdf_bytes": 614166,
+            "package_7z_bytes": 187132
         },
-        "illustration_count": 88,
+        "illustration_count": 93,
         "word_stats": {
-            "story_word_count": 82622,
+            "story_word_count": 85763,
             "lore_word_count": 247,
-            "combined_word_count": 82869,
-            "story_page_count": 300,
-            "combined_page_count": 301,
-            "reading_hours": 5.5,
-            "reading_minutes": 330,
-            "novel_equivalent": 0.9,
+            "combined_word_count": 86010,
+            "story_page_count": 312,
+            "combined_page_count": 313,
+            "reading_hours": 5.7,
+            "reading_minutes": 343,
+            "novel_equivalent": 1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "0.9\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 1,
             "chapter_count": 11,
-            "part_count": 38,
-            "illustration_count": 88,
+            "part_count": 40,
+            "illustration_count": 93,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3665,16 +3665,28 @@
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|10"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-1-what-the-table-was-for": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-1-jasmine-s-brass-tags-and-what-the-table-was-for": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 1: What the Table Was For",
+        "title": "Part 1: Jasmine's Brass Tags and What the Table Was For",
         "theme": "raggiesoft-books",
         "filePath": "e001/c011/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-2-salish-sea-soil-in-cleft-rock-hall": {
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-2-a-herd-of-three-and-a-dutch-door-in-the-clouds": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Part 2: Salish Sea Soil in Cleft Rock Hall",
+        "title": "Part 2: A Herd of Three and a Dutch Door in the Clouds",
         "theme": "raggiesoft-books",
         "filePath": "e001/c011/p002.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-3-four-rubber-boots-on-route-348": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: Four Rubber Boots on Route 348",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c011/p003.md"
+    },
+    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-4-salish-sea-soil-in-cleft-rock-hall": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: Salish Sea Soil in Cleft Rock Hall",
+        "theme": "raggiesoft-books",
+        "filePath": "e001/c011/p004.md"
     }
 }
