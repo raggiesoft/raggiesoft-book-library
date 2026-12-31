@@ -88,7 +88,11 @@ if (!function_exists('resolveNarrativeIllustrationUrl')) {
         ) {
             $cleanRel = 'raggiesoft-books/images/scenes/' . $cleanRel;
         }
-        return $cdnBase . '/' . $cleanRel;
+        $resolved = $cdnBase . '/' . $cleanRel;
+        if (class_exists('StardustParsedown') && method_exists('StardustParsedown', 'appendAssetImageVersion')) {
+            return StardustParsedown::appendAssetImageVersion($resolved);
+        }
+        return $resolved;
     }
 }
 

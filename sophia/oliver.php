@@ -1736,6 +1736,9 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     }
                     $url = $cdnBaseUrl . '/' . $cleanHeaderPath;
                 }
+                if (class_exists('StardustParsedown') && method_exists('StardustParsedown', 'appendAssetImageVersion')) {
+                    return StardustParsedown::appendAssetImageVersion($url);
+                }
                 return $url;
             };
 
@@ -4110,6 +4113,15 @@ html[data-os="android"] .zoe-kernel-log-os-badge::before {
  * even before Service Worker cache rotation completes.
  * ========================================================================== */
 .reader-hero-carousel { position: relative; user-select: none; outline: none; }
+/* Responsive Backstage Dialog & Modal Image Guardrail (`max-width: 100%` + zero horizontal overflow): */
+#rs-backstage-dialog-body { overflow-x: hidden; box-sizing: border-box; }
+dialog img, #rs-backstage-dialog-body img, .story-content img:not([width="48"]) { max-width: 100%; max-inline-size: 100%; height: auto; }
+#rs-backstage-dialog-body .bs-inline-figure { display: block; width: 100%; max-width: 100%; margin: 1.35rem 0; border-radius: 10px; overflow: hidden; border: 1px solid var(--rs-border); background: var(--rs-surface); box-sizing: border-box; }
+#rs-backstage-dialog-body .bs-lightbox-trigger { position: relative; display: block; width: 100%; max-width: 100%; cursor: zoom-in; line-height: 0; background: #070b14; }
+#rs-backstage-dialog-body .bs-inline-img { display: block !important; width: 100% !important; max-width: 100% !important; height: auto !important; object-fit: contain !important; margin: 0 !important; }
+#rs-backstage-dialog-body .bs-zoom-pill { position: absolute; right: 0.6rem; bottom: 0.6rem; padding: 0.25rem 0.62rem; border-radius: 999px; font-family: system-ui, -apple-system, sans-serif; font-size: 0.74rem; font-weight: 700; line-height: 1.25; background: rgba(11, 17, 32, 0.86); color: #f8fafc; border: 1px solid rgba(248, 250, 252, 0.3); pointer-events: none; }
+#rs-backstage-dialog-body .bs-inline-caption { display: block; margin: 0; padding: 0.75rem 1rem; font-size: 0.86rem; line-height: 1.5; color: var(--rs-text-muted, var(--rs-text)); background: var(--rs-surface); border-top: 1px solid var(--rs-border); text-indent: 0 !important; }
+#rs-backstage-dialog-body .bs-table-wrapper { width: 100%; max-width: 100%; overflow-x: auto; margin: 1.2rem 0; }
 .reader-hero-carousel:focus-visible { outline: 3px solid var(--rs-primary, #3b82f6); outline-offset: 2px; }
 .reader-hero-carousel-viewport { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--rs-surface, #111827); }
 .reader-hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity 0.32s ease-in-out; }
