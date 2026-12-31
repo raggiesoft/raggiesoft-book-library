@@ -642,6 +642,45 @@ $effectiveTocIllusBadge = $isCrossroadsToc ? $tocVisibleIllusCount : $tocTotalIl
             <?php $renderTocEraCards($tocErasList, true); ?>
         </div>
 
+        <?php
+        // Render attached Parallel Perspectives Mini-Novel chapters right on `/<series>/toc` so readers
+        // can browse and open any Part of the companion mini-novel in 1 click anytime!
+        $tocPerspectivesGroups = is_array($toc_manifest['perspectives'] ?? null) ? $toc_manifest['perspectives'] : [];
+        if (!empty($tocPerspectivesGroups)):
+            $tocPpLogo = !empty($toc_manifest['parallel_perspectives_logo'])
+                ? rtrim((string)$cdnBaseUrl, '/') . '/' . ltrim((string)$toc_manifest['parallel_perspectives_logo'], '/')
+                : rtrim((string)$cdnBaseUrl, '/') . '/raggiesoft-books/images/logos/parallel-perspectives-logo-2way-512.png';
+        ?>
+        <section id="rs-toc-parallel-perspectives" class="rs-crossroads-section" aria-label="Attached Parallel Perspectives Mini-Novels" style="margin-top: 1.5rem;">
+            <?php foreach ($tocPerspectivesGroups as $tPg): ?>
+                <div class="rs-crossroads-header" style="margin-bottom: 1rem;">
+                    <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.5rem;">
+                        <img src="<?php echo htmlspecialchars($tocPpLogo); ?>" alt="" aria-hidden="true" width="52" height="52" loading="lazy" style="width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.45);">
+                        <div class="rs-crossroads-kicker" style="margin-bottom: 0;">
+                            <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars((string)($tPg['kicker'] ?? 'RaggieSoft Parallel Perspectives')); ?> &bull; Attached Mini-Novel</span>
+                        </div>
+                    </div>
+                    <h2 class="rs-crossroads-title"><?php echo htmlspecialchars((string)($tPg['title'] ?? 'Parallel Perspectives')); ?></h2>
+                    <?php if (!empty($tPg['prompt'])): ?>
+                        <p class="rs-crossroads-prompt"><?php echo htmlspecialchars((string)$tPg['prompt']); ?></p>
+                    <?php endif; ?>
+                    <p style="margin: 0.55rem 0 0; font-size: 0.88rem; color: var(--rs-text-muted);">
+                        Splits after <a href="<?php echo htmlspecialchars((string)($tPg['separation_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['separation_title'] ?? 'Separation Scene')); ?></a>
+                        and reunites at <a href="<?php echo htmlspecialchars((string)($tPg['reunion_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['reunion_part_title'] ?? 'Reunion Scene')); ?></a>.
+                    </p>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <?php foreach (($tPg['tracks'] ?? []) as $tTr):
+                        if (($tTr['source_type'] ?? '') === 'perspectives_dir' && !empty($tTr['eras']) && is_array($tTr['eras'])) {
+                            $renderTocEraCards($tTr['eras'], true);
+                        }
+                    endforeach; ?>
+                </div>
+            <?php endforeach; ?>
+        </section>
+        <?php endif; ?>
+
         <?php if ($tocTotalIllustrations > 0): ?>
             <details style="margin-top: 1.25rem; background: var(--rs-bg); border: 1px solid var(--rs-border); border-radius: 8px; overflow: hidden;">
                 <summary style="padding: 1.15rem 1.5rem; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; user-select: none; background: rgba(227, 178, 124, 0.08);">

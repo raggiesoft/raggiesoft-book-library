@@ -101,6 +101,11 @@ if (!empty($routeData)) {
         if ($k === 'common' || $k === $sbSeriesFilter) {
             return false;
         }
+        // Exclude attached Parallel Perspectives mini-novel routes from mainline sequential Prev/Next walking
+        // (each mini-novel Part already carries explicit `prevUrl` and `nextUrl` pointers compiled by `paige.php`!).
+        if (!empty($routeData[$k]['isPerspectiveMiniNovel'])) {
+            return false;
+        }
         $candidatePathId = (string)($routeData[$k]['pathId'] ?? '');
         if ($candidatePathId !== '' && empty($activeSegmentIdSet[$candidatePathId]) && $candidatePathId !== (string)$activeStoryPathId) {
             return false;
@@ -125,15 +130,19 @@ if (!empty($routeData)) {
     // re-indexes the list cleanly to `0, 1, 2, ...` before we look up `$sbCurrentIndex - 1` and `+ 1`!
     $sbFilteredKeys = array_values($sbFilteredKeys);
     
-    // Locate the current URL in the filtered sequence and assign Prev/Next (unless halted by a Story Crossroads gate)
+    // Locate the current URL in the filtered sequence and assign Prev/Next (unless halted by a Story Crossroads or Parallel Perspectives gate)
     $sbCurrentIndex = array_search($normalizedRequestUri, $sbFilteredKeys);
     if ($sbCurrentIndex !== false) {
         if ($sbCurrentIndex > 0 && empty($sbPrevUrl) && empty($routeConfig['noPrev'])) {
             $sbPrevUrl = $sbFilteredKeys[$sbCurrentIndex - 1];
         }
-        if ($sbCurrentIndex < count($sbFilteredKeys) - 1 && empty($sbNextUrl) && empty($routeConfig['noNext']) && empty($routeConfig['crossroads'])) {
+        if ($sbCurrentIndex < count($sbFilteredKeys) - 1 && empty($sbNextUrl) && empty($routeConfig['noNext']) && empty($routeConfig['crossroads']) && empty($routeConfig['perspectiveSeparation']) && empty($routeConfig['perspectiveReunion'])) {
             $sbNextUrl = $sbFilteredKeys[$sbCurrentIndex + 1];
         }
+    }
+    // If `paige.php` halted `nextUrl` on an end-of-mini-novel `perspectiveReunion` route so the reader sees the Reunion Loop-Back card first, clear `$sbNextUrl` to match!
+    if (!empty($routeConfig['perspectiveSeparation']) || !empty($routeConfig['perspectiveReunion'])) {
+        $sbNextUrl = null;
     }
 }
 
@@ -307,6 +316,28 @@ $sidebarPageTitle = preg_replace('/\s*-\s*' . preg_quote($sidebarSeriesTitle, '/
                 <i class="ph ph-playlist" style="font-size: 1.1rem;"></i> Story Arcs
             </span>
             <span style="font-size: 0.7rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary);"><?php echo count($sbStoryArcs); ?></span>
+        </a>
+        <?php endif; ?>
+        <?php
+        // Shown automatically whenever `perspectives.json` attaches a Parallel Perspectives character mini-novel!
+        $sbPerspectives = is_array($toc_manifest['perspectives'] ?? null) ? $toc_manifest['perspectives'] : [];
+        if (!empty($sbPerspectives)):
+            $sbMiniEntryUrl = '/' . $seriesSlug . '/toc#rs-toc-parallel-perspectives';
+            $sbMiniBadgeLabel = 'Mini-Novel';
+            foreach (($sbPerspectives[0]['tracks'] ?? []) as $sbTr) {
+                if (($sbTr['source_type'] ?? '') === 'perspectives_dir' && !empty($sbTr['entry_url'])) {
+                    $sbMiniEntryUrl = (string)$sbTr['entry_url'];
+                    $sbMiniBadgeLabel = (int)($sbTr['part_count'] ?? 1) . ' Parts';
+                    break;
+                }
+            }
+        ?>
+        <a href="<?php echo htmlspecialchars($sbMiniEntryUrl); ?>" class="sidebar-nav-link" title="Open the attached Parallel Perspectives character mini-novel" style="display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; text-decoration: none; padding: 0.45rem 0.55rem; border-radius: 6px; color: var(--rs-text); font-size: 0.88rem; font-weight: 600;">
+            <span style="display: inline-flex; align-items: center; gap: 0.6rem; min-width: 0;">
+                <i class="ph ph-arrows-split" style="font-size: 1.1rem; flex-shrink: 0;"></i>
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Parallel Perspectives</span>
+            </span>
+            <span style="font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-primary); flex-shrink: 0;"><?php echo htmlspecialchars($sbMiniBadgeLabel); ?></span>
         </a>
         <?php endif; ?>
         <?php

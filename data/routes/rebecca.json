@@ -8,38 +8,38 @@
         "sidebar": "raggiesoft-books/sidebar-book",
         "headerMenu": "raggiesoft-books/header-books",
         "footer": "raggiesoft-books/footer-books",
-        "navbarBrandLogo": "/raggiesoft-books/images/logos/oceanview-archives.svg",
+        "navbarBrandLogo": "/raggiesoft-books/images/logos/parallel-perspectives-seal-2way.svg",
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "60.6 MB",
-            "pdf": "86.7 MB",
-            "text_epub": "223 KB",
-            "text_pdf": "622 KB",
-            "package_7z": "190 KB",
-            "epub_bytes": 63568329,
-            "pdf_bytes": 90880872,
-            "text_epub_bytes": 228013,
-            "text_pdf_bytes": 637270,
-            "package_7z_bytes": 194496
+            "epub": "66.1 MB",
+            "pdf": "93.6 MB",
+            "text_epub": "254 KB",
+            "text_pdf": "687 KB",
+            "package_7z": "209 KB",
+            "epub_bytes": 69281309,
+            "pdf_bytes": 98145303,
+            "text_epub_bytes": 260235,
+            "text_pdf_bytes": 703621,
+            "package_7z_bytes": 214254
         },
-        "illustration_count": 98,
+        "illustration_count": 105,
         "word_stats": {
-            "story_word_count": 89477,
+            "story_word_count": 98737,
             "lore_word_count": 247,
-            "combined_word_count": 89724,
-            "story_page_count": 325,
-            "combined_page_count": 326,
-            "reading_hours": 6,
-            "reading_minutes": 358,
-            "novel_equivalent": 1,
+            "combined_word_count": 98984,
+            "story_page_count": 359,
+            "combined_page_count": 360,
+            "reading_hours": 6.6,
+            "reading_minutes": 395,
+            "novel_equivalent": 1.1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 1,
-            "chapter_count": 11,
-            "part_count": 40,
-            "illustration_count": 98,
+            "chapter_count": 12,
+            "part_count": 46,
+            "illustration_count": 105,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -3357,7 +3357,259 @@
                 ]
             }
         },
-        "library": "ocean-view-archives"
+        "library": "ocean-view-archives",
+        "has_perspectives": true,
+        "perspectives": [
+            {
+                "id": "year-apart-2023-2024",
+                "kicker": "RaggieSoft Parallel Perspectives",
+                "title": "Twelve Months on Two Sides of the Granite",
+                "mini_novel_title": "The Year Above the Clouds",
+                "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first\u2014or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+                "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
+                "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+                "separation_part": "e001/c003/p003.md",
+                "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+                "separation_title": "Part 3: Without Prejudice in Founders Commons",
+                "reunion_part": "e001/c005/p003.md",
+                "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+                "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
+                "recommended_first": "preston-underground",
+                "recommended_note": "Recommended First for First-Time Readers",
+                "tracks": [
+                    {
+                        "id": "preston-underground",
+                        "pov": "Preston Fletcher",
+                        "short_label": "Preston's Perspective",
+                        "label": "Preston's Perspective: Twelve Months Underground",
+                        "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+                        "badge": "Mainline Chapters 4\u20135",
+                        "source_type": "inline_mainline",
+                        "source_dir": "",
+                        "entry_part": "e001/c004/p001.md",
+                        "end_part": "e001/c005/p002.md",
+                        "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                        "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                        "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+                        "part_count": 8,
+                        "word_count": 25977,
+                        "reading_minutes": 107,
+                        "illustration_count": 8,
+                        "part_files": [
+                            "e001/c004/p001.md",
+                            "e001/c004/p002.md",
+                            "e001/c004/p003.md",
+                            "e001/c004/p004.md",
+                            "e001/c004/p005.md",
+                            "e001/c004/p006.md",
+                            "e001/c005/p001.md",
+                            "e001/c005/p002.md"
+                        ],
+                        "eras": []
+                    },
+                    {
+                        "id": "rebecca-year-outside",
+                        "pov": "Rebecca Fletcher",
+                        "short_label": "Rebecca's Mini-Novel",
+                        "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+                        "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months\u2014from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+                        "badge": "Attached 6-Part Mini-Novel",
+                        "source_type": "perspectives_dir",
+                        "source_dir": "perspectives/rebecca-year-outside",
+                        "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                        "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                        "entry_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                        "end_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                        "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                        "part_count": 6,
+                        "word_count": 9029,
+                        "reading_minutes": 39,
+                        "illustration_count": 7,
+                        "part_files": [
+                            "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                            "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                            "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                            "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                            "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                            "perspectives/rebecca-year-outside/e001/c001/p006.md"
+                        ],
+                        "eras": [
+                            {
+                                "era_num": 1,
+                                "era_title": "Parallel Perspective: The Year Above the Clouds",
+                                "era_url": "/raggiesoft-books/books/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds",
+                                "illustration_count": 7,
+                                "word_count": 9029,
+                                "chapters": [
+                                    {
+                                        "chap_num": 1,
+                                        "chap_title": "The Year Above the Clouds",
+                                        "chap_url": "/raggiesoft-books/books/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds",
+                                        "illustration_count": 7,
+                                        "word_count": 9029,
+                                        "parts": [
+                                            {
+                                                "part_num": 1,
+                                                "part_title": "Part 1: Tuesday-Night Spackle",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                                                "word_count": 1141,
+                                                "reading_minutes": 5,
+                                                "date": "2023-10-17",
+                                                "start_time": "18:40",
+                                                "location": "Apartment 304 in Downtown Meridian City & Level B1 Founders Commons at Mount Horeb Tabernacle, Eldridge County, Washington",
+                                                "excerpt": "Steam curled off two ceramic bowls of garlic-and-tomato penne on the white quartz waterfall island of Apartment 304 while four blocks north beyond the rainy sliding balcony glass, evening commuter headlights sat\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p001-tuesday-pasta-quartz-spackle.jpg",
+                                                "image_alt": "Across the white quartz waterfall island of their third-floor Downtown Meridian apartment\u2014with the olive-green double-deck steel viaduct of Interstate 96 visible four blocks north beyond the balcony glass\u2014twenty-two-year-old Rebecca Fletcher in her olive cardigan and black rectangular glasses leans earnestly over two bowls of garlic-and-tomato penne listening as her athletic husband Matt Caldwell gestures reassuringly with a warm, practiced smile across his dinner plate.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p001-tuesday-pasta-quartz-spackle.jpg",
+                                                        "alt": "Across the white quartz waterfall island of their third-floor Downtown Meridian apartment\u2014with the olive-green double-deck steel viaduct of Interstate 96 visible four blocks north beyond the balcony glass\u2014twenty-two-year-old Rebecca Fletcher in her olive cardigan and black rectangular glasses leans earnestly over two bowls of garlic-and-tomato penne listening as her athletic husband Matt Caldwell gestures reassuringly with a warm, practiced smile across his dinner plate."
+                                                    }
+                                                ],
+                                                "image_count": 1,
+                                                "backstage": [
+                                                    "books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings"
+                                                ]
+                                            },
+                                            {
+                                                "part_num": 2,
+                                                "part_title": "Part 2: Canceled Sundays and Chemical Laundry",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry",
+                                                "word_count": 1487,
+                                                "reading_minutes": 6,
+                                                "date": "2024-07-28",
+                                                "start_time": "14:15",
+                                                "location": "Level B1 Founders Commons at Mount Horeb Tabernacle & Apartment 304 in Downtown Meridian City, Eldridge County, Washington",
+                                                "excerpt": "Outside on the eighteen-hundred-foot granite bench off State Route 20, late-July mountain sunshine baked the parked cars past eighty-one degrees\u2014yet when eighteen-year-old Preston Fletcher rolled around the\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p002-july-founders-commons-fierce-hug.jpg",
+                                                "image_alt": "Kneeling on the heated crimson carpet of Level B1 Founders Commons beside the tufted cognac-brown leather Chesterfield sofa beneath the woven peacock tapestry, twenty-three-year-old Rebecca Fletcher in her summer chambray shirt holds eighteen-year-old Preston Fletcher\u2014whose long-sleeved Oxford shirt is buttoned tight to both wrists despite late July\u2014as Preston locks both trembling arms fiercely around her neck with eyes squeezed shut behind his wire-rimmed glasses while Elder Hollis watches closely five feet away.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p002-july-founders-commons-fierce-hug.jpg",
+                                                        "alt": "Kneeling on the heated crimson carpet of Level B1 Founders Commons beside the tufted cognac-brown leather Chesterfield sofa beneath the woven peacock tapestry, twenty-three-year-old Rebecca Fletcher in her summer chambray shirt holds eighteen-year-old Preston Fletcher\u2014whose long-sleeved Oxford shirt is buttoned tight to both wrists despite late July\u2014as Preston locks both trembling arms fiercely around her neck with eyes squeezed shut behind his wire-rimmed glasses while Elder Hollis watches closely five feet away."
+                                                    }
+                                                ],
+                                                "image_count": 1,
+                                                "backstage": [
+                                                    "books/rebecca/august-2024-the-seven-week-step-back-and-too-late"
+                                                ]
+                                            },
+                                            {
+                                                "part_num": 3,
+                                                "part_title": "Part 3: The Wrapped Flannel Box and Unit B-114",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-3-the-wrapped-flannel-box-and-unit-b-114",
+                                                "word_count": 2141,
+                                                "reading_minutes": 9,
+                                                "date": "2024-08-15",
+                                                "start_time": "17:45",
+                                                "location": "Apartment 304 & Cascade Self-Storage Unit B-114, Downtown Meridian City, Eldridge County, Washington",
+                                                "excerpt": "Four hours after Mount Horeb Tabernacle's afternoon switchboard clerk had telephoned to cancel Sunday's third-week Founders Commons visit\u2014blaming drift smoke up the State Route 20 canyon with a bright, practiced\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p003-storage-unit-b114-usps-steroid-discovery.jpg",
+                                                "image_alt": "Standing cleanly outside the concrete threshold of open corrugated-steel storage locker Unit B-114 beside her dark-silver all-wheel-drive wheelchair van\u2014with her two clean western-red-cedar beekeeping crates already loaded\u2014twenty-three-year-old Rebecca Fletcher in her olive cotton tee, dark jeans, black rectangular glasses, and bare left ring finger angles her mPhone toward her eyes to photograph torn-open international postal boxes, fraudulent customs labels, shrink-wrapped bricks of dark-amber veterinary steroid vials, and an open distribution notebook spread across Matt Caldwell's folding metal table without touching a single item.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p003-storage-unit-b114-usps-steroid-discovery.jpg",
+                                                        "alt": "Standing cleanly outside the concrete threshold of open corrugated-steel storage locker Unit B-114 beside her dark-silver all-wheel-drive wheelchair van\u2014with her two clean western-red-cedar beekeeping crates already loaded\u2014twenty-three-year-old Rebecca Fletcher in her olive cotton tee, dark jeans, black rectangular glasses, and bare left ring finger angles her mPhone toward her eyes to photograph torn-open international postal boxes, fraudulent customs labels, shrink-wrapped bricks of dark-amber veterinary steroid vials, and an open distribution notebook spread across Matt Caldwell's folding metal table without touching a single item."
+                                                    }
+                                                ],
+                                                "image_count": 1,
+                                                "backstage": [
+                                                    "books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
+                                                ]
+                                            },
+                                            {
+                                                "part_num": 4,
+                                                "part_title": "Part 4: The Fourth Floorboard and Postal Inspection",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-4-the-fourth-floorboard-and-postal-inspection",
+                                                "word_count": 1751,
+                                                "reading_minutes": 8,
+                                                "date": "2024-08-15",
+                                                "start_time": "20:10",
+                                                "location": "Fletcher Craftsman Ranch House & Lindqvist Law Offices in Downtown Meridian City, Eldridge County, Washington",
+                                                "excerpt": "Warm porch amber glowed through misty August drizzle across blooming purple English lavender and orange marigolds as Rebecca braked her dark-silver wheelchair van in the driveway of her parents' sage-green\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-ranch-bedroom-parents-bedsharing-blessing.jpg",
+                                                "image_alt": "Inside Rebecca's warm lamp-lit honey-oak childhood bedroom at her parents' craftsman ranch house\u2014with white board-and-batten wainscoting below sage-green walls, pressed fern prints, her oak electronics desk on the right, and the green-and-cream botanical patchwork quilt spread across her honey-oak Queen bed\u2014twenty-three-year-old Rebecca Fletcher stands blushing with touched, relieved warmth behind her black rectangular glasses with a bare left ring finger as her mother Evelyn squeezes both of her hands affectionately beside the mattress and her father Martin smiles fondly from the open oak hallway doorframe.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-ranch-bedroom-parents-bedsharing-blessing.jpg",
+                                                        "alt": "Inside Rebecca's warm lamp-lit honey-oak childhood bedroom at her parents' craftsman ranch house\u2014with white board-and-batten wainscoting below sage-green walls, pressed fern prints, her oak electronics desk on the right, and the green-and-cream botanical patchwork quilt spread across her honey-oak Queen bed\u2014twenty-three-year-old Rebecca Fletcher stands blushing with touched, relieved warmth behind her black rectangular glasses with a bare left ring finger as her mother Evelyn squeezes both of her hands affectionately beside the mattress and her father Martin smiles fondly from the open oak hallway doorframe."
+                                                    }
+                                                ],
+                                                "image_count": 1,
+                                                "backstage": [
+                                                    "books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
+                                                ]
+                                            },
+                                            {
+                                                "part_num": 5,
+                                                "part_title": "Part 5: Flux-Pinned Stone and One Queen Bed",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-5-flux-pinned-stone-and-one-queen-bed",
+                                                "word_count": 1535,
+                                                "reading_minutes": 7,
+                                                "date": "2024-08-19",
+                                                "start_time": "14:15",
+                                                "location": "26218 Forest Point Drive Northeast, Cedarhurst, Outer Eldridge County, Washington",
+                                                "excerpt": "Four days after leaving her wedding ring on the downtown quartz counter\u2014with Matt's signed separate-property quitclaim waiver already lodged in Henrik Lindqvist's vault\u2014Rebecca parked her wheelchair van along a\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p005-solberg-titan-cedar-tour.jpg",
+                                                "image_alt": "Beside the mossy stone wishing well and brushed-stainless-steel elevator arch recessed into the colossal fifty-foot bark trunk of the ancient Titan Cedar at 26218 Forest Point Drive Northeast, eighty-one-year-old retired professor Dr. Magnus Solberg in a tweed vest and wire-rimmed spectacles gestures fondly upward toward the cloud-wrapped trunk while twenty-three-year-old Rebecca Fletcher in her olive field jacket, black rectangular glasses, and bare left ring finger gazes skyward in pure engineering wonder.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p005-solberg-titan-cedar-tour.jpg",
+                                                        "alt": "Beside the mossy stone wishing well and brushed-stainless-steel elevator arch recessed into the colossal fifty-foot bark trunk of the ancient Titan Cedar at 26218 Forest Point Drive Northeast, eighty-one-year-old retired professor Dr. Magnus Solberg in a tweed vest and wire-rimmed spectacles gestures fondly upward toward the cloud-wrapped trunk while twenty-three-year-old Rebecca Fletcher in her olive field jacket, black rectangular glasses, and bare left ring finger gazes skyward in pure engineering wonder."
+                                                    },
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                                                        "alt": "Inside the cozy white-beadboard and green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's newly financed 2,850-foot sky-cottage on move-in afternoon, twenty-three-year-old Rebecca Fletcher in her maroon plaid flannel and bare left ring finger and her mother Evelyn Fletcher in a soft cream cardigan happily smooth the botanical-leaf duvet across the cottage's single wide white-wood Queen bed while her father Martin Fletcher stands smiling fondly beside the headboard holding a small pocket carpenter's level."
+                                                    }
+                                                ],
+                                                "image_count": 2,
+                                                "backstage": [
+                                                    "books/rebecca/beanstalk-traction-hoistway-and-smart-light-architecture",
+                                                    "books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
+                                                ]
+                                            },
+                                            {
+                                                "part_num": 6,
+                                                "part_title": "Part 6: Seven Silent Weeks and the Road to Marblemount",
+                                                "file_path": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                                                "url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                                                "word_count": 974,
+                                                "reading_minutes": 4,
+                                                "date": "2024-09-28",
+                                                "start_time": "13:15",
+                                                "location": "Fletcher Beanstalk Sky-Cottage in Cedarhurst to Cascade Gorge Hardware and Garden in Marblemount, Eldridge County, Washington",
+                                                "excerpt": "Up at two thousand eight hundred fifty feet inside the swirling grey belly of a late-September Pacific cold front, every recessed ceiling fixture inside Rebecca's white-beadboard cottage dipped smoothly to half\u2026",
+                                                "image": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p006-cottage-smart-relay-and-birthday-box.jpg",
+                                                "image_alt": "Inside the cozy white-beadboard sky-cottage kitchen and writing-desk alcove while grey September rain clouds swirl beyond the glass sunroom doors, twenty-three-year-old Rebecca Fletcher in her maroon-and-black plaid flannel and black rectangular glasses finishes testing a warm two-pulse amber LED smart-home alert strip above her open MagnaBook Pro while holding her wheelchair-van keys beside Preston's unopened twine-wrapped nineteenth-birthday parcel.",
+                                                "images": [
+                                                    {
+                                                        "src": "/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p006-cottage-smart-relay-and-birthday-box.jpg",
+                                                        "alt": "Inside the cozy white-beadboard sky-cottage kitchen and writing-desk alcove while grey September rain clouds swirl beyond the glass sunroom doors, twenty-three-year-old Rebecca Fletcher in her maroon-and-black plaid flannel and black rectangular glasses finishes testing a warm two-pulse amber LED smart-home alert strip above her open MagnaBook Pro while holding her wheelchair-van keys beside Preston's unopened twine-wrapped nineteenth-birthday parcel."
+                                                    }
+                                                ],
+                                                "image_count": 1,
+                                                "backstage": [
+                                                    "books/rebecca/beanstalk-traction-hoistway-and-smart-light-architecture"
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "perspective_group_id": "year-apart-2023-2024",
+                                "perspective_track_id": "rebecca-year-outside"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "parallel_perspectives_logo": "/raggiesoft-books/images/logos/parallel-perspectives-logo-2way-512.png",
+        "parallel_perspectives_seal": "/raggiesoft-books/images/logos/parallel-perspectives-seal-2way.svg"
     },
     "/rebecca": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3501,7 +3753,82 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Without Prejudice in Founders Commons",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c003/p003.md"
+        "filePath": "e001/c003/p003.md",
+        "perspectiveSeparation": {
+            "id": "year-apart-2023-2024",
+            "kicker": "RaggieSoft Parallel Perspectives",
+            "title": "Twelve Months on Two Sides of the Granite",
+            "mini_novel_title": "The Year Above the Clouds",
+            "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first\u2014or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+            "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
+            "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+            "separation_part": "e001/c003/p003.md",
+            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_title": "Part 3: Without Prejudice in Founders Commons",
+            "reunion_part": "e001/c005/p003.md",
+            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
+            "recommended_first": "preston-underground",
+            "recommended_note": "Recommended First for First-Time Readers",
+            "tracks": [
+                {
+                    "id": "preston-underground",
+                    "pov": "Preston Fletcher",
+                    "short_label": "Preston's Perspective",
+                    "label": "Preston's Perspective: Twelve Months Underground",
+                    "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+                    "badge": "Mainline Chapters 4\u20135",
+                    "source_type": "inline_mainline",
+                    "source_dir": "",
+                    "entry_part": "e001/c004/p001.md",
+                    "end_part": "e001/c005/p002.md",
+                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+                    "part_count": 8,
+                    "word_count": 25977,
+                    "reading_minutes": 107,
+                    "illustration_count": 8,
+                    "part_files": [
+                        "e001/c004/p001.md",
+                        "e001/c004/p002.md",
+                        "e001/c004/p003.md",
+                        "e001/c004/p004.md",
+                        "e001/c004/p005.md",
+                        "e001/c004/p006.md",
+                        "e001/c005/p001.md",
+                        "e001/c005/p002.md"
+                    ]
+                },
+                {
+                    "id": "rebecca-year-outside",
+                    "pov": "Rebecca Fletcher",
+                    "short_label": "Rebecca's Mini-Novel",
+                    "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+                    "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months\u2014from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+                    "badge": "Attached 6-Part Mini-Novel",
+                    "source_type": "perspectives_dir",
+                    "source_dir": "perspectives/rebecca-year-outside",
+                    "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                    "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                    "entry_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                    "end_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                    "part_count": 6,
+                    "word_count": 9029,
+                    "reading_minutes": 39,
+                    "illustration_count": 7,
+                    "part_files": [
+                        "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p006.md"
+                    ]
+                }
+            ]
+        }
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3513,37 +3840,49 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Zero Dollars and Checkerboard Tile",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p001.md"
+        "filePath": "e001/c004/p001.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Plastic Daisies Under Fluorescent Cans",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p002.md"
+        "filePath": "e001/c004/p002.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-comfortable-shoes-and-the-second-caretaker": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Comfortable Shoes and the Second Caretaker",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p003.md"
+        "filePath": "e001/c004/p003.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-4-the-door-with-the-hazard-stripes": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: The Door With the Hazard Stripes",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p004.md"
+        "filePath": "e001/c004/p004.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-5-simply-keep-each-other-warm": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 5: Simply Keep Each Other Warm",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p005.md"
+        "filePath": "e001/c004/p005.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-6-ninety-eight-pounds-and-warm-water": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 6: Ninety-Eight Pounds and Warm Water",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p006.md"
+        "filePath": "e001/c004/p006.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3555,19 +3894,174 @@
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The First of the High Honors",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p001.md"
+        "filePath": "e001/c005/p001.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground"
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Two Fingers on Door Close",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p002.md"
+        "filePath": "e001/c005/p002.md",
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "preston-underground",
+        "perspectiveReunion": {
+            "id": "year-apart-2023-2024",
+            "kicker": "RaggieSoft Parallel Perspectives",
+            "title": "Twelve Months on Two Sides of the Granite",
+            "mini_novel_title": "The Year Above the Clouds",
+            "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first\u2014or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+            "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
+            "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+            "separation_part": "e001/c003/p003.md",
+            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_title": "Part 3: Without Prejudice in Founders Commons",
+            "reunion_part": "e001/c005/p003.md",
+            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
+            "recommended_first": "preston-underground",
+            "recommended_note": "Recommended First for First-Time Readers",
+            "tracks": [
+                {
+                    "id": "preston-underground",
+                    "pov": "Preston Fletcher",
+                    "short_label": "Preston's Perspective",
+                    "label": "Preston's Perspective: Twelve Months Underground",
+                    "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+                    "badge": "Mainline Chapters 4\u20135",
+                    "source_type": "inline_mainline",
+                    "source_dir": "",
+                    "entry_part": "e001/c004/p001.md",
+                    "end_part": "e001/c005/p002.md",
+                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+                    "part_count": 8,
+                    "word_count": 25977,
+                    "reading_minutes": 107,
+                    "illustration_count": 8,
+                    "part_files": [
+                        "e001/c004/p001.md",
+                        "e001/c004/p002.md",
+                        "e001/c004/p003.md",
+                        "e001/c004/p004.md",
+                        "e001/c004/p005.md",
+                        "e001/c004/p006.md",
+                        "e001/c005/p001.md",
+                        "e001/c005/p002.md"
+                    ]
+                },
+                {
+                    "id": "rebecca-year-outside",
+                    "pov": "Rebecca Fletcher",
+                    "short_label": "Rebecca's Mini-Novel",
+                    "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+                    "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months\u2014from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+                    "badge": "Attached 6-Part Mini-Novel",
+                    "source_type": "perspectives_dir",
+                    "source_dir": "perspectives/rebecca-year-outside",
+                    "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                    "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                    "entry_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                    "end_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                    "part_count": 6,
+                    "word_count": 9029,
+                    "reading_minutes": 39,
+                    "illustration_count": 7,
+                    "part_files": [
+                        "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p006.md"
+                    ]
+                }
+            ],
+            "completed_track_id": "preston-underground"
+        }
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Twelve Minutes From Marblemount",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p003.md"
+        "filePath": "e001/c005/p003.md",
+        "perspectiveRejoined": {
+            "id": "year-apart-2023-2024",
+            "kicker": "RaggieSoft Parallel Perspectives",
+            "title": "Twelve Months on Two Sides of the Granite",
+            "mini_novel_title": "The Year Above the Clouds",
+            "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first\u2014or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+            "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
+            "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+            "separation_part": "e001/c003/p003.md",
+            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_title": "Part 3: Without Prejudice in Founders Commons",
+            "reunion_part": "e001/c005/p003.md",
+            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
+            "recommended_first": "preston-underground",
+            "recommended_note": "Recommended First for First-Time Readers",
+            "tracks": [
+                {
+                    "id": "preston-underground",
+                    "pov": "Preston Fletcher",
+                    "short_label": "Preston's Perspective",
+                    "label": "Preston's Perspective: Twelve Months Underground",
+                    "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+                    "badge": "Mainline Chapters 4\u20135",
+                    "source_type": "inline_mainline",
+                    "source_dir": "",
+                    "entry_part": "e001/c004/p001.md",
+                    "end_part": "e001/c005/p002.md",
+                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+                    "part_count": 8,
+                    "word_count": 25977,
+                    "reading_minutes": 107,
+                    "illustration_count": 8,
+                    "part_files": [
+                        "e001/c004/p001.md",
+                        "e001/c004/p002.md",
+                        "e001/c004/p003.md",
+                        "e001/c004/p004.md",
+                        "e001/c004/p005.md",
+                        "e001/c004/p006.md",
+                        "e001/c005/p001.md",
+                        "e001/c005/p002.md"
+                    ]
+                },
+                {
+                    "id": "rebecca-year-outside",
+                    "pov": "Rebecca Fletcher",
+                    "short_label": "Rebecca's Mini-Novel",
+                    "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+                    "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months\u2014from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+                    "badge": "Attached 6-Part Mini-Novel",
+                    "source_type": "perspectives_dir",
+                    "source_dir": "perspectives/rebecca-year-outside",
+                    "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                    "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                    "entry_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                    "end_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                    "part_count": 6,
+                    "word_count": 9029,
+                    "reading_minutes": 39,
+                    "illustration_count": 7,
+                    "part_files": [
+                        "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p006.md"
+                    ]
+                }
+            ]
+        }
     },
     "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -3688,5 +4182,165 @@
         "title": "Part 4: Salish Sea Soil in Cleft Rock Hall",
         "theme": "raggiesoft-books",
         "filePath": "e001/c011/p004.md"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Parallel Perspective: The Year Above the Clouds",
+        "theme": "raggiesoft-books",
+        "filePath": "__ERA_TOC__|0",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "The Year Above the Clouds",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|0|0",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Tuesday-Night Spackle",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+        "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Canceled Sundays and Chemical Laundry",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p002.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+        "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-3-the-wrapped-flannel-box-and-unit-b-114"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-3-the-wrapped-flannel-box-and-unit-b-114": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 3: The Wrapped Flannel Box and Unit B-114",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p003.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry",
+        "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-4-the-fourth-floorboard-and-postal-inspection"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-4-the-fourth-floorboard-and-postal-inspection": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 4: The Fourth Floorboard and Postal Inspection",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p004.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-3-the-wrapped-flannel-box-and-unit-b-114",
+        "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-5-flux-pinned-stone-and-one-queen-bed"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-5-flux-pinned-stone-and-one-queen-bed": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 5: Flux-Pinned Stone and One Queen Bed",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p005.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-4-the-fourth-floorboard-and-postal-inspection",
+        "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount"
+    },
+    "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 6: Seven Silent Weeks and the Road to Marblemount",
+        "theme": "raggiesoft-books",
+        "filePath": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+        "isPerspectiveMiniNovel": true,
+        "perspectiveGroupId": "year-apart-2023-2024",
+        "perspectiveTrackId": "rebecca-year-outside",
+        "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-5-flux-pinned-stone-and-one-queen-bed",
+        "nextUrl": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+        "perspectiveReunion": {
+            "id": "year-apart-2023-2024",
+            "kicker": "RaggieSoft Parallel Perspectives",
+            "title": "Twelve Months on Two Sides of the Granite",
+            "mini_novel_title": "The Year Above the Clouds",
+            "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first\u2014or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+            "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
+            "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+            "separation_part": "e001/c003/p003.md",
+            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_title": "Part 3: Without Prejudice in Founders Commons",
+            "reunion_part": "e001/c005/p003.md",
+            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
+            "recommended_first": "preston-underground",
+            "recommended_note": "Recommended First for First-Time Readers",
+            "tracks": [
+                {
+                    "id": "preston-underground",
+                    "pov": "Preston Fletcher",
+                    "short_label": "Preston's Perspective",
+                    "label": "Preston's Perspective: Twelve Months Underground",
+                    "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+                    "badge": "Mainline Chapters 4\u20135",
+                    "source_type": "inline_mainline",
+                    "source_dir": "",
+                    "entry_part": "e001/c004/p001.md",
+                    "end_part": "e001/c005/p002.md",
+                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+                    "part_count": 8,
+                    "word_count": 25977,
+                    "reading_minutes": 107,
+                    "illustration_count": 8,
+                    "part_files": [
+                        "e001/c004/p001.md",
+                        "e001/c004/p002.md",
+                        "e001/c004/p003.md",
+                        "e001/c004/p004.md",
+                        "e001/c004/p005.md",
+                        "e001/c004/p006.md",
+                        "e001/c005/p001.md",
+                        "e001/c005/p002.md"
+                    ]
+                },
+                {
+                    "id": "rebecca-year-outside",
+                    "pov": "Rebecca Fletcher",
+                    "short_label": "Rebecca's Mini-Novel",
+                    "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+                    "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months\u2014from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+                    "badge": "Attached 6-Part Mini-Novel",
+                    "source_type": "perspectives_dir",
+                    "source_dir": "perspectives/rebecca-year-outside",
+                    "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                    "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+                    "entry_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-1-tuesday-night-spackle",
+                    "end_url": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-6-seven-silent-weeks-and-the-road-to-marblemount",
+                    "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+                    "part_count": 6,
+                    "word_count": 9029,
+                    "reading_minutes": 39,
+                    "illustration_count": 7,
+                    "part_files": [
+                        "perspectives/rebecca-year-outside/e001/c001/p001.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p002.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p003.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p004.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p005.md",
+                        "perspectives/rebecca-year-outside/e001/c001/p006.md"
+                    ]
+                }
+            ],
+            "completed_track_id": "rebecca-year-outside"
+        }
     }
 }

@@ -122,6 +122,22 @@ if ($illustrationsTocMode === 'embedded' && isset($tocVisibleEras) && is_array($
             }
         }
     }
+    // Also append any attached Parallel Perspectives mini-novel Eras so their 16:9 plates appear in `/<series>/illustrations`!
+    if (!empty($toc_manifest['perspectives']) && is_array($toc_manifest['perspectives'])) {
+        foreach ($toc_manifest['perspectives'] as $pgDef) {
+            foreach (($pgDef['tracks'] ?? []) as $trDef) {
+                if (($trDef['source_type'] ?? '') === 'perspectives_dir' && !empty($trDef['eras']) && is_array($trDef['eras'])) {
+                    foreach ($trDef['eras'] as $trEra) {
+                        $trEraCopy = $trEra;
+                        if (!empty($trDef['label'])) {
+                            $trEraCopy['era_title'] = (string)$trDef['label'];
+                        }
+                        $allGalleryEras[] = $trEraCopy;
+                    }
+                }
+            }
+        }
+    }
 }
 // Track seen `.md` paths in a hash map (`['e001/c001/p001.md' => true]`) so shared parts aren't listed twice
 $seenIllustratedFilePaths = [];

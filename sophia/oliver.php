@@ -892,6 +892,11 @@ $filteredKeys = array_filter($routeKeys, function($k) use ($seriesSlugForFilter,
     if ($k === 'common' || $k === $seriesSlugForFilter) {
         return false;
     }
+    // Keep attached Parallel Perspectives mini-novel routes out of mainline linear Next/Previous walking
+    // (each mini-novel route carries explicit `prevUrl` and `nextUrl` compiled by `paige.php`).
+    if (!empty($routeData[$k]['isPerspectiveMiniNovel'])) {
+        return false;
+    }
     $candidatePathId = (string)($routeData[$k]['pathId'] ?? '');
     if ($candidatePathId !== '' && empty($activeSegmentIdSet[$candidatePathId]) && $candidatePathId !== (string)$activeStoryPathId) {
         return false;
@@ -917,9 +922,14 @@ if ($currentIndex !== false) {
     if ($currentIndex > 0 && empty($prevUrl) && empty($config['noPrev'])) {
         $prevUrl = $filteredKeys[$currentIndex - 1];
     }
-    if ($currentIndex < count($filteredKeys) - 1 && empty($nextUrl) && empty($config['noNext']) && empty($config['crossroads'])) {
+    if ($currentIndex < count($filteredKeys) - 1 && empty($nextUrl) && empty($config['noNext']) && empty($config['crossroads']) && empty($config['perspectiveSeparation']) && empty($config['perspectiveReunion'])) {
         $nextUrl = $filteredKeys[$currentIndex + 1];
     }
+}
+// When a scene sits at a Parallel Perspectives Separation or Reunion Loop-Back seam, pause linear `$nextUrl`
+// so the bottom button directs the reader to `#rs-parallel-perspectives` (and `Book Pages` mode opens the dedicated spread!).
+if (!empty($config['perspectiveSeparation']) || !empty($config['perspectiveReunion'])) {
+    $nextUrl = null;
 }
 
 /*
@@ -1064,6 +1074,28 @@ if ($specialPageType === 'era_toc') {
                             $chapPartCount = count($c['parts']);
                             $matchedPartMeta = $p;
                             break 3;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    // Also check attached Parallel Perspectives mini-novel Eras so breadcrumbs resolve cleanly inside `perspectives/<id>/...`!
+    if ($matchedPartMeta === null && !empty($toc_manifest['perspectives']) && is_array($toc_manifest['perspectives'])) {
+        foreach ($toc_manifest['perspectives'] as $pgScan) {
+            foreach (($pgScan['tracks'] ?? []) as $trScan) {
+                foreach (($trScan['eras'] ?? []) as $e) {
+                    foreach (($e['chapters'] ?? []) as $c) {
+                        foreach (($c['parts'] ?? []) as $p) {
+                            if (($p['file_path'] ?? '') === $actualFilePath) {
+                                $eraTitle = (string)($e['era_title'] ?? '');
+                                $eraUrl = !empty($e['era_url']) ? str_replace('/raggiesoft-books/books', '', (string)$e['era_url']) : '';
+                                $chapTitle = (string)($c['chap_title'] ?? '');
+                                $chapUrl = !empty($c['chap_url']) ? str_replace('/raggiesoft-books/books', '', (string)$c['chap_url']) : '';
+                                $chapPartCount = count($c['parts']);
+                                $matchedPartMeta = $p;
+                                break 5;
+                            }
                         }
                     }
                 }
@@ -1383,7 +1415,92 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                 </nav>
             </div>
             <div class="reader-nav-actions">
-                <?php if (!$specialPageType): ?>
+                <?php
+            // Parallel Perspectives Active Mini-Novel Top Bar & Post-Reunion Unread Reminder Bar
+            $oliverPerspGroups = is_array($toc_manifest['perspectives'] ?? null)
+                ? $toc_manifest['perspectives']
+                : (is_array($routeData['common']['perspectives'] ?? null) ? $routeData['common']['perspectives'] : []);
+            $oliverActivePerspGroupId = (string)($config['perspectiveGroupId'] ?? '');
+            $oliverActivePerspTrackId = (string)($config['perspectiveTrackId'] ?? '');
+            $oliverIsMiniNovelPart    = !empty($config['isPerspectiveMiniNovel']);
+            $oliverPerspRejoined      = (!$specialPageType && !empty($config['perspectiveRejoined']) && is_array($config['perspectiveRejoined']))
+                ? $config['perspectiveRejoined']
+                : null;
+
+            if (!$specialPageType && $oliverIsMiniNovelPart && !empty($oliverPerspGroups)):
+                $matchedMiniGroup = $oliverPerspGroups[0];
+                $matchedMiniTrack = null;
+                foreach ($oliverPerspGroups as $candPg) {
+                    if ((string)($candPg['id'] ?? '') === $oliverActivePerspGroupId) {
+                        $matchedMiniGroup = $candPg;
+                        foreach (($candPg['tracks'] ?? []) as $candTr) {
+                            if ((string)($candTr['id'] ?? '') === $oliverActivePerspTrackId) {
+                                $matchedMiniTrack = $candTr;
+                                break;
+                            }
+                        }
+                    }
+                }
+            ?>
+            <aside class="rs-active-path-bar" aria-label="Active Parallel Perspectives Mini-Novel" style="border-left-color: #0F4C5C;">
+                <div class="rs-active-path-bar-main">
+                    <div class="rs-active-path-copy">
+                        <span class="rs-crossroads-kicker">
+                            <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                            <span>RaggieSoft Parallel Perspectives &bull; Attached Mini-Novel</span>
+                        </span>
+                        <div class="rs-active-path-name"><?php echo htmlspecialchars((string)($matchedMiniTrack['label'] ?? ($matchedMiniGroup['mini_novel_title'] ?? 'Parallel Perspective'))); ?></div>
+                    </div>
+                    <div class="rs-active-path-actions" style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                        <?php foreach (($matchedMiniGroup['tracks'] ?? []) as $sibTr):
+                            if ((string)($sibTr['id'] ?? '') === $oliverActivePerspTrackId) continue;
+                        ?>
+                        <a href="<?php echo htmlspecialchars((string)($sibTr['entry_url'] ?? ('/' . $seriesSlug))); ?>" class="rs-btn" style="font-size: 0.82rem;">
+                            <i class="ph ph-arrows-left-right" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars((string)($sibTr['short_label'] ?? 'Other Perspective')); ?></span>
+                        </a>
+                        <?php endforeach; ?>
+                        <?php if (!empty($matchedMiniGroup['reunion_url'])): ?>
+                        <a href="<?php echo htmlspecialchars((string)$matchedMiniGroup['reunion_url']); ?>" class="rs-btn rs-btn-primary" style="font-size: 0.82rem;">
+                            <span>Reunion Chapter &rarr;</span>
+                        </a>
+                        <?php endif; ?>
+                    </div>
+                </div>
+            </aside>
+            <?php elseif ($oliverPerspRejoined !== null):
+                $rejoinedAllTrackIds = array_values(array_filter(array_map(static fn($t) => (string)($t['id'] ?? ''), $oliverPerspRejoined['tracks'] ?? [])));
+            ?>
+            <aside class="rs-active-path-bar"
+                   aria-label="Parallel Perspectives Reunion Notice"
+                   data-pp-rejoined-bar="true"
+                   data-pp-book="<?php echo htmlspecialchars($seriesSlug); ?>"
+                   data-pp-group="<?php echo htmlspecialchars((string)($oliverPerspRejoined['id'] ?? '')); ?>"
+                   data-pp-all-tracks="<?php echo htmlspecialchars(implode(',', $rejoinedAllTrackIds)); ?>"
+                   style="border-left-color: #0F4C5C;">
+                <div class="rs-active-path-bar-main">
+                    <div class="rs-active-path-copy">
+                        <span class="rs-crossroads-kicker">
+                            <i class="ph-fill ph-arrows-merge" aria-hidden="true"></i>
+                            <span>Parallel Perspectives Reunite Here</span>
+                        </span>
+                        <div class="rs-active-path-name" data-pp-rejoined-copy>Both character storylines come back together in this chapter. You can also explore the attached mini-novel anytime.</div>
+                    </div>
+                    <div class="rs-active-path-actions" style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                        <?php foreach (($oliverPerspRejoined['tracks'] ?? []) as $rjTr):
+                            if (($rjTr['source_type'] ?? '') !== 'perspectives_dir') continue;
+                        ?>
+                        <a href="<?php echo htmlspecialchars((string)($rjTr['entry_url'] ?? '#')); ?>" class="rs-btn" style="font-size: 0.82rem;">
+                            <i class="ph ph-book-open-text" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars((string)($rjTr['short_label'] ?? 'Read Mini-Novel')); ?></span>
+                        </a>
+                        <?php endforeach; ?>
+                    </div>
+                </div>
+            </aside>
+            <?php endif; ?>
+
+            <?php if (!$specialPageType): ?>
                 <button type="button" id="rs-nav-line-focus-toggle" class="rs-btn" data-rs-toggle-line-focus="true" aria-pressed="false" title="Toggle Guided Line Focus Strip (L)" style="padding: 0.45rem 0.68rem; font-size: 0.82rem; white-space: nowrap;">
                     <i class="ph ph-arrows-in-line-vertical" aria-hidden="true"></i>
                     <span class="hide-on-mobile" id="rs-nav-line-focus-label">Line Guide</span>
@@ -1502,6 +1619,91 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                             <i class="ph ph-signpost" aria-hidden="true"></i>
                             <span>Switch Story Path</span>
                         </button>
+                    </div>
+                </div>
+            </aside>
+            <?php endif; ?>
+
+            <?php
+            // Parallel Perspectives Active Mini-Novel Top Bar & Post-Reunion Unread Reminder Bar
+            $oliverPerspGroups = is_array($toc_manifest['perspectives'] ?? null)
+                ? $toc_manifest['perspectives']
+                : (is_array($routeData['common']['perspectives'] ?? null) ? $routeData['common']['perspectives'] : []);
+            $oliverActivePerspGroupId = (string)($config['perspectiveGroupId'] ?? '');
+            $oliverActivePerspTrackId = (string)($config['perspectiveTrackId'] ?? '');
+            $oliverIsMiniNovelPart    = !empty($config['isPerspectiveMiniNovel']);
+            $oliverPerspRejoined      = (!$specialPageType && !empty($config['perspectiveRejoined']) && is_array($config['perspectiveRejoined']))
+                ? $config['perspectiveRejoined']
+                : null;
+
+            if (!$specialPageType && $oliverIsMiniNovelPart && !empty($oliverPerspGroups)):
+                $matchedMiniGroup = $oliverPerspGroups[0];
+                $matchedMiniTrack = null;
+                foreach ($oliverPerspGroups as $candPg) {
+                    if ((string)($candPg['id'] ?? '') === $oliverActivePerspGroupId) {
+                        $matchedMiniGroup = $candPg;
+                        foreach (($candPg['tracks'] ?? []) as $candTr) {
+                            if ((string)($candTr['id'] ?? '') === $oliverActivePerspTrackId) {
+                                $matchedMiniTrack = $candTr;
+                                break;
+                            }
+                        }
+                    }
+                }
+            ?>
+            <aside class="rs-active-path-bar" aria-label="Active Parallel Perspectives Mini-Novel" style="border-left-color: #0F4C5C;">
+                <div class="rs-active-path-bar-main">
+                    <div class="rs-active-path-copy">
+                        <span class="rs-crossroads-kicker">
+                            <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                            <span>RaggieSoft Parallel Perspectives &bull; Attached Mini-Novel</span>
+                        </span>
+                        <div class="rs-active-path-name"><?php echo htmlspecialchars((string)($matchedMiniTrack['label'] ?? ($matchedMiniGroup['mini_novel_title'] ?? 'Parallel Perspective'))); ?></div>
+                    </div>
+                    <div class="rs-active-path-actions" style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                        <?php foreach (($matchedMiniGroup['tracks'] ?? []) as $sibTr):
+                            if ((string)($sibTr['id'] ?? '') === $oliverActivePerspTrackId) continue;
+                        ?>
+                        <a href="<?php echo htmlspecialchars((string)($sibTr['entry_url'] ?? ('/' . $seriesSlug))); ?>" class="rs-btn" style="font-size: 0.82rem;">
+                            <i class="ph ph-arrows-left-right" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars((string)($sibTr['short_label'] ?? 'Other Perspective')); ?></span>
+                        </a>
+                        <?php endforeach; ?>
+                        <?php if (!empty($matchedMiniGroup['reunion_url'])): ?>
+                        <a href="<?php echo htmlspecialchars((string)$matchedMiniGroup['reunion_url']); ?>" class="rs-btn rs-btn-primary" style="font-size: 0.82rem;">
+                            <span>Reunion Chapter &rarr;</span>
+                        </a>
+                        <?php endif; ?>
+                    </div>
+                </div>
+            </aside>
+            <?php elseif ($oliverPerspRejoined !== null):
+                $rejoinedAllTrackIds = array_values(array_filter(array_map(static fn($t) => (string)($t['id'] ?? ''), $oliverPerspRejoined['tracks'] ?? [])));
+            ?>
+            <aside class="rs-active-path-bar"
+                   aria-label="Parallel Perspectives Reunion Notice"
+                   data-pp-rejoined-bar="true"
+                   data-pp-book="<?php echo htmlspecialchars($seriesSlug); ?>"
+                   data-pp-group="<?php echo htmlspecialchars((string)($oliverPerspRejoined['id'] ?? '')); ?>"
+                   data-pp-all-tracks="<?php echo htmlspecialchars(implode(',', $rejoinedAllTrackIds)); ?>"
+                   style="border-left-color: #0F4C5C;">
+                <div class="rs-active-path-bar-main">
+                    <div class="rs-active-path-copy">
+                        <span class="rs-crossroads-kicker">
+                            <i class="ph-fill ph-arrows-merge" aria-hidden="true"></i>
+                            <span>Parallel Perspectives Reunite Here</span>
+                        </span>
+                        <div class="rs-active-path-name" data-pp-rejoined-copy>Both character storylines come back together in this chapter. You can also explore the attached mini-novel anytime.</div>
+                    </div>
+                    <div class="rs-active-path-actions" style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                        <?php foreach (($oliverPerspRejoined['tracks'] ?? []) as $rjTr):
+                            if (($rjTr['source_type'] ?? '') !== 'perspectives_dir') continue;
+                        ?>
+                        <a href="<?php echo htmlspecialchars((string)($rjTr['entry_url'] ?? '#')); ?>" class="rs-btn" style="font-size: 0.82rem;">
+                            <i class="ph ph-book-open-text" aria-hidden="true"></i>
+                            <span><?php echo htmlspecialchars((string)($rjTr['short_label'] ?? 'Read Mini-Novel')); ?></span>
+                        </a>
+                        <?php endforeach; ?>
                     </div>
                 </div>
             </aside>
@@ -2851,7 +3053,162 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
         <?php endif; ?>
 
         <?php
-        // Light-Dismiss Story Path Switcher Dialog (`<dialog closedby="any">`) for switching paths anywhere in the novel.
+        // =====================================================================
+        // SUBSYSTEM 11A-2: RAGGIESOFT PARALLEL PERSPECTIVES SEPARATION & REUNION CARDS
+        // =====================================================================
+        // 100-Level Multi-POV Reunion Loop-Back Walkthrough:
+        //   - Unlike Story Crossroads (mutually exclusive alternate timelines), Parallel
+        //     Perspectives follows two or three characters while they are physically apart
+        //     during a major canonical split in the *exact same* storyline!
+        //   - At `separation_part` (`$partPerspSep`), readers choose freely which character's
+        //     perspective to follow first (with a warm, unlocked `recommended_first` nudge).
+        //   - At the end of EVERY perspective track (`$partPerspReu`), readers arrive at the
+        //     **Reunion Loop-Back Card**. `reader.js` marks the just-finished perspective
+        //     as Read (`✓`) in `localStorage['rs-perspectives-read']`, lets the reader choose
+        //     freely between jumping back to read an unread perspective OR continuing to the
+        //     Reunion chapter, and—once ALL perspectives are read—gently nudges the reader
+        //     forward to continue on to the Reunion!
+        $partPerspSep = (!$specialPageType && !empty($config['perspectiveSeparation']) && is_array($config['perspectiveSeparation']))
+            ? $config['perspectiveSeparation']
+            : null;
+        $partPerspReu = (!$specialPageType && !empty($config['perspectiveReunion']) && is_array($config['perspectiveReunion']))
+            ? $config['perspectiveReunion']
+            : null;
+        $activePerspCard = $partPerspReu ?? $partPerspSep;
+        $perspCardMode   = ($partPerspReu !== null) ? 'reunion' : (($partPerspSep !== null) ? 'separation' : '');
+
+        if ($activePerspCard !== null):
+            $ppTracksList = is_array($activePerspCard['tracks'] ?? null) ? $activePerspCard['tracks'] : [];
+            $ppTrackDirs  = (count($ppTracksList) >= 3) ? 3 : 2;
+            $ppBrandLogoUrl = rtrim($cdnBaseUrl, '/') . "/raggiesoft-books/images/logos/parallel-perspectives-logo-{$ppTrackDirs}way-512.png";
+            $ppGroupId    = (string)($activePerspCard['id'] ?? 'perspectives');
+            $ppRecFirstId = (string)($activePerspCard['recommended_first'] ?? '');
+            $ppRecNote    = (string)($activePerspCard['recommended_note'] ?? 'Recommended First for First-Time Readers');
+            $ppReunionUrl = (string)($activePerspCard['reunion_url'] ?? '');
+            $ppReunionPartTitle = (string)($activePerspCard['reunion_part_title'] ?? 'Reunion Chapter');
+            $ppCompletedTrackId = (string)($activePerspCard['completed_track_id'] ?? ($config['perspectiveTrackId'] ?? ''));
+            $ppAllTrackIdsCsv   = implode(',', array_values(array_filter(array_map(static fn($t) => (string)($t['id'] ?? ''), $ppTracksList))));
+        ?>
+        <section id="rs-parallel-perspectives"
+                 class="rs-crossroads-section"
+                 aria-labelledby="rs-perspectives-heading"
+                 data-pp-mode="<?php echo htmlspecialchars($perspCardMode); ?>"
+                 data-pp-book="<?php echo htmlspecialchars($seriesSlug); ?>"
+                 data-pp-group="<?php echo htmlspecialchars($ppGroupId); ?>"
+                 data-pp-completed-track="<?php echo htmlspecialchars($ppCompletedTrackId); ?>"
+                 data-pp-all-tracks="<?php echo htmlspecialchars($ppAllTrackIdsCsv); ?>"
+                 data-pp-reunion-url="<?php echo htmlspecialchars($ppReunionUrl); ?>">
+            <div class="rs-crossroads-header">
+                <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.5rem;">
+                    <img src="<?php echo htmlspecialchars($ppBrandLogoUrl); ?>"
+                         alt=""
+                         aria-hidden="true"
+                         width="54"
+                         height="54"
+                         loading="lazy"
+                         style="width: 54px; height: 54px; border-radius: 12px; flex-shrink: 0; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22); border: 1px solid rgba(227, 178, 124, 0.45);">
+                    <div class="rs-crossroads-kicker" style="margin-bottom: 0;">
+                        <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                        <span><?php echo htmlspecialchars((string)($activePerspCard['kicker'] ?? 'RaggieSoft Parallel Perspectives')); ?><?php echo $perspCardMode === 'reunion' ? ' &bull; Reunion Checkpoint' : ' &bull; Simultaneous Storylines'; ?></span>
+                    </div>
+                </div>
+                <h2 id="rs-perspectives-heading" class="rs-crossroads-title">
+                    <?php echo htmlspecialchars((string)($perspCardMode === 'reunion' ? ($activePerspCard['reunion_title'] ?? 'Perspectives Reunite Here') : ($activePerspCard['title'] ?? 'Choose Whose Perspective to Follow'))); ?>
+                </h2>
+                <p class="rs-crossroads-prompt" data-pp-dynamic-prompt>
+                    <?php echo htmlspecialchars((string)($perspCardMode === 'reunion' ? ($activePerspCard['reunion_prompt'] ?? 'You can loop back to read the other perspective first, or continue straight into their reunion.') : ($activePerspCard['prompt'] ?? ''))); ?>
+                </p>
+                <?php if ($perspCardMode === 'reunion' && $ppReunionUrl !== ''): ?>
+                <!-- Nudge Banner: Dynamically highlighted by `reader.js` once all perspectives in this split have been read! -->
+                <div data-pp-reunion-cta-bar style="margin-top: 1rem; padding: 1rem 1.15rem; border-radius: 10px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.85rem;">
+                    <div style="flex: 1; min-width: 220px;">
+                        <div data-pp-reunion-nudge-badge style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--rs-primary); margin-bottom: 0.2rem;">
+                            Ready Whenever You Are &bull; Unlocked Choice
+                        </div>
+                        <div data-pp-reunion-nudge-text style="font-size: 0.95rem; font-weight: 600; color: var(--rs-heading);">
+                            Continue straight into <strong><?php echo htmlspecialchars($ppReunionPartTitle); ?></strong>, or read another perspective below first.
+                        </div>
+                    </div>
+                    <a href="<?php echo htmlspecialchars($ppReunionUrl); ?>"
+                       data-pp-reunion-continue-btn
+                       class="rs-btn"
+                       style="padding: 0.65rem 1.25rem; font-size: 0.96rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.45rem; white-space: nowrap;">
+                        <span data-pp-reunion-btn-label>Continue to Reunion</span>
+                        <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <?php endif; ?>
+            </div>
+
+            <div class="rs-crossroads-grid">
+                <?php foreach ($ppTracksList as $ppTr):
+                    $trId      = (string)($ppTr['id'] ?? '');
+                    $trLabel   = (string)($ppTr['label'] ?? '');
+                    $trShort   = (string)($ppTr['short_label'] ?? $trLabel);
+                    $trSub     = (string)($ppTr['subtitle'] ?? '');
+                    $trBadge   = (string)($ppTr['badge'] ?? '');
+                    $trEntry   = (string)($ppTr['entry_url'] ?? '');
+                    $trParts   = (int)($ppTr['part_count'] ?? 0);
+                    $trWords   = (int)($ppTr['word_count'] ?? 0);
+                    $trMins    = (int)($ppTr['reading_minutes'] ?? 1);
+                    $trImgRaw  = (string)($ppTr['image'] ?? '');
+                    $trImg     = $trImgRaw !== ''
+                        ? ((strpos($trImgRaw, 'http') === 0) ? $trImgRaw : rtrim($cdnBaseUrl, '/') . '/' . ltrim($trImgRaw, '/'))
+                        : '';
+                    $isRecFirst = ($perspCardMode === 'separation' && $ppRecFirstId !== '' && $ppRecFirstId === $trId);
+                    $isJustFinished = ($perspCardMode === 'reunion' && $ppCompletedTrackId !== '' && $ppCompletedTrackId === $trId);
+                ?>
+                <article class="rs-crossroads-card<?php echo $isRecFirst ? ' is-selected' : ''; ?>"
+                         data-pp-track-card="<?php echo htmlspecialchars($trId); ?>">
+                    <?php if ($trImg !== ''): ?>
+                        <img src="<?php echo htmlspecialchars($trImg); ?>" alt="<?php echo htmlspecialchars($trLabel); ?>" class="rs-crossroads-card-img" loading="lazy">
+                    <?php endif; ?>
+                    <div class="rs-crossroads-card-body">
+                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-bottom: 0.45rem;">
+                            <?php if ($isRecFirst): ?>
+                                <span class="rs-crossroads-saved-pill" style="margin-bottom: 0;">
+                                    <i class="ph-fill ph-compass" aria-hidden="true"></i>
+                                    <span><?php echo htmlspecialchars($ppRecNote); ?></span>
+                                </span>
+                            <?php endif; ?>
+                            <span class="rs-crossroads-saved-pill"
+                                  data-pp-track-status="<?php echo htmlspecialchars($trId); ?>"
+                                  style="margin-bottom: 0; <?php echo $isJustFinished ? '' : 'display: none;'; ?>">
+                                <i class="ph-fill ph-check-circle" aria-hidden="true"></i>
+                                <span data-pp-track-status-label><?php echo $isJustFinished ? 'Just Read' : 'Read'; ?></span>
+                            </span>
+                            <?php if ($trBadge !== ''): ?>
+                                <span style="font-size: 0.72rem; font-weight: 700; padding: 0.14rem 0.5rem; border-radius: 999px; background: var(--rs-bg-alt); border: 1px solid var(--rs-border); color: var(--rs-text-muted);">
+                                    <?php echo htmlspecialchars($trBadge); ?>
+                                </span>
+                            <?php endif; ?>
+                        </div>
+                        <h3 class="rs-crossroads-card-title"><?php echo htmlspecialchars($trLabel); ?></h3>
+                        <?php if ($trSub !== ''): ?>
+                            <p class="rs-crossroads-card-desc"><?php echo htmlspecialchars($trSub); ?></p>
+                        <?php endif; ?>
+                        <?php if ($trParts > 0): ?>
+                            <div style="margin-top: 0.55rem; font-size: 0.78rem; font-weight: 700; color: var(--rs-text-muted); font-variant-numeric: tabular-nums;">
+                                <?php echo $trParts; ?> <?php echo $trParts === 1 ? 'Part' : 'Parts'; ?> &bull; <?php echo number_format($trWords); ?> words &bull; ~<?php echo $trMins; ?> min
+                            </div>
+                        <?php endif; ?>
+                    </div>
+                    <div class="rs-crossroads-card-footer">
+                        <a href="<?php echo htmlspecialchars($trEntry); ?>"
+                           data-pp-track-btn="<?php echo htmlspecialchars($trId); ?>"
+                           data-pp-track-short="<?php echo htmlspecialchars($trShort); ?>"
+                           class="rs-btn<?php echo ($isRecFirst || ($perspCardMode === 'reunion' && !$isJustFinished)) ? ' rs-btn-primary' : ''; ?> rs-crossroads-choose-btn">
+                            <span data-pp-track-btn-label><?php echo $isJustFinished ? ('Read ' . $trShort . ' Again') : ('Read ' . $trShort); ?></span>
+                            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+                <?php endforeach; ?>
+            </div>
+        </section>
+        <?php endif; ?>
+
+        <?php
         // Supports multi-Crossroads novels (like `waystation`) by displaying all Crossroads decisions along the reader's
         // journey—and when reading a converged chapter (or a downstream Book Two route), lets the reader apply a different
         // earlier Crossroads choice right onto `$requestUri?path=<optId>` to experience alternate continuity in place!
@@ -3210,6 +3567,8 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     <a href="<?php echo htmlspecialchars($nextUrl); ?>" class="rs-btn rs-btn-primary" id="reader-btn-next"><?php echo htmlspecialchars($resolvedNextButtonLabel); ?> &rarr;</a>
                 <?php elseif (!empty($partCrossroads)): ?>
                     <a href="#rs-story-crossroads" data-no-spa="true" class="rs-btn rs-btn-primary" id="reader-btn-next">Choose Story Path &uarr;</a>
+                <?php elseif (!empty($activePerspCard)): ?>
+                    <a href="#rs-parallel-perspectives" data-no-spa="true" class="rs-btn rs-btn-primary" id="reader-btn-next"><?php echo $perspCardMode === 'reunion' ? 'Reunion &amp; Perspectives &uarr;' : 'Choose Perspective &uarr;'; ?></a>
                 <?php elseif ($activeStoryArc !== null): ?>
                     <a href="/arcs?book=<?php echo htmlspecialchars($seriesSlug); ?>" class="rs-btn rs-btn-primary" id="reader-btn-next">All Story Arcs &rarr;</a>
                 <?php else: ?>

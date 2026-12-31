@@ -117,6 +117,7 @@ $platformAliasRedirects = [
     '/catalog'                => '/library',
     '/discover'               => '/library',
     '/crossroads'             => '/story-crossroads',
+    '/perspectives'           => '/parallel-perspectives',
     '/table-of-illustrations' => '/illustrations',
     '/word-counts'            => '/stats',
     '/library-stats'          => '/stats',
@@ -621,6 +622,7 @@ $localServerRoot = is_dir(dirname($basePath, 3) . '/raggiesoft-assets')
 $isCatalog = false;
 $isGreatBeyondLibrary = false;
 $isStoryCrossroadsLibrary = false;
+$isParallelPerspectivesLibrary = false;
 $isHome = false;
 $isStoryArcs = false;
 $isKnox = false;
@@ -664,6 +666,11 @@ if ($requestUri === '/') {
     $isStoryCrossroadsLibrary = true;
     $isPlatformRoute = true;
     $pageConfig['title'] = 'RaggieSoft Story Crossroads Library';
+} elseif ($requestUri === '/parallel-perspectives') {
+    $isCatalog = true;
+    $isParallelPerspectivesLibrary = true;
+    $isPlatformRoute = true;
+    $pageConfig['title'] = 'RaggieSoft Parallel Perspectives Library';
 } elseif ($requestUri === '/knox') {
     $isKnox = true;
     $isPlatformRoute = true;
@@ -1154,6 +1161,12 @@ if ($isNotFound) {
     $ogDescription = 'Browse interactive RaggieSoft Story Crossroads novels curated by Rowan and Iris Hawthorne—every route coequal, free in Book Reader.';
     $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/covers/og/story-crossroads-imprint.jpg';
     $ogImageAlt = 'RaggieSoft Story Crossroads interactive novel bookshelf inside RaggieSoft Book Reader';
+} elseif ($isCatalog && $isParallelPerspectivesLibrary) {
+    $siteName = 'Parallel Perspectives Library | RaggieSoft Book Reader';
+    $ogTitle = 'Parallel Perspectives Library | RaggieSoft Book Reader';
+    $ogDescription = 'Read Ocean View Archives novels with attached Parallel Perspectives character mini-novels—following major separations that reunite.';
+    $ogImage = $cdnBaseUrl . '/raggiesoft-books/images/covers/og/rebecca.jpg';
+    $ogImageAlt = 'RaggieSoft Parallel Perspectives multi-viewpoint novel shelf inside RaggieSoft Book Reader';
 } elseif ($isCatalog) {
     $siteName = 'Fiction Library Catalog | Ocean View Archives';
     $ogTitle = 'Fiction Library Catalog | Ocean View Archives';

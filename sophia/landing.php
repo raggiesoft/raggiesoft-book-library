@@ -270,10 +270,17 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     <span>Search This Book</span>
                 </button>
                 <?php $landingCrossroads = is_array($toc_manifest['crossroads'] ?? null) ? $toc_manifest['crossroads'] : []; ?>
+                <?php $landingPerspectives = is_array($toc_manifest['perspectives'] ?? null) ? $toc_manifest['perspectives'] : []; ?>
                 <?php if (!empty($landingCrossroads)): ?>
                 <a href="/<?php echo htmlspecialchars($seriesSlug); ?>/story-map" class="rs-btn" style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
                     <i class="ph ph-git-fork" aria-hidden="true"></i>
                     <span>Full Story Map <span style="opacity: 0.85; font-weight: 600; font-size: 0.9em;">(<?php echo count($landingCrossroads); ?> <?php echo count($landingCrossroads) === 1 ? 'Signpost' : 'Signposts'; ?>)</span></span>
+                </a>
+                <?php endif; ?>
+                <?php if (!empty($landingPerspectives)): ?>
+                <a href="#series-parallel-perspectives" data-no-spa="true" class="rs-btn" style="font-size: 1rem; padding: 0.72rem 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="ph ph-arrows-split" aria-hidden="true"></i>
+                    <span>Parallel Perspectives <span style="opacity: 0.85; font-weight: 600; font-size: 0.9em;">(Attached Mini-Novel)</span></span>
                 </a>
                 <?php endif; ?>
                 <?php if ($landingIllusCount > 0): ?>
@@ -293,8 +300,93 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
         </div>
     </div>
 
-    <!-- Full-Width Telemetry, Story Arcs, Offline eBook Editions & Connected Music Stack (Zero Left-Column Dead Space) -->
+    <!-- Full-Width Telemetry, Parallel Perspectives, Story Arcs, Offline eBook Editions & Connected Music Stack (Zero Left-Column Dead Space) -->
     <div class="landing-full-stack">
+        <?php if (!empty($landingPerspectives)):
+            $ppSealLogo = !empty($toc_manifest['parallel_perspectives_logo'])
+                ? rtrim((string)$cdnBaseUrl, '/') . '/' . ltrim((string)$toc_manifest['parallel_perspectives_logo'], '/')
+                : rtrim((string)$cdnBaseUrl, '/') . '/raggiesoft-books/images/logos/parallel-perspectives-logo-2way-512.png';
+        ?>
+        <!-- Attached RaggieSoft Parallel Perspectives Mini-Novel Card -->
+        <section id="series-parallel-perspectives" class="rs-series-arcs-section" aria-labelledby="series-perspectives-heading" style="border-left: 5px solid #0F4C5C;">
+            <div class="rs-series-arcs-header">
+                <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                    <img src="<?php echo htmlspecialchars($ppSealLogo); ?>" alt="" aria-hidden="true" width="60" height="60" loading="lazy" style="width: 60px; height: 60px; border-radius: 14px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.55); box-shadow: 0 4px 12px rgba(0,0,0,0.22);">
+                    <div>
+                        <div class="rs-arcs-kicker">
+                            <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                            <span>RaggieSoft Parallel Perspectives &bull; Attached Character Mini-Novel</span>
+                        </div>
+                        <h2 id="series-perspectives-heading" class="rs-series-arcs-title">
+                            <?php echo htmlspecialchars((string)($landingPerspectives[0]['title'] ?? 'Parallel Perspectives in ' . $seriesTitle)); ?>
+                        </h2>
+                        <p class="rs-series-arcs-lead">
+                            <?php echo htmlspecialchars((string)($landingPerspectives[0]['prompt'] ?? 'Follow both characters across their major canonical separation and loop back freely at their reunion.')); ?>
+                        </p>
+                    </div>
+                </div>
+                <a href="/parallel-perspectives" class="rs-btn" style="white-space: nowrap;">
+                    <i class="ph ph-arrows-split" aria-hidden="true"></i>
+                    <span>Parallel Perspectives Shelf</span>
+                </a>
+            </div>
+
+            <div class="rs-series-arcs-list">
+                <?php foreach ($landingPerspectives as $lPg):
+                    $recFirstId = (string)($lPg['recommended_first'] ?? '');
+                    foreach (($lPg['tracks'] ?? []) as $lTr):
+                        $trId    = (string)($lTr['id'] ?? '');
+                        $trTitle = (string)($lTr['label'] ?? '');
+                        $trSub   = (string)($lTr['subtitle'] ?? '');
+                        $trBadge = (string)($lTr['badge'] ?? '');
+                        $trUrl   = (string)($lTr['entry_url'] ?? ('/' . $seriesSlug));
+                        $trParts = (int)($lTr['part_count'] ?? 0);
+                        $trWords = (int)($lTr['word_count'] ?? 0);
+                        $trMins  = (int)($lTr['reading_minutes'] ?? 1);
+                        $trRawImg = (string)($lTr['image'] ?? '');
+                        $trImgUrl = (str_starts_with($trRawImg, 'http://') || str_starts_with($trRawImg, 'https://'))
+                            ? $trRawImg
+                            : rtrim((string)$cdnBaseUrl, '/') . '/' . ltrim($trRawImg, '/');
+                        $isRecTrack = ($recFirstId !== '' && $recFirstId === $trId);
+                ?>
+                <article class="rs-series-arc-item" data-perspective-card="<?php echo htmlspecialchars($lPg['id'] . ':' . $trId); ?>">
+                    <div class="rs-series-arc-top">
+                        <a href="<?php echo htmlspecialchars($trUrl); ?>" class="rs-series-arc-thumb" tabindex="-1" aria-hidden="true">
+                            <img src="<?php echo htmlspecialchars($trImgUrl); ?>" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        </a>
+                        <div class="rs-series-arc-content">
+                            <div class="rs-arc-card-subtitle" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem;">
+                                <?php if ($trBadge !== ''): ?><span><?php echo htmlspecialchars($trBadge); ?></span><?php endif; ?>
+                                <?php if ($isRecTrack): ?>
+                                    <span style="font-size: 0.72rem; font-weight: 800; padding: 0.14rem 0.55rem; border-radius: 999px; background: rgba(227, 178, 124, 0.22); color: var(--rs-primary); border: 1px solid rgba(227, 178, 124, 0.5);">
+                                        <?php echo htmlspecialchars((string)($lPg['recommended_note'] ?? 'Recommended First')); ?>
+                                    </span>
+                                <?php endif; ?>
+                                <span data-perspective-read-badge="<?php echo htmlspecialchars($seriesSlug . ':' . $lPg['id'] . ':' . $trId); ?>" hidden style="font-size: 0.72rem; font-weight: 800; padding: 0.14rem 0.55rem; border-radius: 999px; background: rgba(16, 185, 129, 0.18); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.4);">
+                                    <i class="ph-fill ph-check-circle" aria-hidden="true"></i> Read
+                                </span>
+                            </div>
+                            <h3 class="rs-series-arc-item-title">
+                                <a href="<?php echo htmlspecialchars($trUrl); ?>"><?php echo htmlspecialchars($trTitle); ?></a>
+                            </h3>
+                            <p class="rs-arc-card-desc"><?php echo htmlspecialchars($trSub); ?></p>
+                            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.65rem;">
+                                <span style="font-size: 0.82rem; font-weight: 700; color: var(--rs-text-muted); font-variant-numeric: tabular-nums;">
+                                    <?php echo $trParts; ?> <?php echo $trParts === 1 ? 'Part' : 'Parts'; ?> &bull; <?php echo number_format($trWords); ?> words &bull; ~<?php echo $trMins; ?> min
+                                </span>
+                                <a href="<?php echo htmlspecialchars($trUrl); ?>" class="rs-btn<?php echo $isRecTrack ? ' rs-btn-primary' : ''; ?>" style="padding: 0.48rem 1rem; font-size: 0.88rem; display: inline-flex; align-items: center; gap: 0.4rem;">
+                                    <span><?php echo ($lTr['source_type'] ?? '') === 'perspectives_dir' ? 'Read Mini-Novel' : 'Start From Separation'; ?></span>
+                                    <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <?php endforeach; endforeach; ?>
+            </div>
+        </section>
+        <?php endif; ?>
+
         <?php if (!empty($landingStoryArcs)): ?>
         <!-- Curated Multi-Arc Story Arcs (Reading Playlists) Section -->
         <section id="series-story-arcs" class="rs-series-arcs-section" aria-labelledby="series-story-arcs-heading">

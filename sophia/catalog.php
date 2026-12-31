@@ -38,9 +38,10 @@
  */
 
 // Import shared routing variables set up upstream by `eleanor/isabel.php`.
-global $cdnBaseUrl, $siteName, $requestUri, $isGreatBeyondLibrary, $isStoryCrossroadsLibrary;
+global $cdnBaseUrl, $siteName, $requestUri, $isGreatBeyondLibrary, $isStoryCrossroadsLibrary, $isParallelPerspectivesLibrary;
 $activeGreatBeyondView = !empty($isGreatBeyondLibrary) || ($requestUri === '/great-beyond');
 $activeStoryCrossroadsView = !empty($isStoryCrossroadsLibrary) || ($requestUri === '/story-crossroads');
+$activeParallelPerspectivesView = !empty($isParallelPerspectivesLibrary) || ($requestUri === '/parallel-perspectives');
 
 // Step 1: Load the master `catalog.json` manifest.
 // `dirname(__DIR__, 4)` walks 4 folders up from `.../raggiesoft.com/subdomains/books/sophia`
@@ -65,10 +66,14 @@ $catalogTotalStoryWords = 0;
 $catalogTotalCombinedWords = 0;
 $greatBeyondBooksCount = 0;
 $storyCrossroadsBooksCount = 0;
+$parallelPerspectivesBooksCount = 0;
 foreach ($books as $bItem) {
     $ws = $bItem['word_stats'] ?? [];
     $catalogTotalStoryWords += (int)($ws['story_word_count'] ?? 0);
     $catalogTotalCombinedWords += (int)($ws['combined_word_count'] ?? ($ws['story_word_count'] ?? 0));
+    if (!empty($bItem['is_perspectives'])) {
+        $parallelPerspectivesBooksCount++;
+    }
     if (($bItem['library'] ?? '') === 'great-beyond') {
         $greatBeyondBooksCount++;
     }
@@ -79,12 +84,15 @@ foreach ($books as $bItem) {
     }
 }
 
-// Filter `$books` when visiting `/story-crossroads` (RaggieSoft Story Crossroads shelf)
+// Filter `$books` when visiting `/story-crossroads` (RaggieSoft Story Crossroads shelf),
+// `/parallel-perspectives` (RaggieSoft Parallel Perspectives shelf),
 // or `/great-beyond` (The Great Beyond Library shelf); otherwise show all volumes!
 if ($activeGreatBeyondView) {
     $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => ($b['library'] ?? '') === 'great-beyond'));
 } elseif ($activeStoryCrossroadsView) {
     $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => ($b['library'] ?? '') !== 'great-beyond' && (!empty($b['is_crossroads']) || ($b['library'] ?? '') === 'story-crossroads')));
+} elseif ($activeParallelPerspectivesView) {
+    $displayedBooks = array_values(array_filter($books, static fn(array $b): bool => !empty($b['is_perspectives'])));
 } else {
     $displayedBooks = $books;
 }
@@ -105,13 +113,15 @@ foreach ($displayedBooks as $dispItem) {
         <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
             <div>
                 <h1 style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--rs-heading); letter-spacing: -0.5px; margin: 0; line-height: 1.1;">
-                    <?= $activeGreatBeyondView ? 'The Great Beyond Library' : ($activeStoryCrossroadsView ? 'Story Crossroads Library' : 'Library') ?>
+                    <?= $activeGreatBeyondView ? 'The Great Beyond Library' : ($activeStoryCrossroadsView ? 'Story Crossroads Library' : ($activeParallelPerspectivesView ? 'Parallel Perspectives Library' : 'Library')) ?>
                 </h1>
                 <p style="font-size: 1rem; color: var(--rs-primary); margin: 0.25rem 0 0 0; font-weight: 600;">
                     <?php if ($activeGreatBeyondView): ?>
                         Grand Concourse Zero &bull; Curated by The Timekeeper &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($displayedBooks) ?> Companion Volumes<?= $displayedStoryWords > 0 ? ' &bull; ' . number_format($displayedStoryWords) . ' Story Words' : '' ?></span>
                     <?php elseif ($activeStoryCrossroadsView): ?>
                         The Lantern Signpost Conservatory &bull; Curated by Rowan &amp; Iris Hawthorne &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($displayedBooks) ?> Interactive Editions<?= $displayedStoryWords > 0 ? ' &bull; ' . number_format($displayedStoryWords) . ' Story Words' : '' ?></span>
+                    <?php elseif ($activeParallelPerspectivesView): ?>
+                        RaggieSoft Parallel Perspectives &bull; Simultaneous Character Mini-Novels &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($displayedBooks) ?> Multi-Viewpoint <?= count($displayedBooks) === 1 ? 'Edition' : 'Editions' ?><?= $displayedStoryWords > 0 ? ' &bull; ' . number_format($displayedStoryWords) . ' Story Words' : '' ?></span>
                     <?php else: ?>
                         Ocean View Archives<?php if ($catalogTotalStoryWords > 0): ?> &bull; <span style="font-weight: 700; color: var(--rs-text-muted);"><?= count($books) ?> Volumes &bull; <?= number_format($catalogTotalStoryWords) ?> Story Words</span><?php endif; ?>
                     <?php endif; ?>
@@ -166,11 +176,14 @@ foreach ($displayedBooks as $dispItem) {
         <!-- Shelf Imprint Switcher Pills (`/library` All Volumes, `/story-crossroads` Story Crossroads, & `/great-beyond` The Great Beyond Library) -->
         <nav aria-label="Library shelves" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1.35rem;">
             <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-                <a href="/library" <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView) ? 'aria-current="page"' : '' ?> style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView) ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView) ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView) ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
+                <a href="/library" <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView && !$activeParallelPerspectivesView) ? 'aria-current="page"' : '' ?> style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView && !$activeParallelPerspectivesView) ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView && !$activeParallelPerspectivesView) ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= (!$activeGreatBeyondView && !$activeStoryCrossroadsView && !$activeParallelPerspectivesView) ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
                     <i class="ph-fill ph-books" aria-hidden="true"></i> All Volumes (<?= count($books) ?>)
                 </a>
                 <a href="/story-crossroads" <?= $activeStoryCrossroadsView ? 'aria-current="page"' : '' ?> style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= $activeStoryCrossroadsView ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= $activeStoryCrossroadsView ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= $activeStoryCrossroadsView ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
                     <i class="ph-fill ph-signpost" aria-hidden="true"></i> Story Crossroads (<?= $storyCrossroadsBooksCount ?>)
+                </a>
+                <a href="/parallel-perspectives" <?= $activeParallelPerspectivesView ? 'aria-current="page"' : '' ?> style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= $activeParallelPerspectivesView ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= $activeParallelPerspectivesView ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= $activeParallelPerspectivesView ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
+                    <i class="ph-fill ph-arrows-split" aria-hidden="true"></i> Parallel Perspectives (<?= $parallelPerspectivesBooksCount ?>)
                 </a>
                 <a href="/great-beyond" <?= $activeGreatBeyondView ? 'aria-current="page"' : '' ?> style="text-decoration: none; padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 700; border: 1px solid <?= $activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-border)' ?>; background: <?= $activeGreatBeyondView ? 'var(--rs-primary)' : 'var(--rs-surface)' ?>; color: <?= $activeGreatBeyondView ? 'var(--rs-on-primary, #ffffff)' : 'var(--rs-heading)' ?>;">
                     <i class="ph-fill ph-compass" aria-hidden="true"></i> The Great Beyond Library (<?= $greatBeyondBooksCount ?>)
@@ -204,6 +217,23 @@ foreach ($displayedBooks as $dispItem) {
             <a href="https://crossroads.raggiesoft.com" data-no-spa="true" target="_blank" rel="noopener" style="text-decoration: none; background: #f6d5a8; color: #09252e; padding: 0.55rem 1.05rem; border-radius: 8px; font-weight: 800; font-size: 0.86rem; display: inline-flex; align-items: center; gap: 0.4rem;">
                 <i class="ph-fill ph-signpost" aria-hidden="true"></i> Explore Story Crossroads Portal
             </a>
+        </div>
+        <?php endif; ?>
+
+        <?php if ($activeParallelPerspectivesView): ?>
+        <!-- Welcoming RaggieSoft Parallel Perspectives Introduction Banner -->
+        <div style="background: linear-gradient(135deg, #092c36 0%, #0f4c5c 100%); color: #f8fafc; border: 1px solid rgba(227, 178, 124, 0.6); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 1.75rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+            <div style="display: flex; align-items: center; gap: 1rem; flex: 1; min-width: 260px;">
+                <img src="<?= htmlspecialchars($cdnBaseUrl) ?>/raggiesoft-books/images/logos/parallel-perspectives-seal-2way.svg" alt="" aria-hidden="true" width="56" height="56" style="width: 56px; height: 56px; flex-shrink: 0;">
+                <div>
+                    <div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #f6d5a8; margin-bottom: 0.3rem;">
+                        <i class="ph-fill ph-arrows-split" aria-hidden="true"></i> RaggieSoft Parallel Perspectives &bull; Multi-Viewpoint Shelf
+                    </div>
+                    <p style="margin: 0; font-size: 0.95rem; line-height: 1.6; color: #f1f5f9;">
+                        Unlike alternate branching stories, <strong>Parallel Perspectives</strong> follows major moments where characters are separated in the <em>exact same</em> storyline—attaching an illustrated companion mini-novel so you can experience both sides and loop back seamlessly at their reunion.
+                    </p>
+                </div>
+            </div>
         </div>
         <?php endif; ?>
 
@@ -242,6 +272,9 @@ foreach ($displayedBooks as $dispItem) {
             </button>
             <button type="button" class="rs-world-filter-pill" data-rs-world-filter="crossroads" aria-pressed="false">
                 <i class="ph-fill ph-signpost" aria-hidden="true"></i> Story Crossroads
+            </button>
+            <button type="button" class="rs-world-filter-pill" data-rs-world-filter="perspectives" aria-pressed="false">
+                <i class="ph-fill ph-arrows-split" aria-hidden="true"></i> Parallel Perspectives
             </button>
             <button type="button" class="rs-world-filter-pill" data-rs-world-filter="northwood" aria-pressed="false">
                 <i class="ph-fill ph-graduation-cap" aria-hidden="true"></i> Northwood High
@@ -349,12 +382,14 @@ foreach ($displayedBooks as $dispItem) {
                         -->
                         <?php
                             $isCrossroadsCard = (!empty($book['is_crossroads']) || $bookLibrary === 'story-crossroads');
+                            $isPerspectivesCard = !empty($book['is_perspectives']);
                         ?>
                         <a href="<?php echo htmlspecialchars($readLink); ?>"
                            class="rs-book-card"
                            data-slug="<?php echo htmlspecialchars($slug); ?>"
                            data-words="<?php echo (int)$bookStoryWords; ?>"
                            data-is-crossroads="<?php echo $isCrossroadsCard ? '1' : '0'; ?>"
+                           data-is-perspectives="<?php echo $isPerspectivesCard ? '1' : '0'; ?>"
                            style="text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform 0.2s ease;">
                             <!-- 2:3 Cover Image Frame (`aspect-ratio: 2/3` reserves exact layout space before the image loads, preventing layout shift) -->
                             <div style="width: 100%; aspect-ratio: 2/3; background-color: var(--rs-surface); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); position: relative; margin-bottom: 0.75rem; border: 1px solid rgba(255,255,255,0.05);">

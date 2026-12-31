@@ -63,11 +63,15 @@ $volumeCount = count($books);
 // Index books by slug (`"rachel" => [...]`) and count imprint shelves.
 $booksBySlug = [];
 $crossroadsCount = 0;
+$perspectivesCount = 0;
 $greatBeyondCount = 0;
 foreach ($books as $bItem) {
     $bSlug = (string)($bItem['slug'] ?? '');
     if ($bSlug !== '') {
         $booksBySlug[$bSlug] = $bItem;
+    }
+    if (!empty($bItem['is_perspectives'])) {
+        $perspectivesCount++;
     }
     if (($bItem['library'] ?? '') === 'great-beyond') {
         $greatBeyondCount++;
@@ -802,16 +806,19 @@ foreach ($feedCandidates as $feedPath) {
             <article class="ova-door-card is-crossroads">
                 <div>
                     <span class="ova-door-kicker" style="color: #d97706;">
-                        <i class="ph-fill ph-signpost" aria-hidden="true"></i> Interactive &amp; Companion Shelves
+                        <i class="ph-fill ph-signpost" aria-hidden="true"></i> Interactive &amp; Multi-Viewpoint Shelves
                     </span>
-                    <h2 class="ova-door-title">Story Crossroads &amp; The Great Beyond</h2>
+                    <h2 class="ova-door-title">Story Crossroads, Parallel Perspectives &amp; The Great Beyond</h2>
                     <p class="ova-door-desc">
-                        Choose coequal narrative routes across <?= $crossroadsCount > 0 ? $crossroadsCount : 'interactive' ?> <strong>RaggieSoft Story Crossroads</strong> novels curated by Rowan &amp; Iris Hawthorne, or visit The Timekeeper's stop-motion <strong>Great Beyond Library</strong>.
+                        Choose coequal routes in <strong>Story Crossroads</strong>, jump across major character separations in <strong>Parallel Perspectives</strong> attached mini-novels, or visit The Timekeeper's stop-motion <strong>Great Beyond Library</strong>.
                     </p>
                 </div>
                 <div class="ova-door-actions">
                     <a href="/story-crossroads" class="ova-gateway-primary-btn" style="background: #b45309;">
-                        <i class="ph-fill ph-signpost" aria-hidden="true"></i> Story Crossroads Shelf
+                        <i class="ph-fill ph-signpost" aria-hidden="true"></i> Story Crossroads<?= $crossroadsCount > 0 ? ' (' . $crossroadsCount . ')' : '' ?>
+                    </a>
+                    <a href="/parallel-perspectives" class="ova-gateway-secondary-btn">
+                        <i class="ph-fill ph-arrows-split" aria-hidden="true"></i> Parallel Perspectives<?= $perspectivesCount > 0 ? ' (' . $perspectivesCount . ')' : '' ?>
                     </a>
                     <a href="/great-beyond" class="ova-gateway-secondary-btn">
                         <i class="ph-fill ph-train" aria-hidden="true"></i> The Great Beyond<?= $greatBeyondCount > 0 ? ' (' . $greatBeyondCount . ')' : '' ?>
