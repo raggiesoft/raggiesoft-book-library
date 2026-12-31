@@ -467,7 +467,7 @@ foreach ($representativeRoutes as $uri) {
         "Found legacy /books/ prefix link in rendered HTML of '{$uri}'"
     );
 
-    // 8. Verify cross-site canonical song link to The Listening Room ("The Hollow Square")
+    // 8. Verify cross-site canonical song link to RaggieSoft Engine Room ("The Hollow Square")
     if ($uri === '/fractured-prisms' || $uri === $hollowSquareBookSceneUrl) {
         assertSeo(
             str_contains($html, 'https://music.raggiesoft.com/fractured-prisms/1983-carnaby-street/the-hollow-square'),

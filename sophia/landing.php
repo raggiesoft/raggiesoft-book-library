@@ -30,7 +30,7 @@
  *          - **Live Manuscript & Lore Scale** telemetry card (words, print pages, hours).
  *          - **Offline eBook Editions** bar (Illustrated + Text-Only EPUB & PDF).
  *          - **Companion Music Discovery Card** (`$companionMusicCards`) connecting
- *            music-linked novels directly to `music.raggiesoft.com` (The Listening Room).
+ *            music-linked novels directly to `music.raggiesoft.com` (RaggieSoft Engine Room).
  *     3. Crawlable **Story Eras & Chapters** overview grid + Social Share bar with
  *        an async Clipboard API (`navigator.clipboard.writeText()`) "Copy Link" button!
  * =============================================================================
@@ -594,17 +594,17 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
             /**
              * Bidirectional Companion Music Discovery Map:
              * Connects every music-linked Ocean View Archives volume directly to its canonical
-             * artist, album, and flagship song pages in The Listening Room (`music.raggiesoft.com`)
+             * artist, album, and flagship song pages in RaggieSoft Engine Room (`music.raggiesoft.com`)
              * so readers and search crawlers can move cleanly between narrative scenes and recordings.
              */
             $companionMusicCards = [
                 'stardust-engine' => [
                     'eyebrow' => 'Connected Stardust Engine Ecosystem',
                     'icon'    => 'ph-planet',
-                    'heading' => 'Explore The Stardust Engine & The Listening Room',
-                    'copy'    => 'This companion novel pairs with the official band portal of The Stardust Engine and all 21 studio, live, and archival albums in The Listening Room.',
+                    'heading' => 'Explore The Stardust Engine & RaggieSoft Engine Room',
+                    'copy'    => 'This companion novel pairs with the official band portal of The Stardust Engine and all 21 studio, live, and archival albums in RaggieSoft Engine Room.',
                     'links'   => [
-                        ['href' => 'https://music.raggiesoft.com/the-stardust-engine', 'label' => 'Stream Discography in The Listening Room', 'icon' => 'ph-headphones', 'external' => true, 'primary' => true],
+                        ['href' => 'https://music.raggiesoft.com/the-stardust-engine', 'label' => 'Stream Discography in RaggieSoft Engine Room', 'icon' => 'ph-headphones', 'external' => true, 'primary' => true],
                         ['href' => 'https://stardust.raggiesoft.com', 'label' => 'Official Band Portal (stardust.raggiesoft.com)', 'icon' => 'ph-rocket-launch', 'external' => true],
                         ['href' => 'https://stardust.raggiesoft.com/novel', 'label' => 'Read in Cosmic Exoplanet View', 'icon' => 'ph-planet', 'external' => true],
                         ['href' => '/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016', 'label' => 'Book 6: Live at the Crucible (Ryan\'s POV)', 'icon' => 'ph-guitar'],
@@ -612,10 +612,10 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     ],
                 ],
                 'erin' => [
-                    'eyebrow' => 'Connected Music in The Listening Room',
+                    'eyebrow' => 'Connected Music in RaggieSoft Engine Room',
                     'icon'    => 'ph-headphones',
                     'heading' => 'Listen to the Companion Stardust Engine Albums',
-                    'copy'    => 'Hear the studio and archival recordings tied directly to John and Erin\'s story in The Listening Room.',
+                    'copy'    => 'Hear the studio and archival recordings tied directly to John and Erin\'s story in RaggieSoft Engine Room.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/the-stardust-engine/2004-progress-street', 'label' => 'Progress Street (2004)', 'icon' => 'ph-vinyl-record', 'external' => true, 'primary' => true],
                         ['href' => 'https://music.raggiesoft.com/the-stardust-engine/2007-lost-sounds', 'label' => 'Lost Sounds (2007)', 'icon' => 'ph-vinyl-record', 'external' => true],
@@ -625,7 +625,7 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                 'ad-astra' => [
                     'eyebrow' => 'Connected Cosmic Soundtrack',
                     'icon'    => 'ph-planet',
-                    'heading' => 'Listen to the Ad Astra Recordings in The Listening Room',
+                    'heading' => 'Listen to the Ad Astra Recordings in RaggieSoft Engine Room',
                     'copy'    => 'Explore the deep-space concept recordings by The Stardust Engine alongside the interactive cosmic visualizer.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/the-stardust-engine/1996-ad-astra-single', 'label' => 'Escape Velocity (Ad Astra)', 'icon' => 'ph-rocket-launch', 'external' => true, 'primary' => true],
@@ -635,9 +635,9 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     ],
                 ],
                 'fractured-prisms' => [
-                    'eyebrow' => 'Connected Discography in The Listening Room',
+                    'eyebrow' => 'Connected Discography in RaggieSoft Engine Room',
                     'icon'    => 'ph-headphones',
-                    'heading' => 'Hear Fractured Prisms in The Listening Room',
+                    'heading' => 'Hear Fractured Prisms in RaggieSoft Engine Room',
                     'copy'    => 'Listen to the studio and stadium recordings performed across the chapters of Fractured Prisms, complete with full lyrics and liner notes.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/fractured-prisms', 'label' => 'Fractured Prisms Artist Catalog', 'icon' => 'ph-headphones', 'external' => true, 'primary' => true],
@@ -661,7 +661,7 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     ],
                 ],
                 'luna-leo' => [
-                    'eyebrow' => 'Connected Music in The Listening Room',
+                    'eyebrow' => 'Connected Music in RaggieSoft Engine Room',
                     'icon'    => 'ph-headphones',
                     'heading' => 'Hear The Paper Wall Companion Trilogy',
                     'copy'    => 'Explore the three companion albums recorded by The Paper Wall alongside Luna and Leo\'s cross-country journey.',
@@ -673,10 +673,10 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     ],
                 ],
                 'crimson-node' => [
-                    'eyebrow' => 'Connected Music in The Listening Room',
+                    'eyebrow' => 'Connected Music in RaggieSoft Engine Room',
                     'icon'    => 'ph-headphones',
                     'heading' => 'Stream the Crimson Node Companion Album',
-                    'copy'    => 'Listen to the 15-track companion album with full lyrics and story notes in The Listening Room.',
+                    'copy'    => 'Listen to the 15-track companion album with full lyrics and story notes in RaggieSoft Engine Room.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/crimson-node/2002-crimson-node', 'label' => 'Crimson Node (2002) — Full Album', 'icon' => 'ph-vinyl-record', 'external' => true, 'primary' => true],
                         ['href' => 'https://music.raggiesoft.com/crimson-node', 'label' => 'Crimson Node Artist Page', 'icon' => 'ph-headphones', 'external' => true],
@@ -685,7 +685,7 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                 'julian' => [
                     'eyebrow' => 'Connected Symphonic Recordings',
                     'icon'    => 'ph-music-notes',
-                    'heading' => 'Hear The Arctic Symphony Project in The Listening Room',
+                    'heading' => 'Hear The Arctic Symphony Project in RaggieSoft Engine Room',
                     'copy'    => 'Listen to the orchestral winter suites connected to Julian Rowlands\' story.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/the-arctic-symphony-project', 'label' => 'The Arctic Symphony Project', 'icon' => 'ph-headphones', 'external' => true, 'primary' => true],
@@ -708,10 +708,10 @@ $landingEarthlyBooks = is_array($toc_manifest['earthly_books'] ?? null)
                     ],
                 ],
                 'runebreaker' => [
-                    'eyebrow' => 'Connected Soundtrack in The Listening Room',
+                    'eyebrow' => 'Connected Soundtrack in RaggieSoft Engine Room',
                     'icon'    => 'ph-game-controller',
                     'heading' => 'Hear Mana Canvas\'s Runebreaker Soundtrack',
-                    'copy'    => 'Stream the 23-track 1992 original soundtrack and 1993 concert suite in The Listening Room.',
+                    'copy'    => 'Stream the 23-track 1992 original soundtrack and 1993 concert suite in RaggieSoft Engine Room.',
                     'links'   => [
                         ['href' => 'https://music.raggiesoft.com/mana-canvas/1992-runebreaker-ost', 'label' => 'Runebreaker Original Soundtrack (1992)', 'icon' => 'ph-vinyl-record', 'external' => true, 'primary' => true],
                         ['href' => 'https://music.raggiesoft.com/mana-canvas/1993-runebreaker-live', 'label' => 'Runebreaker Live (1993)', 'icon' => 'ph-microphone-stage', 'external' => true],

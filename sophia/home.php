@@ -26,7 +26,7 @@
  *
  * WHY THIS HOME PAGE FOLLOWS FIVE CALM EDITORIAL SHELVES:
  *     Modeled after `https://raggiesoft.com` (and aligned in lockstep with
- *     The Listening Room and RaggieSoft Backstage), this home page avoids tall
+ *     RaggieSoft Engine Room and RaggieSoft Backstage), this home page avoids tall
  *     walls of duplicate buttons or raw telemetry tables:
  *       1. Welcoming Editorial Masthead + Returning-Reader Resume Card (`2:3` cover)
  *          + Three Focused Primary Actions.
@@ -37,7 +37,7 @@
  *          Six flagship novels rendered in authentic `2:3` book proportions.
  *       4. Curated Story Arc Playlists & Table of Illustrations (`16:9` Widescreen):
  *          Widescreen multi-chapter playlists paired with the visual art index.
- *       5. Cloudbrook Hollow Studio Dispatches, Companion Apps (The Listening Room
+ *       5. Cloudbrook Hollow Studio Dispatches, Companion Apps (RaggieSoft Engine Room
  *          & RaggieSoft Backstage), Reading Comfort Pillars, and Fiction Notice.
  * =============================================================================
  */
@@ -932,7 +932,7 @@ foreach ($feedCandidates as $feedPath) {
             </div>
         </section>
 
-        <!-- 5. COMPANION RAGGIESOFT APPS (THE LISTENING ROOM & RAGGIESOFT BACKSTAGE) -->
+        <!-- 5. COMPANION RAGGIESOFT APPS (RAGGIESOFT ENGINE ROOM & RAGGIESOFT BACKSTAGE) -->
         <section style="margin-bottom: 2.6rem;" aria-labelledby="ova-companion-apps-heading">
             <div class="ova-shelf-header">
                 <div>
@@ -942,11 +942,11 @@ foreach ($feedCandidates as $feedPath) {
             </div>
 
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.15rem;">
-                <!-- Companion 1: The Listening Room -->
+                <!-- Companion 1: RaggieSoft Engine Room -->
                 <article style="background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 16px; padding: 1.25rem 1.35rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
                     <div style="display: flex; gap: 1rem; align-items: flex-start;">
                         <img src="<?= htmlspecialchars($cdnBaseUrl) ?>/engine-room-records/images/pwa-icons/icon-192.png?v=20261207"
-                             alt="The Listening Room App Icon"
+                             alt="RaggieSoft Engine Room App Icon"
                              width="60"
                              height="60"
                              loading="lazy"
@@ -956,7 +956,7 @@ foreach ($feedCandidates as $feedPath) {
                                 Engine Room Records &bull; Albums &amp; Story Cinema™
                             </span>
                             <h3 style="font-size: 1.14rem; font-weight: 800; color: var(--rs-heading); margin: 0 0 0.28rem 0;">
-                                The Listening Room
+                                RaggieSoft Engine Room
                             </h3>
                             <p style="font-size: 0.88rem; line-height: 1.5; color: var(--rs-text); opacity: 0.9; margin: 0;">
                                 Stream or save offline Rock Operas, concept albums, Story Cinema™ features, and synchronized sing-along lyrics connected to these novels.
@@ -965,7 +965,7 @@ foreach ($feedCandidates as $feedPath) {
                     </div>
                     <div style="display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center;">
                         <a href="https://music.raggiesoft.com" data-no-spa="true" class="ova-gateway-primary-btn">
-                            <i class="ph-fill ph-headphones" aria-hidden="true"></i> Open The Listening Room
+                            <i class="ph-fill ph-headphones" aria-hidden="true"></i> Open RaggieSoft Engine Room
                         </a>
                         <a href="https://music.raggiesoft.com/story-cinema" data-no-spa="true" class="ova-gateway-secondary-btn">
                             <i class="ph-fill ph-film-strip" aria-hidden="true"></i> Story Cinema™

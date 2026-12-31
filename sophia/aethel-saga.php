@@ -244,7 +244,7 @@ $coverArt = $cdnBaseUrl . '/engine-room-records/artists/firelight/2025-silver-ga
                 </a>
                 <!-- Route 3: External companion rock-opera album on `music.raggiesoft.com` (`data-no-spa="true"` bypasses SPA fetch) -->
                 <a href="https://music.raggiesoft.com/firelight/1987-silver-gauntlet-of-aethel" data-no-spa="true" target="_blank" rel="noopener" class="aethel-btn-outline">
-                    <i class="ph-fill ph-headphones"></i> Firelight Companion Album (Listening Room)
+                    <i class="ph-fill ph-headphones"></i> Firelight Companion Album (RaggieSoft Engine Room)
                 </a>
             </div>
         </div>

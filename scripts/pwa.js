@@ -21,7 +21,7 @@
  *      installed OS window (`display-mode: standalone`) and hides the cross-site
  *      RaggieSoft Network top bar so the app feels 100% native.
  *   3. **Cross-PWA Link Handoffs (`window.launchQueue` & Outbound Capture)**:
- *      - *Inbound*: If RaggieSoft Backstage or The Listening Room sends a link
+ *      - *Inbound*: If RaggieSoft Backstage or RaggieSoft Engine Room sends a link
  *        to an already-open Book Reader window, routes it through the Stardust
  *        SPA router so background chapter music never cuts out!
  *      - *Outbound*: Marks links to `backstage.raggiesoft.com` and `music.raggiesoft.com`

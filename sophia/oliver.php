@@ -50,7 +50,7 @@
  *        and ISO-8601 `DateTime::ATOM` timezone conversion).
  *     9. Persistent Soundtrack `<audio>` Queue Engine & Lyrics/WebVTT Architecture
  *        (bridging `#narrative-audio-element` SSR metadata to the live `#stardust-bgm`
- *        player in `header.php`, `.md` lyrics modal, and The Listening Room's
+ *        player in `header.php`, `.md` lyrics modal, and RaggieSoft Engine Room's
  *        time-synced `.vtt` WebVTT lyric cues).
  *    10. RaggieSoft Backstage Bonus-Dossier Drawer (`#rs-backstage-callout` +
  *        `<dialog id="rs-backstage-dialog">` hydrated via CORS `fetch()` against
@@ -650,7 +650,7 @@ if ($specialPageType) {
                     ];
                 }
             }
-            // Case 2: The Listening Room companion audio link (music.raggiesoft.com)
+            // Case 2: RaggieSoft Engine Room companion audio link (music.raggiesoft.com)
             // Automatically normalizes legacy `?track=` links to clean canonical `/[artist]/[album]/[track]` URLs
             elseif ($host === 'music.raggiesoft.com') {
                 $isExternal = true;
@@ -743,14 +743,14 @@ if ($specialPageType) {
                     }
                     $previewPayload = [
                         'kind' => 'music',
-                        'kicker' => $musicEntry['kicker'] ?? 'The Listening Room',
+                        'kicker' => $musicEntry['kicker'] ?? 'RaggieSoft Engine Room',
                         'title' => $previewTitle,
                         'date' => $musicEntry['date'] ?? 'Engine Room Records',
                         'location' => $musicEntry['location'] ?? '',
                         'image' => $musicImg,
-                        'excerpt' => $musicEntry['excerpt'] ?? 'Stream in The Listening Room with synchronized lyrics, studio liner notes, and lossless master playback.',
+                        'excerpt' => $musicEntry['excerpt'] ?? 'Stream in RaggieSoft Engine Room with synchronized lyrics, studio liner notes, and lossless master playback.',
                         'url' => $finalHref,
-                        'cta' => 'Listen in The Listening Room ↗',
+                        'cta' => 'Listen in RaggieSoft Engine Room ↗',
                         'external' => true
                     ];
                 } else {
@@ -790,14 +790,14 @@ if ($specialPageType) {
 
                     $previewPayload = [
                         'kind' => 'music',
-                        'kicker' => 'The Listening Room • ' . $artistLabel,
+                        'kicker' => 'RaggieSoft Engine Room • ' . $artistLabel,
                         'title' => $trackTitle !== '' ? $trackTitle : $albumLabel,
                         'date' => $albumYear !== '' ? "Released {$albumYear}" : 'Engine Room Records',
                         'location' => $albumLabel,
                         'image' => $musicImg,
-                        'excerpt' => 'Stream in The Listening Room with synchronized lyrics, studio liner notes, and lossless master playback.',
+                        'excerpt' => 'Stream in RaggieSoft Engine Room with synchronized lyrics, studio liner notes, and lossless master playback.',
                         'url' => $finalHref,
-                        'cta' => 'Listen in The Listening Room ↗',
+                        'cta' => 'Listen in RaggieSoft Engine Room ↗',
                         'external' => true
                     ];
                 }
@@ -2179,7 +2179,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                      the song's `.md` lyrics & lore sheet into `<dialog id="narrative-lyrics-dialog">`.
                    - Every track mastered through `harper.sh` ALSO ships a `HUMAN_VERIFIED`
                      `.vtt` (WebVTT timed-cue) file (`lyrics/<fileName>.vtt`). Clicking any
-                     `.reader-audio-external-link` ("Song in Listening Room" / headphone icon)
+                     `.reader-audio-external-link` ("Song in RaggieSoft Engine Room" / headphone icon)
                      automatically pauses `#stardust-bgm` (preventing dual-audio collision) and
                      opens `https://music.raggiesoft.com/<artist>/<album>/<track>`, where Svelte 5
                      synchronizes real-time line-by-line `.vtt` karaoke lyric cues with lossless audio!
@@ -2480,7 +2480,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                     ?>
                     <div class="reader-audio-player" style="margin-top: 2rem; border: 1px solid var(--rs-border); border-radius: 12px; background: var(--rs-surface); overflow: hidden; max-width: 100%; margin-left: auto; margin-right: auto; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
                         <div style="display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem;">
-                            <a id="narrative-audio-cover-link" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Open album <?php echo htmlspecialchars($albumDisplay); ?> in The Listening Room" aria-label="Open album <?php echo htmlspecialchars($albumDisplay); ?> by <?php echo htmlspecialchars($artistDisplay); ?> in The Listening Room" style="display: block; flex-shrink: 0; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                            <a id="narrative-audio-cover-link" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Open album <?php echo htmlspecialchars($albumDisplay); ?> in RaggieSoft Engine Room" aria-label="Open album <?php echo htmlspecialchars($albumDisplay); ?> by <?php echo htmlspecialchars($artistDisplay); ?> in RaggieSoft Engine Room" style="display: block; flex-shrink: 0; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
                                 <img id="narrative-audio-cover-img" src="<?php echo htmlspecialchars($albumArtUrl); ?>" alt="Album cover for <?php echo htmlspecialchars($albumDisplay); ?> by <?php echo htmlspecialchars($artistDisplay); ?>" style="width: 80px; height: 80px; border-radius: 6px; object-fit: cover; display: block;">
                             </a>
                             
@@ -2489,7 +2489,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                                 
                                 <div class="reader-audio-scroll-wrap" style="font-weight: 700; font-size: 1.1rem; line-height: 1.2; margin-bottom: 0.25rem;">
                                     <span class="reader-audio-scroll-text">
-                                        <a id="narrative-audio-title-link" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Listen to &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room" style="color: inherit; text-decoration: underline; text-decoration-color: var(--rs-primary); text-underline-offset: 3px;">
+                                        <a id="narrative-audio-title-link" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Listen to &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in RaggieSoft Engine Room" style="color: inherit; text-decoration: underline; text-decoration-color: var(--rs-primary); text-underline-offset: 3px;">
                                             <span id="narrative-audio-title-text"><?php echo htmlspecialchars($audioTitleDisplay); ?></span> <i class="ph ph-arrow-square-out" aria-hidden="true" style="font-size: 0.85em; color: var(--rs-text-muted);"></i>
                                         </a>
                                     </span>
@@ -2497,9 +2497,9 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                                 
                                 <div class="reader-audio-scroll-wrap" style="font-size: 0.85rem; color: var(--rs-text-muted); margin-bottom: 0.75rem;">
                                     <span class="reader-audio-scroll-text">
-                                        <a id="narrative-audio-artist-link" href="<?php echo htmlspecialchars($listeningRoomArtistUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="View <?php echo htmlspecialchars($artistDisplay); ?> in The Listening Room" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;"><?php echo htmlspecialchars($artistDisplay); ?></a>
+                                        <a id="narrative-audio-artist-link" href="<?php echo htmlspecialchars($listeningRoomArtistUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="View <?php echo htmlspecialchars($artistDisplay); ?> in RaggieSoft Engine Room" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;"><?php echo htmlspecialchars($artistDisplay); ?></a>
                                         &bull;
-                                        <a id="narrative-audio-album-link" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Open album <?php echo htmlspecialchars($albumDisplay); ?> in The Listening Room" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;"><i id="narrative-audio-album-text"><?php echo htmlspecialchars($albumDisplay); ?></i></a>
+                                        <a id="narrative-audio-album-link" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" class="reader-audio-external-link" title="Open album <?php echo htmlspecialchars($albumDisplay); ?> in RaggieSoft Engine Room" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;"><i id="narrative-audio-album-text"><?php echo htmlspecialchars($albumDisplay); ?></i></a>
                                     </span>
                                 </div>
                                 
@@ -2562,7 +2562,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                                     </button>
                                     <?php endif; ?>
 
-                                    <a id="narrative-audio-headphones-link" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" class="rs-btn reader-audio-external-link" style="border-radius: 50%; width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid var(--rs-border); background: transparent; color: inherit; text-decoration: none;" aria-label="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room" title="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room">
+                                    <a id="narrative-audio-headphones-link" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" class="rs-btn reader-audio-external-link" style="border-radius: 50%; width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid var(--rs-border); background: transparent; color: inherit; text-decoration: none;" aria-label="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in RaggieSoft Engine Room" title="Open &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in RaggieSoft Engine Room">
                                         <i class="ph ph-headphones" style="font-size: 1.2rem;" aria-hidden="true"></i>
                                     </a>
                                 </div>
@@ -2622,14 +2622,14 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
                         </div>
                         <?php endif; ?>
                         
-                        <!-- The Listening Room & External Streaming Links -->
+                        <!-- RaggieSoft Engine Room & External Streaming Links -->
                         <div style="background: var(--rs-bg); border-top: 1px solid var(--rs-border); padding: 0.75rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; align-items: center; text-align: center;">
-                            <div style="font-size: 0.8rem; color: var(--rs-text-muted);">Open this song or full album directly in <strong>The Listening Room</strong>, or stream the high-fidelity mix on your favorite service:</div>
+                            <div style="font-size: 0.8rem; color: var(--rs-text-muted);">Open this song or full album directly in <strong>RaggieSoft Engine Room</strong>, or stream the high-fidelity mix on your favorite service:</div>
                             <div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
-                                <a id="narrative-audio-lr-song-btn" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" title="Listen to &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in The Listening Room" class="rs-btn rs-btn-primary reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-headphones" aria-hidden="true" style="margin-right: 4px;"></i> Song in Listening Room <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.85;"></i></a>
-                                <a id="narrative-audio-lr-album-btn" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" title="Open <?php echo htmlspecialchars($albumDisplay); ?> in The Listening Room" class="rs-btn reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-vinyl-record" aria-hidden="true" style="margin-right: 4px;"></i> Full Album <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.7;"></i></a>
+                                <a id="narrative-audio-lr-song-btn" href="<?php echo htmlspecialchars($listeningRoomTrackUrl); ?>" target="_blank" rel="noopener noreferrer" title="Listen to &quot;<?php echo htmlspecialchars($audioTitleDisplay); ?>&quot; in RaggieSoft Engine Room" class="rs-btn rs-btn-primary reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-headphones" aria-hidden="true" style="margin-right: 4px;"></i> Song in RaggieSoft Engine Room <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.85;"></i></a>
+                                <a id="narrative-audio-lr-album-btn" href="<?php echo htmlspecialchars($listeningRoomAlbumUrl); ?>" target="_blank" rel="noopener noreferrer" title="Open <?php echo htmlspecialchars($albumDisplay); ?> in RaggieSoft Engine Room" class="rs-btn reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-vinyl-record" aria-hidden="true" style="margin-right: 4px;"></i> Full Album <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.7;"></i></a>
                                 <?php if (!empty($playlistListeningRoomUrl)): ?>
-                                    <a href="<?php echo htmlspecialchars($playlistListeningRoomUrl); ?>" target="_blank" rel="noopener noreferrer" title="Open Playlist in The Listening Room" class="rs-btn reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-playlist" aria-hidden="true" style="margin-right: 4px;"></i> Full Playlist <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.7;"></i></a>
+                                    <a href="<?php echo htmlspecialchars($playlistListeningRoomUrl); ?>" target="_blank" rel="noopener noreferrer" title="Open Playlist in RaggieSoft Engine Room" class="rs-btn reader-audio-external-link" style="padding: 0.25rem 0.65rem; font-size: 0.8rem;"><i class="ph ph-playlist" aria-hidden="true" style="margin-right: 4px;"></i> Full Playlist <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.7;"></i></a>
                                 <?php endif; ?>
                                 <?php if ($spotifyUrl): ?>
                                     <a id="narrative-audio-spotify-btn" href="<?php echo htmlspecialchars($spotifyUrl); ?>" target="_blank" rel="noopener noreferrer nofollow" title="Listen on Spotify" class="rs-btn reader-audio-external-link" style="padding: 0.25rem 0.5rem; font-size: 0.8rem;"><i class="ph ph-spotify-logo" aria-hidden="true" style="margin-right: 4px;"></i> Spotify <i class="ph ph-arrow-square-out" aria-hidden="true" style="margin-left: 4px; opacity: 0.7;"></i></a>

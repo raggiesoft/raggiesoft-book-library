@@ -19,7 +19,7 @@
  * WHAT THE READER SEES & INTERACTS WITH:
  *     - Hero Banner introducing the Telsan Gap frontier, dual-POV Book I buttons,
  *       and an external link (`data-no-spa="true"`) to The Stardust Engine's
- *       official KNOX soundtrack in The Listening Room (`music.raggiesoft.com`).
+ *       official KNOX soundtrack in RaggieSoft Engine Room (`music.raggiesoft.com`).
  *     - "The Axiom's Nightmare vs. The Reality" comparison paired with an
  *       interactive **Threat Profile Card** (`#knox-threat-card`): clicking
  *       `"Decryption Key: ROOK (Toggle Reality)"` flips the dossier live between
@@ -354,7 +354,7 @@ $ostCover = $cdnBaseUrl . '/engine-room-records/artists/the-stardust-engine/2017
                 </a>
                 <!-- External soundtrack handoff to `music.raggiesoft.com` (`data-no-spa="true"` bypasses SPA routing) -->
                 <a href="https://music.raggiesoft.com/the-stardust-engine" data-no-spa="true" target="_blank" rel="noopener" class="knox-btn-secondary">
-                    <i class="ph-fill ph-headphones"></i> Official KNOX OST (Listening Room)
+                    <i class="ph-fill ph-headphones"></i> Official KNOX OST (RaggieSoft Engine Room)
                 </a>
             </div>
         </div>
