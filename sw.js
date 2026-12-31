@@ -49,9 +49,9 @@
 // `v22` -> `v23` causes the `activate` listener below to delete old `v22` drawers—
 // WHILE preserving `OFFLINE_BOOKS_CACHE` (`'ova-offline-books-v1'`) so complete
 // novels saved by the reader for an airplane flight stay safely cached across deploys!
-const CACHE_NAME = 'ova-cache-v37';               // Core offline app shell (`/`, `/library`, icons)
-const DYNAMIC_CACHE = 'ova-dynamic-v33';          // Visited HTML chapters, JSON manifests, CSS, & JS
-const IMAGE_CACHE = 'ova-images-v31';             // Book covers & scene illustrations
+const CACHE_NAME = 'ova-cache-v40';               // Core offline app shell (`/`, `/library`, icons)
+const DYNAMIC_CACHE = 'ova-dynamic-v35';          // Visited HTML chapters, JSON manifests, CSS, & JS
+const IMAGE_CACHE = 'ova-images-v32';             // Book covers & scene illustrations
 const OFFLINE_BOOKS_CACHE = 'ova-offline-books-v1'; // User-pinned offline books (never auto-purged on SW bump)
 
 // Minimum required URLs pre-downloaded during `'install'` so the app shell boots offline.
@@ -60,16 +60,18 @@ const OFFLINE_BOOKS_CACHE = 'ova-offline-books-v1'; // User-pinned offline books
 const PRECACHE_ASSETS = [
     '/',
     '/library',
+    '/story-crossroads',
+    '/parallel-perspectives',
     '/arcs',
     '/bookmarks',
     '/settings',
-    '/scripts/pwa.js?v=20261207a',
-    '/shell/raggiesoft-ui-shell.css?v=20261221c',
-    '/shell/raggiesoft-ui-shell.js?v=20261221c',
-    '/favicon.ico?v=4',
-    '/icons/icon-192.png?v=4',
-    '/icons/icon-512.png?v=4',
-    '/icons/icon.svg?v=4'
+    '/scripts/pwa.js?v=20261231',
+    '/shell/raggiesoft-ui-shell.css?v=20261231',
+    '/shell/raggiesoft-ui-shell.js?v=20261231',
+    '/favicon.ico?v=20261231',
+    '/icons/icon-192.png?v=20261231',
+    '/icons/icon-512.png?v=20261231',
+    '/icons/icon.svg?v=20261231'
 ];
 
 // =============================================================================
@@ -179,7 +181,7 @@ self.addEventListener('fetch', event => {
     // That guarantees installed PWAs always run the latest UI controllers when online while
     // still working 100% offline!
     const isJsonManifest = /\.json$/i.test(url.pathname);
-    const isMutableAppAsset = /(?:raggiesoft-network|raggiesoft-settings|raggiesoft-ui-shell|reader|stardust-spa|pwa)\.(?:js|css)$/i.test(url.pathname);
+    const isMutableAppAsset = /(?:raggiesoft-network|raggiesoft-settings|raggiesoft-ui-shell|book-[a-z-]+|reader|stardust-spa|pwa)\.(?:js|css)$/i.test(url.pathname);
     if (
         !isJsonManifest &&
         !isMutableAppAsset && (

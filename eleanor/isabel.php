@@ -1723,57 +1723,15 @@ if (!empty($ogImage)) {
 }
 
 // =============================================================================
-// STEP 10: ASSEMBLE & RENDER THE HTML DOCUMENT (HEADER -> VIEW -> FOOTER)
+// STEP 10: DISPATCH TO RAGGIESOFT BOOK READER v0.2 (`v2/dispatch.php`)
 // =============================================================================
-// Show the Co-Branded Top Application Header Bar (`app-header.php`) on all platform
-// screens (`/`, `/library`, `/arcs`, `/stats`, etc.) and root 404s, while omitting it
-// inside active book reading views (`$hasValidBookSeries === true`) so the reading pane
-// gets 100% of vertical screen height (where `sophia/sidebar.php` carries navigation).
-$currentHeaderMenu = (!$hasValidBookSeries) ? ($basePath . '/includes/components/headers/app-header.php') : null;
-
-// 10A. Emit `<!DOCTYPE html>`, `<head>`, `<body>`, `<audio id="stardust-bgm">`, and `<div id="stardust-app">`
-require_once $basePath . '/includes/components/headers/header.php';
-
-// 10B. Open `#stardust-main-wrapper` (the Flexbox row holding optional Sidebar + Reading Pane)
-echo '<div id="stardust-main-wrapper">';
-
-// 10C. Dispatch to the exact Sophia view template (or Sophia Sidebar + Oliver Reader Pane)
-if ($isHome) {
-    require_once $basePath . '/sophia/home.php';
-} else if ($isStoryArcs) {
-    require_once $basePath . '/sophia/story-arcs.php';
-} else if ($isAllIllustrations) {
-    require_once $basePath . '/sophia/all-illustrations.php';
-} else if ($isStats) {
-    require_once $basePath . '/sophia/stats.php';
-} else if ($isCatalog) {
-    require_once $basePath . '/sophia/catalog.php';
-} else if ($isKnox) {
-    require_once $basePath . '/sophia/knox.php';
-} else if ($isAethelSaga) {
-    require_once $basePath . '/sophia/aethel-saga.php';
-} else if ($isBookmarks) {
-    require_once $basePath . '/sophia/bookmarks.php';
-} else if ($isSettings) {
-    require_once $basePath . '/sophia/settings.php';
-} else if ($isAccessibility) {
-    require_once $basePath . '/sophia/accessibility.php';
-} else if ($isAbout) {
-    require_once $basePath . '/sophia/about.php';
-} else if ($isWelcome) {
-    require_once $basePath . '/sophia/wizard.php';
-} else {
-    if ($hasValidBookSeries) {
-        // Include Sophia's Table of Contents Sidebar on the left (or mobile drawer)
-        require_once $basePath . '/sophia/sidebar.php';
-    }
-
-    // Hand execution over to Oliver, the dedicated Markdown Novel Reading Pane
-    require_once $basePath . '/sophia/oliver.php';
+// Teaching note: Steps 1–9 above handled 100% of our HTTP `301` redirects, HTTP
+// `404` status codes, `paige.php` route manifest lookups, Story Crossroads graph
+// walks, and OpenGraph / Twitter social card image dimensions. Now `v2/dispatch.php`
+// renders our human-first `v0.2` Kindle-Calm Library, Book Overview, or Dedicated
+// Book Window powered by the shared `@raggiesoft/book-canvas` `v0.2` engine!
+if (!empty($_SERVER['RS_LOCAL_CDN_BASE_URL']) && is_string($_SERVER['RS_LOCAL_CDN_BASE_URL'])) {
+    $cdnBaseUrl = $_SERVER['RS_LOCAL_CDN_BASE_URL'];
 }
-
-echo '</div> <!-- END #stardust-main-wrapper -->';
-
-// 10D. Emit `</div>` (closing `#stardust-app`), load `stardust-spa.min.js`, register `sw.js`, and close `</body></html>`
-require_once $basePath . '/includes/components/footers/footer.php';
+require_once $basePath . '/v2/dispatch.php';
 ?>
