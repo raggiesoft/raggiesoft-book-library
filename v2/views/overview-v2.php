@@ -6,7 +6,7 @@
  * =============================================================================
  * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
  *   What is this file?
- *     This view renders the calm Apple Books-inspired **Book Overview**,
+ *     This view renders the calm human-centered **Book Overview**,
  *     **Table of Contents**, **Bird's-Eye Story Map** (for RaggieSoft Story
  *     Crossroads novels), and **Table of Illustrations** before you open a
  *     novel into its distraction-free Book Window.

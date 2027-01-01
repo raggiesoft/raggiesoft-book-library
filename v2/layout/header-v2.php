@@ -22,7 +22,7 @@
  *          and `<rs-ui-shell family="consumer">` obeying canonical menu order
  *          (`Library -> View -> Reading -> Help`, zero consumer tech jargon,
  *          zero banned sparkle glyphs) on Library & Overview screens, while
- *          giving active Book Windows 100% full-height Kindle paper calm!
+ *          giving active Book Windows 100% full-height Book paper calm!
  * =============================================================================
  */
 

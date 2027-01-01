@@ -6,20 +6,20 @@
  * =============================================================================
  * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
  *   What is this file?
- *     This is the **Dedicated Kindle-Calm Book Window**—where 95%+ of the
+ *     This is the **Dedicated Paper-Calm Book Window**—where 95%+ of the
  *     screen is pure, calm book paper:
  *       1. **Whisper-Quiet Top Bar**: Tucks gently away when you turn pages
  *          and reappears on top hover, center tap, or `Escape`.
  *       2. **Left Contents / Illustrations / Story Map / Perspectives Drawer (`[`)**:
  *          Tucked out of sight by default so your book pages center cleanly!
- *       3. **Multi-Column Kindle Book Stage**: `Two-Page Spread` on wide
+ *       3. **Multi-Column Book Book Stage**: `Two-Page Spread` on wide
  *          displays, `Single Centered Page` on narrow windows or by choice, or
  *          `Continuous Scroll`—plus a dedicated full-page final spread for
  *          **Story Crossroads** signposts and **Parallel Perspectives**!
  *       4. **Right Side-by-Side Companion Study Drawer**: Generous split pane
  *          for **Backstage Bonus Dossiers** (`max-width: 100%` fluid artwork!)
  *          and **Pocket Transit Timetables**.
- *       5. **Apple Books iOS-Inspired Now Playing Mini-Bar & Teleprompter**.
+ *       5. **Tactile Chapter Audio & Now Playing Mini-Bar & Teleprompter**.
  * =============================================================================
  */
 
@@ -363,7 +363,7 @@ $decisionSpreadHtml = trim((string)ob_get_clean());
         </div>
     </div>
 
-    <!-- 2. SPLIT WORKSPACE: [LEFT CONTENTS DRAWER] | [KINDLE PAPER STAGE] | [RIGHT STUDY DRAWER] -->
+    <!-- 2. SPLIT WORKSPACE: [LEFT CONTENTS DRAWER] | [BOOK PAPER STAGE] | [RIGHT STUDY DRAWER] -->
     <div class="bc-reader-split-body">
         <!-- Left Contents / Artwork / Story Map / Perspectives Drawer (`[`) -->
         <aside id="bc-contents-drawer" class="bc-contents-drawer" aria-label="Book Contents" hidden>
@@ -433,7 +433,7 @@ $decisionSpreadHtml = trim((string)ob_get_clean());
             <?php endif; ?>
         </aside>
 
-        <!-- Center Pure Kindle Book Paper Stage -->
+        <!-- Center Pure Book Book Paper Stage -->
         <section class="bc-book-stage" aria-label="Book page">
             <button type="button" class="bc-edge-tap-zone bc-edge-tap-prev" data-bc-action="prev-page" aria-label="Previous page">‹</button>
             <button type="button" class="bc-edge-tap-zone bc-edge-tap-next" data-bc-action="next-page" aria-label="Next page">›</button>
@@ -509,10 +509,10 @@ $decisionSpreadHtml = trim((string)ob_get_clean());
         </aside>
     </div>
 
-    <!-- 3. APPLE BOOKS iOS-INSPIRED NOW PLAYING MINI-BAR & TELEPROMPTER (`autoplay: false`) -->
+    <!-- 3. TACTILE CHAPTER AUDIO & NOW PLAYING MINI-BAR & TELEPROMPTER (`autoplay: false`) -->
     <aside id="bc-audio-dock" class="bc-audio-dock" aria-label="Chapter Audio and Read Aloud" hidden></aside>
 
-    <!-- 4. TAPPABLE KINDLE-STYLE BOTTOM STATUS BAR & SCRUBBER -->
+    <!-- 4. TAPPABLE BOOK-PAGE BOTTOM STATUS BAR & SCRUBBER -->
     <footer class="bc-reader-footer" aria-label="Reading progress">
         <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="prev-page" style="min-height:28px;padding:0.2rem 0.55rem;font-size:0.78rem;">
             ← Prev

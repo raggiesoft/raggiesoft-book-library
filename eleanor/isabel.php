@@ -1728,7 +1728,7 @@ if (!empty($ogImage)) {
 // Teaching note: Steps 1–9 above handled 100% of our HTTP `301` redirects, HTTP
 // `404` status codes, `paige.php` route manifest lookups, Story Crossroads graph
 // walks, and OpenGraph / Twitter social card image dimensions. Now `v2/dispatch.php`
-// renders our human-first `v0.2` Kindle-Calm Library, Book Overview, or Dedicated
+// renders our human-first `v0.2` Paper-Calm Library, Book Overview, or Dedicated
 // Book Window powered by the shared `@raggiesoft/book-canvas` `v0.2` engine!
 if (!empty($_SERVER['RS_LOCAL_CDN_BASE_URL']) && is_string($_SERVER['RS_LOCAL_CDN_BASE_URL'])) {
     $cdnBaseUrl = $_SERVER['RS_LOCAL_CDN_BASE_URL'];

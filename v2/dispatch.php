@@ -12,7 +12,7 @@
  *     `v0.2` templates:
  *       1. `views/library-v2.php`  (Bookshelf, Imprints, Arcs, Backup, Settings)
  *       2. `views/overview-v2.php` (Book Overview, Chapters, Story Map, Artwork)
- *       3. `views/reader-v2.php`   (Dedicated Kindle-Calm Book Window)
+ *       3. `views/reader-v2.php`   (Dedicated Paper-Calm Book Window)
  * =============================================================================
  */
 

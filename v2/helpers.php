@@ -19,7 +19,7 @@
  *       3. **Manuscript Compilation & Decision-Spread Resolution**:
  *          Evaluates Story Crossroads `@if-path` / `image_by_path` / `theme_by_path`
  *          directives, compiles Markdown via `StardustParsedown`, numbers every
- *          literary `<p>` with `data-bc-para="N"` for exact Kindle spread resume,
+ *          literary `<p>` with `data-bc-para="N"` for exact Book spread resume,
  *          and builds full-page Story Crossroads or Parallel Perspectives cards!
  * =============================================================================
  */
@@ -225,7 +225,7 @@ function rsBooksV2ResolveAudioTracks(
 /**
  * Compiles raw Markdown (with YAML frontmatter + Story Crossroads conditionals)
  * into clean HTML5 using `StardustParsedown`, adding `data-bc-para="N"` onto
- * top-level paragraphs for exact Kindle page spread resume.
+ * top-level paragraphs for exact Book page spread resume.
  */
 function rsBooksV2CompileChapter(
     string $rawMarkdown,
@@ -426,7 +426,7 @@ function rsBooksV2CompileChapter(
     }
     $html = $parsedown->text($body);
 
-    /* Stamp `<p data-bc-para="N">` onto literary paragraphs for exact Kindle spread resume */
+    /* Stamp `<p data-bc-para="N">` onto literary paragraphs for exact Book spread resume */
     $paraCounter = 0;
     $html = (string)preg_replace_callback(
         '/<p(\s[^>]*)?>/i',

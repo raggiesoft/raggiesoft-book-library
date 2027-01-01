@@ -6,7 +6,7 @@
  * =============================================================================
  * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
  *   What is this file?
- *     Modeled directly after Apple's Human Interface Guidelines (Apple Books
+ *     Modeled directly after Apple's Human Interface Guidelines (Book Library
  *     Library Window), this view presents a calm, clutter-free bookshelf with a
  *     flush-left (`left: 0`) collection sidebar and an airy `2:3` cover grid.
  *
@@ -94,7 +94,7 @@ if (!empty($isHome)) {
 }
 ?>
 <div class="bc-library-shell">
-    <!-- Flush-Left (`left: 0`) Apple Books Collection Sidebar -->
+    <!-- Flush-Left (`left: 0`) Book Library Collection Sidebar -->
     <aside class="bc-library-sidebar" aria-label="Library Collections">
         <div>
             <div class="bc-sidebar-group-label">Library</div>
@@ -293,7 +293,7 @@ if (!empty($isHome)) {
                     <span class="bc-aa-label">Page Flow</span>
                     <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
                         <button type="button" class="bc-btn" onclick="RaggieSoftBookStorage.shared.savePreferences({readingFlow:'paged',pageSpread:'auto'})">Two-Page Book Spread</button>
-                        <button type="button" class="bc-btn" onclick="RaggieSoftBookStorage.shared.savePreferences({readingFlow:'paged',pageSpread:'single'})">Single Kindle Page</button>
+                        <button type="button" class="bc-btn" onclick="RaggieSoftBookStorage.shared.savePreferences({readingFlow:'paged',pageSpread:'single'})">Single Centered Page</button>
                         <button type="button" class="bc-btn" onclick="RaggieSoftBookStorage.shared.savePreferences({readingFlow:'scroll'})">Continuous Scroll</button>
                     </div>
                 </div>
@@ -315,7 +315,7 @@ if (!empty($isHome)) {
             </div>
 
         <?php else: ?>
-            <!-- Airy Apple Books `2:3` Cover Grid -->
+            <!-- Airy Book Library `2:3` Cover Grid -->
             <?php if ($activeNav === 'home'): ?>
             <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:1.25rem;">
                 <button type="button" class="bc-btn is-active" data-bc-shelf-filter="all">All Books</button>

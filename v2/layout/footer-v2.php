@@ -11,7 +11,7 @@
  *     displays the mandatory Fictitious Persons & Entities legal disclaimer on
  *     Library & Overview screens (inside Book Windows, the disclaimer is tucked
  *     cleanly into the Book Info / Contents drawer so the reading canvas stays
- *     100% pure Kindle paper!), and loads our modular `@raggiesoft/book-canvas`
+ *     100% pure Book paper!), and loads our modular `@raggiesoft/book-canvas`
  *     `v0.2` JavaScript modules.
  * =============================================================================
  */
