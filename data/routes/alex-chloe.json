@@ -21,7 +21,7 @@
             "pdf_bytes": 45787980,
             "text_epub_bytes": 920645,
             "text_pdf_bytes": 2328896,
-            "package_7z_bytes": 615118
+            "package_7z_bytes": 615111
         },
         "illustration_count": 102,
         "word_stats": {
@@ -1489,8 +1489,8 @@
                 "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
                 "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
                 "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
-                "required_choices": {},
-                "fallback_choices": {},
+                "required_choices": [],
+                "fallback_choices": [],
                 "options": [
                     {
                         "id": "chloe-stays-at-cchr-together",
@@ -1951,7 +1951,7 @@
                 "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
                 "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
                 "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
-                "required_choices": {},
+                "required_choices": [],
                 "fallback_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -2018,7 +2018,7 @@
                 "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
                 "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
                 "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
-                "required_choices": {},
+                "required_choices": [],
                 "fallback_choices": {
                     "senior-college-fork-2002": "two-coast-plan-mainline",
                     "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -2576,8 +2576,8 @@
             "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
             "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
             "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
-            "required_choices": {},
-            "fallback_choices": {},
+            "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "chloe-stays-at-cchr-together",
@@ -4672,7 +4672,7 @@
             "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
             "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
-            "required_choices": {},
+            "required_choices": [],
             "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
@@ -4814,7 +4814,7 @@
             "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
             "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
             "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
-            "required_choices": {},
+            "required_choices": [],
             "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
