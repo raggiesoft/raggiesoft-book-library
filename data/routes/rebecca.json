@@ -14,14 +14,14 @@
         "ebook_sizes": {
             "epub": "66.1 MB",
             "pdf": "93.6 MB",
-            "text_epub": "257 KB",
-            "text_pdf": "695 KB",
+            "text_epub": "259 KB",
+            "text_pdf": "696 KB",
             "package_7z": "212 KB",
-            "epub_bytes": 69284558,
-            "pdf_bytes": 98153989,
-            "text_epub_bytes": 263499,
-            "text_pdf_bytes": 711200,
-            "package_7z_bytes": 216732
+            "epub_bytes": 69286164,
+            "pdf_bytes": 98154029,
+            "text_epub_bytes": 265256,
+            "text_pdf_bytes": 712272,
+            "package_7z_bytes": 216831
         },
         "illustration_count": 105,
         "word_stats": {
@@ -36,7 +36,7 @@
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
             "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
-            "era_count": 1,
+            "era_count": 3,
             "chapter_count": 12,
             "part_count": 46,
             "illustration_count": 105,
@@ -3369,10 +3369,10 @@
                 "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
                 "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
                 "separation_part": "e001/c003/p003.md",
-                "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+                "separation_url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
                 "separation_title": "Part 3: Without Prejudice in Founders Commons",
-                "reunion_part": "e001/c005/p003.md",
-                "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+                "reunion_part": "e002/c002/p003.md",
+                "reunion_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
                 "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
                 "recommended_first": "preston-underground",
                 "recommended_note": "Recommended First for First-Time Readers",
@@ -3383,27 +3383,27 @@
                         "short_label": "Preston's Perspective",
                         "label": "Preston's Perspective: Twelve Months Underground",
                         "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
-                        "badge": "Mainline Chapters 4\u20135",
+                        "badge": "Book 2, Chapters 1\u20132",
                         "source_type": "inline_mainline",
                         "source_dir": "",
-                        "entry_part": "e001/c004/p001.md",
-                        "end_part": "e001/c005/p002.md",
-                        "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                        "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                        "entry_part": "e002/c001/p001.md",
+                        "end_part": "e002/c002/p002.md",
+                        "entry_url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                        "end_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close",
                         "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                         "part_count": 8,
                         "word_count": 26004,
                         "reading_minutes": 107,
                         "illustration_count": 8,
                         "part_files": [
-                            "e001/c004/p001.md",
-                            "e001/c004/p002.md",
-                            "e001/c004/p003.md",
-                            "e001/c004/p004.md",
-                            "e001/c004/p005.md",
-                            "e001/c004/p006.md",
-                            "e001/c005/p001.md",
-                            "e001/c005/p002.md"
+                            "e002/c001/p001.md",
+                            "e002/c001/p002.md",
+                            "e002/c001/p003.md",
+                            "e002/c001/p004.md",
+                            "e002/c001/p005.md",
+                            "e002/c001/p006.md",
+                            "e002/c002/p001.md",
+                            "e002/c002/p002.md"
                         ],
                         "eras": []
                     },
@@ -3629,127 +3629,127 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds": {
+    "/rebecca/book-1-raised-beds-and-brass-keys": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Book 1: Sanctuary in the Clouds",
+        "title": "Book 1: Raised Beds and Brass Keys",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-1-raised-beds-and-thunder": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 1: Raised Beds and Thunder",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Raised Beds and Thunder",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 2: Lab Partners to Graduation",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-1-front-table-by-the-aisle": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-1-front-table-by-the-aisle": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Front Table by the Aisle",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-2-four-counts-in-the-prep-alcove": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-2-four-counts-in-the-prep-alcove": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Four Counts in the Prep Alcove",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-3-route-310-to-eldridge-valley-mall": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-3-route-310-to-eldridge-valley-mall": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Route 310 to Eldridge Valley Mall",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p003.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-4-rooting-lavender-in-the-school-greenhouse": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-4-rooting-lavender-in-the-school-greenhouse": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: Rooting Lavender in the School Greenhouse",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p004.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-5-rainy-friday-in-the-sibling-office": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-5-rainy-friday-in-the-sibling-office": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 5: Rainy Friday in the Sibling Office",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p005.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-6-tomato-stakes-and-two-taps": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-6-tomato-stakes-and-two-taps": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 6: Tomato Stakes and Two Taps",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p006.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-7-six-steps-at-her-porch-zero-steps-on-the-sofa": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-7-six-steps-at-her-porch-zero-steps-on-the-sofa": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 7: Six Steps at Her Porch, Zero Steps on the Sofa",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p007.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-8-ditching-the-gym-bass-for-backyard-string-lights": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-8-ditching-the-gym-bass-for-backyard-string-lights": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 8: Ditching the Gym Bass for Backyard String Lights",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p008.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-9-two-sofas-and-adult-supervision": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-9-two-sofas-and-adult-supervision": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 9: Two Sofas and Adult Supervision",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p009.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-10-winter-vows-and-sparkling-cider": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-10-winter-vows-and-sparkling-cider": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 10: Winter Vows and Sparkling Cider",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p010.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-11-hello-hugs-goodbye-hugs-and-married-boundaries": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-11-hello-hugs-goodbye-hugs-and-married-boundaries": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 11: Hello Hugs, Goodbye Hugs, and Married Boundaries",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p011.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-12-orange-line-downtown-and-sunset-by-the-lavender": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-12-orange-line-downtown-and-sunset-by-the-lavender": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 12: Orange Line Downtown and Sunset by the Lavender",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p012.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-13-caps-on-the-backyard-terrace": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation/part-13-caps-on-the-backyard-terrace": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 13: Caps on the Backyard Terrace",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p013.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 3: Affordable Apartments",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|2"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-1-eighteen-and-moving-out": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-1-eighteen-and-moving-out": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Eighteen and Moving Out",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-2-behind-the-brass-key": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-2-behind-the-brass-key": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Behind the Brass Key",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons": {
+    "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Without Prejudice in Founders Commons",
         "theme": "raggiesoft-books",
@@ -3763,10 +3763,10 @@
             "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
             "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
             "separation_part": "e001/c003/p003.md",
-            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
             "separation_title": "Part 3: Without Prejudice in Founders Commons",
-            "reunion_part": "e001/c005/p003.md",
-            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part": "e002/c002/p003.md",
+            "reunion_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
             "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
             "recommended_first": "preston-underground",
             "recommended_note": "Recommended First for First-Time Readers",
@@ -3777,27 +3777,27 @@
                     "short_label": "Preston's Perspective",
                     "label": "Preston's Perspective: Twelve Months Underground",
                     "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
-                    "badge": "Mainline Chapters 4\u20135",
+                    "badge": "Book 2, Chapters 1\u20132",
                     "source_type": "inline_mainline",
                     "source_dir": "",
-                    "entry_part": "e001/c004/p001.md",
-                    "end_part": "e001/c005/p002.md",
-                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "entry_part": "e002/c001/p001.md",
+                    "end_part": "e002/c002/p002.md",
+                    "entry_url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close",
                     "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                     "part_count": 8,
                     "word_count": 26004,
                     "reading_minutes": 107,
                     "illustration_count": 8,
                     "part_files": [
-                        "e001/c004/p001.md",
-                        "e001/c004/p002.md",
-                        "e001/c004/p003.md",
-                        "e001/c004/p004.md",
-                        "e001/c004/p005.md",
-                        "e001/c004/p006.md",
-                        "e001/c005/p001.md",
-                        "e001/c005/p002.md"
+                        "e002/c001/p001.md",
+                        "e002/c001/p002.md",
+                        "e002/c001/p003.md",
+                        "e002/c001/p004.md",
+                        "e002/c001/p005.md",
+                        "e002/c001/p006.md",
+                        "e002/c002/p001.md",
+                        "e002/c002/p002.md"
                     ]
                 },
                 {
@@ -3830,79 +3830,85 @@
             ]
         }
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys": {
+    "/rebecca/book-2-twelve-months-apart": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 4: Plastic Daisies and Brass Keys",
+        "title": "Book 2: Twelve Months Apart",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|3"
+        "filePath": "__ERA_TOC__|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Plastic Daisies and Brass Keys",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|0"
+    },
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Zero Dollars and Checkerboard Tile",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p001.md",
+        "filePath": "e002/c001/p001.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Plastic Daisies Under Fluorescent Cans",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p002.md",
+        "filePath": "e002/c001/p002.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-comfortable-shoes-and-the-second-caretaker": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-3-comfortable-shoes-and-the-second-caretaker": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Comfortable Shoes and the Second Caretaker",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p003.md",
+        "filePath": "e002/c001/p003.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-4-the-door-with-the-hazard-stripes": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-4-the-door-with-the-hazard-stripes": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: The Door With the Hazard Stripes",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p004.md",
+        "filePath": "e002/c001/p004.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-5-simply-keep-each-other-warm": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-5-simply-keep-each-other-warm": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 5: Simply Keep Each Other Warm",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p005.md",
+        "filePath": "e002/c001/p005.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-6-ninety-eight-pounds-and-warm-water": {
+    "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-6-ninety-eight-pounds-and-warm-water": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 6: Ninety-Eight Pounds and Warm Water",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c004/p006.md",
+        "filePath": "e002/c001/p006.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall": {
+    "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 5: Star Recall",
+        "title": "Chapter 2: Star Recall",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|4"
+        "filePath": "__CHAP_TOC__|1|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors": {
+    "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-1-the-first-of-the-high-honors": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: The First of the High Honors",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p001.md",
+        "filePath": "e002/c002/p001.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close": {
+    "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Two Fingers on Door Close",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p002.md",
+        "filePath": "e002/c002/p002.md",
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "preston-underground",
         "perspectiveReunion": {
@@ -3914,10 +3920,10 @@
             "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
             "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
             "separation_part": "e001/c003/p003.md",
-            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
             "separation_title": "Part 3: Without Prejudice in Founders Commons",
-            "reunion_part": "e001/c005/p003.md",
-            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part": "e002/c002/p003.md",
+            "reunion_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
             "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
             "recommended_first": "preston-underground",
             "recommended_note": "Recommended First for First-Time Readers",
@@ -3928,27 +3934,27 @@
                     "short_label": "Preston's Perspective",
                     "label": "Preston's Perspective: Twelve Months Underground",
                     "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
-                    "badge": "Mainline Chapters 4\u20135",
+                    "badge": "Book 2, Chapters 1\u20132",
                     "source_type": "inline_mainline",
                     "source_dir": "",
-                    "entry_part": "e001/c004/p001.md",
-                    "end_part": "e001/c005/p002.md",
-                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "entry_part": "e002/c001/p001.md",
+                    "end_part": "e002/c002/p002.md",
+                    "entry_url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close",
                     "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                     "part_count": 8,
                     "word_count": 26004,
                     "reading_minutes": 107,
                     "illustration_count": 8,
                     "part_files": [
-                        "e001/c004/p001.md",
-                        "e001/c004/p002.md",
-                        "e001/c004/p003.md",
-                        "e001/c004/p004.md",
-                        "e001/c004/p005.md",
-                        "e001/c004/p006.md",
-                        "e001/c005/p001.md",
-                        "e001/c005/p002.md"
+                        "e002/c001/p001.md",
+                        "e002/c001/p002.md",
+                        "e002/c001/p003.md",
+                        "e002/c001/p004.md",
+                        "e002/c001/p005.md",
+                        "e002/c001/p006.md",
+                        "e002/c002/p001.md",
+                        "e002/c002/p002.md"
                     ]
                 },
                 {
@@ -3982,11 +3988,11 @@
             "completed_track_id": "preston-underground"
         }
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount": {
+    "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Twelve Minutes From Marblemount",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c005/p003.md",
+        "filePath": "e002/c002/p003.md",
         "perspectiveRejoined": {
             "id": "year-apart-2023-2024",
             "kicker": "RaggieSoft Parallel Perspectives",
@@ -3996,10 +4002,10 @@
             "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
             "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
             "separation_part": "e001/c003/p003.md",
-            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
             "separation_title": "Part 3: Without Prejudice in Founders Commons",
-            "reunion_part": "e001/c005/p003.md",
-            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part": "e002/c002/p003.md",
+            "reunion_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
             "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
             "recommended_first": "preston-underground",
             "recommended_note": "Recommended First for First-Time Readers",
@@ -4010,27 +4016,27 @@
                     "short_label": "Preston's Perspective",
                     "label": "Preston's Perspective: Twelve Months Underground",
                     "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
-                    "badge": "Mainline Chapters 4\u20135",
+                    "badge": "Book 2, Chapters 1\u20132",
                     "source_type": "inline_mainline",
                     "source_dir": "",
-                    "entry_part": "e001/c004/p001.md",
-                    "end_part": "e001/c005/p002.md",
-                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "entry_part": "e002/c001/p001.md",
+                    "end_part": "e002/c002/p002.md",
+                    "entry_url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close",
                     "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                     "part_count": 8,
                     "word_count": 26004,
                     "reading_minutes": 107,
                     "illustration_count": 8,
                     "part_files": [
-                        "e001/c004/p001.md",
-                        "e001/c004/p002.md",
-                        "e001/c004/p003.md",
-                        "e001/c004/p004.md",
-                        "e001/c004/p005.md",
-                        "e001/c004/p006.md",
-                        "e001/c005/p001.md",
-                        "e001/c005/p002.md"
+                        "e002/c001/p001.md",
+                        "e002/c001/p002.md",
+                        "e002/c001/p003.md",
+                        "e002/c001/p004.md",
+                        "e002/c001/p005.md",
+                        "e002/c001/p006.md",
+                        "e002/c002/p001.md",
+                        "e002/c002/p002.md"
                     ]
                 },
                 {
@@ -4063,125 +4069,131 @@
             ]
         }
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet": {
+    "/rebecca/book-2-twelve-months-apart/chapter-3-two-thousand-eight-hundred-fifty-feet": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
+        "title": "Chapter 3: Two Thousand Eight Hundred Fifty Feet",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|5"
+        "filePath": "__CHAP_TOC__|1|2"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue": {
+    "/rebecca/book-2-twelve-months-apart/chapter-3-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Rebecca to the Rescue",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c006/p001.md"
+        "filePath": "e002/c003/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority": {
+    "/rebecca/book-3-sanctuary-in-the-clouds": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 7: Warm Springs and Joint Authority",
+        "title": "Book 3: Sanctuary in the Clouds",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|6"
+        "filePath": "__ERA_TOC__|2"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-1-ninety-eight-degrees-and-emergency-letters": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-1-warm-springs-and-joint-authority": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Warm Springs and Joint Authority",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|2|0"
+    },
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-1-warm-springs-and-joint-authority/part-1-ninety-eight-degrees-and-emergency-letters": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Ninety-Eight Degrees and Emergency Letters",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c007/p001.md"
+        "filePath": "e003/c001/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-2-three-bedrooms-and-the-turret-flip": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-1-warm-springs-and-joint-authority/part-2-three-bedrooms-and-the-turret-flip": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Three Bedrooms and the Turret Flip",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c007/p002.md"
+        "filePath": "e003/c001/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-3-unfounded-in-the-clouds": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-1-warm-springs-and-joint-authority/part-3-unfounded-in-the-clouds": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Unfounded in the Clouds",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c007/p003.md"
+        "filePath": "e003/c001/p003.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-2-the-subpoenaed-ledger-and-the-maiden-name": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
+        "title": "Chapter 2: The Subpoenaed Ledger and the Maiden Name",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|7"
+        "filePath": "__CHAP_TOC__|2|1"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-2-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Seven Names Below Level B2",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p001.md"
+        "filePath": "e003/c002/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-2-decree-of-dissolution-and-the-iron-door": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-2-the-subpoenaed-ledger-and-the-maiden-name/part-2-decree-of-dissolution-and-the-iron-door": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Decree of Dissolution and the Iron Door",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p002.md"
+        "filePath": "e003/c002/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-3-every-card-in-her-wallet": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-2-the-subpoenaed-ledger-and-the-maiden-name/part-3-every-card-in-her-wallet": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Every Card in Her Wallet",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p003.md"
+        "filePath": "e003/c002/p003.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-3-bank-a-to-floor-eight": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 9: Bank A to Floor Eight",
+        "title": "Chapter 3: Bank A to Floor Eight",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|8"
+        "filePath": "__CHAP_TOC__|2|2"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight/bank-a-to-floor-eight": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-3-bank-a-to-floor-eight/bank-a-to-floor-eight": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Bank A to Floor Eight",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c009/p001.md"
+        "filePath": "e003/c003/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-4-scissor-arm-and-direct-voice": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 10: Scissor Arm and Direct Voice",
+        "title": "Chapter 4: Scissor Arm and Direct Voice",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|9"
+        "filePath": "__CHAP_TOC__|2|3"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-1-a-desktop-in-the-clouds-and-preston-in-the-middle": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-4-scissor-arm-and-direct-voice/part-1-a-desktop-in-the-clouds-and-preston-in-the-middle": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: A Desktop in the Clouds and Preston in the Middle",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c010/p001.md"
+        "filePath": "e003/c004/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-2-scissor-arm-and-direct-voice": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-4-scissor-arm-and-direct-voice/part-2-scissor-arm-and-direct-voice": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: Scissor Arm and Direct Voice",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c010/p002.md"
+        "filePath": "e003/c004/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 11: Cleft Rock Hall",
+        "title": "Chapter 5: Cleft Rock Hall",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|10"
+        "filePath": "__CHAP_TOC__|2|4"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-1-jasmine-s-brass-tags-and-what-the-table-was-for": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall/part-1-jasmine-s-brass-tags-and-what-the-table-was-for": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 1: Jasmine's Brass Tags and What the Table Was For",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c011/p001.md"
+        "filePath": "e003/c005/p001.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-2-a-herd-of-three-and-a-dutch-door-in-the-clouds": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall/part-2-a-herd-of-three-and-a-dutch-door-in-the-clouds": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 2: A Herd of Three and a Dutch Door in the Clouds",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c011/p002.md"
+        "filePath": "e003/c005/p002.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-3-four-rubber-boots-on-route-348": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall/part-3-four-rubber-boots-on-route-348": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 3: Four Rubber Boots on Route 348",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c011/p003.md"
+        "filePath": "e003/c005/p003.md"
     },
-    "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-4-salish-sea-soil-in-cleft-rock-hall": {
+    "/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall/part-4-salish-sea-soil-in-cleft-rock-hall": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Part 4: Salish Sea Soil in Cleft Rock Hall",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c011/p004.md"
+        "filePath": "e003/c005/p004.md"
     },
     "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds": {
         "view": "pages/raggiesoft-books/books/viewer",
@@ -4209,7 +4221,7 @@
         "isPerspectiveMiniNovel": true,
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "rebecca-year-outside",
-        "prevUrl": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+        "prevUrl": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
         "nextUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry"
     },
     "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-2-canceled-sundays-and-chemical-laundry": {
@@ -4265,7 +4277,7 @@
         "perspectiveGroupId": "year-apart-2023-2024",
         "perspectiveTrackId": "rebecca-year-outside",
         "prevUrl": "/rebecca/perspectives/rebecca-year-outside/parallel-perspective-the-year-above-the-clouds/the-year-above-the-clouds/part-5-flux-pinned-stone-and-one-queen-bed",
-        "nextUrl": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+        "nextUrl": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
         "perspectiveReunion": {
             "id": "year-apart-2023-2024",
             "kicker": "RaggieSoft Parallel Perspectives",
@@ -4275,10 +4287,10 @@
             "reunion_title": "September 28, 2024 \u2014 Two Perspectives Reunite at Milepost 124",
             "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
             "separation_part": "e001/c003/p003.md",
-            "separation_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+            "separation_url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
             "separation_title": "Part 3: Without Prejudice in Founders Commons",
-            "reunion_part": "e001/c005/p003.md",
-            "reunion_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
+            "reunion_part": "e002/c002/p003.md",
+            "reunion_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
             "reunion_part_title": "Part 3: Twelve Minutes From Marblemount",
             "recommended_first": "preston-underground",
             "recommended_note": "Recommended First for First-Time Readers",
@@ -4289,27 +4301,27 @@
                     "short_label": "Preston's Perspective",
                     "label": "Preston's Perspective: Twelve Months Underground",
                     "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
-                    "badge": "Mainline Chapters 4\u20135",
+                    "badge": "Book 2, Chapters 1\u20132",
                     "source_type": "inline_mainline",
                     "source_dir": "",
-                    "entry_part": "e001/c004/p001.md",
-                    "end_part": "e001/c005/p002.md",
-                    "entry_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                    "end_url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-two-fingers-on-door-close",
+                    "entry_part": "e002/c001/p001.md",
+                    "end_part": "e002/c002/p002.md",
+                    "entry_url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                    "end_url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-2-two-fingers-on-door-close",
                     "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                     "part_count": 8,
                     "word_count": 26004,
                     "reading_minutes": 107,
                     "illustration_count": 8,
                     "part_files": [
-                        "e001/c004/p001.md",
-                        "e001/c004/p002.md",
-                        "e001/c004/p003.md",
-                        "e001/c004/p004.md",
-                        "e001/c004/p005.md",
-                        "e001/c004/p006.md",
-                        "e001/c005/p001.md",
-                        "e001/c005/p002.md"
+                        "e002/c001/p001.md",
+                        "e002/c001/p002.md",
+                        "e002/c001/p003.md",
+                        "e002/c001/p004.md",
+                        "e002/c001/p005.md",
+                        "e002/c001/p006.md",
+                        "e002/c002/p001.md",
+                        "e002/c002/p002.md"
                     ]
                 },
                 {

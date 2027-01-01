@@ -383,16 +383,156 @@ $decisionSpreadHtml = trim((string)ob_get_clean());
             </div>
 
             <div class="bc-drawer-scroll" data-bc-contents-panel="chapters">
-                <?php foreach ($orderedParts as $p): ?>
-                    <?php $isCurrent = (($p['file_path'] ?? '') === $actualFilePath); ?>
-                    <a
-                        href="<?= rsBooksV2Esc($p['url'] ?? '#') ?>"
-                        class="bc-sidebar-link <?= $isCurrent ? 'is-active' : '' ?>"
-                        <?= $isCurrent ? 'aria-current="page"' : '' ?>
-                    >
-                        <span><?= rsBooksV2Esc($p['part_title'] ?? '') ?></span>
-                    </a>
+                <div class="bc-toc-controls">
+                    <input type="search" id="bc-toc-filter" class="bc-input" placeholder="Filter chapters…" style="min-height:32px;font-size:0.82rem;padding:0.3rem 0.6rem;" aria-label="Filter chapters" />
+                    <div style="display:flex;gap:0.65rem;font-size:0.76rem;">
+                        <button type="button" class="bc-btn bc-btn-ghost" data-bc-toc-expand-all="1" style="min-height:24px;padding:0.1rem 0.35rem;font-size:0.76rem;">Expand All</button>
+                        <button type="button" class="bc-btn bc-btn-ghost" data-bc-toc-collapse-all="1" style="min-height:24px;padding:0.1rem 0.35rem;font-size:0.76rem;">Collapse All</button>
+                    </div>
+                </div>
+
+                <?php
+                $tocErasForDrawer = is_array($effectiveTocEras ?? null) ? $effectiveTocEras : [];
+                $singleEraOnly = count($tocErasForDrawer) === 1;
+                foreach ($tocErasForDrawer as $eIdx => $eraNode):
+                    $eraTitle = (string)($eraNode['era_title'] ?? ('Book ' . ($eIdx + 1)));
+                    $eraChapters = is_array($eraNode['chapters'] ?? null) ? $eraNode['chapters'] : [];
+                    $eraHasActive = $singleEraOnly;
+                    foreach ($eraChapters as $chCheck) {
+                        foreach (($chCheck['parts'] ?? []) as $ptCheck) {
+                            $fpCheck = (string)($ptCheck['file_path'] ?? '');
+                            if ($fpCheck === $actualFilePath) {
+                                $eraHasActive = true;
+                            }
+                            /* Also auto-open the Book containing a currently open Attached Mini-Novel's separation point! */
+                            if ($activePerspectiveGroup !== null && $fpCheck === (string)($activePerspectiveGroup['separation_part'] ?? '')) {
+                                $eraHasActive = true;
+                            }
+                        }
+                    }
+                    $eraPanelId = 'bc-toc-era-' . $eIdx;
+                ?>
+                    <div class="bc-toc-era-group">
+                        <button
+                            type="button"
+                            class="bc-toc-toggle"
+                            data-bc-toc-toggle="1"
+                            aria-expanded="<?= $eraHasActive ? 'true' : 'false' ?>"
+                            aria-controls="<?= rsBooksV2Esc($eraPanelId) ?>"
+                        >
+                            <span><?= rsBooksV2Esc($eraTitle) ?></span>
+                            <span style="display:inline-flex;align-items:center;gap:0.35rem;">
+                                <span class="bc-toc-count-pill"><?= count($eraChapters) ?> ch</span>
+                                <span class="bc-toc-chevron" aria-hidden="true">▸</span>
+                            </span>
+                        </button>
+                        <div id="<?= rsBooksV2Esc($eraPanelId) ?>" class="bc-toc-children" <?= $eraHasActive ? '' : 'hidden' ?>>
+                            <?php foreach ($eraChapters as $cIdx => $chapNode):
+                                $chapTitle = (string)($chapNode['chap_title'] ?? ('Chapter ' . ($cIdx + 1)));
+                                $chapParts = is_array($chapNode['parts'] ?? null) ? $chapNode['parts'] : [];
+                                $chapFilePaths = array_map(static fn($x) => (string)($x['file_path'] ?? ''), $chapParts);
+                                $chapHasActive = in_array($actualFilePath, $chapFilePaths, true);
+                                $chapPanelId = "bc-toc-chap-{$eIdx}-{$cIdx}";
+                            ?>
+                                <?php if (count($chapParts) === 1): ?>
+                                    <?php
+                                    $onlyP = $chapParts[0];
+                                    $isCurOnly = (($onlyP['file_path'] ?? '') === $actualFilePath);
+                                    $onlyTitle = (string)($onlyP['part_title'] ?? '');
+                                    ?>
+                                    <a
+                                        href="<?= rsBooksV2Esc($onlyP['url'] ?? '#') ?>"
+                                        class="bc-sidebar-link <?= $isCurOnly ? 'is-active' : '' ?>"
+                                        data-bc-toc-item="<?= rsBooksV2Esc($chapTitle . ' ' . $onlyTitle) ?>"
+                                        <?= $isCurOnly ? 'aria-current="page"' : '' ?>
+                                    >
+                                        <span><?= rsBooksV2Esc($chapTitle) ?></span>
+                                    </a>
+                                <?php elseif (count($chapParts) > 1): ?>
+                                    <div>
+                                        <button
+                                            type="button"
+                                            class="bc-toc-toggle bc-toc-toggle--chapter <?= $chapHasActive ? 'has-active' : '' ?>"
+                                            data-bc-toc-toggle="1"
+                                            aria-expanded="<?= $chapHasActive ? 'true' : 'false' ?>"
+                                            aria-controls="<?= rsBooksV2Esc($chapPanelId) ?>"
+                                        >
+                                            <span><?= rsBooksV2Esc($chapTitle) ?></span>
+                                            <span style="display:inline-flex;align-items:center;gap:0.3rem;">
+                                                <span class="bc-toc-count-pill"><?= count($chapParts) ?></span>
+                                                <span class="bc-toc-chevron" aria-hidden="true">▸</span>
+                                            </span>
+                                        </button>
+                                        <div id="<?= rsBooksV2Esc($chapPanelId) ?>" class="bc-toc-children" <?= $chapHasActive ? '' : 'hidden' ?>>
+                                            <?php foreach ($chapParts as $p): ?>
+                                                <?php $isCurrent = (($p['file_path'] ?? '') === $actualFilePath); ?>
+                                                <a
+                                                    href="<?= rsBooksV2Esc($p['url'] ?? '#') ?>"
+                                                    class="bc-sidebar-link <?= $isCurrent ? 'is-active' : '' ?>"
+                                                    data-bc-toc-item="<?= rsBooksV2Esc($chapTitle . ' ' . ($p['part_title'] ?? '')) ?>"
+                                                    style="font-size:0.83rem;padding:0.42rem 0.6rem;"
+                                                    <?= $isCurrent ? 'aria-current="page"' : '' ?>
+                                                >
+                                                    <span><?= rsBooksV2Esc($p['part_title'] ?? '') ?></span>
+                                                </a>
+                                            <?php endforeach; ?>
+                                        </div>
+                                    </div>
+                                <?php endif; ?>
+
+                                <?php
+                                /* Inline Chronological Attached Mini-Novel Branch right after `separation_part`! */
+                                foreach ($perspectivesList as $pGrpIdx => $ppGrp):
+                                    $sepPart = (string)($ppGrp['separation_part'] ?? '');
+                                    if ($sepPart === '' || !in_array($sepPart, $chapFilePaths, true)) continue;
+                                    foreach (($ppGrp['tracks'] ?? []) as $tIdx => $trNode):
+                                        if (empty($trNode['eras']) || !is_array($trNode['eras'])) continue;
+                                        $miniParts = rsBooksV2FlattenParts($trNode['eras']);
+                                        if (empty($miniParts)) continue;
+                                        $miniActive = in_array($actualFilePath, array_map(static fn($m) => (string)($m['file_path'] ?? ''), $miniParts), true);
+                                        $miniPanelId = "bc-toc-mini-{$pGrpIdx}-{$tIdx}";
+                                ?>
+                                    <div class="bc-toc-persp-branch">
+                                        <button
+                                            type="button"
+                                            class="bc-toc-toggle bc-toc-toggle--chapter <?= $miniActive ? 'has-active' : '' ?>"
+                                            data-bc-toc-toggle="1"
+                                            aria-expanded="<?= $miniActive ? 'true' : 'false' ?>"
+                                            aria-controls="<?= rsBooksV2Esc($miniPanelId) ?>"
+                                        >
+                                            <span>
+                                                <small style="display:block;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--rs-primary);">Attached Mini-Novel</small>
+                                                <?= rsBooksV2Esc($trNode['label'] ?? ($trNode['short_label'] ?? 'Parallel Perspective')) ?>
+                                            </span>
+                                            <span style="display:inline-flex;align-items:center;gap:0.3rem;">
+                                                <span class="bc-toc-count-pill"><?= count($miniParts) ?></span>
+                                                <span class="bc-toc-chevron" aria-hidden="true">▸</span>
+                                            </span>
+                                        </button>
+                                        <div id="<?= rsBooksV2Esc($miniPanelId) ?>" class="bc-toc-children" <?= $miniActive ? '' : 'hidden' ?>>
+                                            <?php foreach ($miniParts as $mp): ?>
+                                                <?php $isCurMini = (($mp['file_path'] ?? '') === $actualFilePath); ?>
+                                                <a
+                                                    href="<?= rsBooksV2Esc($mp['url'] ?? '#') ?>"
+                                                    class="bc-sidebar-link <?= $isCurMini ? 'is-active' : '' ?>"
+                                                    data-bc-toc-item="<?= rsBooksV2Esc(($trNode['label'] ?? '') . ' ' . ($mp['part_title'] ?? '')) ?>"
+                                                    style="font-size:0.83rem;padding:0.42rem 0.6rem;"
+                                                    <?= $isCurMini ? 'aria-current="page"' : '' ?>
+                                                >
+                                                    <span><?= rsBooksV2Esc($mp['part_title'] ?? '') ?></span>
+                                                </a>
+                                            <?php endforeach; ?>
+                                        </div>
+                                    </div>
+                                <?php
+                                    endforeach;
+                                endforeach;
+                                ?>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
                 <?php endforeach; ?>
+
                 <div style="margin-top:1.25rem;padding-top:0.85rem;border-top:1px solid var(--rs-border);font-size:0.74rem;line-height:1.5;color:var(--rs-text-muted);">
                     <strong>Work of Fiction Notice:</strong> All characters, bands, schools, agencies, venues, and events in this book are works of fiction.
                 </div>

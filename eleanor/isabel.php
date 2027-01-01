@@ -555,6 +555,35 @@ foreach ($waystationPrefixRedirects as $oldPfx => $newPfx) {
         exit;
     }
 }
+// Permanently redirect pre-split Rebecca to the Rescue (`Book 1: Sanctuary in the Clouds` -> Books 1–3) URLs & raw coordinates
+$rebeccaPrefixRedirects = [
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder'            => '/rebecca/book-1-raised-beds-and-brass-keys/chapter-1-raised-beds-and-thunder',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation'         => '/rebecca/book-1-raised-beds-and-brass-keys/chapter-2-lab-partners-to-graduation',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments'              => '/rebecca/book-1-raised-beds-and-brass-keys/chapter-3-affordable-apartments',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys'     => '/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall'                        => '/rebecca/book-2-twelve-months-apart/chapter-2-star-recall',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet' => '/rebecca/book-2-twelve-months-apart/chapter-3-two-thousand-eight-hundred-fifty-feet',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority'   => '/rebecca/book-3-sanctuary-in-the-clouds/chapter-1-warm-springs-and-joint-authority',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name' => '/rebecca/book-3-sanctuary-in-the-clouds/chapter-2-the-subpoenaed-ledger-and-the-maiden-name',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight'              => '/rebecca/book-3-sanctuary-in-the-clouds/chapter-3-bank-a-to-floor-eight',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice'      => '/rebecca/book-3-sanctuary-in-the-clouds/chapter-4-scissor-arm-and-direct-voice',
+    '/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall'                   => '/rebecca/book-3-sanctuary-in-the-clouds/chapter-5-cleft-rock-hall',
+    '/rebecca/book-1-sanctuary-in-the-clouds'                                              => '/rebecca/book-1-raised-beds-and-brass-keys',
+    '/rebecca/e001/c004'                                                                   => '/rebecca/e002/c001',
+    '/rebecca/e001/c005'                                                                   => '/rebecca/e002/c002',
+    '/rebecca/e001/c006'                                                                   => '/rebecca/e002/c003',
+    '/rebecca/e001/c007'                                                                   => '/rebecca/e003/c001',
+    '/rebecca/e001/c008'                                                                   => '/rebecca/e003/c002',
+    '/rebecca/e001/c009'                                                                   => '/rebecca/e003/c003',
+    '/rebecca/e001/c010'                                                                   => '/rebecca/e003/c004',
+    '/rebecca/e001/c011'                                                                   => '/rebecca/e003/c005',
+];
+foreach ($rebeccaPrefixRedirects as $oldPfx => $newPfx) {
+    if ($normalizedRequestUri === $oldPfx || str_starts_with($normalizedRequestUri, $oldPfx . '/')) {
+        header('Location: ' . $newPfx . substr($normalizedRequestUri, strlen($normalizedRequestUri === $oldPfx ? $oldPfx : $oldPfx)), true, 301);
+        exit;
+    }
+}
 // Permanently redirect legacy `/crimson-node/...-ndash-...` chapter/part slugs (generated before `&ndash;` entities were decoded to UTF-8 `–`)
 if (str_starts_with($normalizedRequestUri, '/crimson-node/') && str_contains($normalizedRequestUri, '-ndash-')) {
     header('Location: ' . str_replace('-ndash-', '-', $normalizedRequestUri), true, 301);
