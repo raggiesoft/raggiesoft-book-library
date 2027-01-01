@@ -1444,6 +1444,21 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
             ?>
             <aside class="rs-active-path-bar" aria-label="Active Parallel Perspectives Mini-Novel" style="border-left-color: #0F4C5C;">
                 <div class="rs-active-path-bar-main">
+                    <?php
+                    $activeMiniCoverRaw = (string)($matchedMiniTrack['cover_2x3'] ?? ($matchedMiniGroup['mini_novel_cover_2x3'] ?? ''));
+                    if ($activeMiniCoverRaw !== ''):
+                        $activeMiniCoverUrl = (strpos($activeMiniCoverRaw, 'http') === 0)
+                            ? $activeMiniCoverRaw
+                            : rtrim($cdnBaseUrl, '/') . '/' . ltrim($activeMiniCoverRaw, '/');
+                    ?>
+                    <img src="<?php echo htmlspecialchars($activeMiniCoverUrl); ?>"
+                         alt=""
+                         aria-hidden="true"
+                         width="36"
+                         height="54"
+                         loading="lazy"
+                         style="width: 36px; height: 54px; object-fit: cover; border-radius: 5px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.45);">
+                    <?php endif; ?>
                     <div class="rs-active-path-copy">
                         <span class="rs-crossroads-kicker">
                             <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
@@ -1518,7 +1533,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
         </div>
 
         <?php if (!$specialPageType): ?>
-        <!-- Book Pages Multi-Column Viewport (Default: Kindle-style Left/Right paginated spreads; switches to vertical scroll when `data-reading-flow="scroll"`) -->
+        <!-- Book Pages Multi-Column Viewport (Default: book-style Left/Right paginated spreads; switches to vertical scroll when `data-reading-flow="scroll"`) -->
         <div id="rs-paged-viewport" class="rs-paged-viewport">
             <div id="rs-paged-columns" class="rs-paged-columns">
         <?php endif; ?>
@@ -1653,6 +1668,21 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
             ?>
             <aside class="rs-active-path-bar" aria-label="Active Parallel Perspectives Mini-Novel" style="border-left-color: #0F4C5C;">
                 <div class="rs-active-path-bar-main">
+                    <?php
+                    $activeMiniCoverRaw = (string)($matchedMiniTrack['cover_2x3'] ?? ($matchedMiniGroup['mini_novel_cover_2x3'] ?? ''));
+                    if ($activeMiniCoverRaw !== ''):
+                        $activeMiniCoverUrl = (strpos($activeMiniCoverRaw, 'http') === 0)
+                            ? $activeMiniCoverRaw
+                            : rtrim($cdnBaseUrl, '/') . '/' . ltrim($activeMiniCoverRaw, '/');
+                    ?>
+                    <img src="<?php echo htmlspecialchars($activeMiniCoverUrl); ?>"
+                         alt=""
+                         aria-hidden="true"
+                         width="36"
+                         height="54"
+                         loading="lazy"
+                         style="width: 36px; height: 54px; object-fit: cover; border-radius: 5px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.45);">
+                    <?php endif; ?>
                     <div class="rs-active-path-copy">
                         <span class="rs-crossroads-kicker">
                             <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
@@ -3582,7 +3612,7 @@ $oliverBookAuthor = (string)($toc_manifest['author'] ?? 'Michael P. Ragsdale');
             </div><!-- /#rs-paged-columns -->
         </div><!-- /#rs-paged-viewport -->
 
-        <!-- Persistent Book Pages Footer Bar (Kindle-style Left/Right Page Turns + Scrubber + Page Count) -->
+        <!-- Persistent Book Pages Footer Bar (Book-style Left/Right Page Turns + Scrubber + Page Count) -->
         <nav id="rs-page-turn-bar" class="rs-page-turn-bar" aria-label="Book page navigation">
             <button type="button" id="rs-page-prev-btn" class="rs-btn rs-page-turn-btn" aria-label="Previous page" title="Previous page (Left Arrow)">
                 <i class="ph-bold ph-caret-left" aria-hidden="true"></i>

@@ -12,34 +12,34 @@
         "navbarBrandText": "<span class=\"ova-serif fw-bold\" style=\"color: #E3B27C;\">Ocean View Archives</span>",
         "navbarBrandLink": "/raggiesoft-books",
         "ebook_sizes": {
-            "epub": "9.3 MB",
-            "pdf": "11.8 MB",
-            "text_epub": "52 KB",
-            "text_pdf": "175 KB",
-            "package_7z": "46 KB",
-            "epub_bytes": 9772807,
-            "pdf_bytes": 12329556,
-            "text_epub_bytes": 53557,
-            "text_pdf_bytes": 178753,
-            "package_7z_bytes": 47022
+            "epub": "9.9 MB",
+            "pdf": "12.5 MB",
+            "text_epub": "60 KB",
+            "text_pdf": "189 KB",
+            "package_7z": "51 KB",
+            "epub_bytes": 10409686,
+            "pdf_bytes": 13101632,
+            "text_epub_bytes": 61546,
+            "text_pdf_bytes": 193110,
+            "package_7z_bytes": 51903
         },
-        "illustration_count": 17,
+        "illustration_count": 18,
         "word_stats": {
-            "story_word_count": 18208,
+            "story_word_count": 20354,
             "lore_word_count": 235,
-            "combined_word_count": 18443,
-            "story_page_count": 66,
-            "combined_page_count": 67,
-            "reading_hours": 1.2,
-            "reading_minutes": 73,
+            "combined_word_count": 20589,
+            "story_page_count": 74,
+            "combined_page_count": 75,
+            "reading_hours": 1.4,
+            "reading_minutes": 81,
             "novel_equivalent": 0.2,
             "scale_category": "Novella",
             "scale_badge": "Novella",
             "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-            "era_count": 1,
-            "chapter_count": 8,
-            "part_count": 8,
-            "illustration_count": 17,
+            "era_count": 2,
+            "chapter_count": 9,
+            "part_count": 10,
+            "illustration_count": 18,
             "story_arc_count": 0
         },
         "story_arcs": [],
@@ -63,106 +63,130 @@
         "theme": "raggiesoft-books",
         "filePath": "__ILLUSTRATIONS__"
     },
-    "/bare-rock/book-1-down-to-bare-rock": {
+    "/bare-rock/book-1-notice-to-quit": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Book 1: Down to Bare Rock",
+        "title": "Book 1: Notice to Quit",
         "theme": "raggiesoft-books",
         "filePath": "__ERA_TOC__|0"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate": {
+    "/bare-rock/book-1-notice-to-quit/chapter-1-the-welcome-table-and-the-wire-grate": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 1: The Welcome Table and the Wire Grate",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|0"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate": {
+    "/bare-rock/book-1-notice-to-quit/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "The Welcome Table and the Wire Grate",
         "theme": "raggiesoft-books",
         "filePath": "e001/c001/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-2-milepost-one-hundred-eight": {
+    "/bare-rock/book-1-notice-to-quit/chapter-2-milepost-one-hundred-eight": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 2: Milepost One Hundred Eight",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|1"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-2-milepost-one-hundred-eight/milepost-one-hundred-eight": {
+    "/bare-rock/book-1-notice-to-quit/chapter-2-milepost-one-hundred-eight/milepost-one-hundred-eight": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Milepost One Hundred Eight",
         "theme": "raggiesoft-books",
         "filePath": "e001/c002/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit": {
+    "/bare-rock/book-1-notice-to-quit/chapter-3-notice-to-quit": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 3: Notice to Quit",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|2"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit/notice-to-quit": {
+    "/bare-rock/book-1-notice-to-quit/chapter-3-notice-to-quit/notice-to-quit": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Notice to Quit",
         "theme": "raggiesoft-books",
         "filePath": "e001/c003/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support": {
+    "/bare-rock/book-1-notice-to-quit/chapter-4-certified-copies-and-child-support": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 4: Certified Copies and Child Support",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|3"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support": {
+    "/bare-rock/book-1-notice-to-quit/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Certified Copies and Child Support",
         "theme": "raggiesoft-books",
         "filePath": "e001/c004/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft": {
+    "/bare-rock/book-1-notice-to-quit/chapter-5-tiger-fur-in-the-freight-shaft": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Chapter 5: Tiger Fur in the Freight Shaft",
         "theme": "raggiesoft-books",
         "filePath": "__CHAP_TOC__|0|4"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft": {
+    "/bare-rock/book-1-notice-to-quit/chapter-5-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Tiger Fur in the Freight Shaft",
         "theme": "raggiesoft-books",
         "filePath": "e001/c005/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 6: Glazed Concrete and Nine Feet by Nine",
+        "title": "Book 2: Milepost One Hundred Twenty-Four",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|5"
+        "filePath": "__ERA_TOC__|1"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-1-glazed-concrete-and-nine-feet-by-nine": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 1: Glazed Concrete and Nine Feet by Nine",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|0"
+    },
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-1-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Glazed Concrete and Nine Feet by Nine",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c006/p001.md"
+        "filePath": "e002/c001/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-2-real-strawberries-under-level-b2": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 7: Real Strawberries Under Level B2",
+        "title": "Chapter 2: Real Strawberries Under Level B2",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|6"
+        "filePath": "__CHAP_TOC__|1|1"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2/real-strawberries-under-level-b2": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-2-real-strawberries-under-level-b2/real-strawberries-under-level-b2": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Real Strawberries Under Level B2",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c007/p001.md"
+        "filePath": "e002/c002/p001.md"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley": {
         "view": "pages/raggiesoft-books/books/viewer",
-        "title": "Chapter 8: Organs, Grand Pianos, and Salish Sea Soil",
+        "title": "Chapter 3: One Roof in Sedro-Woolley",
         "theme": "raggiesoft-books",
-        "filePath": "__CHAP_TOC__|0|7"
+        "filePath": "__CHAP_TOC__|1|2"
     },
-    "/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil/organs-grand-pianos-and-salish-sea-soil": {
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley/part-1-cedar-cubbies-and-the-walnut-upright": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 1: Cedar Cubbies and the Walnut Upright",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c003/p001.md"
+    },
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley/part-2-four-coles-on-the-patchwork-quilt": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Part 2: Four Coles on the Patchwork Quilt",
+        "theme": "raggiesoft-books",
+        "filePath": "e002/c003/p002.md"
+    },
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-4-organs-grand-pianos-and-salish-sea-soil": {
+        "view": "pages/raggiesoft-books/books/viewer",
+        "title": "Chapter 4: Organs, Grand Pianos, and Salish Sea Soil",
+        "theme": "raggiesoft-books",
+        "filePath": "__CHAP_TOC__|1|3"
+    },
+    "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-4-organs-grand-pianos-and-salish-sea-soil/organs-grand-pianos-and-salish-sea-soil": {
         "view": "pages/raggiesoft-books/books/viewer",
         "title": "Organs, Grand Pianos, and Salish Sea Soil",
         "theme": "raggiesoft-books",
-        "filePath": "e001/c008/p001.md"
+        "filePath": "e002/c004/p001.md"
     }
 }

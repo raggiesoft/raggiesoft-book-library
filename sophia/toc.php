@@ -652,23 +652,49 @@ $effectiveTocIllusBadge = $isCrossroadsToc ? $tocVisibleIllusCount : $tocTotalIl
                 : rtrim((string)$cdnBaseUrl, '/') . '/raggiesoft-books/images/logos/parallel-perspectives-logo-2way-512.png';
         ?>
         <section id="rs-toc-parallel-perspectives" class="rs-crossroads-section" aria-label="Attached Parallel Perspectives Mini-Novels" style="margin-top: 1.5rem;">
-            <?php foreach ($tocPerspectivesGroups as $tPg): ?>
-                <div class="rs-crossroads-header" style="margin-bottom: 1rem;">
-                    <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.5rem;">
-                        <img src="<?php echo htmlspecialchars($tocPpLogo); ?>" alt="" aria-hidden="true" width="52" height="52" loading="lazy" style="width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.45);">
-                        <div class="rs-crossroads-kicker" style="margin-bottom: 0;">
-                            <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
-                            <span><?php echo htmlspecialchars((string)($tPg['kicker'] ?? 'RaggieSoft Parallel Perspectives')); ?> &bull; Attached Mini-Novel</span>
-                        </div>
-                    </div>
-                    <h2 class="rs-crossroads-title"><?php echo htmlspecialchars((string)($tPg['title'] ?? 'Parallel Perspectives')); ?></h2>
-                    <?php if (!empty($tPg['prompt'])): ?>
-                        <p class="rs-crossroads-prompt"><?php echo htmlspecialchars((string)$tPg['prompt']); ?></p>
+            <?php foreach ($tocPerspectivesGroups as $tPg):
+                $tMiniCover2x3 = !empty($tPg['mini_novel_cover_2x3'])
+                    ? rtrim((string)$cdnBaseUrl, '/') . '/' . ltrim((string)$tPg['mini_novel_cover_2x3'], '/')
+                    : '';
+                $tMiniEntryHref = '';
+                foreach (($tPg['tracks'] ?? []) as $scanTr) {
+                    if (($scanTr['source_type'] ?? '') === 'perspectives_dir') {
+                        if ($tMiniCover2x3 === '' && !empty($scanTr['cover_2x3'])) {
+                            $tMiniCover2x3 = rtrim((string)$cdnBaseUrl, '/') . '/' . ltrim((string)$scanTr['cover_2x3'], '/');
+                        }
+                        $tMiniEntryHref = (string)($scanTr['entry_url'] ?? '');
+                        break;
+                    }
+                }
+            ?>
+                <div class="rs-crossroads-header" style="margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: flex-start;">
+                    <?php if ($tMiniCover2x3 !== ''): ?>
+                        <a href="<?php echo htmlspecialchars($tMiniEntryHref !== '' ? $tMiniEntryHref : '#rs-toc-parallel-perspectives'); ?>" style="flex-shrink: 0; display: block; border-radius: 10px; overflow: hidden; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28); border: 1px solid rgba(227, 178, 124, 0.45);">
+                            <img src="<?php echo htmlspecialchars($tMiniCover2x3); ?>"
+                                 alt="<?php echo htmlspecialchars((string)($tPg['mini_novel_title'] ?? 'Attached Mini-Novel')); ?> Book Cover"
+                                 width="112"
+                                 height="168"
+                                 loading="lazy"
+                                 style="display: block; width: 112px; height: auto;">
+                        </a>
                     <?php endif; ?>
-                    <p style="margin: 0.55rem 0 0; font-size: 0.88rem; color: var(--rs-text-muted);">
-                        Splits after <a href="<?php echo htmlspecialchars((string)($tPg['separation_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['separation_title'] ?? 'Separation Scene')); ?></a>
-                        and reunites at <a href="<?php echo htmlspecialchars((string)($tPg['reunion_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['reunion_part_title'] ?? 'Reunion Scene')); ?></a>.
-                    </p>
+                    <div style="flex: 1; min-width: 240px;">
+                        <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.5rem;">
+                            <img src="<?php echo htmlspecialchars($tocPpLogo); ?>" alt="" aria-hidden="true" width="48" height="48" loading="lazy" style="width: 48px; height: 48px; border-radius: 12px; flex-shrink: 0; border: 1px solid rgba(227, 178, 124, 0.45);">
+                            <div class="rs-crossroads-kicker" style="margin-bottom: 0;">
+                                <i class="ph-fill ph-arrows-split" aria-hidden="true"></i>
+                                <span><?php echo htmlspecialchars((string)($tPg['kicker'] ?? 'RaggieSoft Parallel Perspectives')); ?> &bull; Attached Mini-Novel</span>
+                            </div>
+                        </div>
+                        <h2 class="rs-crossroads-title"><?php echo htmlspecialchars((string)(!empty($tPg['mini_novel_title']) ? ($tPg['mini_novel_title'] . ' — ' . ($tPg['title'] ?? 'Parallel Perspectives')) : ($tPg['title'] ?? 'Parallel Perspectives'))); ?></h2>
+                        <?php if (!empty($tPg['prompt'])): ?>
+                            <p class="rs-crossroads-prompt"><?php echo htmlspecialchars((string)$tPg['prompt']); ?></p>
+                        <?php endif; ?>
+                        <p style="margin: 0.55rem 0 0; font-size: 0.88rem; color: var(--rs-text-muted);">
+                            Splits after <a href="<?php echo htmlspecialchars((string)($tPg['separation_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['separation_title'] ?? 'Separation Scene')); ?></a>
+                            and reunites at <a href="<?php echo htmlspecialchars((string)($tPg['reunion_url'] ?? '#')); ?>" style="color: var(--rs-primary); font-weight: 700;"><?php echo htmlspecialchars((string)($tPg['reunion_part_title'] ?? 'Reunion Scene')); ?></a>.
+                        </p>
+                    </div>
                 </div>
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
                     <?php foreach (($tPg['tracks'] ?? []) as $tTr):
