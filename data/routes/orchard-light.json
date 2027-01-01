@@ -60,8 +60,8 @@
                 "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
                 "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
                 "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
-                "required_choices": [],
-                "fallback_choices": [],
+                "required_choices": {},
+                "fallback_choices": {},
                 "options": [
                     {
                         "id": "united-states-edition-beanie",
@@ -152,8 +152,8 @@
             "kicker": "Story Crossroads \u2022 Two Unmarked Copies Straddling the Border Line",
             "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
             "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Qu\u00e9bec\u2014where two identical, unmarked copies sit side by side on the shelf without telling you which is which\u2014which side of the black line breaks the two-to-two tie as Alex, Chlo\u00e9, Megan, and Sarah step onto the District Departures Promenade?",
-            "required_choices": [],
-            "fallback_choices": [],
+            "required_choices": {},
+            "fallback_choices": {},
             "options": [
                 {
                     "id": "united-states-edition-beanie",
