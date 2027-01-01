@@ -462,3 +462,118 @@ function rsBooksV2CompileChapter(
         'wordCount'   => $plainWords
     ];
 }
+
+/**
+ * Resolves the dismissible Book-Updated Table of Contents banner payload
+ * (`Option 3` when a previous chapter title is known; `Option 1` fallback when
+ * unknown) and searches the current `toc.json` hierarchy (including Story
+ * Crossroads branches and attached Parallel Perspectives mini-novels) to check
+ * if the chapter moved to a new URL.
+ */
+function rsBooksV2ResolveBookUpdatedNotice(
+    array $tocManifest,
+    array $effectiveEras,
+    string $fromPath,
+    string $prevTitle
+): array {
+    $normKey = static function (string $raw): string {
+        $decoded = html_entity_decode($raw, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $stripped = (string)preg_replace('/^(?:book|episode|era|chapter|part|scene)\s+\d+\s*[:\-–—]\s*/iu', '', trim($decoded));
+        $alnum = (string)preg_replace('/[^a-z0-9]+/i', ' ', strtolower($stripped));
+        return trim($alnum);
+    };
+
+    $extractSlug = static function (string $urlOrPath): string {
+        $clean = trim((string)parse_url($urlOrPath, PHP_URL_PATH), '/');
+        if ($clean === '') {
+            return '';
+        }
+        $segs = explode('/', $clean);
+        $last = (string)preg_replace('/\.md$/i', '', (string)end($segs));
+        if (preg_match('/^[epsc]\d{3}$/i', $last)) {
+            return '';
+        }
+        $stripped = (string)preg_replace('/^(?:part|chapter|book|scene)-\d+-/i', '', $last);
+        return strlen($stripped) >= 5 ? strtolower($stripped) : '';
+    };
+
+    $allParts = [];
+    $seen = [];
+    $collect = static function (array $erasList, string $prefix = '') use (&$allParts, &$seen): void {
+        foreach ($erasList as $era) {
+            $eName = trim((string)($era['era_title'] ?? ''));
+            foreach (($era['chapters'] ?? []) as $chap) {
+                $cName = trim((string)($chap['chap_title'] ?? ''));
+                $loc = implode(' • ', array_values(array_filter([$prefix, $eName, $cName], static fn($s) => $s !== '')));
+                foreach (($chap['parts'] ?? []) as $p) {
+                    $fp = (string)($p['file_path'] ?? '');
+                    if ($fp === '' || isset($seen[$fp])) {
+                        continue;
+                    }
+                    $seen[$fp] = true;
+                    $url = (string)($p['url'] ?? '');
+                    if (str_starts_with($url, '/raggiesoft-books/books')) {
+                        $url = substr($url, strlen('/raggiesoft-books/books'));
+                    }
+                    $pTitle = trim(html_entity_decode((string)($p['part_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+                    $allParts[] = [
+                        'url'      => $url,
+                        'title'    => $pTitle !== '' ? $pTitle : $cName,
+                        'location' => $loc,
+                    ];
+                }
+            }
+        }
+    };
+
+    $collect($effectiveEras);
+    if (is_array($tocManifest['eras'] ?? null)) $collect($tocManifest['eras']);
+    if (is_array($tocManifest['trunk_eras'] ?? null)) $collect($tocManifest['trunk_eras']);
+    foreach (($tocManifest['segments'] ?? []) as $seg) {
+        if (is_array($seg['eras'] ?? null)) $collect($seg['eras']);
+    }
+    foreach (($tocManifest['paths'] ?? []) as $pth) {
+        if (is_array($pth['eras'] ?? null)) $collect($pth['eras']);
+    }
+    foreach (($tocManifest['perspectives'] ?? []) as $grp) {
+        foreach (($grp['tracks'] ?? []) as $tr) {
+            if (is_array($tr['eras'] ?? null)) {
+                $collect($tr['eras'], trim((string)($tr['short_label'] ?? ($tr['label'] ?? ''))));
+            }
+        }
+    }
+
+    $relocated = null;
+    $wantKey = $normKey($prevTitle);
+    if (strlen($wantKey) >= 4) {
+        foreach ($allParts as $cand) {
+            if ($normKey($cand['title']) === $wantKey && $cand['url'] !== '') {
+                $relocated = $cand;
+                break;
+            }
+        }
+    }
+    if ($relocated === null && $fromPath !== '') {
+        $wantSlug = $extractSlug($fromPath);
+        if ($wantSlug !== '') {
+            $wantWords = str_replace('-', ' ', $wantSlug);
+            foreach ($allParts as $cand) {
+                if (($extractSlug($cand['url']) === $wantSlug || $normKey($cand['title']) === $wantWords) && $cand['url'] !== '') {
+                    $relocated = $cand;
+                    break;
+                }
+            }
+        }
+    }
+
+    $cleanPrev = trim($prevTitle);
+    $hasTitle = ($cleanPrev !== '');
+    return [
+        'hasTitle'  => $hasTitle,
+        'heading'   => $hasTitle ? 'This Book Was Recently Updated' : 'This Book Has Been Updated',
+        'body'      => $hasTitle
+            ? "Since your last visit, this book was updated, so “{$cleanPrev}” may have been relocated or removed. Please use the Table of Contents below to find your place."
+            : "This book's chapters were recently updated, so the chapter you were reading may have been relocated or removed. Please choose a chapter from the Table of Contents below to continue reading.",
+        'relocated' => $relocated,
+    ];
+}

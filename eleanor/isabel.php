@@ -799,7 +799,19 @@ if (!$isPlatformRoute && preg_match('#^/([^/]+)#', $requestUri, $matches)) {
                 header('Location: /' . $seriesSlug, true, 301);
                 exit;
             }
-            // Known book slug, but unknown chapter/part path inside that book -> HTTP 404!
+
+            // If this is a valid book series (`$hasValidBookSeries === true`) and the requested
+            // chapter/part URL no longer exists because the book's chapters were updated, split,
+            // relocated, or removed, send the reader straight to the book's Table of Contents
+            // (`/<series>/toc?updated=1&from=...`) so Book Reader displays a calm, dismissible
+            // update notice (and a direct link to the chapter's new home when moved)!
+            if (!empty($routeData['/' . $seriesSlug . '/toc']) && $requestUri !== '/' . $seriesSlug . '/toc') {
+                $redirectTarget = '/' . $seriesSlug . '/toc?updated=1&from=' . rawurlencode($requestUri);
+                header('Location: ' . $redirectTarget, true, 302);
+                exit;
+            }
+
+            // Fallback if `/<series>/toc` itself is absent -> HTTP 404!
             $isNotFound = true;
         }
     } else {

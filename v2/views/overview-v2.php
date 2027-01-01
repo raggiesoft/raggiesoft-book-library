@@ -40,11 +40,58 @@ $hasPerspectives = !empty($perspectivesList);
 
 $epubUrl = rtrim($cdnBaseUrl, '/') . "/raggiesoft-books/books/{$seriesSlug}/{$seriesSlug}.epub";
 $pdfUrl  = rtrim($cdnBaseUrl, '/') . "/raggiesoft-books/books/{$seriesSlug}/{$seriesSlug}.pdf";
+
+$showUpdatedNoticeV2 = (isset($_GET['updated']) && (string)$_GET['updated'] === '1');
+$updatedFromV2 = trim((string)($_GET['from'] ?? ''));
+$updatedPrevTitleV2 = trim((string)($_GET['prev_title'] ?? ''));
+$updatedNoticeV2 = $showUpdatedNoticeV2
+    ? rsBooksV2ResolveBookUpdatedNotice($toc_manifest ?? [], $effectiveTocEras ?? [], $updatedFromV2, $updatedPrevTitleV2)
+    : null;
 ?>
 <div style="max-width:1160px;margin:0 auto;padding:clamp(1.25rem,3vw,2.5rem);">
     <div style="margin-bottom:1.1rem;">
         <a href="/library" class="bc-btn bc-btn-ghost">← Back to Bookshelf</a>
     </div>
+
+    <?php if ($updatedNoticeV2 !== null): ?>
+        <!-- Dismissible Book-Updated Notice Banner (Option 3 when chapter title is known; Option 1 fallback; + Relocated Chapter Link) -->
+        <section
+            id="rs-book-updated-banner"
+            data-book-updated-banner="1"
+            data-book-slug="<?= rsBooksV2Esc($seriesSlug) ?>"
+            data-from-path="<?= rsBooksV2Esc($updatedFromV2) ?>"
+            data-has-server-title="<?= $updatedNoticeV2['hasTitle'] ? '1' : '0' ?>"
+            role="region"
+            aria-label="Book update notice"
+            style="margin-bottom:1.35rem;padding:1.1rem 1.25rem;border-radius:14px;background:var(--rs-surface);border:1px solid var(--rs-primary);display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;"
+        >
+            <div style="flex:1;min-width:0;">
+                <h2 data-updated-heading style="margin:0 0 0.3rem 0;font-size:1.06rem;font-weight:700;color:var(--rs-heading);">
+                    <?= rsBooksV2Esc($updatedNoticeV2['heading']) ?>
+                </h2>
+                <p data-updated-body style="margin:0;font-size:0.93rem;line-height:1.58;color:var(--rs-text-muted);">
+                    <?= rsBooksV2Esc($updatedNoticeV2['body']) ?>
+                </p>
+                <?php $relocV2 = $updatedNoticeV2['relocated']; ?>
+                <div data-updated-relocated-wrap style="margin-top:0.75rem;display:<?= $relocV2 !== null ? 'flex' : 'none' ?>;flex-wrap:wrap;align-items:center;gap:0.65rem;">
+                    <a data-updated-relocated-link href="<?= rsBooksV2Esc($relocV2['url'] ?? '#') ?>" class="bc-btn bc-btn-primary">
+                        <span data-updated-relocated-label><?= $relocV2 !== null ? rsBooksV2Esc('Go to “' . $relocV2['title'] . '” →') : 'Go to Relocated Chapter →' ?></span>
+                    </a>
+                    <span data-updated-relocated-loc style="font-size:0.82rem;color:var(--rs-text-muted);">
+                        <?= !empty($relocV2['location']) ? rsBooksV2Esc('Moved to ' . $relocV2['location']) : '' ?>
+                    </span>
+                </div>
+            </div>
+            <button
+                type="button"
+                data-dismiss-book-updated
+                class="bc-btn bc-btn-ghost"
+                aria-label="Dismiss book update notice"
+                title="Dismiss notice"
+                style="min-width:44px;min-height:44px;padding:0;"
+            >✕</button>
+        </section>
+    <?php endif; ?>
 
     <!-- Calm Book Hero Banner -->
     <section style="display:grid;grid-template-columns:minmax(160px,220px) 1fr;gap:clamp(1.25rem,3vw,2.25rem);align-items:start;background:var(--rs-surface);border:1px solid var(--rs-border);border-radius:18px;padding:clamp(1.15rem,2.5vw,1.9rem);margin-bottom:1.75rem;">

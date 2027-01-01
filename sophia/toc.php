@@ -464,8 +464,176 @@ foreach ($tocVisibleEras as $vEra) {
     $tocVisibleIllusCount += (int)($vEra['illustration_count'] ?? 0);
 }
 $effectiveTocIllusBadge = $isCrossroadsToc ? $tocVisibleIllusCount : $tocTotalIllustrations;
+
+// =============================================================================
+// BOOK-UPDATED RELOCATED / REMOVED CHAPTER BANNER RESOLVER (`?updated=1`)
+// =============================================================================
+// Whenever a reader opens an older saved reading position, bookmark, or chapter
+// link whose path changed after an editorial update (e.g. splitting a book into
+// multiple volumes or reorganizing chapters), `eleanor/isabel.php` routes them
+// here (`/<series>/toc?updated=1&from=...`). We check whether the chapter moved
+// to a new location in `toc.json` so we can offer a 1-click jump button right
+// inside the dismissible banner (Option 3 when title is known; Option 1 fallback).
+$showBookUpdatedBanner = (isset($_GET['updated']) && (string)$_GET['updated'] === '1');
+$updatedFromPath = trim((string)($_GET['from'] ?? ''));
+$updatedPrevTitle = trim((string)($_GET['prev_title'] ?? ''));
+$updatedRelocatedMatch = null;
+
+if ($showBookUpdatedBanner) {
+    $normChapterKey = static function (string $raw): string {
+        $decoded = html_entity_decode($raw, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $stripped = (string)preg_replace('/^(?:book|episode|era|chapter|part|scene)\s+\d+\s*[:\-–—]\s*/iu', '', trim($decoded));
+        $alnum = (string)preg_replace('/[^a-z0-9]+/i', ' ', strtolower($stripped));
+        return trim($alnum);
+    };
+
+    $extractUrlTailSlug = static function (string $urlOrPath): string {
+        $clean = trim((string)parse_url($urlOrPath, PHP_URL_PATH), '/');
+        if ($clean === '') {
+            return '';
+        }
+        $segs = explode('/', $clean);
+        $last = (string)preg_replace('/\.md$/i', '', (string)end($segs));
+        if (preg_match('/^[epsc]\d{3}$/i', $last)) {
+            return '';
+        }
+        $stripped = (string)preg_replace('/^(?:part|chapter|book|scene)-\d+-/i', '', $last);
+        return strlen($stripped) >= 5 ? strtolower($stripped) : '';
+    };
+
+    // Index all currently valid parts across active eras, Crossroads branches, and Parallel Perspectives mini-novels.
+    $allCurrentTocParts = [];
+    $seenTocPartPaths = [];
+    $collectErasForLookup = static function (array $erasInput, string $prefix = '') use (&$allCurrentTocParts, &$seenTocPartPaths, &$fileToUrl): void {
+        foreach ($erasInput as $eItem) {
+            $eName = trim((string)($eItem['era_title'] ?? ''));
+            foreach (($eItem['chapters'] ?? []) as $cItem) {
+                $cName = trim((string)($cItem['chap_title'] ?? ''));
+                $locTokens = array_values(array_filter([$prefix, $eName, $cName], static fn($s) => $s !== ''));
+                $locLabel = implode(' • ', $locTokens);
+                foreach (($cItem['parts'] ?? []) as $pItem) {
+                    $fp = (string)($pItem['file_path'] ?? '');
+                    if ($fp === '' || isset($seenTocPartPaths[$fp])) {
+                        continue;
+                    }
+                    $seenTocPartPaths[$fp] = true;
+                    $href = (string)($fileToUrl[$fp] ?? ($pItem['url'] ?? ''));
+                    if (str_starts_with($href, '/raggiesoft-books/books')) {
+                        $href = substr($href, strlen('/raggiesoft-books/books'));
+                    }
+                    $pTitle = trim(html_entity_decode((string)($pItem['part_title'] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+                    $allCurrentTocParts[] = [
+                        'file_path' => $fp,
+                        'url'       => $href,
+                        'title'     => $pTitle !== '' ? $pTitle : $cName,
+                        'location'  => $locLabel,
+                    ];
+                }
+            }
+        }
+    };
+
+    $collectErasForLookup($tocErasList);
+    if (is_array($toc_manifest['eras'] ?? null)) {
+        $collectErasForLookup($toc_manifest['eras']);
+    }
+    if (is_array($toc_manifest['trunk_eras'] ?? null)) {
+        $collectErasForLookup($toc_manifest['trunk_eras']);
+    }
+    foreach (($toc_manifest['segments'] ?? []) as $segObj) {
+        if (is_array($segObj['eras'] ?? null)) {
+            $collectErasForLookup($segObj['eras']);
+        }
+    }
+    foreach (($toc_manifest['paths'] ?? []) as $pathObj) {
+        if (is_array($pathObj['eras'] ?? null)) {
+            $collectErasForLookup($pathObj['eras']);
+        }
+    }
+    foreach (($toc_manifest['perspectives'] ?? []) as $ppGrp) {
+        foreach (($ppGrp['tracks'] ?? []) as $ppTr) {
+            if (is_array($ppTr['eras'] ?? null)) {
+                $trName = trim((string)($ppTr['short_label'] ?? ($ppTr['label'] ?? '')));
+                $collectErasForLookup($ppTr['eras'], $trName);
+            }
+        }
+    }
+
+    $wantTitleKey = $normChapterKey($updatedPrevTitle);
+    if (strlen($wantTitleKey) >= 4) {
+        foreach ($allCurrentTocParts as $cand) {
+            if ($normChapterKey($cand['title']) === $wantTitleKey && $cand['url'] !== '') {
+                $updatedRelocatedMatch = $cand;
+                break;
+            }
+        }
+    }
+    if ($updatedRelocatedMatch === null && $updatedFromPath !== '') {
+        $wantSlug = $extractUrlTailSlug($updatedFromPath);
+        if ($wantSlug !== '') {
+            $wantWords = str_replace('-', ' ', $wantSlug);
+            foreach ($allCurrentTocParts as $cand) {
+                if (
+                    ($extractUrlTailSlug($cand['url']) === $wantSlug || $normChapterKey($cand['title']) === $wantWords)
+                    && $cand['url'] !== ''
+                ) {
+                    $updatedRelocatedMatch = $cand;
+                    break;
+                }
+            }
+        }
+    }
+}
 ?>
 <div class="book-page<?php echo $isCrossroadsToc ? ' rs-crossroads-toc-page' : ''; ?>" style="max-width: <?php echo $isCrossroadsToc ? '1220px' : '960px'; ?>; margin: 0 auto;">
+    <?php if ($showBookUpdatedBanner):
+        $hasPrevTitle = ($updatedPrevTitle !== '');
+        $bannerHeading = $hasPrevTitle ? 'This Book Was Recently Updated' : 'This Book Has Been Updated';
+        $bannerBody = $hasPrevTitle
+            ? ('Since your last visit, this book was updated, so “' . $updatedPrevTitle . '” may have been relocated or removed. Please use the Table of Contents below to find your place.')
+            : "This book's chapters were recently updated, so the chapter you were reading may have been relocated or removed. Please choose a chapter from the Table of Contents below to continue reading.";
+    ?>
+    <!-- DISMISSIBLE BOOK-UPDATED BANNER (Option 3 when chapter title is known; Option 1 fallback; + Relocated Chapter Jump Link) -->
+    <section id="rs-book-updated-banner"
+             data-book-updated-banner="1"
+             data-book-slug="<?php echo htmlspecialchars((string)$seriesSlug); ?>"
+             data-from-path="<?php echo htmlspecialchars($updatedFromPath); ?>"
+             data-has-server-title="<?php echo $hasPrevTitle ? '1' : '0'; ?>"
+             role="region"
+             aria-label="Book update notice"
+             style="margin-bottom: 1.35rem; padding: 1.05rem 1.2rem; border-radius: 12px; background: var(--rs-surface); border: 1px solid var(--rs-primary); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;">
+        <div style="display: flex; align-items: flex-start; gap: 0.85rem; flex: 1; min-width: 0;">
+            <i class="ph-fill ph-book-bookmark" aria-hidden="true" style="font-size: 1.45rem; color: var(--rs-primary); margin-top: 0.12rem; flex-shrink: 0;"></i>
+            <div style="flex: 1; min-width: 0;">
+                <h2 data-updated-heading style="margin: 0 0 0.3rem 0; font-size: 1.08rem; font-weight: 700; color: var(--rs-text);">
+                    <?php echo htmlspecialchars($bannerHeading); ?>
+                </h2>
+                <p data-updated-body style="margin: 0; font-size: 0.94rem; line-height: 1.55; color: var(--rs-text-muted);">
+                    <?php echo htmlspecialchars($bannerBody); ?>
+                </p>
+                <div data-updated-relocated-wrap style="margin-top: 0.75rem; display: <?php echo $updatedRelocatedMatch !== null ? 'flex' : 'none'; ?>; flex-wrap: wrap; align-items: center; gap: 0.65rem;">
+                    <a data-updated-relocated-link
+                       href="<?php echo htmlspecialchars((string)($updatedRelocatedMatch['url'] ?? '#')); ?>"
+                       class="rs-btn rs-btn-primary"
+                       style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.88rem; padding: 0.45rem 0.9rem;">
+                        <span data-updated-relocated-label><?php echo $updatedRelocatedMatch !== null ? ('Go to “' . htmlspecialchars($updatedRelocatedMatch['title']) . '”') : 'Go to Relocated Chapter'; ?></span>
+                        <i class="ph-bold ph-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <span data-updated-relocated-loc style="font-size: 0.82rem; font-weight: 600; color: var(--rs-text-muted);">
+                        <?php echo (!empty($updatedRelocatedMatch['location'])) ? ('Moved to ' . htmlspecialchars($updatedRelocatedMatch['location'])) : ''; ?>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <button type="button"
+                data-dismiss-book-updated
+                aria-label="Dismiss book update notice"
+                title="Dismiss notice"
+                style="background: transparent; border: 1px solid var(--rs-border); color: var(--rs-text-muted); border-radius: 8px; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;">
+            <i class="ph-bold ph-x" aria-hidden="true" style="font-size: 1.05rem;"></i>
+        </button>
+    </section>
+    <?php endif; ?>
     <!-- SECTION 1: TOC HEADER, START READING CTA, WORD/PAGE TELEMETRY, & SECONDARY LINKS -->
     <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--rs-border); padding-bottom: 1rem;">
         <div>
