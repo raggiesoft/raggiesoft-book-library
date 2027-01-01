@@ -771,6 +771,23 @@ if (!$isPlatformRoute && preg_match('#^/([^/]+)#', $requestUri, $matches)) {
         $routeSpecific = $routeData[$requestUri] ?? [];
         $pageConfig = array_merge($pageConfig, $common, $routeSpecific);
         if (empty($routeSpecific['filePath'])) {
+            // Canonical 301 Redirect for Filesystem-Style Chapter/Part Links:
+            // Whenever Backstage dossiers, update dispatches, or internal notes link to a stable
+            // filesystem path like `/rebecca/e003/c005/p004` or
+            // `/rebecca/perspectives/rebecca-year-outside/e001/c001/p001`, match its `.md`
+            // `filePath` inside `$routeData` and redirect (`301 Permanent`) straight to the
+            // compiled human-readable slug URL!
+            $rawSubPath = ltrim(substr($requestUri, strlen('/' . $seriesSlug)), '/');
+            if ($rawSubPath !== '' && preg_match('#^(?:(?:perspectives|paths)/[a-z0-9-]+/)?e\d{3}/c\d{3}/[ps]\d{3}(?:\.md)?$#i', $rawSubPath)) {
+                $wantMdPath = preg_replace('/\.md$/i', '', $rawSubPath) . '.md';
+                foreach ($routeData as $candKey => $candVal) {
+                    if ($candKey !== 'common' && is_array($candVal) && strcasecmp((string)($candVal['filePath'] ?? ''), $wantMdPath) === 0) {
+                        header('Location: ' . $candKey, true, 301);
+                        exit;
+                    }
+                }
+            }
+
             // If Story Crossroads are parked for this series (`crossroads.json` absent),
             // gracefully 301-redirect any retired `/<series>/paths/...` or `/<series>/story-map` URL
             // to `/<series>` while automatically yielding to live Crossroads routes whenever active.
