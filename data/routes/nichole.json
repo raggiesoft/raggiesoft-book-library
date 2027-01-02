@@ -21,7 +21,7 @@
             "pdf_bytes": 22569553,
             "text_epub_bytes": 532185,
             "text_pdf_bytes": 1417850,
-            "package_7z_bytes": 377569
+            "package_7z_bytes": 377559
         },
         "illustration_count": 44,
         "word_stats": {
@@ -60,8 +60,8 @@
                 "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
                 "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
                 "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
-                "required_choices": {},
-                "fallback_choices": {},
+                "required_choices": [],
+                "fallback_choices": [],
                 "options": [
                     {
                         "id": "shenandoah-farm-and-svu",
@@ -762,8 +762,8 @@
             "kicker": "Story Crossroads \u2022 Saturday Morning, June 28, 2003 \u2014 Sherry\u2019s Farmhouse Kitchen, Annex, Virginia",
             "title": "Twenty-Eight Minutes Up Interstate 81: Build the West Pasture Wing & Tour SVU, or Keep Chasing Brochures East & North?",
             "prompt": "After waking safely under Barnaby's morning watch and refueling on cheesy grits and hickory bacon, Sherry sets down the coffee pot with a plain question: why haul the silver van back to Norfolk and seven hundred miles north to Vermont when Shenandoah Valley University sits twenty-eight flat minutes up I-81 in Harrisonburg\u2014complete with an Augusta County commuter exemption and Aunt Carol's empty downstairs farmhouse wing waiting beside Otis's clover pasture?",
-            "required_choices": {},
-            "fallback_choices": {},
+            "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "shenandoah-farm-and-svu",
