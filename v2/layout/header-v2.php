@@ -118,8 +118,8 @@ $booksJsonLd = [
     </script>
 
     <!-- RaggieSoft Network Bar, Switchable UI Shell & Self-Hosted Phosphor Icons -->
-    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/common/css/raggiesoft-network.css?v=20261231">
-    <link rel="stylesheet" href="/shell/raggiesoft-ui-shell.css?v=20261231">
+    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/common/css/raggiesoft-network.css?v=20270102">
+    <link rel="stylesheet" href="/shell/raggiesoft-ui-shell.css?v=20270102">
     <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/fonts/phosphor/phosphor.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -153,11 +153,11 @@ $booksJsonLd = [
     </style>
 
     <!-- Shared `@raggiesoft/book-canvas` v0.2 Modular Stylesheets -->
-    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-canvas-tokens.css?v=0.2.0">
-    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-canvas-prose.css?v=0.2.0">
-    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-reader-shell.css?v=0.2.0">
+    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-canvas-tokens.css?v=0.2.1">
+    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-canvas-prose.css?v=0.2.1">
+    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/css/book-reader-shell.css?v=0.2.1">
     <?php if ($activeNarrativeTheme !== '' && preg_match('/^[a-z0-9-]+$/i', $activeNarrativeTheme)): ?>
-    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/css/themes/<?= rsBooksV2Esc($activeNarrativeTheme) ?>.css?v=0.2.0">
+    <link rel="stylesheet" href="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/css/themes/<?= rsBooksV2Esc($activeNarrativeTheme) ?>.css?v=0.2.1">
     <?php endif; ?>
 </head>
 <body class="theme-oceanview theme-auto"<?= $activeNarrativeTheme !== '' ? ' data-narrative-theme="' . rsBooksV2Esc($activeNarrativeTheme) . '"' : '' ?>>
@@ -210,32 +210,43 @@ $booksJsonLd = [
         </div>
     </nav>
 
-    <!-- Single-Hamburger Mobile Header + Portfolio-Compliant Switchable Consumer UI Shell (`RSG-MENU-ORDER`) -->
-    <header data-theme="dark" style="background:#09222a;color:#f8fafc;border-bottom:1px solid rgba(227,178,124,0.3);">
-        <div style="display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:0 1rem;">
-            <a href="/" style="display:inline-flex;align-items:center;gap:0.6rem;color:#f8fafc;text-decoration:none;font-weight:700;">
-                <i class="ph-duotone ph-book-open-text" style="font-size:1.4rem;color:#e3b27c;" aria-hidden="true"></i>
-                <span>RaggieSoft Book Reader <small style="font-weight:500;color:#e3b27c;margin-left:0.25rem;">v0.2</small></span>
-            </a>
-            <button
-                type="button"
-                class="rs-mobile-header-toggle bc-btn"
-                data-rs-mobile-toggle
-                aria-expanded="false"
-                aria-controls="header-navigation-panel"
-                aria-label="Open navigation menu"
-                style="min-width:44px;min-height:44px;background:transparent;color:#f8fafc;border-color:rgba(227,178,124,0.4);"
-            >
-                <svg class="rs-icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-                <svg class="rs-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none;"><path d="M6 6l12 12M18 6L6 18"/></svg>
-            </button>
-        </div>
-        <div id="header-navigation-panel" data-rs-collapsible="true">
+    <?php
+    /* Determine active mobile navigation key so `#header-navigation-panel` highlights the current shelf */
+    $mobileActiveRoute = '';
+    if (!empty($isHome)) {
+        $mobileActiveRoute = 'home';
+    } elseif (!empty($isStoryCrossroadsLibrary)) {
+        $mobileActiveRoute = 'crossroads';
+    } elseif (!empty($isParallelPerspectivesLibrary)) {
+        $mobileActiveRoute = 'perspectives';
+    } elseif (!empty($isGreatBeyondLibrary)) {
+        $mobileActiveRoute = 'great-beyond';
+    } elseif (!empty($isStoryArcs)) {
+        $mobileActiveRoute = 'arcs';
+    } elseif (!empty($isBookmarks)) {
+        $mobileActiveRoute = 'bookmarks';
+    } elseif (!empty($isSettings) || !empty($isWelcome)) {
+        $mobileActiveRoute = 'settings';
+    } elseif (!empty($isAllIllustrations)) {
+        $mobileActiveRoute = 'illustrations';
+    } elseif (!empty($isStats)) {
+        $mobileActiveRoute = 'stats';
+    } elseif (!empty($isAbout) || !empty($isAccessibility) || !empty($isKnox) || !empty($isAethelSaga)) {
+        $mobileActiveRoute = 'about';
+    } elseif (empty($hasValidBookSeries)) {
+        $mobileActiveRoute = 'all';
+    }
+    ?>
+    <!-- Desktop Switchable Consumer UI Shell (`>= 768px`, `RSG-MENU-ORDER`) + Single-Hamburger Mobile Header (`< 768px`) -->
+    <header class="bc-site-header" data-theme="dark">
+        <div class="bc-ui-shell-host">
             <rs-ui-shell
                 id="rs-books-v2-shell"
                 app-slug="book-reader"
                 app-name="RaggieSoft Book Reader"
                 family="consumer"
+                brand-href="/"
+                brand-logo="/icons/icon-192.png?v=20270102"
                 brand-icon="book-open"
                 allow-focus="true"
             >
@@ -258,6 +269,52 @@ $booksJsonLd = [
                 }
                 </script>
             </rs-ui-shell>
+        </div>
+
+        <div class="bc-mobile-header">
+            <a href="/" class="bc-mobile-brand">
+                <i class="ph-duotone ph-book-open-text" style="font-size:1.4rem;color:#e3b27c;flex-shrink:0;" aria-hidden="true"></i>
+                <span class="bc-mobile-brand-text">RaggieSoft Book Reader <small style="font-weight:500;color:#e3b27c;margin-left:0.2rem;">v0.2</small></span>
+            </a>
+            <div class="bc-mobile-actions">
+                <a href="/settings" class="bc-mobile-icon-link" aria-label="Text size, typeface, and paper color">Aa</a>
+                <button
+                    type="button"
+                    class="rs-mobile-header-toggle bc-btn"
+                    data-rs-mobile-toggle
+                    data-open-label="Open navigation menu"
+                    data-close-label="Close navigation menu"
+                    aria-expanded="false"
+                    aria-controls="header-navigation-panel"
+                    aria-label="Open navigation menu"
+                >
+                    <svg class="rs-icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg class="rs-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="header-navigation-panel" data-rs-collapsible="true">
+            <nav class="bc-mobile-drawer-section" aria-label="Book Reader Sections">
+                <div class="bc-mobile-drawer-heading">Library</div>
+                <ul class="bc-mobile-drawer-grid">
+                    <li><a href="/" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'home' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'home' ? 'aria-current="page"' : '' ?>><span>Reading Now</span></a></li>
+                    <li><a href="/library" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'all' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'all' ? 'aria-current="page"' : '' ?>><span>All Books</span></a></li>
+                    <li><a href="/story-crossroads" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'crossroads' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'crossroads' ? 'aria-current="page"' : '' ?>><span>Story Crossroads</span></a></li>
+                    <li><a href="/parallel-perspectives" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'perspectives' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'perspectives' ? 'aria-current="page"' : '' ?>><span>Parallel Perspectives</span></a></li>
+                    <li><a href="/arcs" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'arcs' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'arcs' ? 'aria-current="page"' : '' ?>><span>Story Arcs</span></a></li>
+                    <li><a href="/great-beyond" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'great-beyond' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'great-beyond' ? 'aria-current="page"' : '' ?>><span>The Great Beyond</span></a></li>
+                </ul>
+
+                <div class="bc-mobile-drawer-heading" style="margin-top:0.75rem;">Your Reading</div>
+                <ul class="bc-mobile-drawer-grid">
+                    <li><a href="/bookmarks" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'bookmarks' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'bookmarks' ? 'aria-current="page"' : '' ?>><span>Bookmarks &amp; Backup</span></a></li>
+                    <li><a href="/settings" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'settings' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'settings' ? 'aria-current="page"' : '' ?>><span>Text &amp; Color Comfort</span></a></li>
+                    <li><a href="/illustrations" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'illustrations' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'illustrations' ? 'aria-current="page"' : '' ?>><span>Scene Illustrations</span></a></li>
+                    <li><a href="/stats" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'stats' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'stats' ? 'aria-current="page"' : '' ?>><span>Library Totals</span></a></li>
+                    <li><a href="/about" class="bc-mobile-drawer-link <?= $mobileActiveRoute === 'about' ? 'is-active' : '' ?>" <?= $mobileActiveRoute === 'about' ? 'aria-current="page"' : '' ?>><span>About &amp; Comfort Guide</span></a></li>
+                </ul>
+            </nav>
         </div>
     </header>
     <?php endif; ?>

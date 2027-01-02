@@ -286,10 +286,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Immediately delete any old pre-`v29` `ova-*` cache drawers from the page thread
+    // Immediately delete any old pre-`v41` `ova-*` cache drawers from the page thread
     // while keeping `'ova-offline-books-v1'` intact so novels saved offline stay ready!
     if ('caches' in window) {
-        const activeBins = new Set(['ova-cache-v30', 'ova-dynamic-v30', 'ova-images-v30', 'ova-offline-books-v1']);
+        const activeBins = new Set(['ova-cache-v41', 'ova-dynamic-v36', 'ova-images-v32', 'ova-offline-books-v1']);
         caches.keys().then(names => {
             names.forEach(name => {
                 if (name.startsWith('ova-') && !activeBins.has(name)) {
@@ -299,13 +299,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }).catch(() => {});
     }
 
-    // Register `/sw.js?v=29` AFTER `window` `'load'` (once fonts, images, and CSS finish)
+    // Register `/sw.js?v=41` AFTER `window` `'load'` (once fonts, images, and CSS finish)
     // so Service Worker installation never competes for bandwidth with initial page rendering!
     // `updateViaCache: 'none'` tells the browser to check the live server for `sw.js` updates
     // instead of trusting stale HTTP disk cache.
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js?v=30', { scope: '/', updateViaCache: 'none' }).then(registration => {
+            navigator.serviceWorker.register('/sw.js?v=41', { scope: '/', updateViaCache: 'none' }).then(registration => {
                 registration.update();
                 console.log('ServiceWorker registration successful with scope: ', registration.scope);
             }, err => {

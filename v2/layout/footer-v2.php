@@ -62,14 +62,14 @@ $isActiveBookPart = !empty($isReaderBookWindowV2);
     <?php endif; ?>
 
     <!-- Ecosystem Network Bar, Switchable UI Shell, PWA Worker & Shared `@raggiesoft/book-canvas` v0.2 Modules -->
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/common/js/raggiesoft-network.js?v=20261231" defer></script>
-    <script src="/shell/raggiesoft-ui-shell.js?v=20261231" defer></script>
-    <script src="/scripts/pwa.js?v=20261231" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-storage.js?v=0.2.0" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-markdown.js?v=0.2.0" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-paginator.js?v=0.2.0" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-companion-drawer.js?v=0.2.0" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-audio-player.js?v=0.2.0" defer></script>
-    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-reader-app.js?v=0.2.0" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/common/js/raggiesoft-network.js?v=20270102" defer></script>
+    <script src="/shell/raggiesoft-ui-shell.js?v=20270102" defer></script>
+    <script src="/scripts/pwa.js?v=20270102" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-storage.js?v=0.2.1" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-markdown.js?v=0.2.1" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-paginator.js?v=0.2.1" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-companion-drawer.js?v=0.2.1" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-audio-player.js?v=0.2.1" defer></script>
+    <script src="<?= rsBooksV2Esc($assetsUrl) ?>/raggiesoft-books/v2/js/book-reader-app.js?v=0.2.1" defer></script>
 </body>
 </html>

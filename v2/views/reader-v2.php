@@ -253,36 +253,37 @@ $decisionSpreadHtml = trim((string)ob_get_clean());
             <a href="/<?= rsBooksV2Esc($seriesSlug) ?>" class="bc-btn bc-btn-ghost" title="Back to Book Overview">
                 ← Library
             </a>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-toggle-contents="1" title="Chapters, Artwork &amp; Story Map ([)">
+            <button type="button" class="bc-btn bc-btn-ghost" data-bc-toggle-contents="1" title="Chapters, Artwork &amp; Story Map ([)" aria-label="Chapters, Artwork, and Story Map">
                 <i class="ph ph-list-bullets" aria-hidden="true"></i>
-                <span>Contents</span>
+                <span class="bc-hide-mobile">Contents</span>
             </button>
             <span class="bc-topbar-book-title"><?= rsBooksV2Esc($seriesTitle) ?></span>
         </div>
 
         <div class="bc-topbar-group">
             <?php if (!empty($backstageSlugs)): ?>
-                <button type="button" class="bc-btn bc-btn-ghost" data-bc-open-backstage="<?= rsBooksV2Esc($backstageSlugs[0]) ?>" title="Open behind-the-scenes Backstage dossier side by side">
+                <button type="button" class="bc-btn bc-btn-ghost" data-bc-open-backstage="<?= rsBooksV2Esc($backstageSlugs[0]) ?>" title="Open behind-the-scenes Backstage dossier side by side" aria-label="Open behind-the-scenes Backstage dossier">
                     <i class="ph ph-files" aria-hidden="true"></i>
-                    <span>Backstage</span>
+                    <span class="bc-hide-mobile">Backstage</span>
                 </button>
             <?php endif; ?>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="search" title="Spoiler-Safe Search in Book (Ctrl+F / ⌘F)">
+            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="search" title="Spoiler-Safe Search in Book (Ctrl+F / ⌘F)" aria-label="Search in this book">
                 <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
             </button>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="notes" title="My Notes &amp; Highlights">
+            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="notes" title="My Notes &amp; Highlights" aria-label="Notes and highlights">
                 <i class="ph ph-highlighter-circle" aria-hidden="true"></i>
             </button>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="bookmark" title="Save a bookmark on this page">
-                Bookmark
+            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="bookmark" title="Save a bookmark on this page" aria-label="Save a bookmark on this page">
+                <i class="ph ph-bookmark-simple" aria-hidden="true"></i>
+                <span class="bc-hide-mobile" data-bc-bm-label>Bookmark</span>
             </button>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="readaloud" title="Listen with Read Aloud">
+            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="readaloud" title="Listen with Read Aloud" aria-label="Listen with Read Aloud">
                 <i class="ph ph-speaker-high" aria-hidden="true"></i>
             </button>
-            <button type="button" class="bc-btn" id="bc-aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="bc-aa-popover" title="Text Size, Font &amp; Paper Color">
+            <button type="button" class="bc-btn" id="bc-aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="bc-aa-popover" title="Text Size, Font &amp; Paper Color" aria-label="Text size, typeface, and paper color">
                 <strong>Aa</strong>
             </button>
-            <button type="button" class="bc-btn bc-btn-ghost" data-bc-action="new-window" title="Open this book in a separate window">
+            <button type="button" class="bc-btn bc-btn-ghost bc-hide-mobile" data-bc-action="new-window" title="Open this book in a separate window" aria-label="Open this book in a separate window">
                 ↗
             </button>
         </div>

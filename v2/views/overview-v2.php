@@ -94,7 +94,7 @@ $updatedNoticeV2 = $showUpdatedNoticeV2
     <?php endif; ?>
 
     <!-- Calm Book Hero Banner -->
-    <section style="display:grid;grid-template-columns:minmax(160px,220px) 1fr;gap:clamp(1.25rem,3vw,2.25rem);align-items:start;background:var(--rs-surface);border:1px solid var(--rs-border);border-radius:18px;padding:clamp(1.15rem,2.5vw,1.9rem);margin-bottom:1.75rem;">
+    <section class="bc-overview-hero">
         <div class="bc-book-cover-wrap" style="border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,0.16);">
             <img src="<?= rsBooksV2Esc($coverUrl) ?>" alt="<?= rsBooksV2Esc("Cover of {$seriesTitle}") ?>" />
         </div>
